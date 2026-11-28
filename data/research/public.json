@@ -1,8 +1,8 @@
 {
   "schema_version": "aieo_research_public_v1",
-  "period_start": "2026-11-21",
-  "period_end": "2026-11-27",
-  "generated_at": "2026-11-27T21:20:08.156938+00:00",
+  "period_start": "2026-11-22",
+  "period_end": "2026-11-28",
+  "generated_at": "2026-11-28T20:06:04.219701+00:00",
   "papers": [
     {
       "key": "paper:de1da9e9198b508fe190878b",
@@ -18,13 +18,13 @@
         "Tiago Pimentel"
       ],
       "institutions": [
-        "Department of Computer Science, ETH Zürich"
+        "ETH Zurich"
       ],
-      "affiliation_source_url": "https://arxiv.org/html/2611.34938v1",
-      "affiliation_checked_at": "2026-11-27T21:19:29.507291+00:00",
+      "affiliation_source_url": "https://openalex.org/W7240083801",
+      "affiliation_checked_at": "2026-11-28T20:05:26.511351+00:00",
       "affiliation_fallback_checked_at": "2026-11-27T21:19:29.507291+00:00",
       "affiliation_fallback_version": "arxiv-author-v3",
-      "source_verified_at": "2026-11-27T21:19:29.507291+00:00",
+      "source_verified_at": "2026-11-28T20:05:26.511351+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -79,10 +79,10 @@
         "Alessandro Abate, Yarin Gal, Abby D’Cruz, Xander Davies"
       ],
       "affiliation_source_url": "https://arxiv.org/html/2611.34934v1",
-      "affiliation_checked_at": "2026-11-27T21:19:29.507291+00:00",
-      "affiliation_fallback_checked_at": "2026-11-27T21:19:29.507291+00:00",
+      "affiliation_checked_at": "2026-11-28T20:05:26.511351+00:00",
+      "affiliation_fallback_checked_at": "2026-11-28T20:05:26.511351+00:00",
       "affiliation_fallback_version": "arxiv-author-v3",
-      "source_verified_at": "2026-11-27T21:19:29.507291+00:00",
+      "source_verified_at": "2026-11-28T20:05:26.511351+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -135,14 +135,13 @@
         "Zhuang Liu"
       ],
       "institutions": [
-        "Princeton University",
-        "Meta"
+        "Princeton University"
       ],
-      "affiliation_source_url": "https://arxiv.org/html/2611.34935v1",
-      "affiliation_checked_at": "2026-11-27T21:19:29.507291+00:00",
+      "affiliation_source_url": "https://openalex.org/W7240050933",
+      "affiliation_checked_at": "2026-11-28T20:05:26.511351+00:00",
       "affiliation_fallback_checked_at": "2026-11-27T21:19:29.507291+00:00",
       "affiliation_fallback_version": "arxiv-author-v3",
-      "source_verified_at": "2026-11-27T21:19:29.507291+00:00",
+      "source_verified_at": "2026-11-28T20:05:26.511351+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -199,10 +198,10 @@
         "Carnegie Mellon University (Work done during an internship at Apple Inc.)"
       ],
       "affiliation_source_url": "https://arxiv.org/html/2611.34928v1",
-      "affiliation_checked_at": "2026-11-27T21:19:29.507291+00:00",
-      "affiliation_fallback_checked_at": "2026-11-27T21:19:29.507291+00:00",
+      "affiliation_checked_at": "2026-11-28T20:05:26.511351+00:00",
+      "affiliation_fallback_checked_at": "2026-11-28T20:05:26.511351+00:00",
       "affiliation_fallback_version": "arxiv-author-v3",
-      "source_verified_at": "2026-11-27T21:19:29.507291+00:00",
+      "source_verified_at": "2026-11-28T20:05:26.511351+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -252,7 +251,7 @@
         "Washington University in St. Louis"
       ],
       "affiliation_source_url": "https://openalex.org/W7137977839",
-      "affiliation_checked_at": "2026-11-27T21:19:29.507291+00:00",
+      "affiliation_checked_at": "2026-11-28T20:05:26.511351+00:00",
       "publisher": "PNAS",
       "source": "pnas",
       "research_label": "Journal article",
@@ -275,7 +274,7 @@
       "pmc_reader_version": 1,
       "summary_status": "full_text_required",
       "full_text_status": "pdf_unavailable",
-      "full_text_retry_after": "2026-12-04"
+      "full_text_retry_after": "2026-12-05"
     },
     {
       "key": "paper:325ac19515b4f4e50a03db17",
@@ -300,10 +299,10 @@
         "Stony Brook University"
       ],
       "affiliation_source_url": "https://arxiv.org/html/2611.34930v1",
-      "affiliation_checked_at": "2026-11-27T21:19:29.507291+00:00",
-      "affiliation_fallback_checked_at": "2026-11-27T21:19:29.507291+00:00",
+      "affiliation_checked_at": "2026-11-28T20:05:26.511351+00:00",
+      "affiliation_fallback_checked_at": "2026-11-28T20:05:26.511351+00:00",
       "affiliation_fallback_version": "arxiv-author-v3",
-      "source_verified_at": "2026-11-27T21:19:29.507291+00:00",
+      "source_verified_at": "2026-11-28T20:05:26.511351+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -353,10 +352,10 @@
         "Nexcepta, Gaithersburg, MD, USA"
       ],
       "affiliation_source_url": "https://arxiv.org/html/2611.34942v1",
-      "affiliation_checked_at": "2026-11-27T21:19:29.507291+00:00",
-      "affiliation_fallback_checked_at": "2026-11-27T21:19:29.507291+00:00",
+      "affiliation_checked_at": "2026-11-28T20:05:26.511351+00:00",
+      "affiliation_fallback_checked_at": "2026-11-28T20:05:26.511351+00:00",
       "affiliation_fallback_version": "arxiv-author-v3",
-      "source_verified_at": "2026-11-27T21:19:29.507291+00:00",
+      "source_verified_at": "2026-11-28T20:05:26.511351+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -734,7 +733,7 @@
       "pmc_reader_version": 0,
       "summary_status": "full_text_required",
       "full_text_status": "paper_identity_mismatch",
-      "full_text_retry_after": "2026-12-04"
+      "full_text_retry_after": "2026-12-05"
     },
     {
       "key": "paper:a247863d2b0e668738f79d42",
