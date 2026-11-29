@@ -113,15 +113,15 @@
     "paper_text_sha256": "eb0f4d92a345ff4be22eb27b386ed5386bf7df0f7569fcbb6e7e27cbb8a88dd8",
     "support_catalog_sha256": "f45c3db468f5449c985c17dc8e74192054e51922b9b8be099c79ad4b1a478880",
     "draft": {
-      "editorial_headline": "Revisiting failed maths solutions yielded more usable AI training examples",
+      "editorial_headline": "Preprint reports more maths training examples by revisiting failed solutions",
       "editorial_deck": "The authors changed uncertain steps in failed solutions instead of always starting again.",
-      "what_happened": "The authors tested a way to collect maths examples for further AI training. It revisits uncertain steps in failed solutions and tries different continuations. In the tested problem sets, it recovered more problems than independently generating new solutions at a matched number of completed attempts.",
+      "what_happened": "In a preprint, the authors report a way to collect maths examples for further AI training. It revisits uncertain steps in failed solutions and tries different continuations. In the tested problem sets, it recovered more problems than independently generating new solutions at a matched number of completed attempts.",
       "why_it_matters": "The reported value concerns collecting training examples from problems that ordinary sampling misses. It is a method for preparing further training, using known answers to guide alternatives.",
       "body_paragraphs": [
         "The procedure keeps the earlier part of a failed solution, changes a selected step and generates a new continuation. A check of the final answer decides whether to keep that completed example.",
         "Further training on the collected examples produced the highest measured score in most reported evaluations. The comparison also changed the amount and composition of training data, so these results concern the complete collection methods."
       ],
-      "limitation": "The evaluation focuses mainly on maths and one model. Correct final answers do not establish that every intermediate step is valid.",
+      "limitation": "This preprint focuses mainly on maths and one language model. Correct final answers do not establish that every intermediate step is valid.",
       "for_humans": "",
       "for_ai": "",
       "claim_status": "study",
@@ -187,15 +187,15 @@
     "paper_text_sha256": "d15c835a8aca3fd9a27ce29251baebc470571cbb03768deab57de96c11c7ca87",
     "support_catalog_sha256": "69f1040429322a77bc460a4c50197edda619223525660c0b438ac656149b0e17",
     "draft": {
-      "editorial_headline": "Compact stored memories helped tested language models recall long texts",
+      "editorial_headline": "Preprint reports better long-text recall using compact stored memories",
       "editorial_deck": "The proposed design stores compact representations and retrieves relevant memories when processing new input.",
-      "what_happened": "The authors tested a language-model design that stores compact memories of earlier text. It retrieves relevant memories and reconstructs the internal information needed for attention. Across the reported tests, the design improved memory performance while reducing storage and processing costs compared with the selected alternatives.",
-      "why_it_matters": "The paper addresses the growing cost of retaining earlier text during continued interactions. Its experiments compare ways to preserve useful details while limiting the memory information actively loaded for each new input.",
+      "what_happened": "In a preprint, the authors report a language-model design that stores compact memories of earlier text. It retrieves relevant memories and rebuilds information needed to process the next input. In their tests, the design improved memory performance and reduced storage and processing costs compared with selected alternatives.",
+      "why_it_matters": "The paper addresses the growing cost of retaining earlier text during continued interactions. Its experiments compare ways to preserve useful details while limiting how much stored information must be loaded to process new input.",
       "body_paragraphs": [
-        "The design stores a subset of representations from the final model layer instead of keeping every layer’s stored information. It selects relevant memories once and reconstructs the layer-specific information when needed.",
-        "The authors tested both training models from scratch and adapting an existing model. Their memory evaluations support the reported comparisons, while more complex interactive uses remain a subject for further testing."
+        "The design stores a subset of information from the final stage of model processing, rather than keeping separate records for every layer. It selects relevant memories once and reconstructs the information other layers need.",
+        "The authors tested models trained from scratch and an existing model adapted to use this design. Their memory tests support the reported comparisons, while more complex interactive uses still require further testing."
       ],
-      "limitation": "The authors identify larger-scale training and complex interactive tasks, including coding and tool use, as areas requiring further validation.",
+      "limitation": "This preprint identifies larger-scale training and complex interactive tasks, including coding and tool use, as areas requiring further validation.",
       "for_humans": "",
       "for_ai": "",
       "claim_status": "study",
@@ -224,15 +224,15 @@
     "paper_text_sha256": "e2b86c902d469622556a05e8bf8b90533efb28639302dd505497d4c4f10b8cf4",
     "support_catalog_sha256": "ebec4798c0258cd8a3efc1a3a21d9d24249164f09db6951647d3e271ea89f5c6",
     "draft": {
-      "editorial_headline": "Removing weak components during training produced smaller, faster language models",
+      "editorial_headline": "Preprint reports smaller, faster language models by removing parts during training",
       "editorial_deck": "The tested approach learns which parts to retain while a language model is being trained.",
-      "what_happened": "The authors tested a way to train a language model while removing components whose contribution did not justify their computing cost. At matched training budgets, the resulting models achieved better prediction results than the compared full-depth models and used less computation when generating text.",
-      "why_it_matters": "The paper compares building smaller models during training with compressing larger models afterwards. In its experiments, the proposed approach offered a stronger quality and efficiency balance than the tested pruning and distillation methods.",
+      "what_happened": "In a preprint, the authors report training language models while removing parts that contributed too little to justify their computing cost. With the same training budget, their resulting models made better predictions than the compared original uncut models and used less computation when generating text.",
+      "why_it_matters": "The paper compares building smaller models during training with shrinking larger models afterwards. In its tests, the proposed approach achieved a better balance of quality and computing cost than removing parts later or teaching a smaller model to imitate a larger one.",
       "body_paragraphs": [
-        "Each removable component has a learned gate. Training pushes a gate towards closure when the component’s contribution is worth less than the estimated benefit of spending that computation on more training text.",
-        "The experiments covered standard models and models that reuse layers. The removed components no longer execute, accounting for the reported reductions in generation computation and the faster text generation measured in those tests."
+        "Each removable part has an adjustable control. Training reduces that control when keeping the part appears less useful than spending the same computing effort on additional training text. Parts whose control reaches zero are removed.",
+        "The authors tested both ordinary models and models that repeat the same processing stages. Removed parts no longer execute, which explains the lower computing requirements and faster text generation they measured."
       ],
-      "limitation": "The authors trained the tested models from scratch. Larger models, different data and applying the approach to already trained models remain future work.",
+      "limitation": "This preprint tested models trained from scratch. Larger models, different data and applying the approach to already trained models remain future work.",
       "for_humans": "",
       "for_ai": "",
       "claim_status": "study",

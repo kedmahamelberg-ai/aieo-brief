@@ -54,6 +54,14 @@ def accepted_review(draft=None):
 
 
 class EditorialRecovery(unittest.TestCase):
+    def test_preprint_status_survives_full_paper_reading(self):
+        draft={'limitation':'The tests cover the reported models.'}
+        result=engine.preserve_research_publication_status(draft,'Preprint')
+        self.assertEqual(result['limitation'],'This is a preprint. The tests cover the reported models.')
+        self.assertEqual(engine.preserve_research_publication_status(result,'Preprint'),result)
+        published={'limitation':'The tests cover the reported models.'}
+        self.assertEqual(engine.preserve_research_publication_status(published,'Journal article'),published)
+
     def test_research_writer_change_reopens_only_cached_rejections(self):
         paper={'key':'paper:one','metadata_sha256':'unchanged','pdf_url':'https://arxiv.org/pdf/2611.34928v1'}
         with patch.object(research.ai_runtime,'uses_openai',return_value=False):

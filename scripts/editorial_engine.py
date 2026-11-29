@@ -15,7 +15,7 @@ TEXT_FIELDS=['editorial_headline','editorial_deck','what_happened','why_it_matte
 SCHEMA={'type':'object','additionalProperties':False,'properties':{**{k:{'type':'string'} for k in TEXT_FIELDS},'body_paragraphs':{'type':'array','items':{'type':'string'},'minItems':1,'maxItems':3},'claim_status':{'type':'string','enum':['reporting','company_claim','study','forecast','opinion','analysis']},'limitation':{'type':'string'},'support':{'type':'array','minItems':3,'items':{'type':'object','additionalProperties':False,'properties':{'field':{'type':'string'},'source_number':{'type':'integer'},'quote':{'type':'string'}},'required':['field','source_number','quote']}}},'required':TEXT_FIELDS+['body_paragraphs','claim_status','limitation','support']}
 
 ENGINE_VERSION='aieo-editorial-runtime-v14-source-specific-news'
-RESEARCH_WRITING_VERSION='paper-scope-first-v2'
+RESEARCH_WRITING_VERSION='paper-scope-first-v3-preprint-status'
 CORE_FIELDS=TEXT_FIELDS[:4]
 SUPPORT_FIELDS=('editorial_headline','what_happened','why_it_matters')
 FIELD_LIMITS={'editorial_headline':130,'editorial_deck':260,'what_happened':900,'why_it_matters':650,'for_humans':400,'for_ai':400,'limitation':650}
@@ -444,6 +444,12 @@ def review_scope(draft,compiled,deadline=None,paper=False,news=False,long_source
             **({'box_effects':effects} if news else {})}
 
 @validation_errors('draft')
+def preserve_research_publication_status(draft, label):
+ """Carry explicit source metadata into prose before validation and review."""
+ if str(label or '').strip().casefold().startswith('preprint') and not re.search(r'\bpreprint\b',draft.get('limitation',''),re.I):
+  draft['limitation']='This is a preprint. '+draft.get('limitation','')
+ return draft
+
 def write_story(event,axes,sources,kind='news',deadline=None):
  # A source-bound supplied draft needs verification, not paid intermediate
  # notes for a writer that will not run. Final review still sees full sources.
@@ -481,6 +487,8 @@ Aim for 8-14 words in the headline, allowing more if attribution or scope requir
    if last and isinstance(draft,dict):feedback+='\nPREVIOUS REJECTED DRAFT (correct the problem; do not repeat it): '+json.dumps(draft,ensure_ascii=False)
    draft=copy.deepcopy(event['draft_seed']) if attempt==0 and isinstance(event.get('draft_seed'),dict) else call_json(prompt+feedback,schema,deadline=deadline,attempt=attempt,stage='draft',paper=kind=='paper')
    draft=resolve_support(draft,catalog)
+   if kind in ('preprint','abstract','paper'):
+    draft=preserve_research_publication_status(draft,event.get('research_label'))
    if kind=='news' and re.search(r'\bAI\b',draft.get('what_happened','')) and not re.search(r'artificial intelligence',draft.get('what_happened',''),re.I):
     draft['what_happened']=re.sub(r'\bAI\b','artificial intelligence (AI)',draft['what_happened'],count=1)
    if kind=='news' and news_reading.style_problem(draft):
