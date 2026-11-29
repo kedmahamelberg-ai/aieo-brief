@@ -8,7 +8,7 @@
  gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});gtag('set','ads_data_redaction',true);
  function analyticsAllowed(){return !!(config.ga4_measurement_id&&!config.is_preview&&!config.is_redirect);}
  function privateAllowed(){return !!(consent?.analytics&&!config.is_preview);}
- function loadGA(){if(!analyticsAllowed()||!config.ga4_measurement_id||loaded)return;loaded=true;const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(config.ga4_measurement_id);document.head.appendChild(script);gtag('js',new Date());gtag('config',config.ga4_measurement_id,{page_location:pageLocation,page_referrer:'',send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});event('page_view',{});}
+ function loadGA(){if(navigator.onLine===false||document.visibilityState==='hidden'||!analyticsAllowed()||!config.ga4_measurement_id||loaded)return;loaded=true;const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(config.ga4_measurement_id);document.head.appendChild(script);gtag('js',new Date());gtag('config',config.ga4_measurement_id,{page_location:pageLocation,page_referrer:'',send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});event('page_view',{});}
  function event(name,props={}){if(name!=='page_view')window.BriefAggregate?.event(name);if(!['page_view','active_reading','qualified_read'].includes(name))window.BriefUX?.track(name,props);if(!analyticsAllowed()||!loaded)return;const allowed={};for(const key of ['story_key','channel','kind','seconds','progress','market','sort','placement'])if(['string','number','boolean'].includes(typeof props[key]))allowed[key]=String(props[key]).slice(0,150);gtag('event',name,{...allowed,page_location:pageLocation,page_referrer:'',page_title:document.title});}
  function clearAnalyticsStorage(){try{for(const name of document.cookie.split(';').map(x=>x.trim().split('=')[0]).filter(x=>/^_ga(?:_|$)|^_gid$|^_gat/.test(x))){document.cookie=name+'=;Max-Age=0;path=/;SameSite=Lax';const domain=location.hostname.split('.');while(domain.length>1){document.cookie=name+'=;Max-Age=0;path=/;domain=.'+domain.join('.')+';SameSite=Lax';domain.shift();}}localStorage.removeItem('aieo-brief-reading-session');}catch{}}
  function choose(allow,research=false){consent={version:1,analytics:allow===true,research:research===true,at:Date.now()};window.BriefUX?.start(consent.analytics,consent.research);try{localStorage.setItem(consentKey,JSON.stringify(consent));}catch{};document.getElementById('analytics-consent').checked=consent.analytics;if(document.getElementById('research-consent'))document.getElementById('research-consent').checked=consent.research;clearAnalyticsStorage();loadGA();window.dispatchEvent(new CustomEvent('brief-consent',{detail:{analytics:allow===true}}));}
@@ -48,16 +48,22 @@
  if(consent)window.BriefUX?.start(consent.analytics,!!consent.research);
 
  let restoredViewPending = false;
- function recordRestoredView() {
-   if (!restoredViewPending || document.visibilityState !== 'visible') return;
-   restoredViewPending = false;
-   event('page_view', {});
+ function recordVisibleView() {
+   if (navigator.onLine === false || document.visibilityState === 'hidden') return;
+   if (!loaded) {
+     restoredViewPending = false;
+     loadGA();
+   } else if (restoredViewPending) {
+     restoredViewPending = false;
+     event('page_view', {});
+   }
  }
  window.addEventListener('pageshow', event => {
    if (!event.persisted) return;
    restoredViewPending = true;
-   recordRestoredView();
+   recordVisibleView();
  });
- document.addEventListener('visibilitychange', recordRestoredView);
- loadGA();initAds();window.BriefAnalytics={allowed:analyticsAllowed,privateAllowed,choose,event,adPrivacy:()=>{if(window.googlefc?.showRevocationMessage){window.googlefc.callbackQueue=window.googlefc.callbackQueue||[];window.googlefc.callbackQueue.push(()=>window.googlefc.showRevocationMessage());}else window.dispatchEvent(new CustomEvent('brief-toast',{detail:'Open the advertising privacy message supplied by Google on this page.'}));}};
+ document.addEventListener('visibilitychange', recordVisibleView);
+ window.addEventListener('online', recordVisibleView);
+ recordVisibleView();initAds();window.BriefAnalytics={allowed:analyticsAllowed,privateAllowed,choose,event,adPrivacy:()=>{if(window.googlefc?.showRevocationMessage){window.googlefc.callbackQueue=window.googlefc.callbackQueue||[];window.googlefc.callbackQueue.push(()=>window.googlefc.showRevocationMessage());}else window.dispatchEvent(new CustomEvent('brief-toast',{detail:'Open the advertising privacy message supplied by Google on this page.'}));}};
 })();
