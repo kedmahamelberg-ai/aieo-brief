@@ -3,7 +3,7 @@
  'use strict';
  const config = JSON.parse(document.getElementById('brief-config').textContent);
  const events = new Set(['engaged_read', 'source_open', 'share_option', 'save', 'unsave', 'like', 'unlike', 'support_link']);
- const path = location.pathname.replace(/\/index\.html$/, '/');
+ const path = location.pathname.replace(/\/index(?:\.html)?$/, '/');
  const bot = /bot\b|spider|crawler|headless|ChatGPT-User|Claude-User/i;
  const namedSources = new Map([
   ['google', 'google'], ['google.com', 'google'],
