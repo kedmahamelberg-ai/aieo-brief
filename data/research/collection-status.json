@@ -40,9 +40,9 @@
     },
     {
       "key": "paper:d8f173e9801701cf178ae475",
-      "status": "arxiv_authors",
+      "status": "source_reviewed",
       "source_verified": true,
-      "institutions": 1
+      "institutions": 0
     },
     {
       "key": "paper:325ac19515b4f4e50a03db17",
@@ -52,9 +52,9 @@
     },
     {
       "key": "paper:64ec0819383a7df750f62655",
-      "status": "arxiv_authors",
+      "status": "source_reviewed",
       "source_verified": true,
-      "institutions": 2
+      "institutions": 3
     },
     {
       "key": "paper:537a51c08ecce1586bd16b18",
@@ -64,21 +64,15 @@
     },
     {
       "key": "paper:2a78e0ce0652706d8cd7a69c",
-      "status": "cached",
+      "status": "source_reviewed",
       "source_verified": true,
-      "institutions": 5
+      "institutions": 4
     },
     {
       "key": "paper:7eea1dd5593afad7c04a6eff",
-      "status": "cached",
+      "status": "source_reviewed",
       "source_verified": true,
-      "institutions": 1
-    },
-    {
-      "key": "paper:2f3ae20e9f6ed83cdc7c5fd4",
-      "status": "cached",
-      "source_verified": true,
-      "institutions": 4
+      "institutions": 2
     },
     {
       "key": "paper:c15542014b6ee934a1a4634f",
@@ -88,15 +82,15 @@
     },
     {
       "key": "paper:b9a78a36e197b1a2423a0d81",
-      "status": "cached",
+      "status": "source_reviewed",
       "source_verified": true,
-      "institutions": 0
+      "institutions": 2
     },
     {
       "key": "paper:d5c89b3070353457efa8c3a8",
       "status": "cached",
       "source_verified": true,
-      "institutions": 3
+      "institutions": 2
     },
     {
       "key": "paper:be49d96abd2a3f5b615d1f08",
@@ -120,7 +114,7 @@
       "key": "paper:565eb5d350d80d2a2f647f6b",
       "status": "matched",
       "source_verified": false,
-      "institutions": 8
+      "institutions": 10
     },
     {
       "key": "paper:beaf7b4a534a2a4135c21b97",
@@ -136,7 +130,7 @@
     }
   ],
   "recovery": {
-    "recovered": 12,
+    "recovered": 11,
     "unavailable": 0
   }
 }
