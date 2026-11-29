@@ -226,11 +226,11 @@
     "draft": {
       "editorial_headline": "Preprint reports smaller, faster language models by removing parts during training",
       "editorial_deck": "The tested approach learns which parts to retain while a language model is being trained.",
-      "what_happened": "In a preprint, the authors report training language models while removing parts that contributed too little to justify their computing cost. With the same training budget, their resulting models made better predictions than the compared full-depth models and used less computation when generating text.",
+      "what_happened": "In a preprint, the authors report training language models while removing parts that contributed too little to justify their computing cost. With the same training budget, their resulting models made better predictions than the compared original uncut models and used less computation when generating text.",
       "why_it_matters": "The paper compares building smaller models during training with shrinking larger models afterwards. In its tests, the proposed approach achieved a better balance of quality and computing cost than removing parts later or teaching a smaller model to imitate a larger one.",
       "body_paragraphs": [
         "Each removable part has an adjustable control. Training reduces that control when keeping the part appears less useful than spending the same computing effort on additional training text. Parts whose control reaches zero are removed.",
-        "The authors tested both ordinary models and models that reuse their layers. Removed parts no longer execute, which explains the lower computing requirements and faster text generation they measured."
+        "The authors tested both ordinary models and models that repeat the same processing stages. Removed parts no longer execute, which explains the lower computing requirements and faster text generation they measured."
       ],
       "limitation": "This preprint tested models trained from scratch. Larger models, different data and applying the approach to already trained models remain future work.",
       "for_humans": "",
