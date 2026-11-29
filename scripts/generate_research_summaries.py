@@ -29,10 +29,12 @@ def pending(data,old):
     return [p for p in data['papers'] if not is_locked(p['key'],ROOT) and (p.get('abstract') or p.get('pdf_url') or p.get('arxiv_id')) and not (old.get(p['key'],{}).get('metadata_sha256')==p['metadata_sha256'] and old[p['key']].get('prompt_version')==PROMPT_VERSION and old[p['key']].get('has_editorial') and old[p['key']].get('editorial_engine_version')==ENGINE_VERSION and not needs_upgrade(old[p['key']]) and not (p.get('pdf_url') and p.get('pdf_url') != old[p['key']].get('pdf_url')))]
 
 def rejection_fingerprint(p, seed):
-    """A changed source, draft seed, or writer version permits a fresh review."""
+    """Changed source, reading policy, draft seed or writer permits fresh review."""
     return digest({'key':p['key'],'metadata':p.get('metadata_sha256'),
                    'pdf_url':p.get('pdf_url'),'abstract':p.get('abstract'),
                    'seed':seed,'prompt':PROMPT_VERSION,'engine':ENGINE_VERSION,
+                   'reading_policy':{'version':READING_VERSION,'pdf':PDF_READER_VERSION,
+                                     'html':HTML_READER_VERSION,'pmc':PMC_READER_VERSION},
                    'model':ai_runtime.identity()['revision'] if ai_runtime.uses_openai() else 'local'})
 
 def actionable(papers, retry, seeds):

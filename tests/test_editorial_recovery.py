@@ -54,6 +54,16 @@ def accepted_review(draft=None):
 
 
 class EditorialRecovery(unittest.TestCase):
+    def test_research_rejection_is_retried_after_reader_policy_changes(self):
+        paper={'key':'paper:one','metadata_sha256':'same-source','pdf_url':'https://arxiv.org/pdf/2611.34928v1'}
+        with patch.object(research.ai_runtime,'uses_openai',return_value=False):
+            rejected=research.rejection_fingerprint(paper,{})
+            retry={'paper:one':{'rejected_fingerprint':rejected}}
+            self.assertEqual(research.actionable([paper],retry,{}),[])
+            with patch.object(research,'PDF_READER_VERSION',research.PDF_READER_VERSION+1):
+                self.assertEqual(research.actionable([paper],retry,{}),[paper])
+            self.assertEqual(research.actionable([paper],retry,{}),[])
+
     def test_changed_editorial_seed_has_a_new_retry_fingerprint(self):
         event={'event_id':'00000000-0000-0000-0000-000000000001','event_title':'Source title'}
         source=[{'publisher':'Source','headline':'Article','evidence':'Complete source text.'}]
