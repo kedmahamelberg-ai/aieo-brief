@@ -118,3 +118,9 @@ test('counts the destination once and a visible return from browser history once
  assert.equal(requests.length, 2);
  assert.equal(JSON.parse(requests[1].body).p_source, 'direct_or_unknown');
 });
+
+test('a GitHub Pages index alias counts once against the article', () => {
+ const {requests} = run({userAgent: 'Chrome'}, {path: '/story/example/index'});
+ assert.equal(requests.length, 1);
+ assert.equal(JSON.parse(requests[0].body).p_path, '/story/example/');
+});
