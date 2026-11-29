@@ -54,6 +54,15 @@ def accepted_review(draft=None):
 
 
 class EditorialRecovery(unittest.TestCase):
+    def test_research_writer_change_reopens_only_cached_rejections(self):
+        paper={'key':'paper:one','metadata_sha256':'unchanged','pdf_url':'https://arxiv.org/pdf/2611.34928v1'}
+        with patch.object(research.ai_runtime,'uses_openai',return_value=False):
+            retry={'paper:one':{'rejected_fingerprint':research.rejection_fingerprint(paper,{})}}
+            self.assertEqual(research.actionable([paper],retry,{}),[])
+            with patch.object(research,'RESEARCH_WRITING_VERSION','corrected-scope-policy'):
+                self.assertEqual(research.actionable([paper],retry,{}),[paper])
+            self.assertEqual(research.actionable([paper],retry,{}),[])
+
     def test_research_rejection_is_retried_after_reader_policy_changes(self):
         paper={'key':'paper:one','metadata_sha256':'same-source','pdf_url':'https://arxiv.org/pdf/2611.34928v1'}
         with patch.object(research.ai_runtime,'uses_openai',return_value=False):

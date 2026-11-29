@@ -11,7 +11,7 @@ from collections import Counter
 from datetime import datetime,timezone,timedelta,date
 from pathlib import Path
 from brief_contract import PROMPT_VERSION,digest,safe_url
-from editorial_engine import write_story,failure_diagnostic,EditorialError,ENGINE_VERSION,research_quotes
+from editorial_engine import write_story,failure_diagnostic,EditorialError,ENGINE_VERSION,RESEARCH_WRITING_VERSION,research_quotes
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE_REJECTIONS={'source_scope_review_failed','claim_grounding_failed','draft_quote_unsupported',
                    'unsupported_number','source_wording_copied'}
@@ -37,6 +37,7 @@ def rejection_fingerprint(p, seed):
                    'seed':seed,'prompt':PROMPT_VERSION,'engine':ENGINE_VERSION,
                    'reading_policy':{'version':READING_VERSION,'pdf':PDF_READER_VERSION,
                                      'html':HTML_READER_VERSION,'pmc':PMC_READER_VERSION},
+                   'research_writing':RESEARCH_WRITING_VERSION,
                    'model':ai_runtime.identity()['revision'] if ai_runtime.uses_openai() else 'local'})
 
 def actionable(papers, retry, seeds):
@@ -190,6 +191,7 @@ def main():
         except Exception as e:
             counts['failed']+=1;selected.append({**fallback,'summary_status':'retrying'})
             diagnostic=failure_diagnostic(e,stage)
+            retry[p['key']]['last_diagnostic']=diagnostic
             failures.append({'key':p['key'],**diagnostic})
             if isinstance(e,EditorialError) and diagnostic['code'] in SOURCE_REJECTIONS:
                 retry[p['key']]['rejected_fingerprint']=rejection_fingerprint(p,seeds.get(p['key'],{}))
