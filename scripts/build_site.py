@@ -28,7 +28,7 @@ from spotlight import spotlight_feed
 from story_photos import photo_registry, story_photo
 from editorial_artifacts import isolated_artifact
 from research_reading import restore_reading_scope, withhold_abstract_summary
-from research_affiliations import clean_institutions
+from research_affiliations import clean_institutions, apply_reviewed_affiliations
 from source_evidence_quality import assess_body
 from source_chronology import older_source_year
 from government_briefs import cards as government_cards, load as government_state
@@ -251,7 +251,8 @@ def papers(sanitize=True):
     for r in raw:
         r=restore_reading_scope(r)
         if sanitize:r=withhold_abstract_summary(r)
-        r['institutions']=clean_institutions(r.get('institutions'),r.get('authors'))
+        if not apply_reviewed_affiliations(r):
+            r['institutions']=clean_institutions(r.get('institutions'),r.get('authors'))
         if not safe_url(r.get('url')):continue
         key=str(r['key'])
         if not re.fullmatch(r'paper:[a-f0-9]{24}',key):raise ValueError('Unsafe paper key')
@@ -264,7 +265,9 @@ def persist_repaired_research_scopes(path):
     if not path.exists():return 0
     payload=json.loads(path.read_text())
     old=payload.get('papers',[])
-    repaired=[restore_reading_scope(row) for row in old]
+    repaired=[restore_reading_scope(dict(row)) for row in old]
+    for row in repaired:
+        apply_reviewed_affiliations(row)
     changed=sum(a!=b for a,b in zip(old,repaired))
     if changed:
         payload['papers']=repaired
@@ -396,7 +399,8 @@ def main():
         if item.get('kind') in ('news','research'):
             item['body_paragraphs']=clean_body_paragraphs(item.get('body_paragraphs',[]))
         if item.get('kind')=='research':
-            item['institutions']=clean_institutions(item.get('institutions'),item.get('authors'))
+            if not apply_reviewed_affiliations(item):
+                item['institutions']=clean_institutions(item.get('institutions'),item.get('authors'))
     current_keys={x['key'] for x in news}
     allitems={x['key']:x for x in old if not (x.get('kind')=='news' and x.get('edition')==release['release_id'] and x['key'] not in current_keys)}
     governments=government_cards(ROOT)
