@@ -3,7 +3,7 @@ const source=fs.readFileSync('assets/analytics.js','utf8');const {create}=requir
 function page(overrides={},desktop=false,headTag=false,options={}){let listener,reloads=0;const nodes=[],events=[];const ads={enabled:true,cmp_enabled:true,page_eligible:true,publisher_id:'ca-pub-5706650912346516',mode:'placements',...overrides};
  const slots=['feed','rail'].map(kind=>({dataset:{adKind:kind,adSlot:'12345'},hidden:true,children:[],querySelector(){return this.children[0]},querySelectorAll(){return this.children},appendChild(n){n.remove=()=>{this.children=[]};this.children.push(n)}}));
  const ids={'brief-config':{textContent:JSON.stringify({adsense:ads,is_preview:!!options.preview,ga4_measurement_id:'G-TEST'})},'analytics-consent':{},'consent-banner':{hidden:true}};
- const ctx={console,Date,JSON,CustomEvent:function(n,d){this.type=n;this.detail=d?.detail},localStorage:{getItem:()=>{if(options.storageBlocked)throw Error('blocked');return options.saved?JSON.stringify(options.saved):null;},setItem(){if(options.storageBlocked)throw Error('blocked')},removeItem(){}},location:{origin:'https://brief.hamelberg-ai.com',pathname:options.path || '/',hostname:'brief.hamelberg-ai.com',reload(){reloads++}},document:{title:'The Brief',cookie:'',head:{appendChild(n){nodes.push(n)}},getElementById:k=>ids[k],createElement:tag=>({tag,dataset:{},style:{}}),querySelectorAll:q=>q==='[data-ad-slot]'?slots:q==='script[src]'?nodes:[],querySelector:()=>({hidden:true}),addEventListener(){}},BriefCore:require('../assets/core.js'),BriefUX:{start(...args){events.push(args)},track(){}},navigator:{userAgent:options.userAgent||''},dispatchEvent(){},matchMedia:()=>({matches:desktop,addEventListener(){}}),__tcfapi:(op,version,cb)=>{listener=cb}};
+ const ctx={console,Date,JSON,CustomEvent:function(n,d){this.type=n;this.detail=d?.detail},localStorage:{getItem:()=>{if(options.storageBlocked)throw Error('blocked');return options.saved?JSON.stringify(options.saved):null;},setItem(){if(options.storageBlocked)throw Error('blocked')},removeItem(){}},location:{origin:'https://brief.hamelberg-ai.com',pathname:options.path || '/',hostname:'brief.hamelberg-ai.com',reload(){reloads++}},document:{title:'The Brief',cookie:'',head:{appendChild(n){nodes.push(n)}},getElementById:k=>ids[k],createElement:tag=>({tag,dataset:{},style:{}}),querySelectorAll:q=>q==='[data-ad-slot]'?slots:q==='script[src]'?nodes:[],querySelector:()=>({hidden:true}),addEventListener(){}},BriefCore:require('../assets/core.js'),BriefUX:{start(...args){events.push(args)},track(){}},navigator:{userAgent:options.userAgent||'',onLine:options.online!==false},dispatchEvent(){},matchMedia:()=>({matches:desktop,addEventListener(){}}),__tcfapi:(op,version,cb)=>{listener=cb}};
  const listeners = new Map();
  ctx.addEventListener = ctx.document.addEventListener = (name, listener) => listeners.set(name, listener);
  ctx.emit = (name, event = {}) => listeners.get(name)?.(event);
@@ -84,4 +84,21 @@ test('GA4 attributes an extensionless index to its article', () => {
  const p = page({}, false, false, {path: '/story/example/index'});
  const view = p.ctx.dataLayer.find(call => call[0] === 'event' && call[1] === 'page_view');
  assert.equal(view[2].page_location, 'https://brief.hamelberg-ai.com/story/example/');
+});
+
+test('offline GA4 initialization and cached returns wait for reconnection', () => {
+ const {ctx} = page({}, false, false, {online:false});
+ const views = () => ctx.dataLayer.filter(call => call[1] === 'page_view').length;
+ assert.equal(views(), 0);
+ ctx.navigator.onLine = true;
+ ctx.emit('online');
+ ctx.emit('online');
+ assert.equal(views(), 1);
+ ctx.navigator.onLine = false;
+ ctx.emit('pageshow', {persisted:true});
+ assert.equal(views(), 1);
+ ctx.navigator.onLine = true;
+ ctx.emit('online');
+ ctx.emit('visibilitychange');
+ assert.equal(views(), 2);
 });
