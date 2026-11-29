@@ -16,7 +16,8 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    if: github.ref == 'refs/heads/main'
+    # Standard GitHub-hosted runners are free for public repositories.
+    if: github.ref == 'refs/heads/main' && toJSON(github.event.repository.private) == 'false'
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.save.outputs.changed }}
