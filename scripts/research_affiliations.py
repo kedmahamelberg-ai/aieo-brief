@@ -8,6 +8,8 @@ an affiliation.
 from __future__ import annotations
 
 import os
+import json
+from pathlib import Path
 import re
 import time
 from datetime import datetime, timezone
@@ -18,7 +20,23 @@ from urllib.parse import quote
 import requests
 
 OPENALEX = "https://api.openalex.org/works"
-AFFILIATION_PARSER_VERSION = "arxiv-author-v3"
+AFFILIATION_PARSER_VERSION = "arxiv-author-v4"
+
+
+REVIEWED_AFFILIATIONS = json.loads((Path(__file__).resolve().parents[1] /
+    "data/research/reviewed-affiliations.json").read_text(encoding="utf-8"))
+
+
+def apply_reviewed_affiliations(paper):
+    """Apply bibliographic evidence only to the exact reviewed paper version."""
+    record = REVIEWED_AFFILIATIONS.get(paper.get("key"))
+    if not record or record["pdf_url"] != paper.get("pdf_url"):
+        return False
+    if record["pdf_url"] != "https://arxiv.org/pdf/" + str(paper.get("arxiv_id", "")):
+        return False
+    paper["institutions"] = list(record["institutions"])
+    paper["affiliation_source_url"] = record["pdf_url"]
+    return True
 
 
 def _plain(value):
@@ -51,8 +69,12 @@ def clean_institutions(values, authors=()):
         if embedded:
             name = embedded.group(1).strip().rstrip(' .,:;')
             name = re.sub(r",\s*(?:USA|United States|UK|Germany|France|Canada|China)$", "", name, flags=re.I)
+        name = re.split(r"\s*\(work (?:done|completed|performed) during an internship\b|\s*correspondence to\s*:|\s*project page(?:\s*code)?\s*$", name, maxsplit=1, flags=re.I)[0].strip()
+        people = [_normal(x) for x in re.split(r",|;|\s+and\s+", name, flags=re.I) if _normal(x)]
+        if "footnotemark:" in name or (people and all(part in author_names for part in people)):
+            continue
         # arXiv author blocks sometimes place contribution notes in affiliation cells.
-        name = re.split(r"\s*(?:[,;]|\s+[∗*†‡])\s*[∗*†‡]?\s*(?:equal contribution|contributed equally)\b", name, maxsplit=1, flags=re.I)[0].strip()
+        name = re.split(r"\s*(?:[,;]|\s*[∗*†‡])\s*[∗*†‡]?\s*(?:equal contribution|contributed equally)\b", name, maxsplit=1, flags=re.I)[0].strip()
         if re.fullmatch(r"\W*(?:equal contribution|contributed equally)\W*", name, flags=re.I):
             continue
         if re.search(r"^(?:this work|the work|the study) (?:is|was) (?:supported|funded)\b", name, re.I):
@@ -72,7 +94,7 @@ def clean_institutions(values, authors=()):
         if key and key not in seen:
             names.append(name)
             seen.add(key)
-    return names[:8]
+    return names
 
 
 def _request(url, *, params=None, contact=""):
@@ -224,7 +246,7 @@ def _arxiv_institutions(paper):
     # Superscript affiliation numbers can share one span with several
     # institutions, including companies without an academic keyword.
     numbered = [part.strip() for value in parser.affiliations
-                for part in re.split(r"(?:^|,\s*)\d+\s*(?=[A-Za-z])", value)
+                for part in re.split(r"(?:^|[,\s]+)\d+\s*(?=[A-Za-z])", value)
                 if part.strip()]
     names = clean_institutions(numbered, paper.get("authors"))
     author_names = {_normal(author) for author in paper.get("authors") or []}
@@ -246,6 +268,32 @@ def _arxiv_institutions(paper):
             names.extend(clean_institutions([part], paper.get("authors")))
             names = clean_institutions(names, paper.get("authors"))
     return names, url if names else ""
+
+
+def numbered_pdf_affiliations(text):
+    """Extract explicitly numbered affiliations from an already-read paper."""
+    appendix = re.search(r"^\s*AFFILIATIONS\s*\n((?:[ \t]*\d{1,3}\.[ \t]+[^\n]+\n?)+)", text, re.I | re.M)
+    if appendix:
+        pairs = re.findall(r"^[ \t]*(\d+)\.[ \t]+(.+)$", appendix[1], re.M)
+        if [int(n) for n, _ in pairs] == list(range(1, len(pairs) + 1)):
+            return clean_institutions([name for _, name in pairs])
+    front = re.split(r"\babstract\b", text[:2400], maxsplit=1, flags=re.I)[0]
+    pairs = []
+    for line in front.splitlines():
+        if not re.match(r"^\s*\d{1,2}\s*[A-Z]", line):
+            if pairs:
+                break
+            continue
+        found = re.findall(r"(?:^|\s)(\d{1,2})\s*([A-Z].*?)(?=\s+\d{1,2}\s*[A-Z]|$)", line.strip())
+        if not pairs and found and found[0][0] != "1":
+            continue
+        pairs.extend(found)
+    if len(pairs) >= 2 and [int(n) for n, _ in pairs] == list(range(1, len(pairs)+1)):
+        names = [name for _, name in pairs]
+        if any(re.search(r"university|institute|college|academy|laborator", name, re.I)
+               or re.fullmatch(r"[A-Z]{3,}", name) for name in names):
+            return clean_institutions(names)
+    return []
 
 
 def _age_days(value, now):
@@ -271,9 +319,16 @@ def enrich_affiliations(papers, *, contact="", refresh_days=30):
             paper["source_verified_at"] = verified_at
             source_ok = True
 
+        if apply_reviewed_affiliations(paper):
+            status.append({"key": paper.get("key"), "status": "source_reviewed",
+                           "source_verified": source_ok, "institutions": len(paper["institutions"])})
+            continue
+
         affiliation_age = _age_days(paper.get("affiliation_checked_at"), now)
         fallback_age = _age_days(paper.get("affiliation_fallback_checked_at"), now)
-        if (affiliation_age is not None and affiliation_age < refresh_days
+        old_html_parser = (str(paper.get("affiliation_source_url", "")).startswith("https://arxiv.org/html/")
+                           and paper.get("affiliation_fallback_version") != AFFILIATION_PARSER_VERSION)
+        if (not old_html_parser and affiliation_age is not None and affiliation_age < refresh_days
                 and (paper["institutions"] or not paper.get("arxiv_id")
                      or (fallback_age is not None and fallback_age < refresh_days
                          and paper.get("affiliation_fallback_version") == AFFILIATION_PARSER_VERSION))):
@@ -301,10 +356,10 @@ def enrich_affiliations(papers, *, contact="", refresh_days=30):
                 names, url = _arxiv_institutions(paper)
                 paper["affiliation_fallback_checked_at"] = verified_at
                 paper["affiliation_fallback_version"] = AFFILIATION_PARSER_VERSION
-                if names:
+                if names or old_html_parser:
                     paper["institutions"] = names
                     paper["affiliation_source_url"] = url
-                    result = "arxiv_authors"
+                    result = "arxiv_authors" if names else "not_matched"
             status.append({
                 "key": paper.get("key"),
                 "status": result,

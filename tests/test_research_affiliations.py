@@ -4,10 +4,32 @@ from unittest.mock import patch
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from research_affiliations import clean_institutions, _arxiv_institutions
+from research_affiliations import clean_institutions, _arxiv_institutions, numbered_pdf_affiliations, apply_reviewed_affiliations
 
 
 class AffiliationNotes(unittest.TestCase):
+    def test_navigation_notes_and_list_of_authors(self):
+        self.assertEqual(clean_institutions(["LG InnotekProject PageCode",
+            "University of Singapore*Equal contribution",
+            "University of Singapore", "First Author, Second Author",
+            "University of Linz (Work done during an internship at Apple Inc.)"],
+            ["First Author", "Second Author"]), ["LG Innotek", "University of Singapore", "University of Linz"])
+
+    def test_full_numbered_affiliations_without_truncation(self):
+        names = ["Institution " + chr(65+i) for i in range(26)]
+        section = "AFFILIATIONS\n" + "".join(f"{i}. {name}\n" for i,name in enumerate(names,1))
+        self.assertEqual(numbered_pdf_affiliations(section),names)
+        self.assertEqual(numbered_pdf_affiliations("Title\n1KAIST 2LG Innotek\nAbstract"),
+                         ["KAIST","LG Innotek"])
+
+    def test_reviewed_empty_byline_and_version_scope(self):
+        paper={"key":"paper:d8f173e9801701cf178ae475","arxiv_id":"2611.34934v1",
+               "pdf_url":"https://arxiv.org/pdf/2611.34934v1","institutions":["Author Name"]}
+        self.assertTrue(apply_reviewed_affiliations(paper))
+        self.assertEqual(paper["institutions"],[])
+        paper["arxiv_id"]="2611.34934v2"
+        self.assertFalse(apply_reviewed_affiliations(paper))
+
     def test_postal_address_is_not_an_institution(self):
         self.assertEqual(clean_institutions([
             'Learning & Generation Lab, The Hong Kong Polytechnic University',
