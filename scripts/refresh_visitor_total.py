@@ -36,12 +36,32 @@ def snapshot(report, end, today):
             "period_label": f"{START} to {end}", "updated_at": today, "refresh": "ga4_data_api"}
 
 
+def report_access_token():
+    token = os.environ.get("GA4_ACCESS_TOKEN")
+    if token:
+        return token
+    key = os.environ.get("GA4_READER_CREDENTIALS_JSON")
+    if not key:
+        raise ValueError("Grant read-only GA4 reporting access. See docs/visitor-total.md.")
+    from google.auth.transport.requests import Request as AuthRequest
+    from google.oauth2.service_account import Credentials
+
+    info = json.loads(key)
+    if info.get("type") != "service_account" or info.get("token_uri") != "https://oauth2.googleapis.com/token":
+        raise ValueError("Expected a Google-issued GA4 reader service account credential.")
+    credentials = Credentials.from_service_account_info(
+        info, scopes=["https://www.googleapis.com/auth/analytics.readonly"]
+    )
+    credentials.refresh(AuthRequest())
+    return credentials.token
+
+
 def main():
     today = datetime.now(ZoneInfo("Europe/Amsterdam")).date()
     end = (today - timedelta(days=2)).isoformat()
     request = Request(f"https://analyticsdata.googleapis.com/v1beta/properties/{PROPERTY}:runReport",
                       data=json.dumps(report_request(end)).encode(), headers={
-                          "Authorization": "Bearer " + os.environ["GA4_ACCESS_TOKEN"],
+                          "Authorization": "Bearer " + report_access_token(),
                           "Content-Type": "application/json"})
     with urlopen(request, timeout=30) as response:
         fresh = snapshot(json.load(response), end, today.isoformat())

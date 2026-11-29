@@ -23,16 +23,23 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v6
-      - name: Check reporting access is configured
+      - name: Select read-only reporting access
+        id: access
         env:
           PROVIDER: ${{ vars.GA4_WORKLOAD_IDENTITY_PROVIDER }}
           ACCOUNT: ${{ vars.GA4_READER_SERVICE_ACCOUNT }}
+          HAS_KEY: ${{ secrets.GA4_READER_CREDENTIALS_JSON != '' }}
         run: |
-          if [ -z "$PROVIDER" ] || [ -z "$ACCOUNT" ]; then
+          if [ -n "$PROVIDER" ] && [ -n "$ACCOUNT" ]; then
+            echo "method=federation" >> "$GITHUB_OUTPUT"
+          elif [ "$HAS_KEY" = "true" ]; then
+            echo "method=reader" >> "$GITHUB_OUTPUT"
+          else
             echo "::error::Configure GA4 read-only access as described in docs/visitor-total.md."
             exit 1
           fi
       - id: auth
+        if: steps.access.outputs.method == 'federation'
         uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
         with:
           workload_identity_provider: ${{ vars.GA4_WORKLOAD_IDENTITY_PROVIDER }}
@@ -40,9 +47,13 @@ jobs:
           token_format: access_token
           access_token_scopes: https://www.googleapis.com/auth/analytics.readonly
           create_credentials_file: false
+      - name: Install the Google reader library
+        if: steps.access.outputs.method == 'reader'
+        run: python3 -m pip install 'google-auth[requests]==2.48.0'
       - name: Read the hostname-filtered report
         env:
           GA4_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          GA4_READER_CREDENTIALS_JSON: ${{ steps.access.outputs.method == 'reader' && secrets.GA4_READER_CREDENTIALS_JSON || '' }}
         run: python3 scripts/refresh_visitor_total.py
       - uses: ./.github/actions/authorize-publisher
         with:

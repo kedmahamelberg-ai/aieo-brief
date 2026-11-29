@@ -124,3 +124,17 @@ test('a GitHub Pages index alias counts once against the article', () => {
  assert.equal(requests.length, 1);
  assert.equal(JSON.parse(requests[0].body).p_path, '/story/example/');
 });
+
+test('a visible offline article counts once when connectivity returns', () => {
+ const navigator = {userAgent: 'iPhone Mobile', onLine: false};
+ const {requests, listeners, context} = run(navigator);
+ assert.equal(requests.length, 0);
+ context.document.visibilityState = 'hidden';
+ navigator.onLine = true;
+ listeners.online();
+ assert.equal(requests.length, 0);
+ context.document.visibilityState = 'visible';
+ listeners.visibilitychange();
+ listeners.online();
+ assert.equal(requests.length, 1);
+});

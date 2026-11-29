@@ -61,7 +61,7 @@
  }
 
  function view() {
-  if (!active || sentView || document.visibilityState !== 'visible') return;
+  if (!active || sentView || navigator.onLine === false || document.visibilityState !== 'visible') return;
   sentView = true;
   record('brief_record_page_view', {p_path: path, p_device: device, p_source: source}).then(saved => {
    if (saved && document.body.dataset.storyKey) window.dispatchEvent(new CustomEvent('brief-metrics-refresh'));
@@ -70,6 +70,7 @@
 
  view();
  document.addEventListener('visibilitychange', view);
+ window.addEventListener("online", view);
  window.addEventListener('pageshow', e => {
   if (e.persisted) {
    source = 'direct_or_unknown';
