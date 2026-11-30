@@ -2578,10 +2578,10 @@
         "what_happened": "China's market regulator told People's Daily that China has led work on 78 international standards for artificial intelligence (AI). It says 29 address shared basics and 49 address uses in industries such as smart cities and manufacturing.",
         "why_it_matters": "The report says the European Union adopted a China-led AI data-quality standard as a basis for checking whether AI use follows its rules. It also describes a guide drafted with other countries on risks from AI-generated content.",
         "for_humans": "The regulator says the European Union uses the data-quality standard in checks on whether AI use follows its rules.",
-        "for_ai": "The standards address data quality, safety and risks such as generated fake content and attempts to corrupt AI systems.",
+        "for_ai": "The reported standards address data quality, safety and risks from AI systems.",
         "body_paragraphs": [
-          "The shared standards cover ways to handle data, interaction between people and computers, and safety and trust. The industry standards focus on uses including smart cities and manufacturing.",
-          "The guide on generative AI risks addresses AI-made fake images, audio or video that imitate real people, and attempts to corrupt AI systems. The regulator says it worked with other countries on the guide."
+          "The regulator said its work focuses on handling data, interaction between people and computers, and safety and trust. It separately reported 29 basic standards and 49 standards for industry uses such as smart cities and manufacturing.",
+          "A guide drafted with other countries addresses risks from generative AI, including attempts to corrupt AI systems. The regulator also says a China-led data-quality standard was adopted by the European Union for checking AI compliance."
         ],
         "claim_status": "reporting",
         "limitation": "The figures and claimed EU adoption come from China's market regulator, as reported by People's Daily.",
@@ -2647,16 +2647,16 @@
       "draft": {
         "editorial_headline": "University team reports lower chip energy use in AI training tests",
         "editorial_deck": "Tests of EMO cut energy used by graphics processors by about 15–28%, while runs took about 2–5% longer.",
-        "what_happened": "Researchers at the University of Science and Technology of China and Southern University of Science and Technology developed EMO, a method for reducing energy use in artificial intelligence (AI) tasks. In the training tests they describe, the universities report about 15–28% less energy used by graphics processors, with runs taking about 2–5% longer.",
+        "what_happened": "A University of Science and Technology of China report describes EMO, a method developed with Southern University of Science and Technology for reducing energy use in artificial intelligence (AI) tasks. In the training tests described by the report, graphics processors used about 15–28% less energy while runs took about 2–5% longer.",
         "why_it_matters": "The method identifies calculations that can run at a lower chip speed while other work continues. The team says this can reduce energy use while keeping the increase in total running time within a chosen limit.",
         "for_humans": "For teams training AI systems, the reported method could lower electricity use; the tests also took about 2–5% longer.",
-        "for_ai": "EMO adjusts graphics-processor speed for calculations that can slow down while other work continues.",
+        "for_ai": "EMO searches for lower-speed settings for graphics-processor calculations that can wait while other work continues.",
         "body_paragraphs": [
           "Graphics processors, often called GPUs, perform many of the calculations used to train AI systems. Lowering their speed can save electricity but can also delay a job. EMO tracks which calculations depend on others to find room for a slower, less energy-intensive step.",
           "The teams say they tested this approach on typical training setups. Their university report describes a paper published at the November 2026 international conference on high-performance computing, networking, storage and analysis."
         ],
         "claim_status": "study",
-        "limitation": "The energy and time figures are the universities' reported results from the training tests they describe.",
+        "limitation": "The energy and time figures come from the University of Science and Technology of China's report on the teams' training tests.",
         "support": [
           {
             "field": "editorial_headline",
@@ -2682,14 +2682,14 @@
       ],
       "draft": {
         "editorial_headline": "Hangzhou district clusters nearly 200 AI firms and 30 registered models",
-        "editorial_deck": "Xinhua describes computing support and projects in robotics, finance and AI for factories.",
-        "what_happened": "Hangzhou Future Technology City has nearly 200 core artificial intelligence (AI) companies and more than 30 nationally registered large AI systems, Xinhua reports. The article says a local company released MoWorld 2.0, which can simulate physical movement such as a falling bookmark.",
+        "editorial_deck": "Xinhua describes computing support and AI projects in robotics, finance and factories.",
+        "what_happened": "Hangzhou Future Technology City has nearly 200 core artificial intelligence (AI) companies and more than 30 nationally registered large AI models, Xinhua reports. The article says a local company released MoWorld 2.0, which can simulate physical movement such as a falling bookmark.",
         "why_it_matters": "The district offers computing facilities and vouchers that Xinhua says lower research costs for smaller AI companies. It also reports projects in robotics, finance and factory operations.",
-        "for_humans": "The district supports AI development with shared facilities and vouchers intended to lower smaller firms' research costs.",
+        "for_humans": "The district offers computing facilities and vouchers intended to lower research costs for smaller AI firms.",
         "for_ai": "Local projects include simulated physical movement for robotics and AI systems used by financial institutions.",
         "body_paragraphs": [
-          "The article describes a shared work space built with Alibaba where AI companies develop and apply large systems. It also names projects in robot training, banking and factory operations.",
-          "Computing facilities and local vouchers are part of the district's support for AI companies. Xinhua also describes medical-delivery drones and inspection robots as examples of practical uses in the area."
+          "Xinhua describes an AI work space built with Alibaba. It also reports projects involving AI models, software agents, robot training, banking and factory operations.",
+          "Computing facilities and local vouchers are part of the district's support for AI companies. Xinhua also describes medical-delivery drones and inspection robots as examples of uses in the area."
         ],
         "claim_status": "reporting",
         "limitation": "",
@@ -2718,17 +2718,17 @@
       ],
       "draft": {
         "editorial_headline": "Le Temps reports AI-linked shares fall amid higher rates and funding ties",
-        "editorial_deck": "Chipmakers have invested in companies that rent computing power; those companies use the funding to buy chips.",
+        "editorial_deck": "Chipmakers have invested in cloud providers that use the money to buy chips from those same companies.",
         "what_happened": "Le Temps reports that shares linked to artificial intelligence (AI) fell after a period of strong gains. Its analysis points to doubts about growth forecasts, higher interest rates and funding ties between chipmakers and cloud providers.",
-        "why_it_matters": "Le Temps describes two separate concerns: customer demand may fall short of growth forecasts, and the chain of investments and chip purchases could be disrupted. Neither outcome is established.",
-        "for_humans": "Investors face uncertainty about whether demand for computing will support the cost of AI infrastructure.",
+        "why_it_matters": "The article raises two separate questions: whether customers will buy enough AI computing to support growth forecasts, and what happens if one investment and chip-purchase link breaks.",
+        "for_humans": "Investors face uncertainty about future customer demand and the cost of building data centers.",
         "for_ai": "Chipmakers and cloud providers are financially connected through investments and chip purchases.",
         "body_paragraphs": [
-          "Higher interest rates make future expected earnings less valuable to investors and raise the cost of building data centers. Le Temps says this adds to questions about whether AI-related investment can earn enough.",
-          "The article also describes chipmakers investing in cloud providers, companies that rent computing power. Those providers then buy chips from their investors. Analysts quoted by Le Temps question whether this financing pattern can continue if one link breaks."
+          "Higher interest rates make future expected earnings less valuable to investors and raise the cost of building data centers. Le Temps says these pressures add to doubts about expected AI growth.",
+          "The article also describes chipmakers investing in cloud providers, which then buy chips from their investors. Analysts quoted by Le Temps separately question whether this pattern can continue if part of it breaks."
         ],
         "claim_status": "analysis",
-        "limitation": "These are market concerns and analyst views reported by Le Temps; the article does not establish that the financing chain will break.",
+        "limitation": "These are market concerns and analyst views reported by Le Temps, not a measured forecast of AI demand.",
         "support": [
           {
             "field": "editorial_headline",
@@ -2791,8 +2791,8 @@
       ],
       "draft": {
         "editorial_headline": "California agency report proposes faster reporting of serious AI incidents",
-        "editorial_deck": "A November 16 report recommends a 48-hour deadline for most serious incidents, independent safety checks and plans for dangerous model behavior.",
-        "what_happened": "A November 27 Security Insider analysis describes a California Government Operations Agency report dated November 16. The report recommends clearer safety rules for developers of powerful artificial intelligence (AI) systems, regular checks by independent organizations and wider reporting of serious safety incidents.",
+        "editorial_deck": "The report recommends a 48-hour deadline for most serious incidents, independent safety checks and plans for dangerous AI behavior.",
+        "what_happened": "Security Insider describes a California Government Operations Agency report recommending clearer safety rules for developers of powerful artificial intelligence (AI) systems. The report also calls for regular checks by independent organizations and wider reporting of serious safety incidents.",
         "why_it_matters": "The agency recommends cutting the deadline for reporting most serious AI incidents from 15 days to 48 hours, while keeping a 24-hour deadline for dangers that could soon cause catastrophic harm. These are proposals for lawmakers, not rules already in force.",
         "for_humans": "If lawmakers adopt the proposals, California officials would receive reports of serious AI incidents sooner.",
         "for_ai": "Developers of powerful AI systems would face independent safety checks and faster incident reports if the proposals become law.",
@@ -2817,6 +2817,43 @@
             "field": "why_it_matters",
             "source_number": 1,
             "quote": "因此建议将大多数重大安全事件报告期限缩短至48小时，同时保留对迫在眉睫的灾难性风险事件实行24小时报告的要求。"
+          }
+        ]
+      }
+    },
+    "71984378-87e3-40c1-be53-6e1644db37d8": {
+      "evidence_sha256": [
+        "72315804733c1ba94b04be2757edd374c64433c09923013bee2eaf86fcd44f5c"
+      ],
+      "draft": {
+        "editorial_headline": "UN University conference in Macau puts human judgment at center of AI education",
+        "editorial_deck": "The November meeting discussed how to teach with AI, assess learning and widen access across education systems.",
+        "what_happened": "The United Nations University held its Macau AI conference on November 25–26. Its report says participants came from more than 200 institutions, including schools, universities, governments and UN bodies. Sessions examined how AI changes teaching, learning and the assessment of students' work.",
+        "why_it_matters": "Participants called for education policies that account for unequal access to computing and data. They also discussed who is responsible when automated systems influence education decisions. These were conference discussions, not adopted policies.",
+        "for_humans": "The conference emphasized independent thinking and fair access as schools decide how to use AI.",
+        "for_ai": "The sessions examined AI in teaching, assessment and education decisions, with attention to local language and context.",
+        "body_paragraphs": [
+          "The call for conference sessions received 340 proposals from 74 countries and regions. Organizers selected 16 sessions about education governance, learning assessment and future work. The report says nearly three quarters of the proposals came from the Global South.",
+          "A youth AI competition received 314 applications from 128 countries and regions, and 15 teams reached the final. Twelve workshops brought educators, students, policymakers and other participants into practical sessions.",
+          "The university says conference research and policy recommendations will be collected in a future UNU–Springer book series. The report does not claim that any education policy changed as a result of the meeting."
+        ],
+        "claim_status": "reporting",
+        "limitation": "The source reports conference discussions and plans to publish their results; it does not report policy adoption or measured learning outcomes.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "联合国大学澳门人工智能大会探讨以人为本的人工智能教育"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "本届大会由联合国大学国际软件技术研究所主办，以“人工智能与教育：智为学用，学为智基”为主题。与会者来自200多家机构，包括高校、中小学、政府部门和联合国机构，其中学生超过120人。"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "讨论涉及多个方面，包括在人工智能广泛参与教学的环境下，如何准确评估学生的学习成果和核心能力；如何完善法律和制度框架，明确自动化系统参与教育决策时的责任；以及如何扩大中小学和资源相对匮乏地区获得人工智能教育的机会。"
           }
         ]
       }
