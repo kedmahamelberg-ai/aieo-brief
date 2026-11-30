@@ -2567,6 +2567,150 @@
           }
         ]
       }
+    },
+    "1d45d681-227a-4d91-a8d7-1cb60b45a2ea": {
+      "evidence_sha256": [
+        "33cd1c31fe06f33e84b47fab4d19d9a168db53de9c2483bc71594a7cddeaf8bb"
+      ],
+      "draft": {
+        "editorial_headline": "China says it led 78 international standards for artificial intelligence",
+        "editorial_deck": "A regulator says 29 cover shared basics and 49 cover industry uses.",
+        "what_happened": "China's market regulator told People's Daily that China has led work on 78 international standards for artificial intelligence (AI). It says 29 address shared basics and 49 address uses in industries such as smart cities and manufacturing.",
+        "why_it_matters": "The report says a China-led AI data-quality standard has been adopted by the European Union as a basis for assessing compliance. It also describes a guide drafted with other countries on risks from AI-generated content.",
+        "for_humans": "The reported data-quality standard is used in the European Union's assessment of AI compliance.",
+        "for_ai": "The standards address data quality, safety and risks such as generated fake content and attempts to corrupt AI systems.",
+        "body_paragraphs": [
+          "The shared standards cover data governance, how people interact with AI systems, and safety and trust. The industry standards focus on uses including smart cities and manufacturing.",
+          "The guide on generative AI risks addresses deepfakes, which can make false content look real, and attempts to corrupt AI systems. The regulator says it worked with other countries on the guide."
+        ],
+        "claim_status": "reporting",
+        "limitation": "The figures and claimed EU adoption come from China's market regulator, as reported by People's Daily.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "我国已牵头制定78项人工智能国际标准"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "牵头29项基础共性国际标准研制；围绕智慧城市、智能制造等重点行业，统筹15个标准技术机构牵头推动49项行业应用国际标准研制。"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "我国牵头的人工智能数据质量国际标准，有效解决全生命周期数据管控难题，被欧盟采纳为人工智能合规评估的重要依据；针对生成式人工智能深度伪造、模型投毒等全球共性风险，联合多国共同编制《信息技术 人工智能 生成式人工智能风险应对指南》国际标准"
+          }
+        ]
+      }
+    },
+    "589bf878-43d9-471e-aeb0-3d44ca2c273d": {
+      "evidence_sha256": [
+        "3680c6b7e29a99ac549822606cf0a7056ce9abd6b8b289e8b19e4394a55ad18a"
+      ],
+      "draft": {
+        "editorial_headline": "AI cell counts add cancer outlook information in seven-trial analysis",
+        "editorial_deck": "Scores from 1,356 women added information beyond routine findings but did not outperform expert cell reviews.",
+        "what_happened": "Gustave Roussy reports that an international team tested artificial intelligence (AI) tools for counting immune cells in scanned tumor samples from women with triple-negative breast cancer. The analysis used data from seven randomized clinical trials and included 1,356 women.",
+        "why_it_matters": "The AI scores were linked to cancer recurrence and survival. They distinguished risk better than routine clinical and tissue findings alone, but did not outperform expert assessments of the same immune cells.",
+        "for_humans": "The scores were linked to recurrence and survival, although expert cell assessments performed at least as well.",
+        "for_ai": "The tools counted immune cells on scanned tumor slides and added risk information beyond routine clinical findings.",
+        "body_paragraphs": [
+          "The cells, called tumor-infiltrating lymphocytes, can indicate how the body is responding to cancer. Specialists who examine tissue samples usually assess them.",
+          "The researchers tested whether computer-assisted cell counts could provide reliable information about patients' outlook. Gustave Roussy reports an improvement over routine clinical and tissue findings, while expert cell assessments remained at least as informative."
+        ],
+        "claim_status": "study",
+        "limitation": "This account is based on Gustave Roussy's research roundup, which summarizes the study.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "L’intelligence artificielle pour mieux évaluer le pronostic des cancers du sein triple négatifs"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "L’étude s’est appuyée sur les données de sept essais cliniques randomisés, avec 1 356 patientes incluses dans l’analyse finale."
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "Bien que leur performance pronostique ne soit pas supérieure à celle obtenue à partir de l'évaluation des TILs par des pathologistes experts, ces algorithmes améliorent la discrimination du risque par rapport aux seuls critères cliniques et anatomopathologiques habituels."
+          }
+        ]
+      }
+    },
+    "5f0f0f04-7a44-4958-bc57-b296ca66ccf8": {
+      "evidence_sha256": [
+        "dab4c9f1c9632aa6859e1e740adbb730bd4f392616856ddaed4f7489d4b7344e"
+      ],
+      "draft": {
+        "editorial_headline": "University team reports lower chip energy use in AI training tests",
+        "editorial_deck": "Tests of EMO cut energy used by graphics processors by about 15–28%, while runs took about 2–5% longer.",
+        "what_happened": "Researchers at the University of Science and Technology of China and Southern University of Science and Technology developed EMO, a method for reducing energy use in artificial intelligence (AI) tasks. In typical training tests, the universities report about 15–28% less energy used by graphics processors, with runs taking about 2–5% longer.",
+        "why_it_matters": "The method identifies calculations that can run at a lower chip speed while other work continues. This lets a system save energy without slowing the whole task as much as slowing every calculation would.",
+        "for_humans": "In the reported training tests, the energy saving came with a roughly 2–5% increase in running time.",
+        "for_ai": "EMO adjusts graphics-processor speed for calculations that can slow down while other work continues.",
+        "body_paragraphs": [
+          "Graphics processors, often called GPUs, perform many of the calculations used to train AI systems. Lowering their speed can save electricity but can also delay a job. EMO tracks which calculations depend on others to find room for a slower, less energy-intensive step.",
+          "The teams say they tested this approach on typical training setups. Their university report describes a paper presented at the November 2026 international conference on high-performance computing, networking, storage and analysis."
+        ],
+        "claim_status": "study",
+        "limitation": "The energy and time figures are the university's reported results for typical training configurations.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "实验表明，EMO在典型训练配置下能够以约2%—5%的运行时间增长，降低约15%—28%的GPU能耗。"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "中国科学技术大学计算机科学与技术学院孙广中、孙经纬团队与南方科技大学唐珂、刘晟材团队合作，提出面向人工智能任务的轻量级能效建模与优化框架EMO。"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "该方法通过分析程序执行中的计算与通信依赖，识别可以适当降频的非关键计算，在控制任务耗时增长的同时降低GPU能耗。"
+          }
+        ]
+      }
+    },
+    "5198385b-9633-4d63-9d0a-8106357040fd": {
+      "evidence_sha256": [
+        "58a7f0ffe3cd01912730bb4c8924e401a5f4aeb2bb5befe5ee7d508de87a78f2"
+      ],
+      "draft": {
+        "editorial_headline": "Hangzhou district clusters nearly 200 AI firms and 30 registered models",
+        "editorial_deck": "Xinhua describes local computing support and projects in robotics, finance and industrial AI.",
+        "what_happened": "Hangzhou Future Technology City has nearly 200 core artificial intelligence (AI) companies and more than 30 nationally registered large AI systems, Xinhua reports. Local company MoXin released MoWorld 2.0, which the report says can simulate physical movement such as a falling bookmark.",
+        "why_it_matters": "The district combines model developers, computing facilities and financial support for smaller AI companies. Xinhua describes this as an industry cluster where developers and users can work near one another.",
+        "for_humans": "The district supports AI development with shared facilities and vouchers intended to lower smaller firms' research costs.",
+        "for_ai": "Local projects include simulated physical movement for robotics and AI systems used by financial institutions.",
+        "body_paragraphs": [
+          "The article describes a shared work space built with Alibaba where AI companies develop and apply large systems. It also names projects in robot training, banking and factory operations.",
+          "Computing facilities and local vouchers are part of the district's support for AI companies. Xinhua also describes medical-delivery drones and inspection robots as examples of practical uses in the area."
+        ],
+        "claim_status": "reporting",
+        "limitation": "The article presents the district's company counts and development plans; it does not independently measure their future economic impact.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "这里集聚近200家AI核心企业、30余个完成国家备案的大模型"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "魔芯科技发布新一代通用4D世界模型MoWorld 2.0，可精准推演纸张翻转、书签坠落等物理运动"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "余杭配套专项政策，每年最高安排5000万元算力券、5000万元模型券，还在杭州率先推出Token券，实实在在降低中小AI企业研发成本。"
+          }
+        ]
+      }
     }
   }
 }
