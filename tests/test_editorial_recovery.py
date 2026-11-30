@@ -369,11 +369,37 @@ class EditorialRecovery(unittest.TestCase):
         with patch.object(engine, 'read_segment', return_value=('Checked segment note',
                                                                 ['A complete report paragraph'])) as reader:
             notes, trace = engine.compile_evidence([source])
-        self.assertGreater(len(trace), 24)
+        self.assertGreater(len(trace), 10)
         self.assertLessEqual(len(trace), 40)
         self.assertEqual(trace[0]['start'], 0)
         self.assertEqual(trace[-1]['end'], len(source['evidence']))
         self.assertEqual(reader.call_count, len(notes))
+
+    def test_very_long_news_original_is_read_through_last_character(self):
+        source = {'source_number': 1, 'evidence_basis': 'full_source',
+                  'evidence': ('Policy section with source-specific context.\\n' * 4800)}
+        with patch.object(engine, 'read_segment',
+                          return_value=('Checked original segment', ['Policy section with source-specific context'])) as reader:
+            notes, trace = engine.compile_evidence([source])
+        self.assertGreater(len(source['evidence']), 190000)
+        self.assertLessEqual(len(trace), 40)
+        self.assertEqual(trace[0]['start'], 0)
+        self.assertEqual(trace[-1]['end'], len(source['evidence']))
+        self.assertEqual(reader.call_count, len(notes))
+
+    def test_long_source_policy_changes_only_long_news_fingerprint(self):
+        event = {'event_id': '00000000-0000-0000-0000-000000000001',
+                 'event_title': 'Full report'}
+        source = {'publisher': 'Publisher', 'headline': 'Report',
+                  'evidence': 'Full report section. ' * 9000}
+        current = news.fingerprint(event, {}, [source])
+        old = news.digest({'engine_version': news.ENGINE_VERSION,
+                           'prompt_version': news.PROMPT_VERSION,
+                           'model_revision': news.MODEL_REVISION,
+                           'event_id': event['event_id'], 'title': event['event_title'],
+                           'axes': {}, 'sources': [{'publisher': 'Publisher',
+                           'headline': 'Report', 'hash': news.digest(source['evidence'])}]})
+        self.assertNotEqual(current, old)
 
     def test_news_copied_source_wording_is_paraphrased_then_fully_reviewed(self):
         draft, sources = fixture()

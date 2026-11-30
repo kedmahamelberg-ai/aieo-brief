@@ -40,6 +40,10 @@ def source_payload(rows, allowed=None, fingerprints=None):
 
 def fingerprint(event,axes,sources):
     basis={'engine_version':ENGINE_VERSION,'prompt_version':PROMPT_VERSION,'model_revision':MODEL_REVISION,'event_id':event.get('effective_event_id') or event.get('event_id'),'title':event.get('event_title'),'axes':axes,'sources':[{'publisher':s['publisher'],'headline':s['headline'],'hash':digest(s['evidence'])} for s in sources]}
+    # Only reopen blocked long-source drafts when the complete-reading policy changes.
+    # Existing published versions are validated against the same source, not regenerated.
+    if sum(len(source['evidence'].encode('utf-8')) for source in sources)>64000:
+        basis['long_source_reading_version']='7000x40-v1'
     if event.get('draft_seed') is not None:basis['draft_seed']=event['draft_seed']
     return digest(basis)
 def same_input(latest,fp):return ((latest or {}).get('evidence_basis_summary') or {}).get('input_fingerprint')==fp
