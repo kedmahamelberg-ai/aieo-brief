@@ -13,23 +13,23 @@
     "stage": "generation",
     "feedback_retry_attempted": true
   },
-  "4bc50e3847dba50eea20d358f238df44d22132587b1c69d99c9b9262fdaa1f79": {
-    "attempts": 1,
-    "last_attempt": "2026-11-30T07:58:22.992242+00:00",
-    "last_code": "evidence_reading_budget_exceeded",
-    "stage": "generation"
-  },
-  "3a1caf0a55d417651a26e746d44426c9501be1bb50ff0a43c3b3ba7b939a6d73": {
-    "attempts": 1,
-    "last_attempt": "2026-11-30T07:58:23.225429+00:00",
-    "last_code": "evidence_reading_budget_exceeded",
-    "stage": "generation"
-  },
   "eec450c93e5d176710fb1b8668f269035e7d0615759915e9004281ddfa963f9e": {
     "attempts": 2,
     "last_attempt": "2026-11-30T21:12:18.199717+00:00",
     "last_code": "source_scope_review_failed",
     "stage": "generation",
     "feedback_retry_attempted": true
+  },
+  "362a7e727cb3099258d37752c7c4250bc996c2928523065a626cd716e82402d5": {
+    "attempts": 1,
+    "last_attempt": "2026-11-30T21:34:08.588755+00:00",
+    "last_code": "grounding_context_budget",
+    "stage": "generation"
+  },
+  "1b0bd504956a88dd75d64f5464145fdefb8434d0130f8f757206ccdfbb38665f": {
+    "attempts": 1,
+    "last_attempt": "2026-11-30T21:35:37.400745+00:00",
+    "last_code": "grounding_context_budget",
+    "stage": "generation"
   }
 }
