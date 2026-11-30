@@ -208,6 +208,12 @@ class EditorialRecovery(unittest.TestCase):
         result=assess_body({'body_text':listing,'content_basis':'full_source'})
         self.assertIn('past_event_listing_not_reporting',result['flags'])
 
+    def test_chinese_read_more_teaser_cannot_be_written_as_full_news(self):
+        from source_evidence_quality import assess_body
+        teaser='View Larger Image\n联合国大学澳门人工智能大会探讨教育。\n阅读全文\nDpi Web-Chinese'
+        result=assess_body({'body_text':teaser,'content_basis':'full_source'})
+        self.assertIn('article_teaser_only',result['flags'])
+
     def test_publisher_template_is_not_complete_source_evidence(self):
         from source_evidence_quality import assess_body
         template='{{summary}}\n来源：上观新闻\n作者：{{author}}\n{{brTitle}}\n{{editorLabel}}：{{maineditor}}\n此文章不存在或已下线'

@@ -3,6 +3,25 @@
   "reviewed_at": "2026-11-30",
   "news": [
     {
+      "key": "event:1000c6be-1e4b-487d-a990-7d87fe76533c",
+      "source_urls": ["https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit"],
+      "reason": "The University of Montpellier agenda explicitly dates this past event to 6 May 2026. A separate 24 November news date in the page sidebar was mistaken for the event's publication date. This is an archived invitation, not reporting of a new November development or meeting outcome.",
+      "after": {
+        "headline": "Montpellier University listed a 6 May discussion of AI in health",
+        "deck": "The archived event notice asks how AI may affect medical care, learning and clinical judgment.",
+        "what_happened": "The University of Montpellier listed a public discussion for 6 May 2026 about artificial intelligence in health. Its agenda poses questions about doctors' use of AI and the effects of digital tools on learning and judgment.",
+        "why_it_matters": "The listing records the questions planned for a public event. It contains no account of what participants concluded.",
+        "date": "2026-05-06",
+        "display_date": "6 May 2026",
+        "sources": [{"publisher": "Université de Montpellier", "headline": "Intelligence artificielle en santé. Futur de nos cerveaux : perdons-nous l’esprit ?", "url": "https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit", "date": "2026-05-06", "language": "fr"}],
+        "source_count": 1,
+        "evidence_complete": false,
+        "has_editorial": false,
+        "body_paragraphs": [],
+        "summary_basis": "Archived event listing, 6 May 2026"
+      }
+    },
+    {
       "key": "event:6063078d-de42-4a56-b19e-0e6c011b0284",
       "source_urls": ["https://chn.sectsco.org/20261126/2615885.html"],
       "reason": "The official Shanghai Cooperation Organisation source spells out the organisation; expand the unexplained SCO abbreviation in the Brief headline and first mention.",
