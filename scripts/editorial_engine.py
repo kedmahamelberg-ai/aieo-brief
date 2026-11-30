@@ -204,8 +204,11 @@ def source_numeric_aliases(text):
   plain=format(value,'f').rstrip('0').rstrip('.') if '.' in format(value,'f') else str(value)
   aliases.add(plain)
   if value==value.to_integral_value():aliases.add(format(int(value),','))
- for match in re.finditer(r'(?:超|逾|近|约)(千|万|亿)(?=[个名人项家])',text):
-  value={'千':1000,'万':10000,'亿':100000000}[match.group(1)]
+ # Qualified Chinese counts/amounts, e.g. 近百家 and 超千万元.
+ # Require a quantity classifier: never reinterpret idioms such as 千万不能.
+ for match in re.finditer(r'(?:超|逾|近|约)(千万|百万|十万|百|千|万|亿)(?=[个名人项家元])',text):
+  value={'百':100,'千':1000,'万':10000,'十万':100000,'百万':1000000,
+         '千万':10000000,'亿':100000000}[match.group(1)]
   aliases.update({str(value),format(value,',')})
  if '双十一' in text:aliases.add('11')
  # Translate only explicit Chinese ordinals used for numbered events. This
