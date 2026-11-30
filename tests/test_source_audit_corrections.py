@@ -43,6 +43,17 @@ class SourceAuditCorrections(unittest.TestCase):
         self.assertEqual(dongfeng['date'], '2026-03-19')
         self.assertTrue(untouched['evidence_complete'])
 
+    def test_w48_source_only_holds_have_no_article_prose(self):
+        audit = json.loads((ROOT/'data/editorial/w48-source-corrections-2026-11-30.json').read_text())
+        for entry in audit['news']:
+            after = entry['after']
+            if after.get('has_editorial') is not False:
+                continue
+            with self.subTest(key=entry['key']):
+                for field in ('what_happened', 'why_it_matters', 'for_humans', 'for_ai',
+                              'body_paragraphs', 'reading_minutes'):
+                    self.assertFalse(after.get(field), field)
+
     def test_country_photo_filter_rejects_the_known_misleading_subjects(self):
         def page(title, description=''):
             return {'title': 'File:'+title, 'imageinfo': [{'extmetadata': {'ImageDescription': {'value': description}}}]}
