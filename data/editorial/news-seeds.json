@@ -2826,18 +2826,18 @@
         "72315804733c1ba94b04be2757edd374c64433c09923013bee2eaf86fcd44f5c"
       ],
       "draft": {
-        "editorial_headline": "UN University Macau institute puts human judgment at center of AI education meeting",
-        "editorial_deck": "Participants discussed AI in teaching, assessment and access, with attention to countries with fewer resources.",
-        "what_happened": "The United Nations University's International Institute for Software Technology hosted an AI education conference in Macau. Its report says participants came from more than 200 institutions, including schools, universities, governments and UN bodies.",
-        "why_it_matters": "Sessions examined how to assess learning when AI is used in teaching, who is responsible for automated education decisions, and how schools with fewer resources can gain access. Participants discussed these questions; the report does not say a policy was adopted.",
-        "for_humans": "Speakers emphasized helping students think and decide for themselves when AI can supply answers.",
-        "for_ai": "The meeting examined AI tools in teaching and assessment, including access for schools with fewer resources.",
+        "editorial_headline": "UN University Macau conference examines AI in teaching and assessment",
+        "editorial_deck": "Participants discussed students’ judgment, responsibility for automated decisions and access to AI education.",
+        "what_happened": "The United Nations University’s International Institute for Software Technology hosted an artificial intelligence (AI) education conference in Macau. Participants came from more than 200 institutions, including universities, schools, governments and UN bodies.",
+        "why_it_matters": "Participants discussed assessing students when AI is used in teaching, responsibility for automated education decisions, and access to AI education in places with fewer resources.",
+        "for_humans": "UN University rector Tshilidzi Marwala emphasized students’ ability to think, judge and choose independently.",
+        "for_ai": "Participants discussed developing countries’ involvement in designing AI technologies and education frameworks.",
         "body_paragraphs": [
-          "Organizers received 340 session proposals from 74 countries and regions and selected 16 sessions. Discussions covered learning assessment, future work and differences in computing resources and data between education systems.",
-          "A youth AI competition received 314 entries from 128 countries and regions; 15 teams reached the final. The meeting also held 12 workshops for educators, students, policymakers and others. Organizers plan to collect research and policy proposals in a future book series."
+          "Organizers received 340 session proposals from 74 countries and regions and selected 16 forums. Nearly three quarters of the proposals came from the Global South.",
+          "A youth AI competition received 314 entries from 128 countries and regions, with 15 teams reaching the final. The meeting held 12 workshops and plans to publish research and policy proposals."
         ],
         "claim_status": "reporting",
-        "limitation": "The account describes conference discussions and a planned publication, not changes to education policy or measured learning outcomes.",
+        "limitation": "The source reports conference discussions and planned publications.",
         "support": [
           {
             "field": "editorial_headline",
@@ -2865,12 +2865,12 @@
         "editorial_headline": "Guangdong culture jobs fair reports rising demand for AI skills",
         "editorial_deck": "Nearly a quarter of listed roles directly involved AI or data work; the share reached a third when jobs requiring AI tool use were included.",
         "what_happened": "A cultural-industry jobs fair in Guangdong on 27 November brought together 91 recruiting organizations. The event's report says nearly a quarter of roles directly involved AI or data work. Including roles that required applicants to use AI tools raised the share to about one third.",
-        "why_it_matters": "The roles ranged from senior AI engineering to AI video production and model training. Some AI trainer and content jobs were open to junior-college graduates without an experience requirement, giving applicants with different qualifications a route into the field.",
-        "for_humans": "Applicants could find both technical AI jobs and creative roles that use AI tools.",
-        "for_ai": "Employers sought people who could build AI systems, train video models or use AI tools in cultural work.",
+        "why_it_matters": "Recruiters advertised both technical AI jobs and creative work using AI tools. The report lists AI trainer and content roles open to junior-college graduates without an experience requirement.",
+        "for_humans": "The fair offered AI trainer and creative roles alongside more advanced technical jobs.",
+        "for_ai": "Recruiters sought people to train AI video models and use AI tools in cultural work.",
         "body_paragraphs": [
-          "The fair had more than 2,000 planned openings across 91 cultural organizations, according to the event report. It counted posts directly focused on AI and data separately from the broader group requiring AI tool skills.",
-          "One employer described hiring trainers for AI video models, a role focused on creative judgment rather than programming. The event also offered demonstrations of AI video production and other cultural uses."
+          "The fair planned more than 2,000 openings across 91 cultural organizations. Its AI share included jobs directly focused on AI and data, plus a broader group requiring AI tool skills.",
+          "One employer sought AI video-model trainers with creative judgment and aesthetic skills. Programming experience was not required for that role."
         ],
         "claim_status": "reporting",
         "limitation": "These figures describe the advertised roles at one jobs fair, not hiring outcomes or the wider labor market.",
@@ -2878,7 +2878,7 @@
           {
             "field": "editorial_headline",
             "source_number": 1,
-            "quote": "人工智能行业需求骤增"
+            "quote": "本次招聘会最鲜明的特征是人工智能行业相关需求骤增。"
           },
           {
             "field": "what_happened",
@@ -2898,15 +2898,15 @@
         "018ea7d20354a4e7841f9985b3a4890604e105d3c5fa71b4961488e3e3339b63"
       ],
       "draft": {
-        "editorial_headline": "French columnist weighs authorship and research in an AI-assisted world",
-        "editorial_deck": "Patrick Pluen cites two views: writers remain responsible for AI-assisted work, and mathematicians can seek new problems rather than only solve known ones.",
-        "what_happened": "In a Réforme opinion column, Patrick Pluen considers how people can work with AI without handing it their judgment. He quotes writer Sébastien Bailly's view that an author remains responsible for every sentence published with AI help.",
-        "why_it_matters": "Pluen also cites mathematician and philosopher Atoosa Kasirzadeh. She proposes that mathematical progress should shift from solving lists of known problems toward identifying and studying new fields of inquiry. These are arguments in a column, not findings from a new study.",
-        "for_humans": "The column urges authors to disclose AI assistance and take responsibility for what they publish.",
-        "for_ai": "The discussion distinguishes using AI to solve known problems from deciding which new questions are worth studying.",
+        "editorial_headline": "Opinion: Patrick Pluen argues for human responsibility when using AI",
+        "editorial_deck": "The Réforme columnist calls for transparent AI use and checks of its results.",
+        "what_happened": "In a Réforme opinion column, engineer Patrick Pluen argues that people should use artificial intelligence (AI) with care, check its results and disclose its use. He cites writer Sébastien Bailly’s view that authors remain responsible for every sentence they publish.",
+        "why_it_matters": "Pluen presents human judgment and responsibility as central to using AI. In mathematics, he cites Atoosa Kasirzadeh’s proposal to identify and investigate new research fields as AI becomes better at solving known problems.",
+        "for_humans": "Pluen calls on people to check AI results and remain responsible for their work.",
+        "for_ai": "The column discusses AI as an aid to writing and mathematical problem-solving.",
         "body_paragraphs": [
-          "Pluen notes disagreement over AI in literary creation. Bailly argues that using it increases an author's responsibility because each accepted sentence still needs a human to stand behind it.",
-          "For mathematics, the column presents Kasirzadeh's proposal to look for necessary new research areas. Pluen closes by calling for careful use, quality checks, transparency and human judgment."
+          "Bailly argues that writing with AI increases the author’s responsibility: accepting a generated sentence still means answering for it.",
+          "Pluen also calls for transparency and global AI governance. His column presents arguments about using AI; it reports no new experiment."
         ],
         "claim_status": "opinion",
         "limitation": "This is Pluen's opinion column quoting Bailly and Kasirzadeh; it does not test their proposals.",
@@ -2914,7 +2914,7 @@
           {
             "field": "editorial_headline",
             "source_number": 1,
-            "quote": "D’intenses débats entourent le recours à l’IA dans la création littéraire."
+            "quote": "Recourir à l’IA avec le plus de lucidité possible"
           },
           {
             "field": "what_happened",
