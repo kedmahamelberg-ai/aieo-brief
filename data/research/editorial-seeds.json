@@ -263,16 +263,16 @@
     "draft": {
       "editorial_headline": "Proof shows when a learning system can refuse an answer",
       "editorial_deck": "A mathematical study examines ordinary examples mixed with inputs chosen to mislead the system.",
-      "what_happened": "Omar Montasser proves that a learning system can limit extra wrong answers and refusals on ordinary examples, even when someone inserts chosen inputs. The system cannot tell which inputs were inserted. The result applies to certain families of classifiers.",
-      "why_it_matters": "The proof describes the trade-off between wrong answers and unnecessary refusals when ordinary and adversarial inputs are mixed.",
+      "what_happened": "Omar Montasser proves that, under specific mathematical conditions, a learning system can keep its mistakes close to the best fixed rule while limiting how often it refuses ordinary examples. An adversary can insert chosen inputs, and the system cannot tell them apart.",
+      "why_it_matters": "The proof describes a trade-off: tighter limits on wrong answers can require more refusals on ordinary inputs when inserted examples are mixed in.",
       "for_humans": "",
-      "for_ai": "The proposed method can refuse some answers while keeping wrong answers and unnecessary refusals within proven bounds.",
+      "for_ai": "The proposed method can refuse some answers while keeping mistakes and unnecessary refusals within proven bounds.",
       "body_paragraphs": [
-        "The system classifies examples one at a time. It may decline to answer on inserted inputs, but refusals on ordinary inputs count against it. Its mistakes are compared with the best classifier in the permitted family.",
-        "The paper also studies a version in which the system sees the correct label only after it predicts. It proves related bounds on errors and refusals under the stated conditions."
+        "The system sees one example at a time. It may decline to answer on inserted inputs, but refusals on ordinary inputs count against it. Its mistakes are compared with the best single rule from an allowed set.",
+        "A second result covers cases where the system learns the correct label only after it predicts. The proof still bounds mistakes and refusals, under related restrictions."
       ],
       "claim_status": "study",
-      "limitation": "This preprint proves a mathematical guarantee for classifier families meeting its stated conditions. It is not an empirical performance test.",
+      "limitation": "This preprint gives mathematical guarantees for restricted sets of prediction rules. It does not test a system in real use.",
       "support": [
         {
           "field": "editorial_headline",
