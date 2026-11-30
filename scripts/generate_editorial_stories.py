@@ -62,6 +62,12 @@ def retain_rejection(client,item,error):
                  'private_rejected_draft':getattr(error,'rejected_draft',None)},
     },on_conflict='input_sha256').execute()
 
+def reviewed_first_article_seed(seed, latest, sources):
+    """An exact source-bound seed may complete a locked stub, never replace an article."""
+    return bool(not latest and seed.get("complete_locked_stub") is True and sources
+                and [item.get("quality", {}).get("body_sha256") for item in sources]
+                    == seed.get("evidence_sha256"))
+
 def candidates(release,sym,maps,force=False):
     stories,readiness,evidence,versions=maps;axis={r['event_id']:r for r in sym['evidence']};selected=[]
     approved=corrections(ROOT)
@@ -84,7 +90,14 @@ def candidates(release,sym,maps,force=False):
         reviewed=reviewed_sources.get('event:'+eid)
         current_urls=tuple(source.get('url') for source in event.get('sources',[]))
         old_source_review=bool(reviewed and current_urls not in reviewed)
-        if is_locked('event:'+eid,ROOT) and not old_source_review:
+        seed = seeds.get(eid, {})
+        first_sources = source_payload(evidence.get(eid, []),
+            {str(src['article_id']) for src in event.get('sources', [])} if release.get('complete_content') else None,
+            (axis[eid].get('evidence_basis_summary') or {}).get('source_fingerprints') if release.get('complete_content') else None
+        ) if not latest and seed.get('complete_locked_stub') else []
+        complete_stub = (not approved.get('event:'+eid, {}).get('withdrawn')
+                         and reviewed_first_article_seed(seed, latest, first_sources))
+        if is_locked('event:'+eid,ROOT) and not old_source_review and not complete_stub:
             correction=approved.get('event:'+eid,{})
             first_summary_fields={'headline','for_humans','for_ai','human_direction',
                                   'ai_direction','human_label','ai_label','box_effects','location_label'}
