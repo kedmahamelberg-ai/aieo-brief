@@ -3,6 +3,25 @@
   "reviewed_at": "2026-11-30",
   "news": [
     {
+      "key": "event:60d8b559-3b82-428b-93f2-8567b4bbac35",
+      "source_urls": ["https://www.concordia.ca/research/learning-performance/projects/theme-1-1.html"],
+      "reason": "A 29 November repost supplied the apparent weekly date, but the exact Concordia project page has no independently confirmed publication date in this review. Its saved text describes ongoing projects, not a new 29 November result. Withhold the new-news presentation until the original source chronology is established.",
+      "after": {
+        "headline": "Concordia AI education project is awaiting source-date review",
+        "deck": "Concordia's project page describes ongoing work; its date as a new November report has not been verified.",
+        "what_happened": "",
+        "why_it_matters": "",
+        "body_paragraphs": [],
+        "for_humans": "",
+        "for_ai": "",
+        "has_editorial": false,
+        "evidence_complete": false,
+        "withdrawn": true,
+        "display_date": "Original date unverified",
+        "summary_basis": "Original project page; publication date unverified"
+      }
+    },
+    {
       "key": "event:f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2",
       "source_urls": ["https://www.dfmc.com.cn/dfmc/kjcx/tyzn/tjdmx/index.html"],
       "reason": "The selected Dongfeng source is an undated product description, not a new 28 November announcement. Dongfeng's dated report on the system's generative AI filing was published on 19 March 2026.",
