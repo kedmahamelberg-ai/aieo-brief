@@ -52,7 +52,8 @@ def retain_rejection(client,item,error):
         'proof':{'rejected':True,'event_id':item['eid'],'run_id':os.environ.get('GITHUB_RUN_ID'),
                  'engine_version':ENGINE_VERSION,'diagnostic':failure_diagnostic(error,'generation'),
                  'private_retry_feedback':error.feedback[:3000],
-                 'private_attempt_feedback':getattr(error,'retry_feedback',[])[:5]},
+                 'private_attempt_feedback':getattr(error,'retry_feedback',[])[:5],
+                 'private_rejected_draft':getattr(error,'rejected_draft',None)},
     },on_conflict='input_sha256').execute()
 
 def candidates(release,sym,maps,force=False):
