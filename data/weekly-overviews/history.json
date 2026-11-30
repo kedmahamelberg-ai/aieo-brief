@@ -29,12 +29,12 @@
             "name": "China",
             "count": 25,
             "topic": "Rules And Rights",
-            "sentence": "China: the discovery stream centred most often on rules and rights, including “Chinese Academy Institute Hosts Session on AI-Era Infrastructure Policy.”",
+            "sentence": "China: the discovery stream centred most often on rules and rights, including “Qiushi Says Global AI Rule-Making Lags Behind Fast Technical Change.”",
             "story": {
-              "headline": "Chinese Academy Institute Hosts Session on AI-Era Infrastructure Policy",
-              "path": "story/development-68bd39cf-e60b-40c9-8738-cb79420ecfe5/index.html",
-              "publisher": "casisd.cn",
-              "source_url": ""
+              "headline": "Qiushi Says Global AI Rule-Making Lags Behind Fast Technical Change",
+              "path": "story/qiushi-global-ai-rule-making-lags-behind-technical-change/index.html",
+              "publisher": "Qiushi",
+              "source_url": "https://www.qstheory.cn/20261127/ff4ecedfd0914dc7849b5186da238f53/c.html"
             }
           },
           {
@@ -68,12 +68,12 @@
             "name": "France",
             "count": 15,
             "topic": "Work And Skills",
-            "sentence": "France: the discovery stream centred most often on work and skills, including “Artificial Intelligence in Health. The Future of Our Brains: Are We….”",
+            "sentence": "France: the discovery stream centred most often on work and skills, including “Ipsos: Regular users of task-running AI assistants report time savings.”",
             "story": {
-              "headline": "Artificial Intelligence in Health. The Future of Our Brains: Are We Losing Our Minds?",
-              "path": "story/artificial-intelligence-health-future-our-brains-our-minds/index.html",
-              "publisher": "Université de Montpellier",
-              "source_url": "https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit"
+              "headline": "Ipsos: Regular users of task-running AI assistants report time savings",
+              "path": "story/ai-agent-small-medium-enterprises-attracted-still-cautious/index.html",
+              "publisher": "Ipsos",
+              "source_url": "https://www.ipsos.com/fr-fr/meta-ia-agentique-petites-entreprises-france"
             }
           },
           {
@@ -95,7 +95,9 @@
         "status": "pending",
         "prose": [],
         "papers": [],
-        "pending_reason": "sources_incomplete"
+        "pending_reason": "generation_pending",
+        "input_hash": "9d73c2229226693d37fc93ce12c1d9768ec88c2cea8a1183a9319582baa965eb",
+        "attempts": 0
       },
       "research": {
         "kind": "research",
@@ -124,7 +126,7 @@
       },
       "editorial_version": "kedma-weekly-v10",
       "editorial_status": "pending",
-      "content_sha256": "3d5a7aff82191baccf7097e8e05e618e864f2b20355107061e59639a30c8db50"
+      "content_sha256": "f1afb4261b773feef5a49438106b02f809810eb0d5629a4c80b0553fca28630e"
     },
     {
       "schema_version": "aieo_weekly_overview_v1",
