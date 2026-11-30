@@ -7833,6 +7833,25 @@
       },
       "output_sha256": "9f4bb818479ab3f44540add5ccd62eac8f4a1c840af9e8b224ca8dfbe82044da",
       "policy": "brief-english-display-v1"
+    },
+    "1fc09dbd66905cdaf8e8e97a73e5ead6c81aac0da1799ec2813be7250153829e": {
+      "english": {
+        "0": "Security Internal Reference",
+        "1": "Security Internal Reference"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "4176e3e3aefa16cfa416b0cae85f8a832e9714405bf76646bc331771a8cc0553",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
