@@ -6,13 +6,6 @@
     "stage": "generation",
     "feedback_retry_attempted": true
   },
-  "1186055b1bc46cfbb459ab11f636f1bd4127b41d5daf5ae4a9cb2f59cdd86b91": {
-    "attempts": 2,
-    "last_attempt": "2026-11-30T14:34:36.963103+00:00",
-    "last_code": "claim_grounding_failed",
-    "stage": "generation",
-    "feedback_retry_attempted": true
-  },
   "24577b3f448c7c084924f27c96c82253cc15c796d42e660de8b5e2b9da3df3c0": {
     "attempts": 2,
     "last_attempt": "2026-11-30T14:42:29.206742+00:00",
@@ -32,22 +25,10 @@
     "last_code": "evidence_reading_budget_exceeded",
     "stage": "generation"
   },
-  "b6f07b778c6137af16878d431aed17bcc3dee72ced61d0028aecec477e90d694": {
+  "eec450c93e5d176710fb1b8668f269035e7d0615759915e9004281ddfa963f9e": {
     "attempts": 1,
-    "last_attempt": "2026-11-30T16:23:59.190082+00:00",
+    "last_attempt": "2026-11-30T17:13:42.066498+00:00",
     "last_code": "source_scope_review_failed",
-    "stage": "generation"
-  },
-  "92125f5d626aaad08e3806b59abea96339360ae6d8c7c56bade5164e9e4fdd03": {
-    "attempts": 1,
-    "last_attempt": "2026-11-30T16:24:23.124613+00:00",
-    "last_code": "claim_grounding_failed",
-    "stage": "generation"
-  },
-  "8cf8772305b5200a9f534d919c1d1ba4929b6762aa66ac2ddc42ea38b56af00d": {
-    "attempts": 1,
-    "last_attempt": "2026-11-30T16:24:42.268370+00:00",
-    "last_code": "unsupported_number",
     "stage": "generation"
   }
 }
