@@ -7676,6 +7676,144 @@
       },
       "output_sha256": "4827ebf4747c6d6ed11554df53afd330d7040131f9a440aa31adf0bbe02c1ae5",
       "policy": "brief-english-display-v1"
+    },
+    "61a5fb123140748362320d6214e2999140f1d867627d29f08d0f8484b90b6cc7": {
+      "english": {
+        "0": "Institute for Science and Technology Strategy and Consulting, Chinese Academy of Sciences",
+        "1": "Institute for Science and Technology Strategy and Consulting, Chinese Academy of Sciences"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "e9f57bab2824e9d083eb6181eb48df9312b8fc0a4cb8c10b632f8c4ae80921e8",
+      "policy": "brief-english-display-v1"
+    },
+    "1b7b1f96725ca2386a4dffc7cf4f142167270b034907cdcc7c39134e266e93df": {
+      "english": {
+        "0": "Taiga Great Model",
+        "1": "Taiga Great Model",
+        "2": "Original reporting at Dongfeng Motor Corporation Ltd. No checked brief article is available yet.",
+        "3": "Dongfeng Motor Corporation Ltd.",
+        "4": "Taiga Great Model",
+        "5": "Dongfeng Motor Corporation Ltd."
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "73805f4b7640fcd80a39b60d808a5402646019ac242d676b64dd03dfb8631267",
+      "policy": "brief-english-display-v1"
+    },
+    "07d5c6fd13ea494f7307987631146729ddb429fbc262698052268d452926dc87": {
+      "english": {
+        "0": "Artificial Intelligence: Styles, Languages, and Languages (Paris, Sorbonne Nouvelle)",
+        "1": "Artificial Intelligence: Styles, Languages, and Languages (Paris, Sorbonne Nouvelle)"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "14c68637effe335b6d79637610b0e76b73205d69880c6dfdf8584ae82ed8df30",
+      "policy": "brief-english-display-v1"
+    },
+    "53540cfc9bf6e096a4490cc197a894b9e91729984979ba6ccf47aa93aaf74d05": {
+      "english": {
+        "0": "AI Act",
+        "1": "AI Act"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "14262f19bdae00ef42049f718c2ef7f5c7ec14a3b263838e8e9857b80e88c103",
+      "policy": "brief-english-display-v1"
+    },
+    "fbe8e9b11f18a972d33461154271443c7226a5219ae9c4a480abb537c358fc85": {
+      "english": {
+        "0": "Original reporting at Anquan Neican. No checked Brief article is available yet.",
+        "1": "Anquan Neican",
+        "2": "Anquan Neican"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "958b751b5a1489293a0ebfda56aeb61a156649c147728e481c7c160178aea3cd",
+      "policy": "brief-english-display-v1"
+    },
+    "ec394fa682fd9ae22dd208ec670d5f911aad4380c4c2de1f2126efe29369b3ca": {
+      "english": {
+        "0": "Original reporting at the New York Times Chinese site. No checked Brief article is available yet.",
+        "1": "New York Times Chinese site",
+        "2": "New York Times Chinese site"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "66f66165c1d5d41c93414bc518fa7edc81d5ee0e7bba120685c8887cb369a12f",
+      "policy": "brief-english-display-v1"
+    },
+    "a2f055123bfb5a7afe7dc0124357f5b390f5ecf282b73059e32e301b79d70968": {
+      "english": {
+        "0": "Original reporting at La Relève et La Peste. No checked Brief article is available yet."
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "729dfff16127164268cb28ef1b4e8e6b7cd7169320c04c4390e71e19a6174c46",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
@@ -7692,6 +7830,12 @@
     "2cb1fce9fb2a09d21f51638e669f72136fc15467c9ec32615cb1e37a99eafaca": "brief-english-failure-v1",
     "40fd5b43dbdf649fd188a8d8fff2f5112848f40aadab3d2834decc93a47f80a5": "brief-english-failure-v1",
     "79aeccb7fb177a7b8727c585b6ab378f2d956802e26e26f685fcf4093d88d0d8": "brief-english-failure-v1",
-    "531a88f45478fcdcc79bf854422af9680ad621c52bcf6d684514ae7d26fe2acf": "brief-english-failure-v1"
+    "531a88f45478fcdcc79bf854422af9680ad621c52bcf6d684514ae7d26fe2acf": "brief-english-failure-v1",
+    "47a47aafb490333d51387ea646024857284e5400b8817ba6ab5309c3204a3c25": "brief-english-failure-v1",
+    "d61260076260a4f9af1ed9a92856baebd7a8c5f8f95d6725902479cd2e7db027": "brief-english-failure-v1",
+    "21a0174435573e581e4a90c75c41bd92d41b7706a69ce05090f4d2d6a33d24e4": "brief-english-failure-v1",
+    "17dd8bee780e81277e0360a0176bdb069572c5d4c1b484fbdfe5e6b48e779e07": "brief-english-failure-v1",
+    "b942bc0f4f9ecdeced679089675e2890eaa7781993abf838092a61fd023cdc99": "brief-english-failure-v1",
+    "3ed3980026e46ea883acc6922a85933c141ad68990962f5adf0fe733fbf906c9": "brief-english-failure-v1"
   }
 }
