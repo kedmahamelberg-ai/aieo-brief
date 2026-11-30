@@ -2711,6 +2711,42 @@
           }
         ]
       }
+    },
+    "4dd06153-19b3-4404-b571-1037af460116": {
+      "evidence_sha256": [
+        "e8b6b605170fd42058b3db13a41e80752edb440db7adea526dfa5550e6c7fa71"
+      ],
+      "draft": {
+        "editorial_headline": "Le Temps reports AI-linked shares fall amid higher rates and funding ties",
+        "editorial_deck": "Chipmakers have invested in cloud providers that use the money to buy chips from those same companies.",
+        "what_happened": "Le Temps reports that shares linked to artificial intelligence (AI) fell after a period of strong gains. Its analysis points to doubts about growth forecasts, higher interest rates and funding ties between chipmakers and cloud providers.",
+        "why_it_matters": "In the funding pattern described by Le Temps, chipmakers invest in cloud providers, which then buy high-end chips from those investors. The arrangement raises questions about demand if one link in that financing chain weakens.",
+        "for_humans": "Investors face uncertainty about whether demand for computing will support the cost of AI infrastructure.",
+        "for_ai": "Chipmakers and cloud providers are financially connected through investments and chip purchases.",
+        "body_paragraphs": [
+          "Higher interest rates make distant expected earnings less valuable to investors and increase the cost of financing data centers. Le Temps says this has added to doubts about whether AI companies can earn enough to justify large investments.",
+          "The article also describes chipmakers taking stakes in cloud providers. Those providers use the capital to buy expensive chips. Analysts quoted by Le Temps question how durable that cycle would be if funding or demand weakened."
+        ],
+        "claim_status": "analysis",
+        "limitation": "These are market concerns and analyst views reported by Le Temps; the article does not establish that the financing chain will break.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "Mais récemment, les cours des actions de la tech ont corrigé, en particulier, celles des titres liés à l’IA."
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "En l’occurrence, les producteurs de semi-conducteurs, notamment le leader de la branche Nvidia, ont investi dans les fournisseurs de cloud et reçu en échange une participation sous la forme de parts d’entreprise."
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "la circularité du phénomène peut inciter à se demander qui paiera qui dans l’hypothèse où une partie de la chaîne de financement se brise."
+          }
+        ]
+      }
     }
   }
 }
