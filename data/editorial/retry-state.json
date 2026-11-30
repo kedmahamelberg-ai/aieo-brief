@@ -47,12 +47,6 @@
     "last_code": "source_scope_review_failed",
     "stage": "generation"
   },
-  "f8d1f729bfc7d7bd139ac3f4b12d1195d2af9d3caa8e04d6f66f068f2aa9c2fe": {
-    "attempts": 1,
-    "last_attempt": "2026-11-30T05:49:55.776082+00:00",
-    "last_code": "unsupported_number",
-    "stage": "generation"
-  },
   "28a233b6413d74f61497c53dcca5c20e7f1aacd09cb38c7b4e11e02e8783289b": {
     "attempts": 1,
     "last_attempt": "2026-11-30T05:51:15.496059+00:00",
@@ -81,12 +75,6 @@
     "attempts": 1,
     "last_attempt": "2026-11-30T06:03:18.271556+00:00",
     "last_code": "source_scope_review_failed",
-    "stage": "generation"
-  },
-  "c08592757d0a0b1b0c9d742639aa85681478a9c6b67f8f08e64c01efb24d2199": {
-    "attempts": 1,
-    "last_attempt": "2026-11-30T06:03:57.492186+00:00",
-    "last_code": "unsupported_number",
     "stage": "generation"
   },
   "5699831c39d9184fc6140d039577620fd0ac87c351653a20d368a482e9c1f4f6": {
@@ -164,6 +152,54 @@
   "81797a7ddcc3032935d498ff5eaf153e134fdc0a3d8eedc9c2a0281063af376b": {
     "attempts": 1,
     "last_attempt": "2026-11-30T06:29:17.444456+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "f375aa29c539a5d4a3b03fac7342cd2aa4d7fcfe8925c848675099f041617f50": {
+    "attempts": 1,
+    "last_attempt": "2026-11-30T07:53:03.738992+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "4bfb1a09cf119bb807541fd2a0b7ed313e256648232572e08ea72539b678d847": {
+    "attempts": 1,
+    "last_attempt": "2026-11-30T07:53:24.862362+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "cf0ab1c8d2453464287694f8bfe7f0f1717b9d6ba2752ec88d3fa9ea2c174c45": {
+    "attempts": 1,
+    "last_attempt": "2026-11-30T07:54:38.452213+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "c50d80b6cb3279e2bb8c10800e7a1660477b0bcf7e0ba6ecf9d9f6debe3e6dc5": {
+    "attempts": 1,
+    "last_attempt": "2026-11-30T07:56:02.024176+00:00",
+    "last_code": "claim_grounding_failed",
+    "stage": "generation"
+  },
+  "4bc50e3847dba50eea20d358f238df44d22132587b1c69d99c9b9262fdaa1f79": {
+    "attempts": 1,
+    "last_attempt": "2026-11-30T07:58:22.992242+00:00",
+    "last_code": "evidence_reading_budget_exceeded",
+    "stage": "generation"
+  },
+  "3a1caf0a55d417651a26e746d44426c9501be1bb50ff0a43c3b3ba7b939a6d73": {
+    "attempts": 1,
+    "last_attempt": "2026-11-30T07:58:23.225429+00:00",
+    "last_code": "evidence_reading_budget_exceeded",
+    "stage": "generation"
+  },
+  "b2fdb1fb6407e8351e86eb32773b3ffb38389035ce1f06ebd8ddd31b2ace6269": {
+    "attempts": 1,
+    "last_attempt": "2026-11-30T08:01:12.756906+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "c21e148f658d756b03d0afcdd6a48c34fe72984a2b70d72febc5998ad6f17ec5": {
+    "attempts": 1,
+    "last_attempt": "2026-11-30T08:04:48.694708+00:00",
     "last_code": "source_scope_review_failed",
     "stage": "generation"
   }
