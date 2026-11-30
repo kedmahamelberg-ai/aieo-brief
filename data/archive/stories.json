@@ -2,65 +2,6 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
-      "key": "event:cbc8b9e9-fe70-4848-8b17-b063449d9aac",
-      "event_id": "cbc8b9e9-fe70-4848-8b17-b063449d9aac",
-      "kind": "news",
-      "slug": "conference-leon-artificial-intelligence",
-      "path": "story/conference-leon-artificial-intelligence/index.html",
-      "headline": "December event in Paris will examine Pope Leo’s views on AI",
-      "original_headline": "Conference \"Leon and Artificial Intelligence",
-      "deck": "Le Christ Vert and Father Étienne Grenet invite participants to discuss AI ethics in person or on YouTube.",
-      "what_happened": "Le Christ Vert and Father Étienne Grenet are organizing an evening discussion of artificial intelligence (AI) and its ethical implications. The event notice schedules it for 10 December at 20:30 at Saint-Leu–Saint-Gilles church in Paris, with a live YouTube stream.",
-      "why_it_matters": "The organizers plan to examine five points from Pope Leo’s text Magnifica Humanitas, its ideas from the Bible and ways to put it into practice.",
-      "body_paragraphs": [
-        "The notice presents the evening as a discussion of what the text says, its ideas from the Bible and ways to apply them. It directs readers to Le Christ Vert’s Instagram account for more information."
-      ],
-      "for_humans": "The notice invites people to discuss ethical questions about AI in person or online.",
-      "for_ai": "",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
-      "evidence_complete": true,
-      "display_scope": "",
-      "sources": [
-        {
-          "publisher": "Diocèse de Paris",
-          "headline": "Conference \"Leon and Artificial Intelligence",
-          "url": "https://dioceseparis.fr/conference-leon-et-l-intelligence.html",
-          "date": "2026-11-27",
-          "language": "fr"
-        }
-      ],
-      "source_count": 1,
-      "publisher": "Diocèse de Paris",
-      "date": "2026-12-10",
-      "display_date": "Scheduled for 10 December 2026",
-      "markets": [
-        "FR"
-      ],
-      "market_label": "France",
-      "topic": "everyday",
-      "topic_label": "Everyday life",
-      "reading_minutes": 1,
-      "summary_basis": "Upcoming event notice",
-      "claim_status": "reporting",
-      "limitation": "",
-      "has_editorial": true,
-      "access_recovery_validated": true,
-      "edition": "2026-W48",
-      "period_start": "2026-11-23",
-      "period_end": "2026-11-29",
-      "box_effects": {
-        "ai": "none",
-        "human": "none"
-      },
-      "legacy_paths": [
-        "story/development-cbc8b9e9-fe70-4848-8b17-b063449d9aac/index.html"
-      ],
-      "url_slug_version": 1
-    },
-    {
       "content_fingerprint": "acdcf466ba5e1c94448c2991a00abd42b14daf44b461cf28aa1bf7bee5bf1b4e",
       "creator": "Emily Dickinson",
       "creator_origin": "American",
@@ -2868,6 +2809,119 @@
       },
       "legacy_paths": [
         "story/development-7d5a4590-1b80-4d7e-a283-d36c553ecd1f/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "key": "event:0aec79b8-fbba-44c8-ba2c-d20803ec1534",
+      "event_id": "0aec79b8-fbba-44c8-ba2c-d20803ec1534",
+      "kind": "news",
+      "slug": "expert-panel-expects-ai-change-which-matter-most",
+      "path": "story/expert-panel-expects-ai-change-which-matter-most/index.html",
+      "headline": "Expert panel expects AI to change which human skills matter most",
+      "original_headline": "Delphi Study Reveals How Artificial Intelligence Reshapes Foundational Human Competencies",
+      "deck": "A survey asked experts to rate future skill needs under current AI and hypothetical AI with broader abilities.",
+      "what_happened": "A study reported by Bioengineer.org asked how artificial intelligence (AI) might change the importance of basic human skills. Thirty-four experts from German-speaking parts of Germany and Switzerland completed five survey rounds in 2024.",
+      "why_it_matters": "Panel members expected critical thinking and problem-solving to become more important, while AI translation could reduce the need for foreign-language skills.",
+      "body_paragraphs": [
+        "The panel rated eighteen skills under two scenarios: current AI designed for particular tasks and hypothetical AI with broad human-like abilities.",
+        "Researchers studied skills used at work and in education. Their ratings describe expert expectations and vary across skill types."
+      ],
+      "for_humans": "Experts expect AI to shift the value of human skills, with reasoning gaining importance and some routine skills losing it.",
+      "for_ai": "",
+      "human_direction": "mixed",
+      "ai_direction": "none",
+      "human_label": "Benefits and risks",
+      "ai_label": "Context",
+      "evidence_complete": true,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "Bioengineer.org",
+          "headline": "Delphi Study Reveals How Artificial Intelligence Reshapes Foundational Human Competencies",
+          "url": "https://bioengineer.org/delphi-study-reveals-how-artificial-intelligence-reshapes-foundational-human-competencies/",
+          "date": "2026-11-28",
+          "language": "en"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "Bioengineer.org",
+      "date": "2026-11-28",
+      "display_date": "28 Nov 2026",
+      "markets": [
+        "GB"
+      ],
+      "market_label": "United Kingdom",
+      "topic": "work",
+      "topic_label": "Work & skills",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "study",
+      "limitation": "The survey involved German-speaking experts, so its findings reflect that panel’s views.",
+      "has_editorial": true,
+      "access_recovery_validated": true,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "box_effects": {
+        "ai": "none",
+        "human": "mixed"
+      },
+      "legacy_paths": [
+        "story/development-0aec79b8-fbba-44c8-ba2c-d20803ec1534/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "key": "event:cbc8b9e9-fe70-4848-8b17-b063449d9aac",
+      "event_id": "cbc8b9e9-fe70-4848-8b17-b063449d9aac",
+      "kind": "news",
+      "slug": "conference-leon-artificial-intelligence",
+      "path": "story/conference-leon-artificial-intelligence/index.html",
+      "headline": "Conference \"Leon and Artificial Intelligence",
+      "original_headline": "Conference \"Leon and Artificial Intelligence",
+      "deck": "Original reporting at Diocèse de Paris. No checked Brief article is available yet.",
+      "what_happened": "",
+      "why_it_matters": "",
+      "body_paragraphs": [],
+      "for_humans": "",
+      "for_ai": "",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "evidence_complete": true,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "Diocèse de Paris",
+          "headline": "Conference \"Leon and Artificial Intelligence",
+          "url": "https://dioceseparis.fr/conference-leon-et-l-intelligence.html",
+          "date": "2026-11-27",
+          "language": "fr"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "Diocèse de Paris",
+      "date": "2026-11-27",
+      "display_date": "27 Nov 2026",
+      "markets": [
+        "FR"
+      ],
+      "market_label": "France",
+      "topic": "everyday",
+      "topic_label": "Everyday life",
+      "reading_minutes": 0,
+      "summary_basis": "Publisher headline",
+      "claim_status": "reporting",
+      "limitation": "",
+      "has_editorial": false,
+      "access_recovery_validated": false,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "legacy_paths": [
+        "story/development-cbc8b9e9-fe70-4848-8b17-b063449d9aac/index.html"
       ],
       "url_slug_version": 1
     },
