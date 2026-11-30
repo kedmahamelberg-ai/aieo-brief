@@ -35,6 +35,8 @@ def apply_reviewed_affiliations(paper):
     if record["pdf_url"] != "https://arxiv.org/pdf/" + str(paper.get("arxiv_id", "")):
         return False
     paper["institutions"] = list(record["institutions"])
+    if record.get("authors"):
+        paper["authors"] = list(record["authors"])
     paper["affiliation_source_url"] = record["pdf_url"]
     return True
 
