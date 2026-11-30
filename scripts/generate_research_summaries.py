@@ -173,6 +173,8 @@ def main():
                 record['paper_text_sha256']=reading['text_sha256']
                 if reading.get('format')=='arxiv_html':
                     record.update(paper_source_url=reading['url'],paper_sections=reading['sections'])
+                    if reading.get('arxiv_id'):
+                        record['arxiv_id']=reading['arxiv_id']
                 elif reading.get('format')=='pmc_xml':
                     record.update(paper_source_url=reading['url'],paper_sections=reading['sections'],
                                   paper_pmcid=reading['pmcid'],paper_doi=p['doi'])
