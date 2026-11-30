@@ -2496,6 +2496,78 @@
           }
         ]
       }
+    },
+    "11ea7de3-f5ce-49fe-9c37-ee74ab1a701e": {
+      "evidence_sha256": [
+        "56b0c73e79a65e8f6ea886761b3bffca36dc777fcd842801d0ec84e68a4a1214"
+      ],
+      "draft": {
+        "editorial_headline": "Shenzhen opens institute to connect AI material design with laboratory experiments",
+        "editorial_deck": "The team has developed the MatBrain model and Dr.Mind robot, and plans to link design, experiments and result checks.",
+        "what_happened": "The Shenzhen Institute of Advanced Technology opened its materials artificial intelligence (AI) institute on November 26. Researcher Yu Xuefeng is its first director. The institute plans to connect AI-assisted material design with laboratory experiments and checks of the results.",
+        "why_it_matters": "The plan extends AI work from understanding materials and predicting their properties to carrying out experiments. It builds on the institute’s MatBrain model and Dr.Mind laboratory robot.",
+        "for_humans": "The institute has assembled nearly 200 researchers from fields including materials, chemistry, physics and AI.",
+        "for_ai": "The institute plans to extend AI-assisted material design into laboratory experiments and checks of the results.",
+        "body_paragraphs": [
+          "The institute has developed MatBrain for materials research and Dr.Mind for autonomous experiments. Its next step is to explore connecting design and experimental work, so laboratory results can be checked alongside AI predictions.",
+          "It reports 10 joint innovation groups with companies, each worth over 10 million yuan. Company-commissioned contracts exceeded 300 million yuan over the past five years, while patent transfers exceeded 50 million yuan."
+        ],
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "中国科学院深圳先进技术研究院（简称“深圳先进院”）材料人工智能研究所（简称“材智所”）正式揭牌。"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "深圳先进院研究员喻学锋担任材智所首任所长。"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "进一步延伸至实验操作与结果验证，推动形成从智能设计到自主实验的闭环创新模式。"
+          }
+        ]
+      }
+    },
+    "306f1ee5-2dbe-4812-9a21-9441ad0f338d": {
+      "evidence_sha256": [
+        "3484fbf489d876ba49d46665e65c01c2a77d4f70a028567a4c1be49d1863dde2"
+      ],
+      "draft": {
+        "editorial_headline": "Wuxi hosts AI technology event as district develops industry partnerships",
+        "editorial_deck": "The high-tech district has nearly 100 core AI companies and a 3 billion yuan industry fund, Science and Technology Daily reports.",
+        "what_happened": "A technology event in Wuxi on November 26 brought experts and business partners together to discuss artificial intelligence (AI). Science and Technology Daily reports that the city’s high-tech district has nearly 100 core AI companies and a 3 billion yuan fund for the industry.",
+        "why_it_matters": "The district wants closer cooperation with the event’s technology-company co-host to connect AI with local industry. The company reports working with 65 local businesses through its Wuxi center.",
+        "for_humans": "The district’s AI industry fund supports business innovation and development.",
+        "for_ai": "Wuxi plans closer cooperation with the technology company to bring AI into local industry.",
+        "body_paragraphs": [
+          "A company vice president said its Wuxi center had helped develop and attract 26 partner companies and worked with 65 local businesses. The company also said its work on robot intelligence had established a base in the city.",
+          "The company’s Wuxi research head described its X2-VL model, released locally in June. He reported average accuracy close to 95% on subject questions involving several kinds of input, and said uses were being explored in education, justice and robotics."
+        ],
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "2026科大讯飞AI TechDay在无锡举行。"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "已集聚近百家人工智能核心企业，自建算力规模突破4800P，并设立30亿元人工智能产业基金"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "未来，无锡将进一步深化与科大讯飞合作，合力推动人工智能技术与实体经济深度融合"
+          }
+        ]
+      }
     }
   }
 }
