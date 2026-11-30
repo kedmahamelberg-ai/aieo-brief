@@ -24,6 +24,7 @@ MODEL_REVISION=ai_runtime.identity()['revision'] if ai_runtime.uses_openai() els
 SOURCE_REJECTIONS={'source_scope_review_failed','claim_grounding_failed','draft_quote_unsupported',
                    'unsupported_number','source_wording_copied','evidence_reading_budget_exceeded',
                    'model_context_budget_exceeded','grounding_context_budget'}
+FEEDBACK_REPAIR_CODES={'source_scope_review_failed','claim_grounding_failed'}
 
 def source_payload(rows, allowed=None, fingerprints=None):
     result=[]
@@ -130,6 +131,34 @@ def candidates(release,sym,maps,force=False):
     selected.sort(key=lambda x:(x['public_current'],state.get(x['fp'],{}).get('attempts',0),bool(x['latest']),not x['reuse']))
     return selected,counts,state
 
+def recover_reviewed_feedback(items,state,client):
+    """Permit one source-bound correction for an exact saved verifier rejection.
+
+    The feedback is private and keyed by the same input fingerprint. Missing
+    feedback, a changed source, and reading-budget failures remain blocked.
+    A failed correction is recorded in retry-state and cannot loop hourly.
+    """
+    eligible=[item for item in items if item.get('blocked')
+              and state.get(item['fp'],{}).get('last_code') in FEEDBACK_REPAIR_CODES
+              and not state.get(item['fp'],{}).get('feedback_retry_attempted')]
+    if not eligible:return 0
+    rows=client.table('brief_editorial_provenance').select('input_sha256,proof').in_(
+        'input_sha256',[item['fp'] for item in eligible]).execute().data or []
+    proofs={row['input_sha256']:row.get('proof') or {} for row in rows}
+    recovered=0
+    for item in eligible:
+        proof=proofs.get(item['fp'],{})
+        diagnostic=proof.get('diagnostic') or {}
+        feedback=proof.get('private_retry_feedback')
+        if (proof.get('rejected') is not True or proof.get('event_id')!=item['eid']
+                or diagnostic.get('code')!=state[item['fp']]['last_code']
+                or not isinstance(feedback,str) or not feedback.strip()):continue
+        item['event']={**item['event'],'prior_review_feedback':feedback[:3000]}
+        item['blocked']=False
+        item['feedback_retry']=True
+        recovered+=1
+    return recovered
+
 def select_event_ids(items,raw,release):
     requested=[value.strip() for value in raw.split(',') if value.strip()]
     if not requested:return items
@@ -195,6 +224,8 @@ def main():
     client.table('brief_editorial_provenance').select('input_sha256').limit(1).execute()
     ids=[str(e.get('effective_event_id') or e['event_id']) for e in release['evidence']]
     items,counts,state=candidates(release,sym,current_maps(client,ids),args.force)
+    feedback_retries=recover_reviewed_feedback(items,state,client) if not args.force else 0
+    if feedback_retries:counts['reviewed_feedback_retries']=feedback_retries
     active_fingerprints={item['fp'] for item in items}
     items=[item for item in items if not item.get('blocked')]
     items=select_event_ids(items,args.event_ids,release)
@@ -220,6 +251,8 @@ def main():
         except Exception as e:
             diagnostic=failure_diagnostic(e,stage)
             counts['failed']+=1;state[item['fp']]={'attempts':state.get(item['fp'],{}).get('attempts',0)+1,'last_attempt':datetime.now(timezone.utc).isoformat(),'last_code':diagnostic['code'],'stage':stage}
+            if item.get('feedback_retry') and diagnostic['code'] in SOURCE_REJECTIONS:
+                state[item['fp']]['feedback_retry_attempted']=True
             if stage=='generation':
                 try:retain_rejection(client,item,e)
                 except Exception:print('Private rejection diagnostic could not be retained.',flush=True)

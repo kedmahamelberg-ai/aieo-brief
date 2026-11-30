@@ -112,6 +112,34 @@ class EditorialRecovery(unittest.TestCase):
                     forced,_,_=news.candidates(release,sym,({}, {},{},{}),force=True)
                     self.assertFalse(forced[0]['blocked'])
 
+    def test_exact_private_review_feedback_allows_one_bounded_repair(self):
+        eid='00000000-0000-0000-0000-000000000001'
+        def item(fp,code):
+            return {'eid':eid,'fp':fp,'event':{'event_id':eid},'blocked':True}
+        items=[item('scope','source_scope_review_failed'),item('long','evidence_reading_budget_exceeded'),
+               item('mismatch','claim_grounding_failed'),item('done','source_scope_review_failed')]
+        state={x['fp']:{'last_code':code} for x,code in zip(items,(
+            'source_scope_review_failed','evidence_reading_budget_exceeded',
+            'claim_grounding_failed','source_scope_review_failed'))}
+        state['done']['feedback_retry_attempted']=True
+        class Result:
+            data=[{'input_sha256':'scope','proof':{'rejected':True,'event_id':eid,
+                  'diagnostic':{'code':'source_scope_review_failed'},
+                  'private_retry_feedback':'Expand the abbreviation.'}},
+                  {'input_sha256':'mismatch','proof':{'rejected':True,'event_id':'other',
+                  'diagnostic':{'code':'claim_grounding_failed'},
+                  'private_retry_feedback':'Unsupported claim.'}}]
+        class Query:
+            def select(self,*_):return self
+            def in_(self,*_):return self
+            def execute(self):return Result()
+        class Client:
+            def table(self,*_):return Query()
+        self.assertEqual(news.recover_reviewed_feedback(items,state,Client()),1)
+        self.assertFalse(items[0]['blocked'])
+        self.assertEqual(items[0]['event']['prior_review_feedback'],'Expand the abbreviation.')
+        self.assertTrue(all(x['blocked'] for x in items[1:]))
+
     def test_repair_selection_preserves_valid_public_summary_across_model_change(self):
         missing='00000000-0000-0000-0000-000000000001'
         current='00000000-0000-0000-0000-000000000002'
@@ -173,6 +201,12 @@ class EditorialRecovery(unittest.TestCase):
         import hashlib
         self.assertEqual(hashlib.sha256(supplement['evidence_text'].encode()).hexdigest(),supplement['evidence_sha256'])
         self.assertTrue(assess_body({'body_text':supplement['evidence_text'],'content_basis':'full_source'})['usable_complete_body'])
+
+    def test_expired_event_listing_cannot_be_written_as_news(self):
+        from source_evidence_quality import assess_body
+        listing='Cet évènement est passé ! Rencontre citoyenne sur l’intelligence artificielle. ' * 3
+        result=assess_body({'body_text':listing,'content_basis':'full_source'})
+        self.assertIn('past_event_listing_not_reporting',result['flags'])
 
     def test_publisher_template_is_not_complete_source_evidence(self):
         from source_evidence_quality import assess_body
