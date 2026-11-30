@@ -2964,6 +2964,42 @@
         ]
       },
       "complete_locked_stub": true
+    },
+    "0aec79b8-fbba-44c8-ba2c-d20803ec1534": {
+      "evidence_sha256": [
+        "2a32196992dca24ec97820f6461aab21f2be17e16a39c8ce07f95e130a4c2969"
+      ],
+      "draft": {
+        "editorial_headline": "Expert panel expects AI to change which human skills matter most",
+        "editorial_deck": "A survey asked experts to rate future skill needs under current AI and hypothetical AI with broader abilities.",
+        "what_happened": "A study reported by Bioengineer.org asked how artificial intelligence (AI) might change the importance of basic human skills. Thirty-four experts from German-speaking parts of Germany and Switzerland completed five survey rounds in 2024.",
+        "why_it_matters": "Panel members expected critical thinking and problem-solving to become more important, while AI translation could reduce the need for foreign-language skills.",
+        "for_humans": "Experts expect AI to shift the value of human skills, with reasoning gaining importance and some routine skills losing it.",
+        "for_ai": "",
+        "body_paragraphs": [
+          "The panel rated eighteen skills under two scenarios: current AI designed for particular tasks and hypothetical AI with broad human-like abilities.",
+          "Researchers studied skills used at work and in education. Their ratings describe expert expectations and vary across skill types."
+        ],
+        "claim_status": "study",
+        "limitation": "The survey involved German-speaking experts, so its findings reflect that panel’s views.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "restructuring the demand for foundational human capabilities"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "five-round Delphi study conducted with thirty-four academic and industry experts"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "foreign language competency exhibited a pronounced structural decline"
+          }
+        ]
+      }
     }
   }
 }
