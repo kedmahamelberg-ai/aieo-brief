@@ -3,6 +3,29 @@
   "reviewed_at": "2026-11-30",
   "news": [
     {
+      "key": "event:1f54bedf-69cd-48b8-9c7f-47b9a45b12a4",
+      "source_urls": ["https://news.ustc.edu.cn/info/1055/97046.htm"],
+      "reason": "The university's full 26 November report names the University of Science and Technology of China and describes the center's 12 November opening. The new preview uses unexplained USTC in its headline and first sentence.",
+      "after": {
+        "headline": "University of Science and Technology of China opens AI and life sciences center",
+        "what_happened": "The University of Science and Technology of China opened a center combining artificial intelligence (AI) and life sciences at a 12 November ceremony. Its life sciences and medicine division and school of AI and data science jointly established the center, with professors Zhou Shaohua and Qu Kun named as its first co-directors.",
+        "body_paragraphs": [
+          "The center was jointly established by the university's life sciences and medicine division and its school of AI and data science. Professors Zhou Shaohua and Qu Kun were named its first co-directors.",
+          "At the opening event, researchers discussed work on RNA, a molecule involved in living systems, and other biology-related AI projects. The university says the center will build on areas where its two groups already have shared research interests."
+        ]
+      }
+    },
+    {
+      "key": "event:eb277401-d518-4436-a85f-80d5a334cb72",
+      "source_urls": ["https://www.mairesdefrance.com/congres-des-maires-2026-intelligence-artificielle-sinstalle-durablement-dans-communes-article-29194-0"],
+      "reason": "The Maires de France article is dated 27 November 2026. Its 25 November forum date was incorrectly reused as the article's source date.",
+      "after": {
+        "date": "2026-11-27",
+        "display_date": "27 November 2026",
+        "sources": [{"publisher": "Maires de France", "headline": "Congrès des maires 2026 : l'intelligence artificielle s'installe durablement dans les communes", "url": "https://www.mairesdefrance.com/congres-des-maires-2026-intelligence-artificielle-sinstalle-durablement-dans-communes-article-29194-0", "date": "2026-11-27", "language": "fr"}]
+      }
+    },
+    {
       "key": "event:1000c6be-1e4b-487d-a990-7d87fe76533c",
       "source_urls": ["https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit"],
       "reason": "The University of Montpellier agenda explicitly dates this past event to 6 May 2026. A separate 24 November news date in the page sidebar was mistaken for the event's publication date. This is an archived invitation, not reporting of a new November development or meeting outcome.",
