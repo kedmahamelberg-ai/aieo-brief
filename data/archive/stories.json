@@ -1069,22 +1069,19 @@
       "kind": "news",
       "slug": "theme-1-1-uses-challenges-digital-intelligence-education",
       "path": "story/theme-1-1-uses-challenges-digital-intelligence-education/index.html",
-      "headline": "Concordia project tracks young people’s choices with AI art tools",
+      "headline": "Concordia AI education project is awaiting source-date review",
       "original_headline": "Theme 1.1: Uses and Challenges of Digital Technologies and Artificial Intelligence in Education",
-      "deck": "The ongoing study follows how young people use, adapt or resist image-making tools as they create and share art.",
-      "what_happened": "Concordia University describes several research projects on digital technology and artificial intelligence (AI) in education. One current project examines how young people use or refuse AI image tools while making and sharing art.",
-      "why_it_matters": "The art study looks at questions of authorship, originality, ethics and creative choices. Its findings are intended to inform art educators and policymakers on how to address AI in creative learning.",
-      "body_paragraphs": [
-        "The study follows young people in classrooms, community programs and online spaces. It asks how they use the tools, what they choose not to use, and what those choices show about learning and teaching.",
-        "The page also describes a separate project with Quebec teachers and students that supports learning to tell reliable sources from unreliable ones."
-      ],
-      "for_humans": "Findings could help art educators and policymakers decide how to address AI in young people’s creative learning.",
+      "deck": "Concordia's project page describes ongoing work; its date as a new November report has not been verified.",
+      "what_happened": "",
+      "why_it_matters": "",
+      "body_paragraphs": [],
+      "for_humans": "",
       "for_ai": "",
-      "human_direction": "gain",
+      "human_direction": "none",
       "ai_direction": "none",
-      "human_label": "Benefits",
+      "human_label": "Context",
       "ai_label": "Context",
-      "evidence_complete": true,
+      "evidence_complete": false,
       "display_scope": "",
       "sources": [
         {
@@ -1098,26 +1095,27 @@
       "source_count": 1,
       "publisher": "Concordia University",
       "date": "2026-11-29",
-      "display_date": "29 Nov 2026",
+      "display_date": "Original date unverified",
       "markets": [
         "CA"
       ],
       "market_label": "Canada",
       "topic": "work",
       "topic_label": "Work & skills",
-      "reading_minutes": 1,
-      "summary_basis": "AIEO summary",
+      "reading_minutes": 0,
+      "summary_basis": "Original project page; publication date unverified",
       "claim_status": "study",
       "limitation": "",
-      "has_editorial": true,
+      "has_editorial": false,
       "access_recovery_validated": true,
       "edition": "2026-W48",
       "period_start": "2026-11-23",
       "period_end": "2026-11-29",
       "box_effects": {
-        "ai": "none",
-        "human": "gain"
+        "human": "none",
+        "ai": "none"
       },
+      "withdrawn": true,
       "legacy_paths": [
         "story/development-60d8b559-3b82-428b-93f2-8567b4bbac35/index.html"
       ],
@@ -4363,6 +4361,66 @@
       "url_slug_version": 1
     },
     {
+      "key": "event:eb277401-d518-4436-a85f-80d5a334cb72",
+      "event_id": "eb277401-d518-4436-a85f-80d5a334cb72",
+      "kind": "news",
+      "slug": "2026-mayor-s-congress-artificial-intelligence-permanently-municipalities",
+      "path": "story/2026-mayor-s-congress-artificial-intelligence-permanently-municipalities/index.html",
+      "headline": "Maires de France reports fast-growing AI use in French local government",
+      "original_headline": "2026 Mayor's Congress: Artificial Intelligence Establishes Itself Permanently in Municipalities",
+      "deck": "Across local governments, 39% report time savings from projects, while 5% report budget savings.",
+      "what_happened": "Maires de France reports that a November 25 forum found artificial intelligence (AI) use growing quickly in local government. Among local governments already engaged with AI, 54% target internal work and 31% resident services; 75% have an AI-use charter and 68% train staff.",
+      "why_it_matters": "The forum’s examples included predictive AI, which uses data to estimate what may happen, and projects for public buildings and services. It also surfaced questions about staff training, data protection and costs.",
+      "body_paragraphs": [
+        "Across local governments, 40% have not yet measured benefits, and 28% say a lack of reliable data is holding up a project. Among local governments using AI, that data problem rises to 44%.",
+        "Projects included managing building energy use and tracking delivery areas with sensors. The Greater Paris authority said its building-energy work could cut bills by up to 25%; the source presents this as a potential saving."
+      ],
+      "for_humans": "Across local governments, 39% report time savings, while 5% report budget savings.",
+      "for_ai": "Predictive AI featured in the local-government projects presented at the forum.",
+      "human_direction": "gain",
+      "ai_direction": "none",
+      "human_label": "Benefits",
+      "ai_label": "Context",
+      "evidence_complete": true,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "Maires de France",
+          "headline": "Congrès des maires 2026 : l'intelligence artificielle s'installe durablement dans les communes",
+          "url": "https://www.mairesdefrance.com/congres-des-maires-2026-intelligence-artificielle-sinstalle-durablement-dans-communes-article-29194-0",
+          "date": "2026-11-27",
+          "language": "fr"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "Maires de France",
+      "date": "2026-11-27",
+      "display_date": "27 November 2026",
+      "markets": [
+        "FR"
+      ],
+      "market_label": "France",
+      "topic": "policy",
+      "topic_label": "Rules & rights",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "reporting",
+      "limitation": "The 54%, 31%, 75% and 68% figures apply to local governments already engaged with AI, not all local governments.",
+      "has_editorial": true,
+      "access_recovery_validated": true,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "box_effects": {
+        "ai": "none",
+        "human": "gain"
+      },
+      "legacy_paths": [
+        "story/development-eb277401-d518-4436-a85f-80d5a334cb72/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Sergei_Rachmaninoff_-_Concerto_1_in_F_sharp_minor%2C_3rd_movement.ogg",
       "creator": "Sergei Rachmaninoff",
       "creator_origin": "Russian–American",
@@ -5850,13 +5908,13 @@
       "kind": "news",
       "slug": "inauguration-artificial-intelligence-life-sciences-intersection-center",
       "path": "story/inauguration-artificial-intelligence-life-sciences-intersection-center/index.html",
-      "headline": "China’s USTC Opens Center Linking Artificial Intelligence and Life Sciences",
+      "headline": "University of Science and Technology of China opens AI and life sciences center",
       "original_headline": "Inauguration of the Artificial Intelligence and Life Sciences Intersection Center",
       "deck": "The center plans to combine research with courses and training for people working across both fields.",
-      "what_happened": "The University of Science and Technology of China (USTC) has opened a center joining artificial intelligence (AI) and life sciences. The university’s news site says the center will bring together research, course development and training for people working across the two fields.",
+      "what_happened": "The University of Science and Technology of China opened a center combining artificial intelligence (AI) and life sciences at a 12 November ceremony. Its life sciences and medicine division and school of AI and data science jointly established the center, with professors Zhou Shaohua and Qu Kun named as its first co-directors.",
       "why_it_matters": "The center gives researchers in life sciences and AI a shared platform for research and teaching. Its organizers say they hope to focus on areas such as drug-design models and virtual cells, computer-based models of cells.",
       "body_paragraphs": [
-        "The center was jointly established by USTC’s life sciences and medicine division and its school of AI and data science. Professors Zhou Shaohua and Qu Kun were named its first co-directors.",
+        "The center was jointly established by the university's life sciences and medicine division and its school of AI and data science. Professors Zhou Shaohua and Qu Kun were named its first co-directors.",
         "At the opening event, researchers discussed work on RNA, a molecule involved in living systems, and other biology-related AI projects. The university says the center will build on areas where its two groups already have shared research interests."
       ],
       "for_humans": "The center plans courses and cross-field training, and its organizers say it could give young researchers more room to grow.",
@@ -7134,66 +7192,6 @@
       },
       "legacy_paths": [
         "story/development-fd602c84-fb58-4e5e-b563-6a4ebc047187/index.html"
-      ],
-      "url_slug_version": 1
-    },
-    {
-      "key": "event:eb277401-d518-4436-a85f-80d5a334cb72",
-      "event_id": "eb277401-d518-4436-a85f-80d5a334cb72",
-      "kind": "news",
-      "slug": "2026-mayor-s-congress-artificial-intelligence-permanently-municipalities",
-      "path": "story/2026-mayor-s-congress-artificial-intelligence-permanently-municipalities/index.html",
-      "headline": "Maires de France reports fast-growing AI use in French local government",
-      "original_headline": "2026 Mayor's Congress: Artificial Intelligence Establishes Itself Permanently in Municipalities",
-      "deck": "Across local governments, 39% report time savings from projects, while 5% report budget savings.",
-      "what_happened": "Maires de France reports that a November 25 forum found artificial intelligence (AI) use growing quickly in local government. Among local governments already engaged with AI, 54% target internal work and 31% resident services; 75% have an AI-use charter and 68% train staff.",
-      "why_it_matters": "The forum’s examples included predictive AI, which uses data to estimate what may happen, and projects for public buildings and services. It also surfaced questions about staff training, data protection and costs.",
-      "body_paragraphs": [
-        "Across local governments, 40% have not yet measured benefits, and 28% say a lack of reliable data is holding up a project. Among local governments using AI, that data problem rises to 44%.",
-        "Projects included managing building energy use and tracking delivery areas with sensors. The Greater Paris authority said its building-energy work could cut bills by up to 25%; the source presents this as a potential saving."
-      ],
-      "for_humans": "Across local governments, 39% report time savings, while 5% report budget savings.",
-      "for_ai": "Predictive AI featured in the local-government projects presented at the forum.",
-      "human_direction": "gain",
-      "ai_direction": "none",
-      "human_label": "Benefits",
-      "ai_label": "Context",
-      "evidence_complete": true,
-      "display_scope": "",
-      "sources": [
-        {
-          "publisher": "Maires de France",
-          "headline": "2026 Mayor's Congress: Artificial Intelligence Establishes Itself Permanently in Municipalities",
-          "url": "https://www.mairesdefrance.com/congres-des-maires-2026-intelligence-artificielle-sinstalle-durablement-dans-communes-article-29194-0",
-          "date": "2026-11-25",
-          "language": "fr"
-        }
-      ],
-      "source_count": 1,
-      "publisher": "Maires de France",
-      "date": "2026-11-25",
-      "display_date": "25 Nov 2026",
-      "markets": [
-        "FR"
-      ],
-      "market_label": "France",
-      "topic": "policy",
-      "topic_label": "Rules & rights",
-      "reading_minutes": 1,
-      "summary_basis": "AIEO summary",
-      "claim_status": "reporting",
-      "limitation": "The 54%, 31%, 75% and 68% figures apply to local governments already engaged with AI, not all local governments.",
-      "has_editorial": true,
-      "access_recovery_validated": true,
-      "edition": "2026-W48",
-      "period_start": "2026-11-23",
-      "period_end": "2026-11-29",
-      "box_effects": {
-        "ai": "none",
-        "human": "gain"
-      },
-      "legacy_paths": [
-        "story/development-eb277401-d518-4436-a85f-80d5a334cb72/index.html"
       ],
       "url_slug_version": 1
     },
