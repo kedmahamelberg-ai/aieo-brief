@@ -54,6 +54,28 @@ class SourceAuditCorrections(unittest.TestCase):
                               'body_paragraphs', 'reading_minutes'):
                     self.assertFalse(after.get(field), field)
 
+    def test_source_only_publication_clears_stale_article_fields(self):
+        from build_site import withhold_unfinished_news_prose
+        source_only = {
+            'kind': 'news', 'key': 'event:held', 'has_editorial': False,
+            'headline': 'Source notice', 'deck': 'Original source only',
+            'what_happened': 'Stale article', 'why_it_matters': 'Stale impact',
+            'for_humans': 'Stale effect', 'for_ai': 'Stale effect',
+            'body_paragraphs': ['Stale body'], 'reading_minutes': 2,
+            'box_effects': {'human': 'gain', 'ai': 'gain'},
+        }
+        complete = {'kind': 'news', 'key': 'event:complete',
+                    'has_editorial': True, 'body_paragraphs': ['Reviewed body']}
+        withhold_unfinished_news_prose([source_only, complete])
+        self.assertEqual(source_only['headline'], 'Source notice')
+        self.assertEqual(source_only['deck'], 'Original source only')
+        for field in ('what_happened', 'why_it_matters', 'for_humans', 'for_ai'):
+            self.assertFalse(source_only[field])
+        self.assertEqual(source_only['body_paragraphs'], [])
+        self.assertEqual(source_only['reading_minutes'], 0)
+        self.assertNotIn('box_effects', source_only)
+        self.assertEqual(complete['body_paragraphs'], ['Reviewed body'])
+
     def test_country_photo_filter_rejects_the_known_misleading_subjects(self):
         def page(title, description=''):
             return {'title': 'File:'+title, 'imageinfo': [{'extmetadata': {'ImageDescription': {'value': description}}}]}
