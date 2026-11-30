@@ -218,3 +218,32 @@ class FullPaperReading(unittest.TestCase):
         source={'source_number':1,'evidence':'A paraphrased note.', 'evidence_quotes':['An exact passage from the paper.']}
         self.assertEqual(engine.research_quotes([source]), source['evidence_quotes'])
         self.assertEqual(engine.draft_schema([source],'paper')['properties']['claim_status']['enum'],['study'])
+
+    def test_pnas_quantum_paper_reads_only_doi_bound_complete_manuscript(self):
+        title = 'A deep-learning-boosted framework for quantum sensing with nitrogen-vacancy centers in diamond'
+        doi = '10.1073/pnas.2612349123'
+        html = ('<article class="ltx_document"><h1 class="ltx_title_document">' + title +
+                '</h1><div class="ltx_abstract">A complete study.</div>' +
+                '<section><h2>Methods</h2><p>' + 'Spectra were analysed with a neural network. ' * 45 +
+                '</p></section><section><h2>Results</h2><p>' +
+                'The team compared methods on experimental data. ' * 45 +
+                '</p></section></article>').encode()
+        response = MagicMock(status_code=200, headers={'Content-Type': 'text/html'})
+        response.__enter__.return_value = response
+        response.iter_content.return_value = [html]
+        paper = {'source': 'pnas', 'doi': doi, 'original_headline': title,
+                 'pdf_url': 'https://pnas.org/doi/pdf/' + doi}
+        with patch('research_reading.read_pmc_xml', return_value={'status': 'pmc_unavailable'}), \
+             patch('research_reading.requests.get', return_value=response) as get:
+            reading = read_paper(paper)
+        self.assertEqual(reading['status'], 'read')
+        self.assertEqual(reading['arxiv_id'], '2603.14728v1')
+        self.assertEqual(get.call_args.args[0], 'https://arxiv.org/html/2603.14728v1')
+        proof = {'doi': doi, 'arxiv_id': reading['arxiv_id'], 'paper_source_url': reading['url'],
+                 'paper_sections': reading['sections'], 'paper_text_sha256': reading['text_sha256'],
+                 'summary_basis': 'Summary of the paper', 'full_text_status': 'read'}
+        self.assertTrue(__import__('research_reading').verified_paper_reading(proof))
+        self.assertFalse(__import__('research_reading').verified_paper_reading(
+            {**proof, 'doi': '10.1073/pnas.9999999123'}))
+        with self.assertRaisesRegex(ValueError, 'paper_identity_mismatch'):
+            extract_arxiv_html(html, 'A different quantum sensing paper')

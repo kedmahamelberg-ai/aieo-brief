@@ -17,6 +17,7 @@ PMC_READER_VERSION = 1
 PNAS_ARXIV_MANUSCRIPTS = {
     '10.1073/pnas.2610670123': '2611.00380v1',
     '10.1073/pnas.2609978123': '2602.00333v1',
+    '10.1073/pnas.2612349123': '2603.14728v1',
 }
 MAX_PDF_BYTES = 64 * 1024 * 1024
 MAX_HTML_BYTES = 8 * 1024 * 1024
@@ -39,6 +40,8 @@ def verified_paper_reading(row):
             and ((type(row.get('paper_pages')) is int and row['paper_pages'] >= 1)
                  or (type(row.get('paper_sections')) is int and row['paper_sections'] >= 2
                      and row.get('paper_source_url') == 'https://arxiv.org/html/' + str(row.get('arxiv_id', ''))
+                     and (not str(row.get('doi', '')).startswith('10.1073/pnas.')
+                          or PNAS_ARXIV_MANUSCRIPTS.get(str(row.get('doi', '')).lower()) == row.get('arxiv_id'))
                      and bool(re.fullmatch(r'\d{4}\.\d{4,5}(?:v\d+)?', str(row.get('arxiv_id', '')))))
                  or (type(row.get('paper_sections')) is int and row['paper_sections'] >= 2
                      and bool(re.fullmatch(r'PMC\d+', str(row.get('paper_pmcid', ''))))
@@ -292,6 +295,14 @@ def read_paper(paper):
         pmc = read_pmc_xml(paper)
         if pmc['status'] == 'read':
             return pmc
+        # A journal PDF may be inaccessible. Only use an author manuscript
+        # whose DOI, title and authors were reviewed and bound to this arXiv ID.
+        manuscript = PNAS_ARXIV_MANUSCRIPTS.get(str(paper.get('doi', '')).lower())
+        if manuscript:
+            candidate = {**paper, 'arxiv_id': manuscript}
+            reading = read_arxiv_html(candidate)
+            if reading['status'] == 'read':
+                return {**reading, 'arxiv_id': manuscript}
     url = paper.get('pdf_url', '')
     if not url and paper.get('arxiv_id'):
         url = 'https://arxiv.org/pdf/' + paper['arxiv_id']
