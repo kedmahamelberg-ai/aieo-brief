@@ -9,6 +9,7 @@ from pathlib import Path
 import requests
 
 from brief_database import dbmaps
+from english_publication import EnglishPublication
 from build_site import cards, inputs, apply_current_source_corrections
 from check_observatory_update import brief_url
 
@@ -23,13 +24,14 @@ def newly_available(current, published):
             and not live.get(item['event_id'], {}).get('has_editorial')]
 
 
-def publication_busy(runs, fetch_jobs):
+def publication_busy(runs, fetch_jobs, current_run_id=None):
     for run in runs:
-        if run.get('status') == 'completed':
+        if run.get('status') == 'completed' or (current_run_id is not None and str(run.get('id')) == str(current_run_id)):
             continue
-        if run.get('name') == 'Build and Publish AIEO Brief':
+        if run.get('name') in ('Build and Publish AIEO Brief', 'Publish Saved News Checkpoints'):
             return True
-        if run.get('name') == 'Follow Observatory Editions':
+        if run.get('name') in ('Follow Observatory Editions', 'Update Brief Government AI Announcements',
+                               'Refresh Brief Research'):
             jobs = fetch_jobs(run['jobs_url'])
             if any(job.get('status') in ('queued', 'in_progress')
                    and job.get('name', '').startswith('publish /') for job in jobs):
@@ -49,8 +51,9 @@ def main():
             result = session.get(url, headers=headers, timeout=30)
             result.raise_for_status()
             return result.json()['jobs']
-        busy = publication_busy(response.json()['workflow_runs'], jobs)
+        busy = publication_busy(response.json()['workflow_runs'], jobs, os.environ.get('GITHUB_RUN_ID'))
         pending = []
+        blocked = []
         if not busy:
             release, relationship = inputs()
             registry, readiness, editorial = dbmaps(False)
@@ -59,13 +62,19 @@ def main():
             current = cards(release, relationship, registry, readiness, editorial,
                             legacy_proofs=proofs)
             apply_current_source_corrections(current, release['release_id'])
+            # Compare exactly what the publisher can display, including its
+            # cached English gate. A held translation cannot be fixed by a rebuild.
+            english = EnglishPublication(ROOT, allow_model=False)
+            display = [english.apply(item) for item in current]
+            blocked = [item['event_id'] for item, public in zip(current, display)
+                       if item.get('has_editorial') and not public.get('has_editorial')]
             result = session.get(brief_url() + '/data/current.json',
                                  params={'checkpoint_check': int(time.time())},
                                  headers={'Cache-Control': 'no-cache'}, timeout=30)
             result.raise_for_status()
-            pending = newly_available(current, result.json())
+            pending = newly_available(display, result.json())
     report = {'publication_busy': busy, 'accepted_articles_not_live': None if busy else len(pending),
-              'event_ids': pending, 'needs_publish': bool(pending)}
+              'event_ids': pending, 'display_blocked_ids': blocked, 'needs_publish': bool(pending)}
     print(json.dumps(report, indent=2))
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
@@ -74,7 +83,8 @@ def main():
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as output:
             output.write('Checkpoint comparison skipped: another publisher is active.\n' if busy
                          else 'Accepted news checkpoint: ' + str(len(pending))
-                         + ' completed articles awaiting publication.\n')
+                         + ' completed articles awaiting publication.\n'
+                         + str(len(blocked)) + ' saved articles held by the English display check.\n')
 
 
 if __name__ == '__main__':
