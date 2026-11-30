@@ -12,7 +12,7 @@ import research_recovery as recovery
 from research_pdf import abstract_from_text
 from research_reading import READING_VERSION, restore_reading_scope
 import editorial_engine as engine
-from generate_research_summaries import actionable, rejection_fingerprint, merge_recent, pending, research_work_order, unchanged_record
+from generate_research_summaries import actionable, rejection_fingerprint, merge_recent, pending, research_work_order, unchanged_record, version_bound_paper_seed
 
 
 class ResearchRecovery(unittest.TestCase):
@@ -60,6 +60,22 @@ class ResearchRecovery(unittest.TestCase):
         self.assertEqual(result['pdf_url'], 'https://arxiv.org/pdf/2609.35767v1')
         get.return_value.text = html.replace('Study title', 'Unrelated paper')
         self.assertIsNone(recovery.recover(self.paper(), get))
+
+    def test_full_paper_seed_requires_exact_immutable_version_and_quotes(self):
+        quote = 'sublinear excess misclassification error and sublinear abstention error'
+        paper = {'arxiv_id': '2611.37947v1',
+                 'original_headline': 'Agnostic Online Learning with Reliable Abstention'}
+        seed = {'verified_arxiv_id': paper['arxiv_id'],
+                'original_headline': paper['original_headline'],
+                'draft': {'support': [{'source_number': 1, 'quote': quote}] * 3}}
+        reading = {'status': 'read', 'format': 'arxiv_html',
+                   'url': 'https://arxiv.org/html/2611.37947v1',
+                   'text': 'This paper proves ' + quote + ' under stated assumptions.'}
+        self.assertTrue(version_bound_paper_seed(seed, paper, reading))
+        self.assertFalse(version_bound_paper_seed(seed, {**paper, 'arxiv_id': '2611.37947v2'}, reading))
+        self.assertFalse(version_bound_paper_seed(seed, paper, {**reading, 'url': 'https://arxiv.org/html/other'}))
+        self.assertFalse(version_bound_paper_seed({**seed, 'draft': {'support': [
+            {'source_number': 1, 'quote': 'This quote is absent from the source.'}] * 3}}, paper, reading))
 
     def test_pnas_record_recovers_exact_open_arxiv_manuscript(self):
         title = 'Efficient and accurate steering of large language models through attention-guided feature learning'
