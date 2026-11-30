@@ -11,7 +11,7 @@ import requests
 
 READING_VERSION = 'paper-practitioner-v1'
 PDF_READER_VERSION = 2
-HTML_READER_VERSION = 1
+HTML_READER_VERSION = 2
 PMC_READER_VERSION = 1
 # Exact author manuscripts verified against the journal title and author list.
 PNAS_ARXIV_MANUSCRIPTS = {
@@ -21,6 +21,15 @@ PNAS_ARXIV_MANUSCRIPTS = {
 MAX_PDF_BYTES = 64 * 1024 * 1024
 MAX_HTML_BYTES = 8 * 1024 * 1024
 MAX_PAPER_CHARS = 600000
+# The arXiv abstract and manuscript use different titles for this verified ID.
+# Keep aliases exact and ID-bound so a different paper still fails identity review.
+ARXIV_MANUSCRIPT_TITLE_ALIASES = {
+    '2611.33158': {
+        'one policy one million manipulators',
+        'omniact one policy one million manipulators',
+    },
+}
+
 
 
 def verified_paper_reading(row):
@@ -69,7 +78,9 @@ def needs_upgrade(row):
                 and row.get('full_text_status') in ('pdf_size_limit', 'pdf_text_unreadable'))
             or (row.get('evidence_scope') != 'paper_text' and row.get('arxiv_id')
                 and row.get('html_reader_version', 0) < HTML_READER_VERSION
-                and row.get('full_text_status') in ('pdf_size_limit', 'pdf_text_unreadable', 'pdf_unavailable', 'incomplete_text_extraction', 'paper_reading_size'))
+                and (row.get('full_text_status') in ('pdf_size_limit', 'pdf_text_unreadable', 'pdf_unavailable', 'incomplete_text_extraction', 'paper_reading_size')
+                     or (str(row.get('arxiv_id', '')).split('v')[0] in ARXIV_MANUSCRIPT_TITLE_ALIASES
+                         and row.get('full_text_status') == 'paper_identity_mismatch')))
             or (row.get('evidence_scope') != 'paper_text' and str(row.get('doi', '')).startswith('10.1073/pnas.')
                 and row.get('pmc_reader_version', 0) < PMC_READER_VERSION)
             or (row.get('evidence_scope') != 'paper_text' and row.get('full_text_retry_after', '9999') <= date.today().isoformat()))
@@ -143,7 +154,7 @@ def extract_paper(content, title):
             'text_sha256': hashlib.sha256(text.encode()).hexdigest()}
 
 
-def extract_arxiv_html(content, title):
+def extract_arxiv_html(content, title, arxiv_id=''):
     """Read the complete arXiv article, excluding the site's surrounding UI."""
     from bs4 import BeautifulSoup
     if b'</article>' not in content.lower():
@@ -173,7 +184,11 @@ def extract_arxiv_html(content, title):
                                  and any(a == b[:i] + b[i+1] + b[i] + b[i+2:]
                                          for i in range(len(b)-1))
                                  for a, b in zip(actual, expected) if a != b))
-    if actual != expected and not one_missing_letter and not one_transposition:
+    manuscript_title = ' '.join(actual)
+    verified_alias = (str(arxiv_id).split('v')[0] in ARXIV_MANUSCRIPT_TITLE_ALIASES
+                      and manuscript_title in ARXIV_MANUSCRIPT_TITLE_ALIASES[str(arxiv_id).split('v')[0]]
+                      and ' '.join(expected) == 'omniact one policy one million embodiments')
+    if actual != expected and not one_missing_letter and not one_transposition and not verified_alias:
         raise ValueError('paper_identity_mismatch')
     sections = article.find_all('section', recursive=False)
     if len(sections) < 2 or not article.select_one('.ltx_abstract'):
@@ -205,7 +220,7 @@ def read_arxiv_html(paper):
                 if size > MAX_HTML_BYTES:
                     return {'status': 'html_size_limit'}
                 parts.append(chunk)
-        return {**extract_arxiv_html(b''.join(parts), paper['original_headline']),
+        return {**extract_arxiv_html(b''.join(parts), paper['original_headline'], arxiv_id),
                 'status': 'read', 'url': url, 'format': 'arxiv_html'}
     except requests.RequestException:
         return {'status': 'html_unavailable'}
