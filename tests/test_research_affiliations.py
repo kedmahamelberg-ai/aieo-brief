@@ -30,6 +30,17 @@ class AffiliationNotes(unittest.TestCase):
         paper["arxiv_id"]="2611.34934v2"
         self.assertFalse(apply_reviewed_affiliations(paper))
 
+    def test_verified_omniact_author_name_is_version_bound(self):
+        paper = {"key": "paper:2a78e0ce0652706d8cd7a69c",
+                 "arxiv_id": "2611.33158v1",
+                 "pdf_url": "https://arxiv.org/pdf/2611.33158v1",
+                 "authors": ["Jason Ren"], "institutions": []}
+        self.assertTrue(apply_reviewed_affiliations(paper))
+        self.assertIn("Zhongzheng Ren", paper["authors"])
+        self.assertNotIn("Jason Ren", paper["authors"])
+        paper["arxiv_id"] = "2611.33158v2"
+        self.assertFalse(apply_reviewed_affiliations(paper))
+
     def test_postal_address_is_not_an_institution(self):
         self.assertEqual(clean_institutions([
             'Learning & Generation Lab, The Hong Kong Polytechnic University',

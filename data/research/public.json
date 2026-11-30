@@ -1058,7 +1058,7 @@
         "Wisdom Oluchi Ikezogwo",
         "Ainaz Eftekhar",
         "Max Argus",
-        "Jason Ren",
+        "Zhongzheng Ren",
         "Jiafei Duan",
         "Ranjay Krishna"
       ],
@@ -1086,13 +1086,13 @@
       "has_editorial": true,
       "headline": "Controller completed 13 of 20 trials on an unfamiliar robot arm",
       "deck": "Researchers tested whether one controller could adjust its movements for robots with different physical designs.",
-      "what_happened": "Researchers trained a robot controller in simulated settings across one million robot designs. It used each robot’s connected moving parts and the scene to guide its movements. On an unfamiliar physical arm, it completed 13 of 20 trials, compared with 7 of 20 for a model trained on that robot type.",
-      "why_it_matters": "The results test whether information about a robot’s physical design helps a controller work with an unfamiliar design. The team also tested it in simulated settings excluded from training.",
+      "what_happened": "Researchers built OmniAct, a controller that uses a robot's joint layout and camera view to choose movements. They generated about one million feasible robot designs, then trained on 1.03 million simulated trajectories from 800,196 designs. On a physical arm absent from training, it completed 13 of 20 trials; a model trained for that arm completed 7 of 20.",
+      "why_it_matters": "A single controller adapted to different robot bodies in the authors' tests. In 2,000 simulations with held-out robot designs and scenes, it succeeded in 63% of tasks, versus 57.9% for the strongest comparison method.",
       "body_paragraphs": [
-        "In simulation, the team ran 2,000 tests using robots and scenes left out of training. The controller succeeded more often overall than other approaches, with the same 500-step limit.",
-        "The physical-arm test used a fine-tip gripper absent from training. On a Franka arm, the controller matched a model made for that robot, completing 14 of 20 trials."
+        "The controller represents each robot's moving joints, motion axes and connections alongside objects in the camera view. The researchers trained it on simulated tasks, then tested designs and scenes left out of training.",
+        "The unfamiliar physical arm used a fine-tip gripper absent from training. OmniAct completed 13 of 20 trials on that arm and 14 of 20 on a Franka arm. The comparison method completed 7 and 14 trials, respectively."
       ],
-      "limitation": "This paper is a preprint.",
+      "limitation": "This is a preprint. Its physical evaluation covered 40 trials on two robot arms in controlled tasks; the paper does not establish performance in wider deployments.",
       "summary_basis": "Summary of the paper",
       "reading_minutes": 1,
       "pmc_reader_version": 0,

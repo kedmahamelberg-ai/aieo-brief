@@ -108,6 +108,35 @@
           "Learning & Generation Lab, The Hong Kong Polytechnic University"
         ]
       }
+    },
+    {
+      "key": "paper:2a78e0ce0652706d8cd7a69c",
+      "source_urls": [
+        "https://arxiv.org/abs/2611.33158v1",
+        "https://arxiv.org/html/2611.33158v1"
+      ],
+      "reason": "The official arXiv abstract and full v1 manuscript identify Zhongzheng Ren, not Jason Ren. The paper's dataset table reports 1,029,605 trajectories over 800,196 embodiments; the prior Brief copy conflated that with roughly one million feasible designs generated. Rewritten copy reports the exact training and test numbers and the two-arm physical scope.",
+      "after": {
+        "authors": [
+          "Xiang Fan",
+          "Yuheng Wang",
+          "Jiayuan Yan",
+          "Bohan Fang",
+          "Wisdom Oluchi Ikezogwo",
+          "Ainaz Eftekhar",
+          "Max Argus",
+          "Zhongzheng Ren",
+          "Jiafei Duan",
+          "Ranjay Krishna"
+        ],
+        "what_happened": "Researchers built OmniAct, a controller that uses a robot's joint layout and camera view to choose movements. They generated about one million feasible robot designs, then trained on 1.03 million simulated trajectories from 800,196 designs. On a physical arm absent from training, it completed 13 of 20 trials; a model trained for that arm completed 7 of 20.",
+        "why_it_matters": "A single controller adapted to different robot bodies in the authors' tests. In 2,000 simulations with held-out robot designs and scenes, it succeeded in 63% of tasks, versus 57.9% for the strongest comparison method.",
+        "body_paragraphs": [
+          "The controller represents each robot's moving joints, motion axes and connections alongside objects in the camera view. The researchers trained it on simulated tasks, then tested designs and scenes left out of training.",
+          "The unfamiliar physical arm used a fine-tip gripper absent from training. OmniAct completed 13 of 20 trials on that arm and 14 of 20 on a Franka arm. The comparison method completed 7 and 14 trials, respectively."
+        ],
+        "limitation": "This is a preprint. Its physical evaluation covered 40 trials on two robot arms in controlled tasks; the paper does not establish performance in wider deployments."
+      }
     }
   ]
 }
