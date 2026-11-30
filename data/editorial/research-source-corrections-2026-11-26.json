@@ -136,6 +136,27 @@
           "The unfamiliar physical arm used a fine-tip gripper absent from training. OmniAct completed 13 of 20 trials on that arm and 14 of 20 on a Franka arm. The comparison method completed 7 and 14 trials, respectively."
         ],
         "limitation": "This is a preprint. Its physical evaluation covered 40 trials on two robot arms in controlled tasks; the paper does not establish performance in wider deployments."
+      },
+      "before": {
+        "authors": [
+          "Xiang Fan",
+          "Yuheng Wang",
+          "Jiayuan Yan",
+          "Bohan Fang",
+          "Wisdom Oluchi Ikezogwo",
+          "Ainaz Eftekhar",
+          "Max Argus",
+          "Jason Ren",
+          "Jiafei Duan",
+          "Ranjay Krishna"
+        ],
+        "what_happened": "Researchers trained a robot controller in simulated settings across one million robot designs. It used each robot’s connected moving parts and the scene to guide its movements. On an unfamiliar physical arm, it completed 13 of 20 trials, compared with 7 of 20 for a model trained on that robot type.",
+        "why_it_matters": "The results test whether information about a robot’s physical design helps a controller work with an unfamiliar design. The team also tested it in simulated settings excluded from training.",
+        "body_paragraphs": [
+          "In simulation, the team ran 2,000 tests using robots and scenes left out of training. The controller succeeded more often overall than other approaches, with the same 500-step limit.",
+          "The physical-arm test used a fine-tip gripper absent from training. On a Franka arm, the controller matched a model made for that robot, completing 14 of 20 trials."
+        ],
+        "limitation": "This paper is a preprint."
       }
     }
   ]
