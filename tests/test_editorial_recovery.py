@@ -71,7 +71,7 @@ class EditorialRecovery(unittest.TestCase):
                                          stage='scope_review',
                                          failed_checks=['plain_english'],
                                          feedback='Explain the study in everyday words.')
-        with patch.object(engine, 'call_json', side_effect=[copy.deepcopy(draft), edited]) as model, \\
+        with patch.object(engine, 'call_json', side_effect=[copy.deepcopy(draft), edited]) as model, \
              patch.object(engine, 'review_scope',
                           side_effect=[rejected, {'grounding': {}}]) as review:
             result, _ = engine.write_story({}, {}, sources, kind='preprint')
