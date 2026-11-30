@@ -363,6 +363,19 @@ class EditorialRecovery(unittest.TestCase):
             self.assertEqual(review.call_count, 1)
             model.assert_not_called()
 
+    def test_long_unseeded_news_gets_full_original_review_window(self):
+        draft, sources = fixture()
+        sources[0]['evidence'] += ' Complete report passage about the surveyed group.' * 1600
+        self.assertGreater(len(sources[0]['evidence'].encode('utf-8')), 64000)
+        with patch.object(engine.ai_runtime, 'uses_openai', return_value=True), \
+             patch.object(engine, 'compile_evidence', return_value=(sources, [])), \
+             patch.object(engine, 'call_json', return_value=copy.deepcopy(draft)), \
+             patch.object(engine, 'validate_draft', return_value=draft), \
+             patch.object(engine, 'review_scope', return_value={'grounding': {}}) as review:
+            engine.write_story({}, {}, sources, kind='news')
+        self.assertTrue(review.call_args.kwargs['long_source'])
+        self.assertEqual(len(review.call_args.args[1][0]['evidence']), len(sources[0]['evidence']))
+
     def test_long_news_report_is_read_in_complete_bounded_segments(self):
         source = {'source_number': 1, 'evidence_basis': 'full_source',
                   'evidence': ('A complete report paragraph with substantial context.\n' * 1700)}

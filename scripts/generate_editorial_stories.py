@@ -43,7 +43,7 @@ def fingerprint(event,axes,sources):
     # Only reopen blocked long-source drafts when the complete-reading policy changes.
     # Existing published versions are validated against the same source, not regenerated.
     if sum(len(source['evidence'].encode('utf-8')) for source in sources)>64000:
-        basis['long_source_reading_version']='7000x40-v1'
+        basis['long_source_reading_version']='7000x40-v2-full-review'
     if event.get('draft_seed') is not None:basis['draft_seed']=event['draft_seed']
     return digest(basis)
 def same_input(latest,fp):return ((latest or {}).get('evidence_basis_summary') or {}).get('input_fingerprint')==fp
