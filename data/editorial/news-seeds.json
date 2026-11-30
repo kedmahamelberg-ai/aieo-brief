@@ -2576,12 +2576,12 @@
         "editorial_headline": "China says it led 78 international standards for artificial intelligence",
         "editorial_deck": "A regulator says 29 cover shared basics and 49 cover industry uses.",
         "what_happened": "China's market regulator told People's Daily that China has led work on 78 international standards for artificial intelligence (AI). It says 29 address shared basics and 49 address uses in industries such as smart cities and manufacturing.",
-        "why_it_matters": "The report says a China-led AI data-quality standard has been adopted by the European Union as a basis for assessing compliance. It also describes a guide drafted with other countries on risks from AI-generated content.",
-        "for_humans": "The reported data-quality standard is used in the European Union's assessment of AI compliance.",
+        "why_it_matters": "The report says the European Union adopted a China-led AI data-quality standard as a basis for checking whether AI use follows its rules. It also describes a guide drafted with other countries on risks from AI-generated content.",
+        "for_humans": "The regulator says the European Union uses the data-quality standard in checks on whether AI use follows its rules.",
         "for_ai": "The standards address data quality, safety and risks such as generated fake content and attempts to corrupt AI systems.",
         "body_paragraphs": [
-          "The shared standards cover data governance, how people interact with AI systems, and safety and trust. The industry standards focus on uses including smart cities and manufacturing.",
-          "The guide on generative AI risks addresses deepfakes, which can make false content look real, and attempts to corrupt AI systems. The regulator says it worked with other countries on the guide."
+          "The shared standards cover rules for handling data, interaction between people and computers, and safety and trust. The industry standards focus on uses including smart cities and manufacturing.",
+          "The guide on generative AI risks addresses deepfakes and attempts to corrupt AI systems. The regulator says it worked with other countries on the guide."
         ],
         "claim_status": "reporting",
         "limitation": "The figures and claimed EU adoption come from China's market regulator, as reported by People's Daily.",
@@ -2611,7 +2611,7 @@
       "draft": {
         "editorial_headline": "AI cell counts add cancer outlook information in seven-trial analysis",
         "editorial_deck": "Scores from 1,356 women added information beyond routine findings but did not outperform expert cell reviews.",
-        "what_happened": "Gustave Roussy reports that an international team tested artificial intelligence (AI) tools for counting immune cells in scanned tumor samples from women with triple-negative breast cancer. The analysis used data from seven randomized clinical trials and included 1,356 women.",
+        "what_happened": "Gustave Roussy reports that an international team tested artificial intelligence (AI) tools for counting immune cells in scanned tumor samples from women with triple-negative breast cancer, a specific form of breast cancer. The analysis used data from seven randomized clinical trials and included 1,356 women.",
         "why_it_matters": "The AI scores were linked to cancer recurrence and survival. They distinguished risk better than routine clinical and tissue findings alone, but did not outperform expert assessments of the same immune cells.",
         "for_humans": "The scores were linked to recurrence and survival, although expert cell assessments performed at least as well.",
         "for_ai": "The tools counted immune cells on scanned tumor slides and added risk information beyond routine clinical findings.",
@@ -2648,12 +2648,12 @@
         "editorial_headline": "University team reports lower chip energy use in AI training tests",
         "editorial_deck": "Tests of EMO cut energy used by graphics processors by about 15–28%, while runs took about 2–5% longer.",
         "what_happened": "Researchers at the University of Science and Technology of China and Southern University of Science and Technology developed EMO, a method for reducing energy use in artificial intelligence (AI) tasks. In typical training tests, the universities report about 15–28% less energy used by graphics processors, with runs taking about 2–5% longer.",
-        "why_it_matters": "The method identifies calculations that can run at a lower chip speed while other work continues. This lets a system save energy without slowing the whole task as much as slowing every calculation would.",
+        "why_it_matters": "The method identifies calculations that can run at a lower chip speed while other work continues. The team says this can reduce energy use while keeping the increase in total running time within a chosen limit.",
         "for_humans": "In the reported training tests, the energy saving came with a roughly 2–5% increase in running time.",
         "for_ai": "EMO adjusts graphics-processor speed for calculations that can slow down while other work continues.",
         "body_paragraphs": [
           "Graphics processors, often called GPUs, perform many of the calculations used to train AI systems. Lowering their speed can save electricity but can also delay a job. EMO tracks which calculations depend on others to find room for a slower, less energy-intensive step.",
-          "The teams say they tested this approach on typical training setups. Their university report describes a paper presented at the November 2026 international conference on high-performance computing, networking, storage and analysis."
+          "The teams say they tested this approach on typical training setups. Their university report describes a paper published at the November 2026 international conference on high-performance computing, networking, storage and analysis."
         ],
         "claim_status": "study",
         "limitation": "The energy and time figures are the university's reported results for typical training configurations.",
@@ -2683,7 +2683,7 @@
       "draft": {
         "editorial_headline": "Hangzhou district clusters nearly 200 AI firms and 30 registered models",
         "editorial_deck": "Xinhua describes local computing support and projects in robotics, finance and industrial AI.",
-        "what_happened": "Hangzhou Future Technology City has nearly 200 core artificial intelligence (AI) companies and more than 30 nationally registered large AI systems, Xinhua reports. Local company MoXin released MoWorld 2.0, which the report says can simulate physical movement such as a falling bookmark.",
+        "what_happened": "Hangzhou Future Technology City has nearly 200 core artificial intelligence (AI) companies and more than 30 nationally registered large AI systems, Xinhua reports. The article says a local company released MoWorld 2.0, which can simulate physical movement such as a falling bookmark.",
         "why_it_matters": "The district combines model developers, computing facilities and financial support for smaller AI companies. Xinhua describes this as an industry cluster where developers and users can work near one another.",
         "for_humans": "The district supports AI development with shared facilities and vouchers intended to lower smaller firms' research costs.",
         "for_ai": "Local projects include simulated physical movement for robotics and AI systems used by financial institutions.",
@@ -2692,7 +2692,7 @@
           "Computing facilities and local vouchers are part of the district's support for AI companies. Xinhua also describes medical-delivery drones and inspection robots as examples of practical uses in the area."
         ],
         "claim_status": "reporting",
-        "limitation": "The article presents the district's company counts and development plans; it does not independently measure their future economic impact.",
+        "limitation": "",
         "support": [
           {
             "field": "editorial_headline",
