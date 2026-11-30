@@ -2579,20 +2579,22 @@
       "key": "event:11ea7de3-f5ce-49fe-9c37-ee74ab1a701e",
       "event_id": "11ea7de3-f5ce-49fe-9c37-ee74ab1a701e",
       "kind": "news",
-      "slug": "development-11ea7de3-f5ce-49fe-9c37-ee74ab1a701e",
-      "path": "story/development-11ea7de3-f5ce-49fe-9c37-ee74ab1a701e/index.html",
-      "headline": "Shenzhen Advanced Institute of Materials and Artificial Intelligence Research Institute inaugurated",
+      "slug": "shenzhen-opens-institute-bring-ai-materials-research",
+      "path": "story/shenzhen-opens-institute-bring-ai-materials-research/index.html",
+      "headline": "Shenzhen opens institute to bring AI into materials research",
       "original_headline": "Shenzhen Advanced Institute of Materials and Artificial Intelligence Research Institute inaugurated",
-      "deck": "Original reporting at 科学网,新闻. No checked Brief article is available yet.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
+      "deck": "Its researchers plan to connect AI-assisted design with experiments, using the MatBrain system and Dr.Mind robot they have developed.",
+      "what_happened": "The Shenzhen Institute of Advanced Technology opened its materials artificial intelligence (AI) institute on November 26. Researcher Yu Xuefeng is its first director. The institute plans to connect AI-assisted material design with laboratory experiments and checks of the results.",
+      "why_it_matters": "The institute plans to use AI across more stages of materials research, from design to experiments and checking results.",
+      "body_paragraphs": [
+        "The institute says it has developed MatBrain, an AI system for materials research, and Dr.Mind, a robot for experiments. It plans to use AI to understand materials, predict their properties and design them, and to extend this work to experiments and checks of the results."
+      ],
       "for_humans": "",
-      "for_ai": "",
+      "for_ai": "The institute plans to use its AI system and robot to connect material design with experiments.",
       "human_direction": "none",
-      "ai_direction": "none",
+      "ai_direction": "gain",
       "human_label": "Context",
-      "ai_label": "Context",
+      "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -2614,15 +2616,23 @@
       "market_label": "China",
       "topic": "research",
       "topic_label": "Science & research",
-      "reading_minutes": 0,
-      "summary_basis": "Publisher headline",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
       "claim_status": "reporting",
       "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
+      "has_editorial": true,
+      "access_recovery_validated": true,
       "edition": "2026-W48",
       "period_start": "2026-11-23",
-      "period_end": "2026-11-29"
+      "period_end": "2026-11-29",
+      "box_effects": {
+        "ai": "gain",
+        "human": "none"
+      },
+      "legacy_paths": [
+        "story/development-11ea7de3-f5ce-49fe-9c37-ee74ab1a701e/index.html"
+      ],
+      "url_slug_version": 1
     },
     {
       "key": "event:0aec79b8-fbba-44c8-ba2c-d20803ec1534",
