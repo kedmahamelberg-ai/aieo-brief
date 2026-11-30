@@ -22,7 +22,8 @@ ROOT=Path(__file__).resolve().parents[1]
 MODEL=ai_runtime.identity()['model'] if ai_runtime.uses_openai() else os.environ.get('BRIEF_EDITORIAL_MODEL','Qwen3-4B-Q4_K_M')
 MODEL_REVISION=ai_runtime.identity()['revision'] if ai_runtime.uses_openai() else os.environ.get('BRIEF_EDITORIAL_MODEL_REVISION','2f3b082b1356a6123f7ed71e65aea340da25d53c')
 SOURCE_REJECTIONS={'source_scope_review_failed','claim_grounding_failed','draft_quote_unsupported',
-                   'unsupported_number','source_wording_copied'}
+                   'unsupported_number','source_wording_copied','evidence_reading_budget_exceeded',
+                   'model_context_budget_exceeded','grounding_context_budget'}
 
 def source_payload(rows, allowed=None, fingerprints=None):
     result=[]
