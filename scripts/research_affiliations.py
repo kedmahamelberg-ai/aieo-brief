@@ -20,7 +20,7 @@ from urllib.parse import quote
 import requests
 
 OPENALEX = "https://api.openalex.org/works"
-AFFILIATION_PARSER_VERSION = "arxiv-author-v4"
+AFFILIATION_PARSER_VERSION = "arxiv-author-v5-latex-addr"
 
 
 REVIEWED_AFFILIATIONS = json.loads((Path(__file__).resolve().parents[1] /
@@ -56,6 +56,7 @@ def clean_institutions(values, authors=()):
     seen = set()
     for value in values or []:
         name = re.split(r"\s*(?:E-?mail)\s*:", _plain(value), maxsplit=1, flags=re.I)[0].strip().rstrip(' .,:;')
+        name = re.sub(r'^\\addr\s*', '', name, flags=re.I)
         name = re.sub(r"^The authors are with (?:the )?", "", name, flags=re.I)
         # arXiv sometimes splits one affiliation into department, institution,
         # and city cells; a city must not be published as an institution.

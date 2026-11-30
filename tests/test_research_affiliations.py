@@ -15,6 +15,10 @@ class AffiliationNotes(unittest.TestCase):
             "University of Linz (Work done during an internship at Apple Inc.)"],
             ["First Author", "Second Author"]), ["LG Innotek", "University of Singapore", "University of Linz"])
 
+    def test_latex_addr_marker_does_not_duplicate_institution(self):
+        self.assertEqual(clean_institutions(['\\addr Yale University', 'Yale University']),
+                         ['Yale University'])
+
     def test_full_numbered_affiliations_without_truncation(self):
         names = ["Institution " + chr(65+i) for i in range(26)]
         section = "AFFILIATIONS\n" + "".join(f"{i}. {name}\n" for i,name in enumerate(names,1))

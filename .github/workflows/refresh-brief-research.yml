@@ -8,6 +8,10 @@ on:
     paths:
       - 'scripts/research_reading.py'
       - 'scripts/editorial_engine.py'
+      - 'scripts/generate_research_summaries.py'
+      - 'scripts/research_affiliations.py'
+      - 'data/research/editorial-seeds.json'
+      - 'data/research/reviewed-affiliations.json'
 permissions:
   contents: write
 jobs:

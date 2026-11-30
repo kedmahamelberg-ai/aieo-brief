@@ -254,5 +254,42 @@
         }
       ]
     }
+  },
+  "paper:c0bbe3ec9273699fc955c82d": {
+    "metadata_sha256": "6f6492c7617900a0087202a65be3583f1eaf04b11202f646bd9a080e68fea4dc",
+    "evidence_scope": "paper_text",
+    "verified_arxiv_id": "2611.37947v1",
+    "original_headline": "Agnostic Online Learning with Reliable Abstention",
+    "draft": {
+      "editorial_headline": "Proof shows when a learning system can refuse an answer",
+      "editorial_deck": "A mathematical study examines ordinary examples mixed with inputs chosen to mislead the system.",
+      "what_happened": "Omar Montasser proves that, under specific mathematical conditions, a learning system can keep its mistakes close to the best fixed rule while limiting how often it refuses ordinary examples. An adversary can insert chosen inputs, and the system cannot tell them apart.",
+      "why_it_matters": "The proof describes a trade-off: tighter limits on wrong answers can require more refusals on ordinary inputs when inserted examples are mixed in.",
+      "for_humans": "",
+      "for_ai": "The proposed method can refuse some answers while keeping mistakes and unnecessary refusals within proven bounds.",
+      "body_paragraphs": [
+        "The system sees one example at a time. It may decline to answer on inserted inputs, but refusals on ordinary inputs count against it. Its mistakes are compared with the best single rule from an allowed set.",
+        "A second result covers cases where the system learns the correct label only after it predicts. The proof still bounds mistakes and refusals, under related restrictions."
+      ],
+      "claim_status": "study",
+      "limitation": "This preprint gives mathematical guarantees for restricted sets of prediction rules. It does not test a system in real use.",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "sublinear excess misclassification error and sublinear abstention error"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "The learner never knows which rounds are adversarial"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "polynomial tradeoff between misclassification and abstention error rates"
+        }
+      ]
+    }
   }
 }
