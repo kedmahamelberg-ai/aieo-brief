@@ -170,26 +170,11 @@
       "source_urls": [
         "https://dioceseparis.fr/conference-leon-et-l-intelligence.html"
       ],
-      "reason": "The exact Paris diocese page is an invitation to a 10 December AI ethics conference. It contains no account of a meeting outcome or dated November article. The saved full_source label describes the complete invitation, not complete reporting of a development.",
+      "reason": "The complete invitation has now been drafted as an upcoming event notice and passed independent original-source grounding in run 46536510744. Preserve its scheduled December date and do not present it as a November meeting outcome. The earlier content-clearing hold is resolved.",
       "after": {
-        "headline": "Paris diocese lists a December discussion on AI ethics",
-        "deck": "The diocese invites readers to a 10 December discussion of Pope Leo's writing on artificial intelligence.",
-        "what_happened": "",
-        "why_it_matters": "",
-        "body_paragraphs": [],
-        "for_humans": "",
-        "for_ai": "",
-        "human_direction": "none",
-        "ai_direction": "none",
-        "box_effects": {
-          "human": "none",
-          "ai": "none"
-        },
-        "evidence_complete": false,
-        "has_editorial": false,
-        "reading_minutes": 0,
-        "display_date": "Event 10 December 2026; notice date unverified",
-        "summary_basis": "Upcoming event invitation; no reported outcome"
+        "date": "2026-12-10",
+        "display_date": "Scheduled for 10 December 2026",
+        "summary_basis": "Upcoming event notice"
       }
     }
   ]
