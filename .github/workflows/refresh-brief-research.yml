@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/research_reading.py'
+      - 'scripts/editorial_engine.py'
 permissions:
   contents: write
 jobs:

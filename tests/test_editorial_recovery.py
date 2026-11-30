@@ -62,6 +62,25 @@ class EditorialRecovery(unittest.TestCase):
         published={'limitation':'The tests cover the reported models.'}
         self.assertEqual(engine.preserve_research_publication_status(published,'Journal article'),published)
 
+    def test_research_plain_language_rejection_gets_focused_edit_and_full_review(self):
+        draft, sources = fixture()
+        edited = {k: copy.deepcopy(v) for k, v in draft.items() if k != 'support'}
+        edited['editorial_headline'] = 'Survey records musicians concerns about payment and AI'
+        rejected = engine.EditorialError('source_scope_review_failed',
+                                         'Source-scope review did not pass.',
+                                         stage='scope_review',
+                                         failed_checks=['plain_english'],
+                                         feedback='Explain the study in everyday words.')
+        with patch.object(engine, 'call_json', side_effect=[copy.deepcopy(draft), edited]) as model, \
+             patch.object(engine, 'review_scope',
+                          side_effect=[rejected, {'grounding': {}}]) as review:
+            result, _ = engine.write_story({}, {}, sources, kind='preprint')
+        self.assertEqual(result['editorial_headline'], edited['editorial_headline'])
+        self.assertEqual(model.call_args_list[1].kwargs['stage'], 'reading_level')
+        self.assertIn(sources[0]['evidence'], model.call_args_list[1].args[0])
+        self.assertEqual(review.call_count, 2)
+        self.assertEqual(review.call_args.args[0]['editorial_headline'], edited['editorial_headline'])
+
     def test_research_writer_change_reopens_only_cached_rejections(self):
         paper={'key':'paper:one','metadata_sha256':'unchanged','pdf_url':'https://arxiv.org/pdf/2611.34928v1'}
         with patch.object(research.ai_runtime,'uses_openai',return_value=False):
