@@ -7852,6 +7852,25 @@
       },
       "output_sha256": "4176e3e3aefa16cfa416b0cae85f8a832e9714405bf76646bc331771a8cc0553",
       "policy": "brief-english-display-v1"
+    },
+    "5e65cd742f0fca6d668e82c84f606ca57929f3c3a16865aa7d53f92a277690bf": {
+      "english": {
+        "0": "Guangzhou Municipal People's Government",
+        "1": "Guangzhou Municipal People's Government"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "ff9b2aa84ae59d356b3c5d561da69f13c1b0dca8217d08678706b7bd8b5f2d76",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
