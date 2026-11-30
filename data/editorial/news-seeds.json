@@ -2567,6 +2567,42 @@
           }
         ]
       }
+    },
+    "1d45d681-227a-4d91-a8d7-1cb60b45a2ea": {
+      "evidence_sha256": [
+        "33cd1c31fe06f33e84b47fab4d19d9a168db53de9c2483bc71594a7cddeaf8bb"
+      ],
+      "draft": {
+        "editorial_headline": "China says it led 78 international standards for artificial intelligence",
+        "editorial_deck": "A regulator says 29 cover shared basics and 49 cover industry uses.",
+        "what_happened": "China's market regulator told People's Daily that China has led work on 78 international standards for artificial intelligence (AI). It says 29 address shared basics and 49 address uses in industries such as smart cities and manufacturing.",
+        "why_it_matters": "The report says a China-led AI data-quality standard has been adopted by the European Union as a basis for assessing compliance. It also describes a guide drafted with other countries on risks from AI-generated content.",
+        "for_humans": "The reported data-quality standard is used in the European Union's assessment of AI compliance.",
+        "for_ai": "The standards address data quality, safety and risks such as generated fake content and attempts to corrupt AI systems.",
+        "body_paragraphs": [
+          "The shared standards cover data governance, how people interact with AI systems, and safety and trust. The industry standards focus on uses including smart cities and manufacturing.",
+          "The guide on generative AI risks addresses deepfakes, which can make false content look real, and attempts to corrupt AI systems. The regulator says it worked with other countries on the guide."
+        ],
+        "claim_status": "reporting",
+        "limitation": "The figures and claimed EU adoption come from China's market regulator, as reported by People's Daily.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "我国已牵头制定78项人工智能国际标准"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "牵头29项基础共性国际标准研制；围绕智慧城市、智能制造等重点行业，统筹15个标准技术机构牵头推动49项行业应用国际标准研制。"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "我国牵头的人工智能数据质量国际标准，有效解决全生命周期数据管控难题，被欧盟采纳为人工智能合规评估的重要依据；针对生成式人工智能深度伪造、模型投毒等全球共性风险，联合多国共同编制《信息技术 人工智能 生成式人工智能风险应对指南》国际标准"
+          }
+        ]
+      }
     }
   }
 }
