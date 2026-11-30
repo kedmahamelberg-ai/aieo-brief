@@ -4,7 +4,9 @@
   "news": [
     {
       "key": "event:60d8b559-3b82-428b-93f2-8567b4bbac35",
-      "source_urls": ["https://www.concordia.ca/research/learning-performance/projects/theme-1-1.html"],
+      "source_urls": [
+        "https://www.concordia.ca/research/learning-performance/projects/theme-1-1.html"
+      ],
       "reason": "A 29 November repost supplied the apparent weekly date, but the exact Concordia project page has no independently confirmed publication date in this review. Its saved text describes ongoing projects, not a new 29 November result. Withhold the new-news presentation until the original source chronology is established.",
       "after": {
         "headline": "Concordia AI education project is awaiting source-date review",
@@ -16,34 +18,51 @@
         "for_ai": "",
         "human_direction": "none",
         "ai_direction": "none",
-        "box_effects": {"human": "none", "ai": "none"},
+        "box_effects": {
+          "human": "none",
+          "ai": "none"
+        },
         "has_editorial": false,
         "evidence_complete": false,
         "withdrawn": true,
         "display_date": "Original date unverified",
-        "summary_basis": "Original project page; publication date unverified"
+        "summary_basis": "Original project page; publication date unverified",
+        "reading_minutes": 0
       }
     },
     {
       "key": "event:f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2",
-      "source_urls": ["https://www.dfmc.com.cn/dfmc/kjcx/tyzn/tjdmx/index.html"],
+      "source_urls": [
+        "https://www.dfmc.com.cn/dfmc/kjcx/tyzn/tjdmx/index.html"
+      ],
       "reason": "The selected Dongfeng source is an undated product description, not a new 28 November announcement. Dongfeng's dated report on the system's generative AI filing was published on 19 March 2026.",
       "after": {
         "headline": "Dongfeng described its Taiji AI model in a March filing announcement",
         "deck": "Dongfeng's dated account says its automotive AI system passed China's generative AI service filing in March 2026.",
         "date": "2026-03-19",
         "display_date": "19 March 2026",
-        "sources": [{"publisher": "Dongfeng Motor", "headline": "东风太极大模型通过国家生成式人工智能服务备案", "url": "https://etp.dfmc.com.cn/xydt/002002/20260319/9ddb6de6-feec-44e6-bfa4-5229879bd429.html", "date": "2026-03-19", "language": "zh"}],
+        "sources": [
+          {
+            "publisher": "Dongfeng Motor",
+            "headline": "东风太极大模型通过国家生成式人工智能服务备案",
+            "url": "https://etp.dfmc.com.cn/xydt/002002/20260319/9ddb6de6-feec-44e6-bfa4-5229879bd429.html",
+            "date": "2026-03-19",
+            "language": "zh"
+          }
+        ],
         "source_count": 1,
         "evidence_complete": false,
         "has_editorial": false,
         "body_paragraphs": [],
-        "summary_basis": "Dated March 2026 announcement; no new W48 event"
+        "summary_basis": "Dated March 2026 announcement; no new W48 event",
+        "reading_minutes": 0
       }
     },
     {
       "key": "event:1f54bedf-69cd-48b8-9c7f-47b9a45b12a4",
-      "source_urls": ["http://news.ustc.edu.cn/info/1055/97046.htm"],
+      "source_urls": [
+        "http://news.ustc.edu.cn/info/1055/97046.htm"
+      ],
       "reason": "The university's full 26 November report names the University of Science and Technology of China and describes the center's 12 November opening. The new preview uses unexplained USTC in its headline and first sentence.",
       "after": {
         "headline": "University of Science and Technology of China opens AI and life sciences center",
@@ -56,17 +75,29 @@
     },
     {
       "key": "event:eb277401-d518-4436-a85f-80d5a334cb72",
-      "source_urls": ["https://www.mairesdefrance.com/congres-des-maires-2026-intelligence-artificielle-sinstalle-durablement-dans-communes-article-29194-0"],
+      "source_urls": [
+        "https://www.mairesdefrance.com/congres-des-maires-2026-intelligence-artificielle-sinstalle-durablement-dans-communes-article-29194-0"
+      ],
       "reason": "The Maires de France article is dated 27 November 2026. Its 25 November forum date was incorrectly reused as the article's source date.",
       "after": {
         "date": "2026-11-27",
         "display_date": "27 November 2026",
-        "sources": [{"publisher": "Maires de France", "headline": "Congrès des maires 2026 : l'intelligence artificielle s'installe durablement dans les communes", "url": "https://www.mairesdefrance.com/congres-des-maires-2026-intelligence-artificielle-sinstalle-durablement-dans-communes-article-29194-0", "date": "2026-11-27", "language": "fr"}]
+        "sources": [
+          {
+            "publisher": "Maires de France",
+            "headline": "Congrès des maires 2026 : l'intelligence artificielle s'installe durablement dans les communes",
+            "url": "https://www.mairesdefrance.com/congres-des-maires-2026-intelligence-artificielle-sinstalle-durablement-dans-communes-article-29194-0",
+            "date": "2026-11-27",
+            "language": "fr"
+          }
+        ]
       }
     },
     {
       "key": "event:1000c6be-1e4b-487d-a990-7d87fe76533c",
-      "source_urls": ["https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit"],
+      "source_urls": [
+        "https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit"
+      ],
       "reason": "The University of Montpellier agenda explicitly dates this past event to 6 May 2026. A separate 24 November news date in the page sidebar was mistaken for the event's publication date. This is an archived invitation, not reporting of a new November development or meeting outcome.",
       "after": {
         "headline": "Montpellier University listed a 6 May discussion of AI in health",
@@ -75,17 +106,28 @@
         "why_it_matters": "The listing records the questions planned for a public event. It contains no account of what participants concluded.",
         "date": "2026-05-06",
         "display_date": "6 May 2026",
-        "sources": [{"publisher": "Université de Montpellier", "headline": "Intelligence artificielle en santé. Futur de nos cerveaux : perdons-nous l’esprit ?", "url": "https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit", "date": "2026-05-06", "language": "fr"}],
+        "sources": [
+          {
+            "publisher": "Université de Montpellier",
+            "headline": "Intelligence artificielle en santé. Futur de nos cerveaux : perdons-nous l’esprit ?",
+            "url": "https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit",
+            "date": "2026-05-06",
+            "language": "fr"
+          }
+        ],
         "source_count": 1,
         "evidence_complete": false,
         "has_editorial": false,
         "body_paragraphs": [],
-        "summary_basis": "Archived event listing, 6 May 2026"
+        "summary_basis": "Archived event listing, 6 May 2026",
+        "reading_minutes": 0
       }
     },
     {
       "key": "event:6063078d-de42-4a56-b19e-0e6c011b0284",
-      "source_urls": ["https://chn.sectsco.org/20261126/2615885.html"],
+      "source_urls": [
+        "https://chn.sectsco.org/20261126/2615885.html"
+      ],
       "reason": "The official Shanghai Cooperation Organisation source spells out the organisation; expand the unexplained SCO abbreviation in the Brief headline and first mention.",
       "after": {
         "headline": "Shanghai Cooperation Organisation (SCO) chief visits China’s AI center",
@@ -94,7 +136,9 @@
     },
     {
       "key": "event:28df2aff-a7f7-4e09-8063-857701bf3745",
-      "source_urls": ["https://www.lsbr.uk/news/how-america-s-tax-code-subsidizes-artificial-intelligence"],
+      "source_urls": [
+        "https://www.lsbr.uk/news/how-america-s-tax-code-subsidizes-artificial-intelligence"
+      ],
       "reason": "The LSBR page is a short secondhand career digest. Its linked original Pasadena Now column is accessible in full, names the tax mechanism and author, and supports replacing the thin digest-based article while preserving the Brief URL.",
       "after": {
         "headline": "U.S. payroll taxes may favor AI over hiring, columnist argues",
@@ -108,7 +152,15 @@
         "for_humans": "Krake argues that payroll taxes can make employing people more expensive than buying software and could weaken employment-funded social insurance if AI replaces jobs.",
         "for_ai": "AI software can take on employee tasks without adding an employer payroll tax to the software purchase.",
         "publisher": "Pasadena Now",
-        "sources": [{"publisher": "Pasadena Now", "headline": "How America’s Tax Code Subsidizes Artificial Intelligence", "url": "https://www.pasadenanow.com/business/how-americas-tax-code-subsidizes-artificial-intelligence/", "date": "2026-11-27", "language": "en"}],
+        "sources": [
+          {
+            "publisher": "Pasadena Now",
+            "headline": "How America’s Tax Code Subsidizes Artificial Intelligence",
+            "url": "https://www.pasadenanow.com/business/how-americas-tax-code-subsidizes-artificial-intelligence/",
+            "date": "2026-11-27",
+            "language": "en"
+          }
+        ],
         "source_count": 1,
         "limitation": "This is Paul Krake’s opinion column. Its example illustrates a tax incentive; it does not establish actual job displacement."
       }
