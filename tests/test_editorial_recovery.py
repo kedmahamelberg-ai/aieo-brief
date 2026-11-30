@@ -367,7 +367,8 @@ class EditorialRecovery(unittest.TestCase):
         draft, sources = fixture()
         sources[0]['evidence'] += ' Complete report passage about the surveyed group.' * 1600
         self.assertGreater(len(sources[0]['evidence'].encode('utf-8')), 64000)
-        with patch.object(engine, 'compile_evidence', return_value=(sources, [])), \
+        with patch.object(engine.ai_runtime, 'uses_openai', return_value=True), \
+             patch.object(engine, 'compile_evidence', return_value=(sources, [])), \
              patch.object(engine, 'call_json', return_value=copy.deepcopy(draft)), \
              patch.object(engine, 'validate_draft', return_value=draft), \
              patch.object(engine, 'review_scope', return_value={'grounding': {}}) as review:
