@@ -1,45 +1,31 @@
 {
   "paper:3ffa2d84b6e20da2db465da1": {
-    "attempts": 42,
-    "last_attempt": "2026-11-30T20:56:59.913974+00:00"
+    "attempts": 43,
+    "last_attempt": "2026-11-30T21:09:57.695111+00:00"
   },
   "paper:beaf7b4a534a2a4135c21b97": {
-    "attempts": 45,
-    "last_attempt": "2026-11-30T20:57:02.146341+00:00"
+    "attempts": 46,
+    "last_attempt": "2026-11-30T21:09:59.095556+00:00"
   },
   "paper:be49d96abd2a3f5b615d1f08": {
     "attempts": 2,
     "last_attempt": "2026-11-03T19:50:31.264602+00:00"
   },
   "paper:7cba509615081b2bc0d1faf2": {
-    "attempts": 33,
-    "last_attempt": "2026-11-30T20:56:47.978673+00:00"
+    "attempts": 34,
+    "last_attempt": "2026-11-30T21:09:50.422117+00:00"
   },
   "paper:7de8e086b715a97caa852c62": {
-    "attempts": 33,
-    "last_attempt": "2026-11-30T20:56:58.758032+00:00"
+    "attempts": 34,
+    "last_attempt": "2026-11-30T21:09:56.142451+00:00"
   },
   "paper:565eb5d350d80d2a2f647f6b": {
-    "attempts": 33,
-    "last_attempt": "2026-11-30T20:56:59.333873+00:00"
-  },
-  "paper:0a57f920105a32d3d87c94f0": {
-    "attempts": 1,
-    "last_attempt": "2026-11-30T16:41:40.511738+00:00",
-    "last_diagnostic": {
-      "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "plain_english"
-      ]
-    },
-    "rejected_fingerprint": "e62447a1324c2a24d08d7c55635b019dddee9dfac78db96de4714b016a96cdcf"
+    "attempts": 34,
+    "last_attempt": "2026-11-30T21:09:56.868499+00:00"
   },
   "paper:c0bbe3ec9273699fc955c82d": {
-    "attempts": 1,
-    "last_attempt": "2026-11-30T16:53:54.012641+00:00",
+    "attempts": 2,
+    "last_attempt": "2026-11-30T21:07:22.732761+00:00",
     "last_diagnostic": {
       "error_type": "EditorialError",
       "stage": "scope_review",
@@ -49,6 +35,6 @@
         "plain_english"
       ]
     },
-    "rejected_fingerprint": "3fe24901bf939995a839840272361eab8d66e2a899393afc46e10dc62df65295"
+    "rejected_fingerprint": "efdaa369f41f105d88f788dcedc831f5df8c3e0910b5903232f63b5e93d4e5ab"
   }
 }
