@@ -2747,6 +2747,43 @@
           }
         ]
       }
+    },
+    "e582a688-f132-455c-8d63-9661efe60f91": {
+      "evidence_sha256": [
+        "667740fbf60f5ea27198997967a808f25b2851a583018e0e1db5862128a5c586"
+      ],
+      "draft": {
+        "editorial_headline": "Quantum hardware tested inside a large AI text model, but conventional methods did better",
+        "editorial_deck": "Researchers replaced part of a language model with circuits that ran on a quantum processor. Broad text tests were simulated; hardware trials were short and slow.",
+        "what_happened": "Researchers from Multiverse Computing and the University of Toronto replaced eight parts of the Qwen3 AI text model with a smaller component designed to run on a quantum computer. In computer simulations, the modified model's text prediction scores stayed within about 1% of the original. The quantum hardware trials covered only short runs.",
+        "why_it_matters": "The experiment shows a way to connect a quantum processor to a large text model. It does not show a practical advantage: a conventional replacement of similar size predicted text more accurately in nearly every comparison, while the quantum processor took roughly 90 seconds for each word or word piece it handled.",
+        "for_humans": "The test did not demonstrate faster or better AI text generation for users.",
+        "for_ai": "Part of an AI text model ran on quantum circuits, with the rest of the model handled by conventional processors.",
+        "body_paragraphs": [
+          "Qwen3 is a large language model, an AI system that predicts what text is likely to come next. The researchers removed eight of its processing blocks and inserted a much smaller quantum-ready component. This cut the model's stored numerical settings by about 16%.",
+          "The close text prediction scores came from simulations on conventional computers, not a full evaluation on quantum hardware. The team also ran short trials on an IBM quantum processor. Those trials required about 90 seconds of processor time for each word or word piece processed by the quantum component.",
+          "The study was posted as a preprint, a research paper shared before formal peer review. The researchers said longer tests and more comparisons with conventional approaches are needed."
+        ],
+        "claim_status": "study",
+        "limitation": "The broad text scores were simulated; quantum hardware runs were short, slow and not shown to outperform a similarly sized conventional replacement.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "A conventional neural network of similar size predicted text more accurately than the quantum module in nearly every comparison."
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "In simulations, the modified model stayed within about 1% of the original on a measure of text prediction across two sets of English text."
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "In short tests on an IBM quantum processor, the module took roughly 90 seconds of processor time per token, the unit of text the model processes."
+          }
+        ]
+      }
     }
   }
 }
