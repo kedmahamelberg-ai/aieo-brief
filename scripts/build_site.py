@@ -255,6 +255,26 @@ def apply_current_source_corrections(rows, release_id, root=ROOT):
     apply_corrections(eligible, root)
     return rows
 
+def withhold_unfinished_news_prose(rows):
+    """A source-only card must carry only source metadata at publication."""
+    fields = ('what_happened', 'why_it_matters', 'for_humans', 'for_ai', 'limitation')
+    for row in rows:
+        if row.get('kind') != 'news' or row.get('has_editorial'):
+            continue
+        leaked = [field for field in fields if row.get(field)]
+        leaked += [field for field in ('body_paragraphs', 'reading_minutes')
+                   if row.get(field)]
+        if leaked:
+            print('::warning::Withheld stale article fields from source-only news '
+                  + str(row.get('key')) + ': ' + ', '.join(leaked))
+        for field in fields:
+            row[field] = ''
+        row.update(body_paragraphs=[], reading_minutes=0,
+                   human_direction='none', ai_direction='none')
+        row.pop('box_effects', None)
+    return rows
+
+
 def papers(sanitize=True):
     p=ROOT/'data/research/public.json'
     if not p.exists():return []
@@ -436,6 +456,7 @@ def main():
         allitems[row['key']]=row
     allcards=sorted(allitems.values(),key=lambda x:x['date'],reverse=True)
     apply_current_source_corrections(allcards,release['release_id'],ROOT)
+    withhold_unfinished_news_prose(allcards)
     prepare_news_display(allcards)
     allcards=[withhold_abstract_summary(x) if x.get('kind')=='research' else x for x in allcards]
     raw_archive=copy.deepcopy(allcards)
@@ -445,6 +466,7 @@ def main():
     current_order={x['key']:i for i,x in enumerate(culture+news+research)}
     public_by_key={x['key']:(x if x.get('section')=='governments' else english.apply(x)) for x in sorted(allcards,key=lambda x:current_order.get(x['key'],100000))}
     allcards=[public_by_key[x['key']] for x in allcards]
+    withhold_unfinished_news_prose(allcards)
     prepare_news_display(allcards)
     pending_culture=[x['key'] for x in allcards if x.get('kind')=='culture' and x.get('english_status')=='pending']
     if pending_culture:
