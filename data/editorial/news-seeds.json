@@ -2833,7 +2833,7 @@
         "for_humans": "UN University’s rector emphasized students’ ability to think, judge and choose independently.",
         "for_ai": "Participants discussed developing countries’ involvement in designing AI technologies and education frameworks.",
         "body_paragraphs": [
-          "Organizers received 340 session proposals from 74 countries and regions and selected 16 forums. Nearly three quarters of the proposals came from the Global South.",
+          "Organizers received 340 session proposals from 74 countries and regions and selected 16 forums. Discussions covered education decisions, learning assessment and future employment.",
           "A youth AI competition received 314 entries from 128 countries and regions, with 15 teams reaching the final. The meeting held 12 workshops. The conference’s research and policy proposals will be collected in a UN University–Springer book volume."
         ],
         "claim_status": "reporting",
@@ -2863,9 +2863,9 @@
       ],
       "draft": {
         "editorial_headline": "Guangdong culture jobs fair reports rising demand for AI skills",
-        "editorial_deck": "Nearly a quarter of listed roles directly involved AI or data work; the share reached a third when jobs requiring AI tool use were included.",
-        "what_happened": "A cultural-industry jobs fair in Guangdong on 27 November brought together 91 recruiting organizations. The event's report says nearly a quarter of roles directly involved AI or data work. Including roles that required applicants to use AI tools raised the share to about one third.",
-        "why_it_matters": "Recruiters advertised both technical AI jobs and creative work using AI tools. The report lists AI trainer and content roles open to junior-college graduates without an experience requirement.",
+        "editorial_deck": "Nearly a quarter of roles at the venue directly involved AI or data work; including jobs requiring AI tool use raised the share to a third.",
+        "what_happened": "A cultural-industry jobs fair in Guangdong on 27 November organized recruitment online and in person with 91 organizations, including 80 present at the venue. Nearly a quarter of roles at the venue directly involved artificial intelligence (AI) or data work. Including roles requiring AI tool use raised the share to about one third.",
+        "why_it_matters": "Recruiters advertised both technical AI jobs and creative work using AI tools. Some AI trainer and content roles required no previous work experience.",
         "for_humans": "The fair offered AI trainer and creative roles alongside more advanced technical jobs.",
         "for_ai": "Recruiters sought people to train AI video models and use AI tools in cultural work.",
         "body_paragraphs": [
@@ -2901,12 +2901,12 @@
         "editorial_headline": "Opinion: Patrick Pluen argues for human responsibility when using AI",
         "editorial_deck": "The Réforme columnist calls for transparent AI use and checks of its results.",
         "what_happened": "In a Réforme opinion column, engineer Patrick Pluen argues that people should use artificial intelligence (AI) with care, check its results and disclose its use. He cites writer Sébastien Bailly’s view that authors remain responsible for every sentence they publish.",
-        "why_it_matters": "Pluen presents human judgment and responsibility as central to using AI. In mathematics, he cites Atoosa Kasirzadeh’s proposal to identify and investigate new research fields as AI becomes better at solving known problems.",
-        "for_humans": "Pluen calls on people to check AI results and remain responsible for their work.",
-        "for_ai": "The column discusses AI as an aid to writing and mathematical problem-solving.",
+        "why_it_matters": "Pluen presents human judgment and responsibility as central to using AI. In mathematics, he cites Atoosa Kasirzadeh’s proposal to shift attention from solving known problems toward identifying and investigating new fields of research.",
+        "for_humans": "Authors remain responsible for text written with AI assistance, Bailly argues.",
+        "for_ai": "AI can assist writing and solve mathematical problems, as discussed by Pluen.",
         "body_paragraphs": [
           "Bailly argues that writing with AI increases the author’s responsibility: accepting a generated sentence still means answering for it.",
-          "Pluen also calls for transparency and global AI governance. He argues that AI should assist people while they retain their judgment."
+          "Pluen also calls for openness about AI use and oversight of AI worldwide. He argues that AI should assist people while they retain their judgment."
         ],
         "claim_status": "opinion",
         "limitation": "",
@@ -2925,6 +2925,41 @@
             "field": "why_it_matters",
             "source_number": 1,
             "quote": "il s’agirait non plus de résoudre des listes de problèmes théoriques, ce que l’IA fait mieux que l’humain, mais d’identifier des champs de recherche nouveaux et nécessaires"
+          }
+        ]
+      }
+    },
+    "cbc8b9e9-fe70-4848-8b17-b063449d9aac": {
+      "evidence_sha256": [
+        "d8a25770206194d49ac5860c48ddafb925801bc6250c3c8b365fa8db21d936de"
+      ],
+      "draft": {
+        "editorial_headline": "Paris church plans December discussion of Pope Leo’s views on AI",
+        "editorial_deck": "Le Christ Vert and Father Étienne Grenet invite participants to discuss AI ethics in person or on YouTube.",
+        "what_happened": "Le Christ Vert and Father Étienne Grenet are organizing an evening discussion of artificial intelligence (AI) and its ethical implications. The Paris diocese’s notice schedules it for 10 December at 20:30 at Saint-Leu–Saint-Gilles church in Paris, with a live YouTube stream.",
+        "why_it_matters": "The organizers plan to examine five points from Pope Leo’s text Magnifica Humanitas, its biblical roots and ideas for putting it into practice.",
+        "for_humans": "The notice invites people to discuss ethical questions about AI in person or online.",
+        "for_ai": "",
+        "body_paragraphs": [
+          "The notice presents the evening as a discussion of what the text says, its biblical roots and ways to apply its ideas. It directs readers to Le Christ Vert’s Instagram account for more information."
+        ],
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "Une soirée pour découvrir les 5 points clefs"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "DATE : Jeudi 10 décembre à 20h30"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "quelles sont ses racines bibliques ?"
           }
         ]
       }
