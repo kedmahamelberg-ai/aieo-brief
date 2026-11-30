@@ -2,6 +2,370 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "content_fingerprint": "acdcf466ba5e1c94448c2991a00abd42b14daf44b461cf28aa1bf7bee5bf1b4e",
+      "creator": "Emily Dickinson",
+      "creator_origin": "American",
+      "culture_type": "poetry",
+      "deck": "A poem by Emily Dickinson.",
+      "excerpt": "\"Nature\" is what we see --\nThe Hill -- the Afternoon --\nSquirrel -- Eclipse -- the Bumble bee --\nNay -- Nature is Heaven --\nNature is what we hear --\nThe Bobolink -- the Sea --\nThunder -- the Cricket --\nNay -- Nature is Harmony --\nNature is what we know --\nYet have no art to say --\nSo impotent Our Wisdom is\nTo her Simplicity.",
+      "headline": "\"Nature\" is what we see --",
+      "key": "culture:c2aae23cce6c00d59e79c492",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "\"Nature\" is what we see --",
+        "The Hill -- the Afternoon --",
+        "Squirrel -- Eclipse -- the Bumble bee --",
+        "Nay -- Nature is Heaven --",
+        "Nature is what we hear --",
+        "The Bobolink -- the Sea --",
+        "Thunder -- the Cricket --",
+        "Nay -- Nature is Harmony --",
+        "Nature is what we know --",
+        "Yet have no art to say --",
+        "So impotent Our Wisdom is",
+        "To her Simplicity."
+      ],
+      "provenance_id": "poetrydb:Emily Dickinson:\"Nature\" is what we see --",
+      "publisher": "PoetryDB",
+      "rights": {
+        "basis": "Original poem; author died 1886.",
+        "changes": "Verse and line breaks retained.",
+        "label": "Historical public-domain poem",
+        "url": "https://poetrydb.org/index.html"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "4064486c871e4a57b5f29c4e87401b5e62fa2942e7cbf8c934cc0a63f250c8d8",
+      "source_locator": "\"Nature\" is what we see --",
+      "source_url": "https://poetrydb.org/title/%22Nature%22%20is%20what%20we%20see%20--:abs/lines.text",
+      "translator": "",
+      "work_date": "Before 1886",
+      "date": "2026-12-01",
+      "selected_on": "2026-12-01",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-c2aae23cce6c00d59e79c492",
+      "path": "culture/culture-c2aae23cce6c00d59e79c492/index.html",
+      "sources": [
+        {
+          "publisher": "PoetryDB",
+          "headline": "\"Nature\" is what we see --",
+          "url": "https://poetrydb.org/title/%22Nature%22%20is%20what%20we%20see%20--:abs/lines.text",
+          "date": "Before 1886",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "1 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-01",
+      "summary_basis": "Selected 1 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "\"Nature\" is what we see --\nThe Hill -- the Afternoon --\nSquirrel -- Eclipse -- the Bumble bee --\nNay -- Nature is Heaven --\nNature is what we hear --\nThe Bobolink -- the Sea --\nThunder -- the Cricket --\nNay -- Nature is Harmony --\nNature is what we know --\nYet have no art to say --\nSo impotent Our Wisdom is\nTo her Simplicity.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga",
+      "creator": "Antonio Vivaldi",
+      "creator_origin": "Italian",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Antonio Vivaldi. 5 minutes to listen.",
+      "duration_seconds": 304,
+      "headline": "Vivaldi - Four Seasons 3 Autumn mvt 1 Allegro - John Harrison violin",
+      "key": "culture:b8d586375b3585d57aa3461f",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+      "original_recording_title": "Vivaldi - Four Seasons 3 Autumn mvt 1 Allegro - John Harrison violin",
+      "provenance_id": "commons:81940",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Music by Antonio Vivaldi published in 1725; Recording copyright John Harrison ( JohnHarrisonViolin.com )",
+      "recording_description": "Concerto No. 3 in F major, Op. 8, RV 293, \"L'autunno\" (Autumn) — Movement 1: Allegro from The Four Seasons by Antonio Vivaldi Live, Unedited performance — 5m:04.226s Wiedemann Recital Hall, Wichita State University John Harrison — Violin / Robert Turizziani — Conductor / Wichita State University Chamber Players",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Music by Antonio Vivaldi published in 1725; Recording copyright John Harrison ( JohnHarrisonViolin.com )",
+        "label": "CC BY-SA 4.0 (source-declared)",
+        "source_credit": "By uploader",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga",
+      "work_date": "Composed 1723; Recorded February 6, 2000",
+      "date": "2026-12-01",
+      "selected_on": "2026-12-01",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-b8d586375b3585d57aa3461f",
+      "path": "culture/culture-b8d586375b3585d57aa3461f/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Vivaldi - Four Seasons 3 Autumn mvt 1 Allegro - John Harrison violin",
+          "url": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_3_Autumn_mvt_1_Allegro_-_John_Harrison_violin.oga",
+          "date": "Composed 1723; Recorded February 6, 2000",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "1 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-01",
+      "summary_basis": "Selected 1 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "The Prophet",
+      "content_fingerprint": "d70e92f9fae02e8c0c9270c6a6cb031df7c2022962fb4a9a67eb9bed7486bc9c",
+      "creator": "Kahlil Gibran",
+      "creator_origin": "Lebanese–American",
+      "culture_type": "text",
+      "deck": "A passage from The Prophet.",
+      "excerpt": "When you are joyous, look deep into your heart and you shall find it is only that which has given you sorrow that is giving you joy.",
+      "headline": "The Prophet · a short reading",
+      "key": "culture:8af386e20396fe4562983e92",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:58585:passage:d70e92f9fae02e8c0c9270c6a6cb031df7c2022962fb4a9a67eb9bed7486bc9c",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 1931. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/58585"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "e4c7f1820ffbfa4d6e2186a1a9f649f3a3b15df2478c7373a24560574af3bcfc",
+      "source_locator": "Almustafa, the chosen and the; paragraph 262 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/58585",
+      "translator": "",
+      "work_date": "1923",
+      "date": "2026-12-01",
+      "selected_on": "2026-12-01",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-8af386e20396fe4562983e92",
+      "path": "culture/culture-8af386e20396fe4562983e92/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "The Prophet · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/58585",
+          "date": "1923",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "1 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-01",
+      "summary_basis": "Selected 1 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "When you are joyous, look deep into your heart and you shall find it is only that which has given you sorrow that is giving you joy.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Samson",
+      "art_type": "Painting",
+      "balance_origin": "France",
+      "creator": "Valentin de Boulogne (French, 1591–1632)",
+      "creator_origin": "France",
+      "culture_type": "illustration",
+      "deck": "Samson. oil on canvas.",
+      "headline": "Samson",
+      "image_path": "assets/culture/650c64bd1a38619213248ab9.jpg",
+      "key": "culture:650c64bd1a38619213248ab9",
+      "media_url": "https://openaccess-cdn.clevelandart.org/1972.50/1972.50_web.jpg",
+      "medium": "oil on canvas",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/1972.50",
+      "provenance_id": "cma:147020",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Mr. and Mrs. William H. Marlatt Fund",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/1972.50",
+      "work_date": "1630–31",
+      "date": "2026-12-01",
+      "selected_on": "2026-12-01",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-650c64bd1a38619213248ab9",
+      "path": "culture/culture-650c64bd1a38619213248ab9/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Samson",
+          "url": "https://clevelandart.org/art/1972.50",
+          "date": "1630–31",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "1 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-01",
+      "summary_basis": "Selected 1 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "The Book of Tea",
+      "content_fingerprint": "99e3ccd4cd4fafa562d846358c4d36b881fdf0e6ebd5437d5ca043989c4dc734",
+      "creator": "Kakuzō Okakura",
+      "creator_origin": "Japanese",
+      "culture_type": "quote",
+      "deck": "From The Book of Tea.",
+      "excerpt": "The masters are immortal, for their loves and fears live in us over and over again.",
+      "headline": "The masters are immortal, for their loves and fears live in us over and over again.",
+      "key": "culture:0c56ce8cd377b167dc3ff601",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:769:quote:99e3ccd4cd4fafa562d846358c4d36b881fdf0e6ebd5437d5ca043989c4dc734",
+      "publisher": "Project Gutenberg",
+      "quote_context": "To the sympathetic a masterpiece becomes a living reality towards which we feel drawn in bonds of comradeship. The masters are immortal, for their loves and fears live in us over and over again. It is rather the soul than the hand, the man than the technique, which appeals to us,--the more human the call the deeper is our response. It is because of this secret understanding between the master and ourselves that in poetry or romance we suffer and rejoice with the hero and heroine. Chikamatsu, our Japanese Shakespeare, has laid down as one of the first principles of dramatic composition the importance of taking the audience into the confidence of the author. Several of his pupils submitted plays for his approval, but only one of the pieces appealed to him. It was a play somewhat resembling the Comedy of Errors, in which twin brethren suffer through mistaken identity. \"This,\" said Chikamatsu, \"has the proper spirit of the drama, for it takes the audience into consideration. The public is permitted to know more than the actors. It knows where the mistake lies, and pities the poor figures on the board who innocently rush to their fate.\"",
+      "rights": {
+        "basis": "Author died 1913. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/769"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "5a2758728da8a4aa7927cd77a98894f192fe8b2beaf1499a71700efd1312ee37",
+      "source_locator": "I. The Cup of Humanity; paragraph 82 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/769",
+      "translator": "",
+      "work_date": "1906",
+      "date": "2026-12-01",
+      "selected_on": "2026-12-01",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-0c56ce8cd377b167dc3ff601",
+      "path": "culture/culture-0c56ce8cd377b167dc3ff601/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "The masters are immortal, for their loves and fears live in us over and over again.",
+          "url": "https://www.gutenberg.org/ebooks/769",
+          "date": "1906",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "1 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-01",
+      "summary_basis": "Selected 1 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "The masters are immortal, for their loves and fears live in us over and over again.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "To the sympathetic a masterpiece becomes a living reality towards which we feel drawn in bonds of comradeship. The masters are immortal, for their loves and fears live in us over and over again. It is rather the soul than the hand, the man than the technique, which appeals to us,--the more human the call the deeper is our response. It is because of this secret understanding between the master and ourselves that in poetry or romance we suffer and rejoice with the hero and heroine. Chikamatsu, our Japanese Shakespeare, has laid down as one of the first principles of dramatic composition the importance of taking the audience into the confidence of the author. Several of his pupils submitted plays for his approval, but only one of the pieces appealed to him. It was a play somewhat resembling the Comedy of Errors, in which twin brethren suffer through mistaken identity. \"This,\" said Chikamatsu, \"has the proper spirit of the drama, for it takes the audience into consideration. The public is permitted to know more than the actors. It knows where the mistake lies, and pities the poor figures on the board who innocently rush to their fate.\"",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "content_fingerprint": "8c081711a6fada2754d80aa14567bf308668e124db76125fc5051a7c138e3752",
       "creator": "Hafiz",
       "creator_origin": "Iranian · Persian",
@@ -1132,6 +1496,125 @@
       "url_slug_version": 1
     },
     {
+      "key": "event:e9d65f80-9613-47c8-b86f-499f88ced1cf",
+      "event_id": "e9d65f80-9613-47c8-b86f-499f88ced1cf",
+      "kind": "news",
+      "slug": "lsbr-page-review-found-ai-can-structural-patterns",
+      "path": "story/lsbr-page-review-found-ai-can-structural-patterns/index.html",
+      "headline": "LSBR Page Says Review Found AI Can Read Tiny Structural Patterns",
+      "original_headline": "Review Finds Artificial Intelligence Surpasses Ninety Percent...",
+      "deck": "The page credits Bioengineer.org with reporting the review’s finding and links it to technical work involving precise structural checks.",
+      "what_happened": "A London School of Business and Research (LSBR) page says a review published by Bioengineer.org reported high accuracy by artificial intelligence (AI) systems in microstructure analysis. That term means examining very small details in a material or other structure.",
+      "why_it_matters": "The page connects the reported finding to work that relies on precise structural checks. It predicts that jobs focused on manual interpretation may fade, while roles combining subject knowledge with AI oversight may grow.",
+      "body_paragraphs": [
+        "The LSBR page describes the finding as part of a shift toward data-based decisions in technical work. It also advises workers to build data skills and learn to check AI results."
+      ],
+      "for_humans": "The page predicts manual interpretation jobs may fade, while roles combining subject knowledge with AI oversight may grow.",
+      "for_ai": "The reported review finding suggests AI systems can interpret complex patterns in very small structural details.",
+      "human_direction": "mixed",
+      "ai_direction": "gain",
+      "human_label": "Benefits and risks",
+      "ai_label": "Benefits",
+      "evidence_complete": true,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "London School of Business and Research (LSBR)",
+          "headline": "Review Finds Artificial Intelligence Surpasses Ninety Percent...",
+          "url": "https://www.lsbr.uk/news/review-finds-artificial-intelligence-surpasses-ninety-percent-accuracy-in-microstructure-analysis",
+          "date": "2026-11-29",
+          "language": "un"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "London School of Business and Research (LSBR)",
+      "date": "2026-11-29",
+      "display_date": "29 Nov 2026",
+      "markets": [
+        "GB"
+      ],
+      "market_label": "United Kingdom",
+      "topic": "work",
+      "topic_label": "Work & skills",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "reporting",
+      "limitation": "The supplied LSBR page does not explain how the review measured accuracy.",
+      "has_editorial": true,
+      "access_recovery_validated": true,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "box_effects": {
+        "ai": "gain",
+        "human": "mixed"
+      },
+      "legacy_paths": [
+        "story/development-e9d65f80-9613-47c8-b86f-499f88ced1cf/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "key": "event:bd2416c5-dbbb-4584-b9a7-9562319792fd",
+      "event_id": "bd2416c5-dbbb-4584-b9a7-9562319792fd",
+      "kind": "news",
+      "slug": "lsbr-new-hampshire-businesses-bringing-ai-daily-work",
+      "path": "story/lsbr-new-hampshire-businesses-bringing-ai-daily-work/index.html",
+      "headline": "LSBR Says New Hampshire Businesses Are Bringing AI Into Daily Work",
+      "original_headline": "NH's Business: Artificial Intelligence Changing the Way N...",
+      "deck": "The business school’s page summarizes WMUR reporting and says firms are using AI to streamline work and support decisions.",
+      "what_happened": "London School of Business and Research (LSBR) says a WMUR report described New Hampshire businesses increasingly using artificial intelligence (AI) to streamline work, support decisions and improve efficiency. LSBR’s summary says these tools are moving from experiments toward wider use.",
+      "why_it_matters": "The summary presents AI use as a way for businesses to stay competitive. It also advises workers to build AI and data skills, but that advice is LSBR’s, not a reported finding about workers.",
+      "body_paragraphs": [
+        "LSBR describes traditional management practices as being supplemented or replaced by automated systems that use data. It also argues that workers who can connect technical tools with business planning may help companies improve efficiency.",
+        "The supplied page is LSBR’s summary of WMUR reporting, not the original WMUR story. Its career advice and claims about business adoption are presented here as LSBR’s account."
+      ],
+      "for_humans": "LSBR says workers who can use AI and interpret its results could become more valuable to employers.",
+      "for_ai": "The summary says New Hampshire businesses are using AI for work and decision-making, potentially widening its business use.",
+      "human_direction": "gain",
+      "ai_direction": "gain",
+      "human_label": "Benefits",
+      "ai_label": "Benefits",
+      "evidence_complete": false,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "London School of Business and Research (LSBR)",
+          "headline": "NH's Business: Artificial Intelligence Changing the Way N...",
+          "url": "https://www.lsbr.uk/news/nh-s-business-artificial-intelligence-changing-the-way-new-hampshire-businesses-operate-2",
+          "date": "2026-11-29",
+          "language": "un"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "London School of Business and Research (LSBR)",
+      "date": "2026-11-29",
+      "display_date": "29 Nov 2026",
+      "markets": [
+        "GB"
+      ],
+      "market_label": "United Kingdom",
+      "topic": "business",
+      "topic_label": "Business & investment",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "reporting",
+      "limitation": "The supplied source is LSBR’s summary of WMUR reporting; the original WMUR story is not included.",
+      "has_editorial": true,
+      "access_recovery_validated": true,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "box_effects": {
+        "ai": "gain",
+        "human": "gain"
+      },
+      "legacy_paths": [
+        "story/development-bd2416c5-dbbb-4584-b9a7-9562319792fd/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "book_title": "White Nights",
       "content_fingerprint": "e6db163f7172f99085e41184039decd77155c16f34a1ba4a6fd0536b55e9a2fe",
       "creator": "Fyodor Dostoyevsky",
@@ -2137,6 +2620,184 @@
       },
       "legacy_paths": [
         "story/development-07129ef9-24ff-43da-bd73-9aaf53a42bed/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "key": "event:cec0322a-9428-4b63-bf92-90897c8cb3af",
+      "event_id": "cec0322a-9428-4b63-bf92-90897c8cb3af",
+      "kind": "news",
+      "slug": "london-school-business-research-summarizes-opinion-ai-work",
+      "path": "story/london-school-business-research-summarizes-opinion-ai-work/index.html",
+      "headline": "London School of Business and Research summarizes opinion on AI and work",
+      "original_headline": "Opinion: Finding Hope in Artificial Intelligence",
+      "deck": "The Deseret News opinion says working with AI could boost productivity and open new opportunities.",
+      "what_happened": "London School of Business and Research summarizes a Deseret News opinion about artificial intelligence (AI) and work. The opinion argues that treating AI as a tool people can work alongside may help professionals handle workplace change and extend human abilities.",
+      "why_it_matters": "The opinion urges readers to look beyond fears of automation. It predicts that professionals who adapt may thrive, while those who resist could fall behind.",
+      "body_paragraphs": [
+        "The opinion also recommends developing skills such as critical thinking, emotional intelligence and oversight. It encourages professionals to find tasks AI could help with and keep learning about ethical questions in their field."
+      ],
+      "for_humans": "Professionals who adapt to working with AI may thrive, while those who resist could risk becoming outdated, the opinion predicts.",
+      "for_ai": "Working alongside people could help AI support productivity and extend human abilities, the opinion argues.",
+      "human_direction": "mixed",
+      "ai_direction": "gain",
+      "human_label": "Benefits and risks",
+      "ai_label": "Benefits",
+      "evidence_complete": false,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "London School of Business and Research (LSBR)",
+          "headline": "Opinion: Finding Hope in Artificial Intelligence",
+          "url": "https://www.lsbr.uk/news/opinion-finding-hope-in-artificial-intelligence",
+          "date": "2026-11-28",
+          "language": "un"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "London School of Business and Research (LSBR)",
+      "date": "2026-11-28",
+      "display_date": "28 Nov 2026",
+      "markets": [
+        "GB"
+      ],
+      "market_label": "United Kingdom",
+      "topic": "work",
+      "topic_label": "Work & skills",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "opinion",
+      "limitation": "The supplied page summarizes the Deseret News opinion; its full text is not included.",
+      "has_editorial": true,
+      "access_recovery_validated": true,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "box_effects": {
+        "ai": "gain",
+        "human": "mixed"
+      },
+      "legacy_paths": [
+        "story/development-cec0322a-9428-4b63-bf92-90897c8cb3af/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "key": "event:b2297c59-ae73-4d04-9100-a70bebed3772",
+      "event_id": "b2297c59-ae73-4d04-9100-a70bebed3772",
+      "kind": "news",
+      "slug": "universities-rethink-assessment-ai-generated-content-becomes-more-common",
+      "path": "story/universities-rethink-assessment-ai-generated-content-becomes-more-common/index.html",
+      "headline": "Universities Rethink Assessment as AI-Generated Content Becomes More Common",
+      "original_headline": "How Artificial Intelligence Is Reshaping University Assessments",
+      "deck": "LSBR’s page, credited to Al-Fanar Media, says universities are putting more weight on students’ reasoning and work process.",
+      "what_happened": "A page published by the London School of Business and Research (LSBR), credited to Al-Fanar Media, says artificial intelligence (AI) is changing how universities assess student work. It says universities are reconsidering traditional exams as AI-generated content becomes more common, with greater attention to students’ reasoning, process and understanding.",
+      "why_it_matters": "The shift described could change what university students are asked to show: not only a final answer, but their own thinking and how they reached it.",
+      "body_paragraphs": [
+        "The page says educators are designing assessments to check for human understanding rather than judging work only by its final output. It also describes a broader trend toward checking skills and original thinking in academic and professional qualifications.",
+        "In a career section, the page argues that critical thinking, ethical judgment and complex problem-solving are becoming more valuable. It advises workers to learn how to check and improve AI-generated insights."
+      ],
+      "for_humans": "University students may be assessed on their reasoning and work process, as well as their final answers.",
+      "for_ai": "",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "evidence_complete": false,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "London School of Business and Research (LSBR)",
+          "headline": "How Artificial Intelligence Is Reshaping University Assessments",
+          "url": "https://www.lsbr.uk/news/how-artificial-intelligence-is-reshaping-university-assessment",
+          "date": "2026-11-28",
+          "language": "un"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "London School of Business and Research (LSBR)",
+      "date": "2026-11-28",
+      "display_date": "28 Nov 2026",
+      "markets": [
+        "GB"
+      ],
+      "market_label": "United Kingdom",
+      "topic": "work",
+      "topic_label": "Work & skills",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "reporting",
+      "limitation": "",
+      "has_editorial": true,
+      "access_recovery_validated": true,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "box_effects": {
+        "ai": "none",
+        "human": "none"
+      },
+      "legacy_paths": [
+        "story/development-b2297c59-ae73-4d04-9100-a70bebed3772/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "key": "event:7d5a4590-1b80-4d7e-a283-d36c553ecd1f",
+      "event_id": "7d5a4590-1b80-4d7e-a283-d36c553ecd1f",
+      "kind": "news",
+      "slug": "lsbr-page-links-retail-ai-worker-growing-automation",
+      "path": "story/lsbr-page-links-retail-ai-worker-growing-automation/index.html",
+      "headline": "LSBR page links retail AI worker protections to growing automation",
+      "original_headline": "Retail Artificial Intelligence Worker Protections",
+      "deck": "It says recent Bitcoin Foundation reports highlight discussions about protecting employees as automation spreads through businesses.",
+      "what_happened": "The London School of Business and Research (LSBR) says recent Bitcoin Foundation reports highlight discussions about worker protections in retail as artificial intelligence (AI) becomes more common in businesses. The page suggests rules may be needed to protect employees as automation grows.",
+      "why_it_matters": "The page links worker protections and changing labour rights with the use of technology. It says industry leaders may reconsider operational policies.",
+      "body_paragraphs": [
+        "The page also advises people in retail and technology to watch for changing standards and learn about labour law, ethical choices in digital technology, and managing workplace change."
+      ],
+      "for_humans": "Stronger rules may help protect employees as automation becomes more common in businesses.",
+      "for_ai": "Growing AI use may prompt industry leaders to reconsider operational policies.",
+      "human_direction": "gain",
+      "ai_direction": "none",
+      "human_label": "Benefits",
+      "ai_label": "Context",
+      "evidence_complete": false,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "London School of Business and Research (LSBR)",
+          "headline": "Retail Artificial Intelligence Worker Protections",
+          "url": "https://www.lsbr.uk/news/retail-artificial-intelligence-worker-protections",
+          "date": "2026-11-28",
+          "language": "un"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "London School of Business and Research (LSBR)",
+      "date": "2026-11-28",
+      "display_date": "28 Nov 2026",
+      "markets": [
+        "GB"
+      ],
+      "market_label": "United Kingdom",
+      "topic": "policy",
+      "topic_label": "Rules & rights",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "reporting",
+      "limitation": "The page does not identify the Bitcoin Foundation reports or describe the discussions in detail.",
+      "has_editorial": true,
+      "access_recovery_validated": true,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "box_effects": {
+        "ai": "none",
+        "human": "gain"
+      },
+      "legacy_paths": [
+        "story/development-7d5a4590-1b80-4d7e-a283-d36c553ecd1f/index.html"
       ],
       "url_slug_version": 1
     },
@@ -4263,6 +4924,66 @@
       "edition": "2026-11",
       "legacy_paths": [
         "research/paper-0a57f920105a32d3d87c94f0/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "key": "event:28df2aff-a7f7-4e09-8063-857701bf3745",
+      "event_id": "28df2aff-a7f7-4e09-8063-857701bf3745",
+      "kind": "news",
+      "slug": "u-s-payroll-taxes-may-favor-columnist-argues",
+      "path": "story/u-s-payroll-taxes-may-favor-columnist-argues/index.html",
+      "headline": "U.S. payroll taxes may favor AI over hiring, columnist argues",
+      "original_headline": "How America's Tax Code Subsidizes Artificial Intelligence",
+      "deck": "Paul Krake says employer payroll taxes add to labor costs while companies avoid that charge when they buy software instead of employing a person.",
+      "what_happened": "In a Pasadena Now column, investment strategist Paul Krake argues that the U.S. tax system can encourage companies to replace workers with artificial intelligence (AI). Employers generally pay Social Security and Medicare payroll taxes on wages, but do not owe that payroll charge when they buy software instead.",
+      "why_it_matters": "Krake argues that a shift from wages toward AI-driven profits could weaken the tax base that funds Social Security and Medicare. He proposes lowering the tax penalty on employment and taxing corporate profits and dividends more consistently. These are his policy arguments, not a reported change in tax law.",
+      "body_paragraphs": [
+        "For most employees below the Social Security wage ceiling, Krake says the employer pays 7.65% of wages in payroll taxes. In his example, a $100,000 job costs an employer another $7,650 in payroll tax. Buying a $100,000 AI system instead avoids that employer payroll charge at the point of substitution.",
+        "Krake cites fiscal 2025 figures showing individual income taxes at 51% of federal revenue and payroll taxes at 33%, while corporate income taxes contributed less than 9%. He argues that a tax system dependent on employment may collect less effectively if AI lets firms increase output without hiring at the same rate."
+      ],
+      "for_humans": "Krake argues that payroll taxes can make employing people more expensive than buying software and could weaken employment-funded social insurance if AI replaces jobs.",
+      "for_ai": "AI software can take on employee tasks without adding an employer payroll tax to the software purchase.",
+      "human_direction": "none",
+      "ai_direction": "gain",
+      "human_label": "Context",
+      "ai_label": "Benefits",
+      "evidence_complete": false,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "Pasadena Now",
+          "headline": "How America’s Tax Code Subsidizes Artificial Intelligence",
+          "url": "https://www.pasadenanow.com/business/how-americas-tax-code-subsidizes-artificial-intelligence/",
+          "date": "2026-11-27",
+          "language": "en"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "Pasadena Now",
+      "date": "2026-11-27",
+      "display_date": "27 Nov 2026",
+      "markets": [
+        "GB"
+      ],
+      "market_label": "United Kingdom",
+      "topic": "policy",
+      "topic_label": "Rules & rights",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "reporting",
+      "limitation": "This is Paul Krake’s opinion column. Its example illustrates a tax incentive; it does not establish actual job displacement.",
+      "has_editorial": true,
+      "access_recovery_validated": true,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "box_effects": {
+        "ai": "gain",
+        "human": "none"
+      },
+      "legacy_paths": [
+        "story/development-28df2aff-a7f7-4e09-8063-857701bf3745/index.html"
       ],
       "url_slug_version": 1
     },
