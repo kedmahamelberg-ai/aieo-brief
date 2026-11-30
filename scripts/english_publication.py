@@ -31,7 +31,10 @@ def digest(value):
 
 
 def non_latin(text):
-    return any(c.isalpha() and 'LATIN' not in unicodedata.name(c, '') for c in text)
+    # Polynesian names and Latin transliterations use these modifier apostrophes.
+    # Unicode calls them letters, but they do not indicate foreign-script prose.
+    return any(c.isalpha() and c not in 'ʻʼ'
+               and 'LATIN' not in unicodedata.name(c, '') for c in text)
 
 
 @functools.lru_cache(maxsize=1)

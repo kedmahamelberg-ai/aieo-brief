@@ -6,6 +6,8 @@ import os
 from datetime import datetime, time, timedelta
 from pathlib import Path
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError, URLError
+from time import sleep
 from zoneinfo import ZoneInfo
 from government_briefs import FEED, candidate, fingerprint, monitor_record
 
@@ -51,8 +53,20 @@ def feed_has_changes(state, snapshot):
 
 def changed_live_feed(state):
     request = Request(FEED, headers={"Cache-Control": "no-cache", "User-Agent": "AIEO-Brief-daily-government-sync/1.0"})
-    with urlopen(request, timeout=45) as response:
-        payload = response.read(MAX_SNAPSHOT_BYTES + 1)
+    # A transient CDN/server outage must not abort the daily check on its first GET.
+    # Retry only reads, with a fixed bound; persistent failures remain visible.
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=45) as response:
+                payload = response.read(MAX_SNAPSHOT_BYTES + 1)
+            break
+        except HTTPError as error:
+            if error.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                raise
+        except (URLError, TimeoutError):
+            if attempt == 2:
+                raise
+        sleep(2 ** (attempt + 1))
     if len(payload) > MAX_SNAPSHOT_BYTES:
         raise ValueError("Monitor government snapshot exceeds 25 MB")
     return feed_has_changes(state, json.loads(payload))
