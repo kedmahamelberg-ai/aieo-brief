@@ -20,13 +20,14 @@ class SourceAuditCorrections(unittest.TestCase):
             'key': 'event:60d8b559-3b82-428b-93f2-8567b4bbac35',
             'for_humans': 'Stale benefit', 'for_ai': 'Stale benefit',
             'box_effects': {'human': 'gain', 'ai': 'gain'},
-            'has_editorial': True, 'body_paragraphs': ['Stale article'],
+            'has_editorial': True, 'body_paragraphs': ['Stale article'], 'reading_minutes': 3,
         }
         corrections.apply_corrections([row])
         news_reading.prepare_display([row])
         self.assertFalse(row['has_editorial'])
         self.assertEqual(row['body_paragraphs'], [])
         self.assertEqual(row['box_effects'], {'human': 'none', 'ai': 'none'})
+        self.assertEqual(row['reading_minutes'], 0)
 
     def test_country_photo_filter_rejects_the_known_misleading_subjects(self):
         def page(title, description=''):
