@@ -2639,6 +2639,78 @@
           }
         ]
       }
+    },
+    "5f0f0f04-7a44-4958-bc57-b296ca66ccf8": {
+      "evidence_sha256": [
+        "dab4c9f1c9632aa6859e1e740adbb730bd4f392616856ddaed4f7489d4b7344e"
+      ],
+      "draft": {
+        "editorial_headline": "University team reports lower chip energy use in AI training tests",
+        "editorial_deck": "Tests of EMO cut energy used by graphics processors by about 15–28%, while runs took about 2–5% longer.",
+        "what_happened": "Researchers at the University of Science and Technology of China and Southern University of Science and Technology developed EMO, a method for reducing energy use in artificial intelligence (AI) tasks. In typical training tests, the universities report about 15–28% less energy used by graphics processors, with runs taking about 2–5% longer.",
+        "why_it_matters": "The method identifies calculations that can run at a lower chip speed while other work continues. This lets a system save energy without slowing the whole task as much as slowing every calculation would.",
+        "for_humans": "In the reported training tests, the energy saving came with a roughly 2–5% increase in running time.",
+        "for_ai": "EMO adjusts graphics-processor speed for calculations that can slow down while other work continues.",
+        "body_paragraphs": [
+          "Graphics processors, often called GPUs, perform many of the calculations used to train AI systems. Lowering their speed can save electricity but can also delay a job. EMO tracks which calculations depend on others to find room for a slower, less energy-intensive step.",
+          "The teams say they tested this approach on typical training setups. Their university report describes a paper presented at the November 2026 international conference on high-performance computing, networking, storage and analysis."
+        ],
+        "claim_status": "study",
+        "limitation": "The energy and time figures are the university's reported results for typical training configurations.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "实验表明，EMO在典型训练配置下能够以约2%—5%的运行时间增长，降低约15%—28%的GPU能耗。"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "中国科学技术大学计算机科学与技术学院孙广中、孙经纬团队与南方科技大学唐珂、刘晟材团队合作，提出面向人工智能任务的轻量级能效建模与优化框架EMO。"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "该方法通过分析程序执行中的计算与通信依赖，识别可以适当降频的非关键计算，在控制任务耗时增长的同时降低GPU能耗。"
+          }
+        ]
+      }
+    },
+    "5198385b-9633-4d63-9d0a-8106357040fd": {
+      "evidence_sha256": [
+        "58a7f0ffe3cd01912730bb4c8924e401a5f4aeb2bb5befe5ee7d508de87a78f2"
+      ],
+      "draft": {
+        "editorial_headline": "Hangzhou district clusters nearly 200 AI firms and 30 registered models",
+        "editorial_deck": "Xinhua describes local computing support and projects in robotics, finance and industrial AI.",
+        "what_happened": "Hangzhou Future Technology City has nearly 200 core artificial intelligence (AI) companies and more than 30 nationally registered large AI systems, Xinhua reports. Local company MoXin released MoWorld 2.0, which the report says can simulate physical movement such as a falling bookmark.",
+        "why_it_matters": "The district combines model developers, computing facilities and financial support for smaller AI companies. Xinhua describes this as an industry cluster where developers and users can work near one another.",
+        "for_humans": "The district supports AI development with shared facilities and vouchers intended to lower smaller firms' research costs.",
+        "for_ai": "Local projects include simulated physical movement for robotics and AI systems used by financial institutions.",
+        "body_paragraphs": [
+          "The article describes a shared work space built with Alibaba where AI companies develop and apply large systems. It also names projects in robot training, banking and factory operations.",
+          "Computing facilities and local vouchers are part of the district's support for AI companies. Xinhua also describes medical-delivery drones and inspection robots as examples of practical uses in the area."
+        ],
+        "claim_status": "reporting",
+        "limitation": "The article presents the district's company counts and development plans; it does not independently measure their future economic impact.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "这里集聚近200家AI核心企业、30余个完成国家备案的大模型"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "魔芯科技发布新一代通用4D世界模型MoWorld 2.0，可精准推演纸张翻转、书签坠落等物理运动"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "余杭配套专项政策，每年最高安排5000万元算力券、5000万元模型券，还在杭州率先推出Token券，实实在在降低中小AI企业研发成本。"
+          }
+        ]
+      }
     }
   }
 }
