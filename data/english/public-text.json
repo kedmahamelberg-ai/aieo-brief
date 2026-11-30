@@ -7871,6 +7871,24 @@
       },
       "output_sha256": "ff9b2aa84ae59d356b3c5d561da69f13c1b0dca8217d08678706b7bd8b5f2d76",
       "policy": "brief-english-display-v1"
+    },
+    "0633204cc76192eeaaaccb830655283a153db0b560376ad8a0f8d5a34bf3c296": {
+      "english": {
+        "0": "The Green Christ and Father Étienne Grenet invite participants to discuss AI ethics in person or on YouTube."
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "2d5aaf42b9488b3a59752a425f39dd0c64f336af7e7bd7d84911e162bf4f7f92",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
