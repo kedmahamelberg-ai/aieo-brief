@@ -3,6 +3,87 @@
   "reviewed_at": "2026-11-30",
   "news": [
     {
+      "key": "event:60d8b559-3b82-428b-93f2-8567b4bbac35",
+      "source_urls": ["https://www.concordia.ca/research/learning-performance/projects/theme-1-1.html"],
+      "reason": "A 29 November repost supplied the apparent weekly date, but the exact Concordia project page has no independently confirmed publication date in this review. Its saved text describes ongoing projects, not a new 29 November result. Withhold the new-news presentation until the original source chronology is established.",
+      "after": {
+        "headline": "Concordia AI education project is awaiting source-date review",
+        "deck": "Concordia's project page describes ongoing work; its date as a new November report has not been verified.",
+        "what_happened": "",
+        "why_it_matters": "",
+        "body_paragraphs": [],
+        "for_humans": "",
+        "for_ai": "",
+        "human_direction": "none",
+        "ai_direction": "none",
+        "box_effects": {"human": "none", "ai": "none"},
+        "has_editorial": false,
+        "evidence_complete": false,
+        "withdrawn": true,
+        "display_date": "Original date unverified",
+        "summary_basis": "Original project page; publication date unverified"
+      }
+    },
+    {
+      "key": "event:f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2",
+      "source_urls": ["https://www.dfmc.com.cn/dfmc/kjcx/tyzn/tjdmx/index.html"],
+      "reason": "The selected Dongfeng source is an undated product description, not a new 28 November announcement. Dongfeng's dated report on the system's generative AI filing was published on 19 March 2026.",
+      "after": {
+        "headline": "Dongfeng described its Taiji AI model in a March filing announcement",
+        "deck": "Dongfeng's dated account says its automotive AI system passed China's generative AI service filing in March 2026.",
+        "date": "2026-03-19",
+        "display_date": "19 March 2026",
+        "sources": [{"publisher": "Dongfeng Motor", "headline": "东风太极大模型通过国家生成式人工智能服务备案", "url": "https://etp.dfmc.com.cn/xydt/002002/20260319/9ddb6de6-feec-44e6-bfa4-5229879bd429.html", "date": "2026-03-19", "language": "zh"}],
+        "source_count": 1,
+        "evidence_complete": false,
+        "has_editorial": false,
+        "body_paragraphs": [],
+        "summary_basis": "Dated March 2026 announcement; no new W48 event"
+      }
+    },
+    {
+      "key": "event:1f54bedf-69cd-48b8-9c7f-47b9a45b12a4",
+      "source_urls": ["http://news.ustc.edu.cn/info/1055/97046.htm"],
+      "reason": "The university's full 26 November report names the University of Science and Technology of China and describes the center's 12 November opening. The new preview uses unexplained USTC in its headline and first sentence.",
+      "after": {
+        "headline": "University of Science and Technology of China opens AI and life sciences center",
+        "what_happened": "The University of Science and Technology of China opened a center combining artificial intelligence (AI) and life sciences at a 12 November ceremony. Its life sciences and medicine division and school of AI and data science jointly established the center, with professors Zhou Shaohua and Qu Kun named as its first co-directors.",
+        "body_paragraphs": [
+          "The center was jointly established by the university's life sciences and medicine division and its school of AI and data science. Professors Zhou Shaohua and Qu Kun were named its first co-directors.",
+          "At the opening event, researchers discussed work on RNA, a molecule involved in living systems, and other biology-related AI projects. The university says the center will build on areas where its two groups already have shared research interests."
+        ]
+      }
+    },
+    {
+      "key": "event:eb277401-d518-4436-a85f-80d5a334cb72",
+      "source_urls": ["https://www.mairesdefrance.com/congres-des-maires-2026-intelligence-artificielle-sinstalle-durablement-dans-communes-article-29194-0"],
+      "reason": "The Maires de France article is dated 27 November 2026. Its 25 November forum date was incorrectly reused as the article's source date.",
+      "after": {
+        "date": "2026-11-27",
+        "display_date": "27 November 2026",
+        "sources": [{"publisher": "Maires de France", "headline": "Congrès des maires 2026 : l'intelligence artificielle s'installe durablement dans les communes", "url": "https://www.mairesdefrance.com/congres-des-maires-2026-intelligence-artificielle-sinstalle-durablement-dans-communes-article-29194-0", "date": "2026-11-27", "language": "fr"}]
+      }
+    },
+    {
+      "key": "event:1000c6be-1e4b-487d-a990-7d87fe76533c",
+      "source_urls": ["https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit"],
+      "reason": "The University of Montpellier agenda explicitly dates this past event to 6 May 2026. A separate 24 November news date in the page sidebar was mistaken for the event's publication date. This is an archived invitation, not reporting of a new November development or meeting outcome.",
+      "after": {
+        "headline": "Montpellier University listed a 6 May discussion of AI in health",
+        "deck": "The archived event notice asks how AI may affect medical care, learning and clinical judgment.",
+        "what_happened": "The University of Montpellier listed a public discussion for 6 May 2026 about artificial intelligence in health. Its agenda poses questions about doctors' use of AI and the effects of digital tools on learning and judgment.",
+        "why_it_matters": "The listing records the questions planned for a public event. It contains no account of what participants concluded.",
+        "date": "2026-05-06",
+        "display_date": "6 May 2026",
+        "sources": [{"publisher": "Université de Montpellier", "headline": "Intelligence artificielle en santé. Futur de nos cerveaux : perdons-nous l’esprit ?", "url": "https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit", "date": "2026-05-06", "language": "fr"}],
+        "source_count": 1,
+        "evidence_complete": false,
+        "has_editorial": false,
+        "body_paragraphs": [],
+        "summary_basis": "Archived event listing, 6 May 2026"
+      }
+    },
+    {
       "key": "event:6063078d-de42-4a56-b19e-0e6c011b0284",
       "source_urls": ["https://chn.sectsco.org/20261126/2615885.html"],
       "reason": "The official Shanghai Cooperation Organisation source spells out the organisation; expand the unexplained SCO abbreviation in the Brief headline and first mention.",
