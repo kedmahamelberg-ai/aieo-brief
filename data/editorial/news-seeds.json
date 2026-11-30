@@ -2580,8 +2580,8 @@
         "for_humans": "The regulator says the European Union uses the data-quality standard in checks on whether AI use follows its rules.",
         "for_ai": "The standards address data quality, safety and risks such as generated fake content and attempts to corrupt AI systems.",
         "body_paragraphs": [
-          "The shared standards cover rules for handling data, interaction between people and computers, and safety and trust. The industry standards focus on uses including smart cities and manufacturing.",
-          "The guide on generative AI risks addresses deepfakes and attempts to corrupt AI systems. The regulator says it worked with other countries on the guide."
+          "The shared standards cover ways to handle data, interaction between people and computers, and safety and trust. The industry standards focus on uses including smart cities and manufacturing.",
+          "The guide on generative AI risks addresses AI-made fake images, audio or video that imitate real people, and attempts to corrupt AI systems. The regulator says it worked with other countries on the guide."
         ],
         "claim_status": "reporting",
         "limitation": "The figures and claimed EU adoption come from China's market regulator, as reported by People's Daily.",
@@ -2647,16 +2647,16 @@
       "draft": {
         "editorial_headline": "University team reports lower chip energy use in AI training tests",
         "editorial_deck": "Tests of EMO cut energy used by graphics processors by about 15–28%, while runs took about 2–5% longer.",
-        "what_happened": "Researchers at the University of Science and Technology of China and Southern University of Science and Technology developed EMO, a method for reducing energy use in artificial intelligence (AI) tasks. In typical training tests, the universities report about 15–28% less energy used by graphics processors, with runs taking about 2–5% longer.",
+        "what_happened": "Researchers at the University of Science and Technology of China and Southern University of Science and Technology developed EMO, a method for reducing energy use in artificial intelligence (AI) tasks. In the training tests they describe, the universities report about 15–28% less energy used by graphics processors, with runs taking about 2–5% longer.",
         "why_it_matters": "The method identifies calculations that can run at a lower chip speed while other work continues. The team says this can reduce energy use while keeping the increase in total running time within a chosen limit.",
-        "for_humans": "In the reported training tests, the energy saving came with a roughly 2–5% increase in running time.",
+        "for_humans": "For teams training AI systems, the reported method could lower electricity use; the tests also took about 2–5% longer.",
         "for_ai": "EMO adjusts graphics-processor speed for calculations that can slow down while other work continues.",
         "body_paragraphs": [
           "Graphics processors, often called GPUs, perform many of the calculations used to train AI systems. Lowering their speed can save electricity but can also delay a job. EMO tracks which calculations depend on others to find room for a slower, less energy-intensive step.",
           "The teams say they tested this approach on typical training setups. Their university report describes a paper published at the November 2026 international conference on high-performance computing, networking, storage and analysis."
         ],
         "claim_status": "study",
-        "limitation": "The energy and time figures are the university's reported results for typical training configurations.",
+        "limitation": "The energy and time figures are the universities' reported results from the training tests they describe.",
         "support": [
           {
             "field": "editorial_headline",
@@ -2682,9 +2682,9 @@
       ],
       "draft": {
         "editorial_headline": "Hangzhou district clusters nearly 200 AI firms and 30 registered models",
-        "editorial_deck": "Xinhua describes local computing support and projects in robotics, finance and industrial AI.",
+        "editorial_deck": "Xinhua describes computing support and projects in robotics, finance and AI for factories.",
         "what_happened": "Hangzhou Future Technology City has nearly 200 core artificial intelligence (AI) companies and more than 30 nationally registered large AI systems, Xinhua reports. The article says a local company released MoWorld 2.0, which can simulate physical movement such as a falling bookmark.",
-        "why_it_matters": "The district combines model developers, computing facilities and financial support for smaller AI companies. Xinhua describes this as an industry cluster where developers and users can work near one another.",
+        "why_it_matters": "The district offers computing facilities and vouchers that Xinhua says lower research costs for smaller AI companies. It also reports projects in robotics, finance and factory operations.",
         "for_humans": "The district supports AI development with shared facilities and vouchers intended to lower smaller firms' research costs.",
         "for_ai": "Local projects include simulated physical movement for robotics and AI systems used by financial institutions.",
         "body_paragraphs": [
@@ -2718,14 +2718,14 @@
       ],
       "draft": {
         "editorial_headline": "Le Temps reports AI-linked shares fall amid higher rates and funding ties",
-        "editorial_deck": "Chipmakers have invested in cloud providers that use the money to buy chips from those same companies.",
+        "editorial_deck": "Chipmakers have invested in companies that rent computing power; those companies use the funding to buy chips.",
         "what_happened": "Le Temps reports that shares linked to artificial intelligence (AI) fell after a period of strong gains. Its analysis points to doubts about growth forecasts, higher interest rates and funding ties between chipmakers and cloud providers.",
-        "why_it_matters": "In the funding pattern described by Le Temps, chipmakers invest in cloud providers, which then buy high-end chips from those investors. The arrangement raises questions about demand if one link in that financing chain weakens.",
+        "why_it_matters": "Le Temps describes two separate concerns: customer demand may fall short of growth forecasts, and the chain of investments and chip purchases could be disrupted. Neither outcome is established.",
         "for_humans": "Investors face uncertainty about whether demand for computing will support the cost of AI infrastructure.",
         "for_ai": "Chipmakers and cloud providers are financially connected through investments and chip purchases.",
         "body_paragraphs": [
-          "Higher interest rates make distant expected earnings less valuable to investors and increase the cost of financing data centers. Le Temps says this has added to doubts about whether AI companies can earn enough to justify large investments.",
-          "The article also describes chipmakers taking stakes in cloud providers. Those providers use the capital to buy expensive chips. Analysts quoted by Le Temps question how durable that cycle would be if funding or demand weakened."
+          "Higher interest rates make future expected earnings less valuable to investors and raise the cost of building data centers. Le Temps says this adds to questions about whether AI-related investment can earn enough.",
+          "The article also describes chipmakers investing in cloud providers, companies that rent computing power. Those providers then buy chips from their investors. Analysts quoted by Le Temps question whether this financing pattern can continue if one link breaks."
         ],
         "claim_status": "analysis",
         "limitation": "These are market concerns and analyst views reported by Le Temps; the article does not establish that the financing chain will break.",
