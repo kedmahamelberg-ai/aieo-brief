@@ -2,20 +2,20 @@
   "release_id": "2026-W48",
   "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
   "counts": {
-    "unchanged": 75,
+    "unchanged": 64,
     "source_not_ready": 0,
     "source_date_mismatch": 0,
     "new_registry": 1,
     "needs_model": 1,
-    "needs_rebind": 0,
+    "needs_rebind": 12,
     "blocked_rejections": 0,
-    "selected": 1,
+    "selected": 13,
     "generated": 1,
-    "rebound": 0,
+    "rebound": 12,
     "failed": 0,
     "deferred": 0
   },
   "failure_counts": {},
   "failed_items": [],
-  "updated_at": "2026-11-30T23:35:41.581455+00:00"
+  "updated_at": "2026-11-30T23:55:16.463156+00:00"
 }
