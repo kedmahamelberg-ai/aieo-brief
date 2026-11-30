@@ -2580,8 +2580,8 @@
         "for_humans": "The regulator says the European Union uses the data-quality standard in checks on whether AI use follows its rules.",
         "for_ai": "The standards address data quality, safety and risks such as generated fake content and attempts to corrupt AI systems.",
         "body_paragraphs": [
-          "The shared standards cover rules for handling data, interaction between people and computers, and safety and trust. The industry standards focus on uses including smart cities and manufacturing.",
-          "The guide on generative AI risks addresses deepfakes and attempts to corrupt AI systems. The regulator says it worked with other countries on the guide."
+          "The shared standards cover ways to handle data, interaction between people and computers, and safety and trust. The industry standards focus on uses including smart cities and manufacturing.",
+          "The guide on generative AI risks addresses AI-made fake images, audio or video that imitate real people, and attempts to corrupt AI systems. The regulator says it worked with other countries on the guide."
         ],
         "claim_status": "reporting",
         "limitation": "The figures and claimed EU adoption come from China's market regulator, as reported by People's Daily.",
@@ -2647,16 +2647,16 @@
       "draft": {
         "editorial_headline": "University team reports lower chip energy use in AI training tests",
         "editorial_deck": "Tests of EMO cut energy used by graphics processors by about 15–28%, while runs took about 2–5% longer.",
-        "what_happened": "Researchers at the University of Science and Technology of China and Southern University of Science and Technology developed EMO, a method for reducing energy use in artificial intelligence (AI) tasks. In typical training tests, the universities report about 15–28% less energy used by graphics processors, with runs taking about 2–5% longer.",
+        "what_happened": "Researchers at the University of Science and Technology of China and Southern University of Science and Technology developed EMO, a method for reducing energy use in artificial intelligence (AI) tasks. In the training tests they describe, the universities report about 15–28% less energy used by graphics processors, with runs taking about 2–5% longer.",
         "why_it_matters": "The method identifies calculations that can run at a lower chip speed while other work continues. The team says this can reduce energy use while keeping the increase in total running time within a chosen limit.",
-        "for_humans": "In the reported training tests, the energy saving came with a roughly 2–5% increase in running time.",
+        "for_humans": "For teams training AI systems, the reported method could lower electricity use; the tests also took about 2–5% longer.",
         "for_ai": "EMO adjusts graphics-processor speed for calculations that can slow down while other work continues.",
         "body_paragraphs": [
           "Graphics processors, often called GPUs, perform many of the calculations used to train AI systems. Lowering their speed can save electricity but can also delay a job. EMO tracks which calculations depend on others to find room for a slower, less energy-intensive step.",
           "The teams say they tested this approach on typical training setups. Their university report describes a paper published at the November 2026 international conference on high-performance computing, networking, storage and analysis."
         ],
         "claim_status": "study",
-        "limitation": "The energy and time figures are the university's reported results for typical training configurations.",
+        "limitation": "The energy and time figures are the universities' reported results from the training tests they describe.",
         "support": [
           {
             "field": "editorial_headline",
@@ -2682,9 +2682,9 @@
       ],
       "draft": {
         "editorial_headline": "Hangzhou district clusters nearly 200 AI firms and 30 registered models",
-        "editorial_deck": "Xinhua describes local computing support and projects in robotics, finance and industrial AI.",
+        "editorial_deck": "Xinhua describes computing support and projects in robotics, finance and AI for factories.",
         "what_happened": "Hangzhou Future Technology City has nearly 200 core artificial intelligence (AI) companies and more than 30 nationally registered large AI systems, Xinhua reports. The article says a local company released MoWorld 2.0, which can simulate physical movement such as a falling bookmark.",
-        "why_it_matters": "The district combines model developers, computing facilities and financial support for smaller AI companies. Xinhua describes this as an industry cluster where developers and users can work near one another.",
+        "why_it_matters": "The district offers computing facilities and vouchers that Xinhua says lower research costs for smaller AI companies. It also reports projects in robotics, finance and factory operations.",
         "for_humans": "The district supports AI development with shared facilities and vouchers intended to lower smaller firms' research costs.",
         "for_ai": "Local projects include simulated physical movement for robotics and AI systems used by financial institutions.",
         "body_paragraphs": [
@@ -2718,14 +2718,14 @@
       ],
       "draft": {
         "editorial_headline": "Le Temps reports AI-linked shares fall amid higher rates and funding ties",
-        "editorial_deck": "Chipmakers have invested in cloud providers that use the money to buy chips from those same companies.",
+        "editorial_deck": "Chipmakers have invested in companies that rent computing power; those companies use the funding to buy chips.",
         "what_happened": "Le Temps reports that shares linked to artificial intelligence (AI) fell after a period of strong gains. Its analysis points to doubts about growth forecasts, higher interest rates and funding ties between chipmakers and cloud providers.",
-        "why_it_matters": "In the funding pattern described by Le Temps, chipmakers invest in cloud providers, which then buy high-end chips from those investors. The arrangement raises questions about demand if one link in that financing chain weakens.",
+        "why_it_matters": "Le Temps describes two separate concerns: customer demand may fall short of growth forecasts, and the chain of investments and chip purchases could be disrupted. Neither outcome is established.",
         "for_humans": "Investors face uncertainty about whether demand for computing will support the cost of AI infrastructure.",
         "for_ai": "Chipmakers and cloud providers are financially connected through investments and chip purchases.",
         "body_paragraphs": [
-          "Higher interest rates make distant expected earnings less valuable to investors and increase the cost of financing data centers. Le Temps says this has added to doubts about whether AI companies can earn enough to justify large investments.",
-          "The article also describes chipmakers taking stakes in cloud providers. Those providers use the capital to buy expensive chips. Analysts quoted by Le Temps question how durable that cycle would be if funding or demand weakened."
+          "Higher interest rates make future expected earnings less valuable to investors and raise the cost of building data centers. Le Temps says this adds to questions about whether AI-related investment can earn enough.",
+          "The article also describes chipmakers investing in cloud providers, companies that rent computing power. Those providers then buy chips from their investors. Analysts quoted by Le Temps question whether this financing pattern can continue if one link breaks."
         ],
         "claim_status": "analysis",
         "limitation": "These are market concerns and analyst views reported by Le Temps; the article does not establish that the financing chain will break.",
@@ -2744,6 +2744,79 @@
             "field": "why_it_matters",
             "source_number": 1,
             "quote": "la circularité du phénomène peut inciter à se demander qui paiera qui dans l’hypothèse où une partie de la chaîne de financement se brise."
+          }
+        ]
+      }
+    },
+    "e582a688-f132-455c-8d63-9661efe60f91": {
+      "evidence_sha256": [
+        "667740fbf60f5ea27198997967a808f25b2851a583018e0e1db5862128a5c586"
+      ],
+      "draft": {
+        "editorial_headline": "Quantum hardware tested inside a large AI text model, but conventional methods did better",
+        "editorial_deck": "Researchers replaced part of a language model with circuits that ran on a quantum processor. Broad text tests were simulated; hardware trials were short and slow.",
+        "what_happened": "Researchers from Multiverse Computing and the University of Toronto replaced eight parts of the Qwen3 AI text model with a smaller component designed to run on a quantum computer. In computer simulations, the modified model's text prediction scores stayed within about 1% of the original. The quantum hardware trials covered only short runs.",
+        "why_it_matters": "The experiment shows a way to connect a quantum processor to a large text model. It does not show a practical advantage: a conventional replacement of similar size predicted text more accurately in nearly every comparison, while the quantum processor took roughly 90 seconds for each word or word piece it handled.",
+        "for_humans": "The test did not demonstrate faster or better AI text generation for users.",
+        "for_ai": "Part of an AI text model ran on quantum circuits, with the rest of the model handled by conventional processors.",
+        "body_paragraphs": [
+          "Qwen3 is a large language model, an AI system that predicts what text is likely to come next. The researchers removed eight of its processing blocks and inserted a much smaller quantum-ready component. This cut the model's stored numerical settings by about 16%.",
+          "The close text prediction scores came from simulations on conventional computers, not a full evaluation on quantum hardware. The team also ran short trials on an IBM quantum processor. Those trials required about 90 seconds of processor time for each word or word piece processed by the quantum component.",
+          "The study was posted as a preprint, a research paper shared before formal peer review. The researchers said longer tests and more comparisons with conventional approaches are needed."
+        ],
+        "claim_status": "study",
+        "limitation": "The broad text scores were simulated; quantum hardware runs were short, slow and not shown to outperform a similarly sized conventional replacement.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "A conventional neural network of similar size predicted text more accurately than the quantum module in nearly every comparison."
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "In simulations, the modified model stayed within about 1% of the original on a measure of text prediction across two sets of English text."
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "In short tests on an IBM quantum processor, the module took roughly 90 seconds of processor time per token, the unit of text the model processes."
+          }
+        ]
+      }
+    },
+    "19720a88-491b-4302-a1c6-b2d71e6a2d75": {
+      "evidence_sha256": [
+        "a37f906078ba4c8dd6cf530abe2f0acc2ddd9a5595a9359562e5bb784eeb0ad1"
+      ],
+      "draft": {
+        "editorial_headline": "California agency report proposes faster reporting of serious AI incidents",
+        "editorial_deck": "A November 16 report recommends a 48-hour deadline for most serious incidents, independent safety checks and plans for dangerous model behavior.",
+        "what_happened": "A November 27 Security Insider analysis describes a California Government Operations Agency report dated November 16. The report recommends clearer safety rules for developers of powerful artificial intelligence (AI) systems, regular checks by independent organizations and wider reporting of serious safety incidents.",
+        "why_it_matters": "The agency recommends cutting the deadline for reporting most serious AI incidents from 15 days to 48 hours, while keeping a 24-hour deadline for dangers that could soon cause catastrophic harm. These are proposals for lawmakers, not rules already in force.",
+        "for_humans": "If lawmakers adopt the proposals, California officials would receive reports of serious AI incidents sooner.",
+        "for_ai": "Developers of powerful AI systems would face independent safety checks and faster incident reports if the proposals become law.",
+        "body_paragraphs": [
+          "The agency also proposes safety standards that independent organizations would test. These outside groups would check whether companies meet the state's requirements rather than leaving safety assessments entirely to the companies themselves.",
+          "For an immediate danger that a developer cannot or will not contain, the report recommends state authority to order the narrowest workable emergency intervention. It describes steps such as cutting a system's access before considering a wider shutdown."
+        ],
+        "claim_status": "reporting",
+        "limitation": "The report recommends legislative changes; it does not itself change California law.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "报告建议,缩短企业报告安全事件的时间。按照当时的加州法律，大多数重大安全事件报告期限为15天。"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "报告围绕四个方面给出立法建议：建立AI安全标准、强化独立验证组织的作用、扩大重大安全事件报告范围，以及完善严重AI危机的应对和紧急关停机制。"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "因此建议将大多数重大安全事件报告期限缩短至48小时，同时保留对迫在眉睫的灾难性风险事件实行24小时报告的要求。"
           }
         ]
       }
