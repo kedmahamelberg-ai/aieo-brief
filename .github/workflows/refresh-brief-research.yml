@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: '15 12 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/research_reading.py'
 permissions:
   contents: write
 jobs:

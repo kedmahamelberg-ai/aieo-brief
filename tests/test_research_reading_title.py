@@ -19,6 +19,20 @@ class ArxivTitleReading(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'paper_identity_mismatch'):
             extract_arxiv_html(html, 'OtherCurves: Differentiable Parametric Curves')
 
+    def test_verified_omniact_manuscript_title_alias_is_id_bound(self):
+        html = ('<article class="ltx_document">'
+                '<h1 class="ltx_title_document">OmniAct: One Policy, One Million Manipulators</h1>'
+                '<section><div class="ltx_abstract">Abstract. ' + 'The policy controls varied robots. ' * 40 + '</div></section>'
+                '<section><h2>Methods</h2><p>' + 'The authors describe training and evaluation. ' * 45 + '</p></section>'
+                '</article>').encode()
+        title = 'OmniAct: One Policy, One Million Embodiments'
+        reading = extract_arxiv_html(html, title, '2611.33158v1')
+        self.assertEqual(reading['sections'], 2)
+        with self.assertRaisesRegex(ValueError, 'paper_identity_mismatch'):
+            extract_arxiv_html(html, title, '2611.33159v1')
+        with self.assertRaisesRegex(ValueError, 'paper_identity_mismatch'):
+            extract_arxiv_html(html, 'Another Paper', '2611.33158v1')
+
 
 if __name__ == '__main__':
     unittest.main()
