@@ -1,0 +1,27 @@
+name: Verify live page-view tracking
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/verify_live_analytics.cjs', '.github/workflows/verify-live-analytics.yml']
+permissions:
+  contents: read
+concurrency:
+  group: verify-live-analytics
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Install the browser test driver
+        run: npm install --prefix "$RUNNER_TEMP/analytics-check" --ignore-scripts --no-audit --no-fund playwright-core@1.62.1
+      - name: Verify Google and first-party events without recording test traffic
+        run: NODE_PATH="$RUNNER_TEMP/analytics-check/node_modules" node scripts/verify_live_analytics.cjs
