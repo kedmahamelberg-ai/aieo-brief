@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a source-linked Brief and stable historical story pages; private inputs never ship."""
 from __future__ import annotations
-from editorial_corrections import apply_corrections, reading_proof, reviewed_source_url_sets
+from editorial_corrections import apply_corrections, corrections, reading_proof, reviewed_source_url_sets
 from article_access_audit import audit as audit_article_access
 from news_reading import prepare_display as prepare_news_display, EFFECT_LABELS
 from claim_grounding import VERSION as GROUNDING_VERSION
@@ -238,10 +238,12 @@ def apply_current_source_corrections(rows, release_id, root=ROOT):
     can be applied. Historical saved articles retain their approved edits.
     """
     reviewed_sources = reviewed_source_url_sets(root)
+    source_only_holds = {key for key, after in corrections(root).items()
+                         if after.get('has_editorial') is False}
     eligible = []
     for item in rows:
         if item.get('kind') == 'news' and item.get('edition') == release_id:
-            if not item.get('has_editorial'):
+            if not item.get('has_editorial') and item.get('key') not in source_only_holds:
                 continue
             current_urls = tuple(source.get('url') for source in item.get('sources', []))
             if (item.get('key') in reviewed_sources

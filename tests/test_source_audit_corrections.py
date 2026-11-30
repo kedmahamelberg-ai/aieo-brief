@@ -29,6 +29,20 @@ class SourceAuditCorrections(unittest.TestCase):
         self.assertEqual(row['box_effects'], {'human': 'none', 'ai': 'none'})
         self.assertEqual(row['reading_minutes'], 0)
 
+    def test_current_source_only_holds_apply_without_editorial(self):
+        from build_site import apply_current_source_corrections
+        dongfeng = {'key': 'event:f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2',
+                    'kind': 'news', 'edition': '2026-W48',
+                    'sources': [{'url': 'https://www.dfmc.com.cn/dfmc/kjcx/tyzn/tjdmx/index.html'}],
+                    'has_editorial': False, 'evidence_complete': True}
+        untouched = {'key': 'event:other', 'kind': 'news', 'edition': '2026-W48',
+                     'sources': [{'url': 'https://example.com/article'}],
+                     'has_editorial': False, 'evidence_complete': True}
+        apply_current_source_corrections([dongfeng, untouched], '2026-W48')
+        self.assertFalse(dongfeng['evidence_complete'])
+        self.assertEqual(dongfeng['date'], '2026-03-19')
+        self.assertTrue(untouched['evidence_complete'])
+
     def test_country_photo_filter_rejects_the_known_misleading_subjects(self):
         def page(title, description=''):
             return {'title': 'File:'+title, 'imageinfo': [{'extmetadata': {'ImageDescription': {'value': description}}}]}
