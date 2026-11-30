@@ -11,7 +11,7 @@ import requests
 
 READING_VERSION = 'paper-practitioner-v1'
 PDF_READER_VERSION = 2
-HTML_READER_VERSION = 2
+HTML_READER_VERSION = 1
 PMC_READER_VERSION = 1
 # Exact author manuscripts verified against the journal title and author list.
 PNAS_ARXIV_MANUSCRIPTS = {
@@ -78,9 +78,10 @@ def needs_upgrade(row):
                 and row.get('full_text_status') in ('pdf_size_limit', 'pdf_text_unreadable'))
             or (row.get('evidence_scope') != 'paper_text' and row.get('arxiv_id')
                 and row.get('html_reader_version', 0) < HTML_READER_VERSION
-                and (row.get('full_text_status') in ('pdf_size_limit', 'pdf_text_unreadable', 'pdf_unavailable', 'incomplete_text_extraction', 'paper_reading_size')
-                     or (str(row.get('arxiv_id', '')).split('v')[0] in ARXIV_MANUSCRIPT_TITLE_ALIASES
-                         and row.get('full_text_status') == 'paper_identity_mismatch')))
+                and row.get('full_text_status') in ('pdf_size_limit', 'pdf_text_unreadable', 'pdf_unavailable', 'incomplete_text_extraction', 'paper_reading_size'))
+            or (row.get('evidence_scope') != 'paper_text'
+                and str(row.get('arxiv_id', '')).split('v')[0] in ARXIV_MANUSCRIPT_TITLE_ALIASES
+                and row.get('full_text_status') == 'paper_identity_mismatch')
             or (row.get('evidence_scope') != 'paper_text' and str(row.get('doi', '')).startswith('10.1073/pnas.')
                 and row.get('pmc_reader_version', 0) < PMC_READER_VERSION)
             or (row.get('evidence_scope') != 'paper_text' and row.get('full_text_retry_after', '9999') <= date.today().isoformat()))
