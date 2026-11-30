@@ -30,6 +30,24 @@ def pending(data,old):
     # A model change alone does not invalidate an already source-checked paper.
     return [p for p in data['papers'] if not is_locked(p['key'],ROOT) and (p.get('abstract') or p.get('pdf_url') or p.get('arxiv_id')) and not (old.get(p['key'],{}).get('metadata_sha256')==p['metadata_sha256'] and old[p['key']].get('prompt_version')==PROMPT_VERSION and old[p['key']].get('has_editorial') and old[p['key']].get('editorial_engine_version')==ENGINE_VERSION and not needs_upgrade(old[p['key']]) and not (p.get('pdf_url') and p.get('pdf_url') != old[p['key']].get('pdf_url')))]
 
+def version_bound_paper_seed(seed, paper, reading):
+    """Use a reviewed draft only for its immutable, title-checked full manuscript."""
+    arxiv_id=str(seed.get('verified_arxiv_id') or '')
+    if (reading.get('status')!='read' or reading.get('format')!='arxiv_html'
+            or not arxiv_id or arxiv_id!=paper.get('arxiv_id')
+            or reading.get('url')!='https://arxiv.org/html/'+arxiv_id
+            or seed.get('original_headline')!=paper.get('original_headline')):
+        return False
+    draft=seed.get('draft')
+    support=draft.get('support') if isinstance(draft,dict) else None
+    if not isinstance(support,list) or len(support)<3:
+        return False
+    text=reading.get('text','').casefold()
+    return all(isinstance(item,dict) and item.get('source_number')==1
+               and isinstance(item.get('quote'),str) and len(item['quote'])>=12
+               and item['quote'].casefold() in text for item in support)
+
+
 def rejection_fingerprint(p, seed):
     """Changed source, reading policy, draft seed or writer permits fresh review."""
     return digest({'key':p['key'],'metadata':p.get('metadata_sha256'),
@@ -162,7 +180,7 @@ def main():
             kind='paper'
             seed=seeds.get(p['key'],{})
             event={'event_title':p['original_headline'],'research_label':p.get('research_label','Research')}
-            if seed.get('metadata_sha256')==p['metadata_sha256'] and ((not full and seed.get('evidence_scope','abstract')=='abstract') or (full and seed.get('paper_text_sha256')==reading['text_sha256'] and seed.get('support_catalog_sha256')==digest(research_quotes(sources)))):event['draft_seed']=seed.get('draft')
+            if seed.get('metadata_sha256')==p['metadata_sha256'] and ((not full and seed.get('evidence_scope','abstract')=='abstract') or (full and ((seed.get('paper_text_sha256')==reading['text_sha256'] and seed.get('support_catalog_sha256')==digest(research_quotes(sources))) or version_bound_paper_seed(seed,p,reading)))):event['draft_seed']=seed.get('draft')
             draft,proof=write_story(event,{},sources,kind=kind,deadline=deadline)
             record={**base,**{k:draft[k] for k in ('what_happened','why_it_matters','body_paragraphs','limitation','claim_status')},'headline':draft['editorial_headline'],'deck':draft['editorial_deck'],'has_editorial':True,'summary_status':'ready','summary_basis':'Summary of the paper' if full else 'Summary of the abstract (from PDF)' if p.get('abstract_format')=='pdf' else 'Summary of the abstract','prompt_version':PROMPT_VERSION,'model_revision':ai_runtime.identity()['revision'] if ai_runtime.uses_openai() else 'local','reading_minutes':max(1,round(len(' '.join(draft['body_paragraphs']).split())/220))}
             record.update(editorial_engine_version=ENGINE_VERSION,research_reading_version=READING_VERSION,pdf_reader_version=PDF_READER_VERSION,
