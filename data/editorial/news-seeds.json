@@ -2784,6 +2784,42 @@
           }
         ]
       }
+    },
+    "19720a88-491b-4302-a1c6-b2d71e6a2d75": {
+      "evidence_sha256": [
+        "a37f906078ba4c8dd6cf530abe2f0acc2ddd9a5595a9359562e5bb784eeb0ad1"
+      ],
+      "draft": {
+        "editorial_headline": "California agency report proposes faster reporting of serious AI incidents",
+        "editorial_deck": "A November 16 report recommends a 48-hour deadline for most serious incidents, independent safety checks and plans for dangerous model behavior.",
+        "what_happened": "A November 27 Security Insider analysis describes a California Government Operations Agency report dated November 16. The report recommends clearer safety rules for developers of powerful artificial intelligence (AI) systems, regular checks by independent organizations and wider reporting of serious safety incidents.",
+        "why_it_matters": "The agency recommends cutting the deadline for reporting most serious AI incidents from 15 days to 48 hours, while keeping a 24-hour deadline for dangers that could soon cause catastrophic harm. These are proposals for lawmakers, not rules already in force.",
+        "for_humans": "If lawmakers adopt the proposals, California officials would receive reports of serious AI incidents sooner.",
+        "for_ai": "Developers of powerful AI systems would face independent safety checks and faster incident reports if the proposals become law.",
+        "body_paragraphs": [
+          "The agency also proposes safety standards that independent organizations would test. These outside groups would check whether companies meet the state's requirements rather than leaving safety assessments entirely to the companies themselves.",
+          "For an immediate danger that a developer cannot or will not contain, the report recommends state authority to order the narrowest workable emergency intervention. It describes steps such as cutting a system's access before considering a wider shutdown."
+        ],
+        "claim_status": "reporting",
+        "limitation": "The report recommends legislative changes; it does not itself change California law.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "报告建议,缩短企业报告安全事件的时间。按照当时的加州法律，大多数重大安全事件报告期限为15天。"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "报告围绕四个方面给出立法建议：建立AI安全标准、强化独立验证组织的作用、扩大重大安全事件报告范围，以及完善严重AI危机的应对和紧急关停机制。"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "因此建议将大多数重大安全事件报告期限缩短至48小时，同时保留对迫在眉睫的灾难性风险事件实行24小时报告的要求。"
+          }
+        ]
+      }
     }
   }
 }
