@@ -4054,16 +4054,17 @@
       "kind": "news",
       "slug": "how-america-s-tax-code-subsidizes-artificial-intelligence",
       "path": "story/how-america-s-tax-code-subsidizes-artificial-intelligence/index.html",
-      "headline": "LSBR page says US tax benefits encourage company investment in AI",
+      "headline": "U.S. payroll taxes may favor AI over hiring, columnist argues",
       "original_headline": "How America's Tax Code Subsidizes Artificial Intelligence",
-      "deck": "It summarizes recent reporting but does not name the tax rules involved.",
-      "what_happened": "A London School of Business and Research (LSBR) page says recent reporting describes the United States tax code as supporting artificial intelligence (AI) development. It says tax benefits encourage companies to invest in AI technologies.",
-      "why_it_matters": "The page presents tax policy as one influence on where companies direct investment in AI.",
+      "deck": "Paul Krake says employer payroll taxes add to labor costs while companies avoid that charge when they buy software instead of employing a person.",
+      "what_happened": "In a Pasadena Now column, investment strategist Paul Krake argues that the U.S. tax system can encourage companies to replace workers with artificial intelligence (AI). Employers generally pay Social Security and Medicare payroll taxes on wages, but do not owe that payroll charge when they buy software instead.",
+      "why_it_matters": "Krake argues that a shift from wages toward AI-driven profits could weaken the tax base that funds Social Security and Medicare. He proposes lowering the tax penalty on employment and taxing corporate profits and dividends more consistently. These are his policy arguments, not a reported change in tax law.",
       "body_paragraphs": [
-        "The page credits Pasadena Now for the original reporting. It does not name the tax rules involved or explain how they work."
+        "For most employees below the Social Security wage ceiling, Krake says the employer pays 7.65% of wages in payroll taxes. In his example, a $100,000 job costs an employer another $7,650 in payroll tax. Buying a $100,000 AI system instead avoids that employer payroll charge at the point of substitution.",
+        "Krake cites fiscal 2025 figures showing individual income taxes at 51% of federal revenue and payroll taxes at 33%, while corporate income taxes contributed less than 9%. He argues that a tax system dependent on employment may collect less effectively if AI lets firms increase output without hiring at the same rate."
       ],
-      "for_humans": "",
-      "for_ai": "The page says US tax benefits can encourage companies to invest in artificial intelligence.",
+      "for_humans": "Krake argues that payroll taxes can make employing people more expensive than buying software and could weaken employment-funded social insurance if AI replaces jobs.",
+      "for_ai": "AI software can take on employee tasks without adding an employer payroll tax to the software purchase.",
       "human_direction": "none",
       "ai_direction": "gain",
       "human_label": "Context",
@@ -4072,15 +4073,15 @@
       "display_scope": "",
       "sources": [
         {
-          "publisher": "London School of Business and Research (LSBR)",
-          "headline": "How America's Tax Code Subsidizes Artificial Intelligence",
-          "url": "https://www.lsbr.uk/news/how-america-s-tax-code-subsidizes-artificial-intelligence",
+          "publisher": "Pasadena Now",
+          "headline": "How America’s Tax Code Subsidizes Artificial Intelligence",
+          "url": "https://www.pasadenanow.com/business/how-americas-tax-code-subsidizes-artificial-intelligence/",
           "date": "2026-11-27",
-          "language": "un"
+          "language": "en"
         }
       ],
       "source_count": 1,
-      "publisher": "London School of Business and Research (LSBR)",
+      "publisher": "Pasadena Now",
       "date": "2026-11-27",
       "display_date": "27 Nov 2026",
       "markets": [
@@ -4092,7 +4093,7 @@
       "reading_minutes": 1,
       "summary_basis": "AIEO summary",
       "claim_status": "reporting",
-      "limitation": "The supplied page does not identify the tax rules or explain how they work.",
+      "limitation": "This is Paul Krake’s opinion column. Its example illustrates a tax incentive; it does not establish actual job displacement.",
       "has_editorial": true,
       "access_recovery_validated": true,
       "edition": "2026-W48",
@@ -5548,10 +5549,10 @@
       "kind": "news",
       "slug": "sco-secretary-general-visits-sco-country-artificial-center-china",
       "path": "story/sco-secretary-general-visits-sco-country-artificial-center-china/index.html",
-      "headline": "SCO chief visits China’s AI cooperation center in Beijing",
+      "headline": "Shanghai Cooperation Organisation (SCO) chief visits China’s AI center",
       "original_headline": "SCO Secretary-General Visits the SCO Country Artificial Intelligence Application Cooperation Center in China",
       "deck": "Ermekbayev met director Pan Jingyu as the center outlined plans for joint projects and wider AI use.",
-      "what_happened": "On November 25, 2026, Shanghai Cooperation Organisation Secretary-General Ermekbayev visited the China–SCO Artificial Intelligence (AI) Application Cooperation Center in Beijing and met its director, Pan Jingyu. The SCO website said Ermekbayev praised China’s initiative to create the center and said it could deepen cooperation and exchanges of experience and technology.",
+      "what_happened": "On November 25, 2026, Shanghai Cooperation Organisation (SCO) Secretary-General Ermekbayev visited the China–SCO Artificial Intelligence (AI) Application Cooperation Center in Beijing and met its director, Pan Jingyu. The SCO website said Ermekbayev praised China’s initiative to create the center and said it could deepen cooperation and exchanges of experience and technology.",
       "why_it_matters": "The center says it wants to work with relevant agencies in SCO member states. It asked the SCO Secretariat to help identify specific AI needs and priority areas, including joint projects, training and possible regional branches.",
       "body_paragraphs": [
         "Pan described the center as a platform for practical cooperation between China and SCO countries, with a goal of putting joint projects into action and expanding AI use across fields.",
@@ -10514,8 +10515,8 @@
       "key": "event:2099d7c2-de37-447d-a9fd-cc09bfbe4d63",
       "event_id": "2099d7c2-de37-447d-a9fd-cc09bfbe4d63",
       "kind": "news",
-      "slug": "development-2099d7c2-de37-447d-a9fd-cc09bfbe4d63",
-      "path": "story/development-2099d7c2-de37-447d-a9fd-cc09bfbe4d63/index.html",
+      "slug": "guangzhou-symposium-puts-education-ai-research-learning-focus",
+      "path": "story/guangzhou-symposium-puts-education-ai-research-learning-focus/index.html",
       "headline": "Guangzhou Symposium Puts Education AI Research and Student Learning in Focus",
       "original_headline": "The Third International Symposium on Educational Artificial Intelligence (IWEAI 2026) was held in Guangzhou",
       "deck": "At IWEAI 2026, researchers discussed privacy, personalized learning and whether AI improves students’ learning or just their assignments.",
@@ -10564,7 +10565,11 @@
       "box_effects": {
         "ai": "none",
         "human": "none"
-      }
+      },
+      "legacy_paths": [
+        "story/development-2099d7c2-de37-447d-a9fd-cc09bfbe4d63/index.html"
+      ],
+      "url_slug_version": 1
     },
     {
       "key": "event:0a862222-3dde-4c49-96ad-28735b10daf9",

@@ -7814,6 +7814,25 @@
       },
       "output_sha256": "729dfff16127164268cb28ef1b4e8e6b7cd7169320c04c4390e71e19a6174c46",
       "policy": "brief-english-display-v1"
+    },
+    "cb6858818d735a0d1d92a2e41b9f1de7923b46f61373d7a3b7a9a8263057e4d4": {
+      "english": {
+        "0": "South China Normal University News Network",
+        "1": "South China Normal University News Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "9f4bb818479ab3f44540add5ccd62eac8f4a1c840af9e8b224ca8dfbe82044da",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
