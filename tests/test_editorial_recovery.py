@@ -102,13 +102,15 @@ class EditorialRecovery(unittest.TestCase):
         source={'source_number':1,'publisher':'Source','headline':'Article','evidence':'Complete source text.'}
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory);(root/'data/editorial').mkdir(parents=True)
-            (root/'data/editorial/retry-state.json').write_text(json.dumps({'same-input':{'attempts':1,'stage':'generation','last_code':'source_scope_review_failed'}}))
-            with patch.object(news,'ROOT',root),patch.object(news,'corrections',return_value={}),patch.object(news,'fixed_relationship',return_value={'axes':{'evidence_complete':True}}),patch.object(news,'source_payload',return_value=[source]),patch.object(news,'fingerprint',return_value='same-input'),patch.object(news,'version_valid',return_value=False):
-                selected,counts,_=news.candidates(release,sym,({}, {},{},{}))
-                self.assertTrue(selected[0]['blocked'])
-                self.assertEqual(counts['blocked_rejections'],1)
-                forced,_,_=news.candidates(release,sym,({}, {},{},{}),force=True)
-                self.assertFalse(forced[0]['blocked'])
+            for code in ('source_scope_review_failed','evidence_reading_budget_exceeded',
+                         'model_context_budget_exceeded','grounding_context_budget'):
+                (root/'data/editorial/retry-state.json').write_text(json.dumps({'same-input':{'attempts':1,'stage':'generation','last_code':code}}))
+                with self.subTest(code=code), patch.object(news,'ROOT',root),patch.object(news,'corrections',return_value={}),patch.object(news,'fixed_relationship',return_value={'axes':{'evidence_complete':True}}),patch.object(news,'source_payload',return_value=[source]),patch.object(news,'fingerprint',return_value='same-input'),patch.object(news,'version_valid',return_value=False):
+                    selected,counts,_=news.candidates(release,sym,({}, {},{},{}))
+                    self.assertTrue(selected[0]['blocked'])
+                    self.assertEqual(counts['blocked_rejections'],1)
+                    forced,_,_=news.candidates(release,sym,({}, {},{},{}),force=True)
+                    self.assertFalse(forced[0]['blocked'])
 
     def test_repair_selection_preserves_valid_public_summary_across_model_change(self):
         missing='00000000-0000-0000-0000-000000000001'
