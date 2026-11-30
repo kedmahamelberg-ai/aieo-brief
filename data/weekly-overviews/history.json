@@ -3,6 +3,131 @@
   "overviews": [
     {
       "schema_version": "aieo_weekly_overview_v1",
+      "release_id": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "display_date": "2026-11-29",
+      "path": "week-from-above/2026-w48/index.html",
+      "markets": {
+        "kind": "markets",
+        "eyebrow": "THE WEEK FROM ABOVE",
+        "title": "The weekly news review is being prepared",
+        "deck": "The review will appear when its sources and editorial checks are complete.",
+        "summary": "",
+        "scope_note": "",
+        "word_count": 0,
+        "reading_minutes": 1,
+        "image_path": "assets/weekly-overviews/east-fork-toklat.jpg",
+        "image_alt": "The East Fork of the Toklat River flowing through a wide mountain valley in Denali National Park and Preserve",
+        "image_caption": "East Fork of the Toklat River, Denali National Park and Preserve",
+        "image_credit": "NPS Photo / Tim Rains",
+        "image_source_url": "https://npgallery.nps.gov/AssetDetail/e6ee57ae-3522-4861-8d29-db16ab53d0bb",
+        "image_rights": "Public domain · Full Granting Rights",
+        "entries": [
+          {
+            "code": "CN",
+            "name": "China",
+            "count": 25,
+            "topic": "Rules And Rights",
+            "sentence": "China: the discovery stream centred most often on rules and rights, including “Chinese Academy Institute Hosts Session on AI-Era Infrastructure Policy.”",
+            "story": {
+              "headline": "Chinese Academy Institute Hosts Session on AI-Era Infrastructure Policy",
+              "path": "story/development-68bd39cf-e60b-40c9-8738-cb79420ecfe5/index.html",
+              "publisher": "casisd.cn",
+              "source_url": ""
+            }
+          },
+          {
+            "code": "US",
+            "name": "United States",
+            "count": 13,
+            "topic": "Rules And Rights",
+            "sentence": "United States: selected reporting leaned toward rules and rights, with “Researchers Integrate Quantum Circuits Into a 30 Billion-Parameter AI Model” as one visible signal.",
+            "story": {
+              "headline": "Researchers Integrate Quantum Circuits Into a 30 Billion-Parameter AI Model",
+              "path": "story/researchers-integrate-quantum-circuits-30-billion-parameter-ai-model/index.html",
+              "publisher": "The Quantum Insider",
+              "source_url": "https://thequantuminsider.com/2026/11/24/researchers-fit-quantum-circuits-into-a-30-billion-parameter-ai-model"
+            }
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "count": 18,
+            "topic": "Rules And Rights",
+            "sentence": "United Kingdom: selected reporting leaned toward rules and rights, with “LSBR Page Says Review Found AI Can Read Tiny Structural Patterns” as one visible signal.",
+            "story": {
+              "headline": "LSBR Page Says Review Found AI Can Read Tiny Structural Patterns",
+              "path": "story/lsbr-page-review-found-ai-can-structural-patterns/index.html",
+              "publisher": "London School of Business and Research (LSBR)",
+              "source_url": "https://www.lsbr.uk/news/review-finds-artificial-intelligence-surpasses-ninety-percent-accuracy-in-microstructure-analysis"
+            }
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "count": 15,
+            "topic": "Work And Skills",
+            "sentence": "France: the discovery stream centred most often on work and skills, including “Artificial Intelligence in Health. The Future of Our Brains: Are We….”",
+            "story": {
+              "headline": "Artificial Intelligence in Health. The Future of Our Brains: Are We Losing Our Minds?",
+              "path": "story/artificial-intelligence-health-future-our-brains-our-minds/index.html",
+              "publisher": "Université de Montpellier",
+              "source_url": "https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit"
+            }
+          },
+          {
+            "code": "CA",
+            "name": "Canada",
+            "count": 16,
+            "topic": "Work And Skills",
+            "sentence": "Canada: the discovery stream centred most often on work and skills, including “Concordia page warns chatbots can hinder learning without guidance.”",
+            "story": {
+              "headline": "Concordia page warns chatbots can hinder learning without guidance",
+              "path": "story/concordia-page-warns-chatbots-can-hinder-without-guidance/index.html",
+              "publisher": "Concordia University",
+              "source_url": "https://www.concordia.ca/research/apprentissage-performance/projets/theme-1-1.html"
+            }
+          }
+        ],
+        "active_market_count": 5,
+        "editorial_version": "kedma-weekly-v10",
+        "status": "pending",
+        "prose": [],
+        "papers": [],
+        "pending_reason": "sources_incomplete"
+      },
+      "research": {
+        "kind": "research",
+        "eyebrow": "THE RESEARCH COMPASS",
+        "title": "The weekly research review is being prepared",
+        "deck": "The review will appear when its sources and editorial checks are complete.",
+        "summary": "",
+        "scope_note": "",
+        "word_count": 0,
+        "reading_minutes": 1,
+        "image_path": "assets/weekly-overviews/milky-way-yellowstone.jpg",
+        "image_alt": "The Milky Way and stars reflected on a backcountry lake in Yellowstone National Park",
+        "image_caption": "Milky Way reflected over a backcountry lake, Yellowstone National Park",
+        "image_credit": "Neal Herbert / NPS",
+        "image_source_url": "https://npgallery.nps.gov/AssetDetail/2ef91b9f-ad6d-4c60-9a57-d2386724aeb7",
+        "image_rights": "Public domain · Full Granting Rights",
+        "papers": [],
+        "paper_count": 19,
+        "affiliation_verified_count": 17,
+        "editorial_version": "kedma-weekly-v10",
+        "status": "pending",
+        "prose": [],
+        "pending_reason": "generation_pending",
+        "input_hash": "166f4e1d1e39a2f9575cdc2cdab5b21bf21a57f065a465780cd5f3377544468f",
+        "attempts": 0
+      },
+      "editorial_version": "kedma-weekly-v10",
+      "editorial_status": "pending",
+      "content_sha256": "65490472594236acb45ccbc18d8c4be048e8e8c3fe6e7c6b2de1aa9627d971ae"
+    },
+    {
+      "schema_version": "aieo_weekly_overview_v1",
       "release_id": "2026-W47",
       "period_start": "2026-11-16",
       "period_end": "2026-11-22",
