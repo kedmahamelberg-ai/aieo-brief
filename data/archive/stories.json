@@ -2,6 +2,65 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "key": "event:cbc8b9e9-fe70-4848-8b17-b063449d9aac",
+      "event_id": "cbc8b9e9-fe70-4848-8b17-b063449d9aac",
+      "kind": "news",
+      "slug": "conference-leon-artificial-intelligence",
+      "path": "story/conference-leon-artificial-intelligence/index.html",
+      "headline": "December event in Paris will examine Pope Leo’s views on AI",
+      "original_headline": "Conference \"Leon and Artificial Intelligence",
+      "deck": "Le Christ Vert and Father Étienne Grenet invite participants to discuss AI ethics in person or on YouTube.",
+      "what_happened": "Le Christ Vert and Father Étienne Grenet are organizing an evening discussion of artificial intelligence (AI) and its ethical implications. The event notice schedules it for 10 December at 20:30 at Saint-Leu–Saint-Gilles church in Paris, with a live YouTube stream.",
+      "why_it_matters": "The organizers plan to examine five points from Pope Leo’s text Magnifica Humanitas, its ideas from the Bible and ways to put it into practice.",
+      "body_paragraphs": [
+        "The notice presents the evening as a discussion of what the text says, its ideas from the Bible and ways to apply them. It directs readers to Le Christ Vert’s Instagram account for more information."
+      ],
+      "for_humans": "The notice invites people to discuss ethical questions about AI in person or online.",
+      "for_ai": "",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "evidence_complete": true,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "Diocèse de Paris",
+          "headline": "Conference \"Leon and Artificial Intelligence",
+          "url": "https://dioceseparis.fr/conference-leon-et-l-intelligence.html",
+          "date": "2026-11-27",
+          "language": "fr"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "Diocèse de Paris",
+      "date": "2026-12-10",
+      "display_date": "Scheduled for 10 December 2026",
+      "markets": [
+        "FR"
+      ],
+      "market_label": "France",
+      "topic": "everyday",
+      "topic_label": "Everyday life",
+      "reading_minutes": 1,
+      "summary_basis": "Upcoming event notice",
+      "claim_status": "reporting",
+      "limitation": "",
+      "has_editorial": true,
+      "access_recovery_validated": true,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "box_effects": {
+        "ai": "none",
+        "human": "none"
+      },
+      "legacy_paths": [
+        "story/development-cbc8b9e9-fe70-4848-8b17-b063449d9aac/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "content_fingerprint": "acdcf466ba5e1c94448c2991a00abd42b14daf44b461cf28aa1bf7bee5bf1b4e",
       "creator": "Emily Dickinson",
       "creator_origin": "American",
@@ -2654,7 +2713,7 @@
       "ai_direction": "gain",
       "human_label": "Benefits and risks",
       "ai_label": "Benefits",
-      "evidence_complete": false,
+      "evidence_complete": true,
       "display_scope": "",
       "sources": [
         {
@@ -2714,7 +2773,7 @@
       "ai_direction": "none",
       "human_label": "Context",
       "ai_label": "Context",
-      "evidence_complete": false,
+      "evidence_complete": true,
       "display_scope": "",
       "sources": [
         {
@@ -2869,59 +2928,6 @@
       },
       "legacy_paths": [
         "story/development-0aec79b8-fbba-44c8-ba2c-d20803ec1534/index.html"
-      ],
-      "url_slug_version": 1
-    },
-    {
-      "key": "event:cbc8b9e9-fe70-4848-8b17-b063449d9aac",
-      "event_id": "cbc8b9e9-fe70-4848-8b17-b063449d9aac",
-      "kind": "news",
-      "slug": "conference-leon-artificial-intelligence",
-      "path": "story/conference-leon-artificial-intelligence/index.html",
-      "headline": "Conference \"Leon and Artificial Intelligence",
-      "original_headline": "Conference \"Leon and Artificial Intelligence",
-      "deck": "Original reporting at Diocèse de Paris. No checked Brief article is available yet.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
-      "for_humans": "",
-      "for_ai": "",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
-      "evidence_complete": true,
-      "display_scope": "",
-      "sources": [
-        {
-          "publisher": "Diocèse de Paris",
-          "headline": "Conference \"Leon and Artificial Intelligence",
-          "url": "https://dioceseparis.fr/conference-leon-et-l-intelligence.html",
-          "date": "2026-11-27",
-          "language": "fr"
-        }
-      ],
-      "source_count": 1,
-      "publisher": "Diocèse de Paris",
-      "date": "2026-11-27",
-      "display_date": "27 Nov 2026",
-      "markets": [
-        "FR"
-      ],
-      "market_label": "France",
-      "topic": "everyday",
-      "topic_label": "Everyday life",
-      "reading_minutes": 0,
-      "summary_basis": "Publisher headline",
-      "claim_status": "reporting",
-      "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
-      "edition": "2026-W48",
-      "period_start": "2026-11-23",
-      "period_end": "2026-11-29",
-      "legacy_paths": [
-        "story/development-cbc8b9e9-fe70-4848-8b17-b063449d9aac/index.html"
       ],
       "url_slug_version": 1
     },
