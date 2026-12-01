@@ -160,6 +160,23 @@ def source_ready_for_editorial(axes, readiness):
     return int(readiness.get('full_source_count') or 0) > 0
 
 
+def retain_withheld_news(old, current_keys, release_id):
+    """Preserve shared URLs when a source hold removes a current-edition item."""
+    retained = {}
+    for original in old:
+        item = copy.deepcopy(original)
+        if (item.get('kind') == 'news' and item.get('edition') == release_id
+                and item.get('key') not in current_keys):
+            item.update(headline='Story awaiting source review',
+                        deck='This story is being checked. Its source link remains available below.',
+                        what_happened='', why_it_matters='', body_paragraphs=[],
+                        for_humans='', for_ai='', summary='', has_editorial=False,
+                        evidence_complete=False, withdrawn=True, reading_minutes=0,
+                        human_direction='none', ai_direction='none',
+                        box_effects={'human': 'none', 'ai': 'none'}, limitation='')
+        retained[item['key']] = item
+    return retained
+
 def cards(release,sym,registry,readiness,editorial,preview=False,legacy_proofs=None):
     axesmap={r['event_id']:r for r in sym['evidence']}
     supplement_path=ROOT/'data/editorial/source-supplements.json'
@@ -433,7 +450,7 @@ def main():
             if not apply_reviewed_affiliations(item):
                 item['institutions']=clean_institutions(item.get('institutions'),item.get('authors'))
     current_keys={x['key'] for x in news}
-    allitems={x['key']:x for x in old if not (x.get('kind')=='news' and x.get('edition')==release['release_id'] and x['key'] not in current_keys)}
+    allitems=retain_withheld_news(old, current_keys, release['release_id'])
     governments=government_cards(ROOT)
     # Government publication is owned by its checked Monitor-derived cache.
     # Removed/corrected candidates must not survive in the general archive.
