@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-01T08:00:00+00:00",
-  "last_checked_at": "2026-12-01T08:23:25.381639+00:00",
+  "monitor_as_of": "2026-12-01T08:14:55+00:00",
+  "last_checked_at": "2026-12-01T08:38:22.755033+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2492,6 +2492,66 @@
       "summary": "Prime Minister Janez Janša met Pope Leo XIV at the Vatican to discuss Slovenia–Holy See relations and a possible agreement upgrade, urging the Holy See to appoint working-group members after Slovenia named its representatives. They also discussed AI ethics, peace, migration and the Western Balkans.",
       "body_paragraphs": [],
       "input_fingerprint": "6ca020e12d244eefed89ddb6a0a513b5acbff2664bca8c63fa30e2d9223bd281"
+    },
+    "b7127b0e69db7e1b5a39": {
+      "id": "b7127b0e69db7e1b5a39",
+      "country": "Germany",
+      "country_code": "DE",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressemitteilungen/pressemitteilungen/joint-statement-2463170",
+      "date": "2026-11-30",
+      "headline": "Germany and Italy commit to cooperation on EU defence readiness, migration, industrial value chains and industrial…",
+      "page_headline": "Germany and Italy commit to cooperation on EU defence readiness, migration, industrial value chains and industrial AI.",
+      "summary": "On 30 November 2026 in Rome, German Chancellor Friedrich Merz and Italian Prime Minister Giorgia Meloni welcomed progress on their January action plan and outlined closer cooperation, including digital and AI transformation and a planned joint quantum-technology and robotics call for early 2027.",
+      "body_paragraphs": [],
+      "input_fingerprint": "d88e2452dfd49f8809dc513253f61a7bb0284ea6a4c94fb5a1b137fcca51d7e8"
+    },
+    "5123aa95cceb875dfe0f": {
+      "id": "5123aa95cceb875dfe0f",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/11/statement-by-minister-miller-on-protecting-children-in-the-digital-age.html",
+      "date": "2026-11-30",
+      "headline": "Canada proposes online safety requirements for social media and AI chatbots to help protect children from…",
+      "page_headline": "Canada proposes online safety requirements for social media and AI chatbots to help protect children from digital harms.",
+      "summary": "On November 27, Minister Marc Miller discussed online harms to young people, including risks from AI and social media, with provincial and territorial counterparts. He updated them on the proposed Safe Social Media Act and proposed cooperation groups; neither was established.",
+      "body_paragraphs": [],
+      "input_fingerprint": "bf504e6f5a4feecaafa42b3481305f16975f906cb58ef707f99d2f30e74e1ef5"
+    },
+    "43b6af9e08776057cf76": {
+      "id": "43b6af9e08776057cf76",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+      "date": "2026-11-30",
+      "headline": "Canada reports an AI-enabled cyber breach affecting Global Affairs networks; services were restored after protective measures.",
+      "page_headline": "Canada reports an AI-enabled cyber breach affecting Global Affairs networks; services were restored after protective measures.",
+      "summary": "On November 30, 2026, Foreign Affairs Minister Anita Anand said Global Affairs Canada was investigating a NEXCOL system breach discovered November 25, apparently involving malicious actors using AI-enabled tools. Services were restored November 28; GAC is contacting affected users and consulting specialists.",
+      "body_paragraphs": [],
+      "input_fingerprint": "13d301ed4ff8372e458d17c67a3fcbcbc63be319686f98812496b19fe77825d3"
+    },
+    "be0a56b08b434894bc0a": {
+      "id": "be0a56b08b434894bc0a",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "date": "2026-11-30",
+      "headline": "Canada announced nearly $52 million for Ottawa-area businesses, including defence, security supply-chain, AI cyber-risk and food-production…",
+      "page_headline": "Canada announced nearly $52 million for Ottawa-area businesses, including defence, security supply-chain, AI cyber-risk and food-production projects.",
+      "summary": "On November 30, 2026, Minister Evan Solomon announced nearly $52 million in FedDev Ontario contributions for 25 Ottawa-area businesses and organizations, including projects using AI for literature reviews, cyber-risk analysis, intelligence and cyber defence, and video analytics.",
+      "body_paragraphs": [],
+      "input_fingerprint": "76c9db469d16ca33622aab561e4be7055e353b42712d3192e03ca16c6ba0cf8b"
+    },
+    "ed3d0baebbad45811a0c": {
+      "id": "ed3d0baebbad45811a0c",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/economic-development-quebec-regions/news/2026/11/government-of-canada-extends-and-enhances-its-commitment-to-economic-development-in-montreals-east-end.html",
+      "date": "2026-11-30",
+      "headline": "Canada extends Montréal East End development funding by $30 million, supporting SME growth, including defence and…",
+      "page_headline": "Canada extends Montréal East End development funding by $30 million, supporting SME growth, including defence and AI projects.",
+      "summary": "On November 30, 2026, Minister Mélanie Joly announced an additional $30 million for Montréal’s East End through March 31, 2029, extending ISEDMEE by two years; by September 30, 2026, it had funded 80 projects with $33.1 million, including SME projects involving artificial intelligence and productivity.",
+      "body_paragraphs": [],
+      "input_fingerprint": "14a93bcdd024940a27d11e68bbdd5c477ab1b9aa7a9124824a564fd0f20fe4b6"
     }
   },
   "checked": {
@@ -2699,7 +2759,12 @@
     "821f8ce01f76985583ed": "e6f16818d9587fcaab19588b1ab4d4c88dfa9ee51a67a0500aa480152dc99757",
     "9eb49bf55d20a7f6c733": "f26020f81f24a7d5bb2b85b7308d1d4a2be1594fde65fccc1a5174375de5e3d2",
     "3900cc5869efd3f37747": "acfab9873b70c5f83eefb0a955c6d1c5519c41804642ac2129a63d62a0726e36",
-    "af739d2a974d89ba8d4a": "6ca020e12d244eefed89ddb6a0a513b5acbff2664bca8c63fa30e2d9223bd281"
+    "af739d2a974d89ba8d4a": "6ca020e12d244eefed89ddb6a0a513b5acbff2664bca8c63fa30e2d9223bd281",
+    "b7127b0e69db7e1b5a39": "d88e2452dfd49f8809dc513253f61a7bb0284ea6a4c94fb5a1b137fcca51d7e8",
+    "5123aa95cceb875dfe0f": "bf504e6f5a4feecaafa42b3481305f16975f906cb58ef707f99d2f30e74e1ef5",
+    "43b6af9e08776057cf76": "13d301ed4ff8372e458d17c67a3fcbcbc63be319686f98812496b19fe77825d3",
+    "be0a56b08b434894bc0a": "76c9db469d16ca33622aab561e4be7055e353b42712d3192e03ca16c6ba0cf8b",
+    "ed3d0baebbad45811a0c": "14a93bcdd024940a27d11e68bbdd5c477ab1b9aa7a9124824a564fd0f20fe4b6"
   },
   "retry": {},
   "pending": 0,
