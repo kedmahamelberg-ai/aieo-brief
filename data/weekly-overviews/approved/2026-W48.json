@@ -1,0 +1,378 @@
+{
+  "release_id": "2026-W48",
+  "human_approved_at": "2026-12-01T06:22:57.125210+00:00",
+  "approved_by": "kedmahamelberg-ai",
+  "markets": {
+    "kind": "markets",
+    "eyebrow": "THE WEEK FROM ABOVE",
+    "title": "What We Learn When Tools Help and Challenge Us",
+    "deck": "This week begins with a hospital desk ringing as Grok Voice handles calls and helps book appointments, a concrete reminder that voices in systems can shift a day. In GB a priest writes about using ChatGPT as a thinking partner to challenge assumptions and grow faith.",
+    "summary": "This week begins with a hospital desk ringing as Grok Voice handles calls and helps book appointments, a concrete reminder that voices in systems can shift a day. In GB a priest writes about using ChatGPT as a thinking partner to challenge assumptions and grow faith. In CA the study involved 26 workers aged 22 to 35, who recorded their AI use for one week and then took part in interviews. In CN Shenzhen opens a materials AI institute to link AI design with lab experiments through MatBrain and Dr.Mind, a sign of moving AI from ideas to checks and proof. In FR a lawmaker urges councils and ministries to align digital tools for AI use, hoping that shared plans prevent duplication and ease learning for staff.",
+    "scope_note": "Five selected stories from five discovery markets.",
+    "word_count": 144,
+    "reading_minutes": 1,
+    "image_path": "assets/culture/fe3839aa0691afd7c52614dc.jpg",
+    "image_alt": "The Kiss of Peace and Justice",
+    "image_caption": "The Kiss of Peace and Justice",
+    "image_credit": "Laurent de La Hyre (French, 1606–1656) · Cleveland Museum of Art",
+    "image_source_url": "https://clevelandart.org/art/1971.102",
+    "image_rights": "CC0 image",
+    "entries": [
+      {
+        "code": "US",
+        "name": "United States",
+        "topic": "AI & technology",
+        "story": {
+          "path": "story/development-084b2aa1-9e60-4a01-884c-340915956860/index.html",
+          "headline": "Innovaccer adds Grok Voice to its healthcare phone system",
+          "publisher": "Fierce Healthcare"
+        }
+      },
+      {
+        "code": "CA",
+        "name": "Canada",
+        "topic": "Work & skills",
+        "story": {
+          "path": "story/development-02d0c2a9-d719-4767-92a4-409222477543/index.html",
+          "headline": "Study finds early-career workers use AI for support and learning",
+          "publisher": "Université de Montréal"
+        }
+      },
+      {
+        "code": "CN",
+        "name": "China",
+        "topic": "Science & research",
+        "story": {
+          "path": "story/development-11ea7de3-f5ce-49fe-9c37-ee74ab1a701e/index.html",
+          "headline": "Shenzhen opens institute to bring AI into materials research",
+          "publisher": "科学网,新闻"
+        }
+      },
+      {
+        "code": "FR",
+        "name": "France",
+        "topic": "Rules & rights",
+        "story": {
+          "path": "story/development-0a862222-3dde-4c49-96ad-28735b10daf9/index.html",
+          "headline": "French Council of State and Justice Ministry Asked to Coordinate Digital Tools",
+          "publisher": "Acteurs Publics"
+        }
+      },
+      {
+        "code": "GB",
+        "name": "United Kingdom",
+        "topic": "Everyday life",
+        "story": {
+          "path": "story/development-00b121b2-e29a-45b3-a717-83bf567214bb/index.html",
+          "headline": "Priest Says ChatGPT Helps Him Explore Ideas and Challenge Assumptions",
+          "publisher": "The Guardian"
+        }
+      }
+    ],
+    "active_market_count": 5,
+    "editorial_version": "kedma-weekly-v10",
+    "status": "ready",
+    "author": "Kedma Hamelberg",
+    "prose": [
+      [
+        {
+          "text": "This week begins with a hospital desk ringing as Grok Voice handles calls and helps book appointments, a concrete reminder that voices in systems can shift a day.",
+          "source_key": "event:084b2aa1-9e60-4a01-884c-340915956860",
+          "path": "story/development-084b2aa1-9e60-4a01-884c-340915956860/index.html"
+        },
+        {
+          "text": "In GB a priest writes about using ChatGPT as a thinking partner to challenge assumptions and grow faith.",
+          "source_key": "event:00b121b2-e29a-45b3-a717-83bf567214bb",
+          "path": "story/development-00b121b2-e29a-45b3-a717-83bf567214bb/index.html"
+        }
+      ],
+      [
+        {
+          "text": "In CA the study involved 26 workers aged 22 to 35, who recorded their AI use for one week and then took part in interviews.",
+          "source_key": "event:02d0c2a9-d719-4767-92a4-409222477543",
+          "path": "story/development-02d0c2a9-d719-4767-92a4-409222477543/index.html"
+        }
+      ],
+      [
+        {
+          "text": "In CN Shenzhen opens a materials AI institute to link AI design with lab experiments through MatBrain and Dr.Mind, a sign of moving AI from ideas to checks and proof.",
+          "source_key": "event:11ea7de3-f5ce-49fe-9c37-ee74ab1a701e",
+          "path": "story/development-11ea7de3-f5ce-49fe-9c37-ee74ab1a701e/index.html"
+        }
+      ],
+      [
+        {
+          "text": "In FR a lawmaker urges councils and ministries to align digital tools for AI use, hoping that shared plans prevent duplication and ease learning for staff.",
+          "source_key": "event:0a862222-3dde-4c49-96ad-28735b10daf9",
+          "path": "story/development-0a862222-3dde-4c49-96ad-28735b10daf9/index.html"
+        }
+      ]
+    ],
+    "source_hashes": {
+      "event:084b2aa1-9e60-4a01-884c-340915956860": "7f7b5bf99a6ac6613e849251cca2f19f6a33e63036493366ef6e05486555172c",
+      "event:02d0c2a9-d719-4767-92a4-409222477543": "a73b2e65235d313e06acc834d4655f3bb8defbec0ba210f6ea5dfe34a90c58b9",
+      "event:11ea7de3-f5ce-49fe-9c37-ee74ab1a701e": "e14cb7406ab6e8b2bdc832c13896ec8030e5b4dc2cc74fdf7c1503b73ea94523",
+      "event:0a862222-3dde-4c49-96ad-28735b10daf9": "76ac6821f76d3df81d11d67bd90c247e2ef1c296258c87828dca2720e5e02ebd",
+      "event:00b121b2-e29a-45b3-a717-83bf567214bb": "7bb78569e92ce00b2eed48d85f68a61eafd9d45c0ee9e4aa269fc606df3aa78a"
+    },
+    "image_key": "culture:fe3839aa0691afd7c52614dc",
+    "image_work_key": "476dc0cec0bc97f8412b1f07c3e12ee134e1d32f802929def92af40e688d45b7",
+    "image_reason": "The Kiss of Peace and Justice echoes steady cooperation between tools and people.",
+    "review_checks": {
+      "grounded": true,
+      "clear_high_school_language": true,
+      "coherent_prose": true,
+      "meaningful_connection": true,
+      "source_limits_preserved": true,
+      "no_invented_personal_experience": true,
+      "image_metaphor_supported": true
+    },
+    "human_approved": true
+  },
+  "research": {
+    "kind": "research",
+    "eyebrow": "THE RESEARCH COMPASS",
+    "title": "Where do patterns travel from cells to scenes in robots",
+    "deck": "A slide on a lab bench caught my eye this week as researchers compared patterns inside pathology images with gene activity that marks cells across organ sections. The study tested eight pathology models and found that these models scored higher on pattern tracking than three general image models, a detail that helps explain where the signals may travel next beyond task scores.",
+    "summary": "A slide on a lab bench caught my eye this week as researchers compared patterns inside pathology images with gene activity that marks cells across organ sections. The study tested eight pathology models and found that these models scored higher on pattern tracking than three general image models, a detail that helps explain where the signals may travel next beyond task scores. Meanwhile a separate look at robot learning shows that strong results can come from data and training choices, not only clever architecture. In clean test scenes the model reached ninety four point six percent on one task and seventy four point zero percent on another, with tests across multiple robots. The measurements invite careful interpretation about context and limits. What can be learned if the same approach is tried in real settings?",
+    "scope_note": "Two papers from this week. Publication status and reading scope are shown with the sources.",
+    "word_count": 159,
+    "reading_minutes": 1,
+    "image_path": "assets/culture/34ec102ce58daef092d0ff3e.jpg",
+    "image_alt": "Three female figures, folio 89 (verso), from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+    "image_caption": "Three female figures, folio 89 (verso), from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+    "image_credit": "Artist unknown · Cleveland Museum of Art",
+    "image_source_url": "https://clevelandart.org/art/1938.301.89.b",
+    "image_rights": "CC0 image",
+    "papers": [
+      {
+        "key": "paper:325ac19515b4f4e50a03db17",
+        "doi": "",
+        "arxiv_id": "2611.34930v1",
+        "original_headline": "A gene informed benchmark for BioScoring of pathology foundation models",
+        "url": "https://arxiv.org/abs/2611.34930v1",
+        "date": "2026-11-25",
+        "authors": [
+          "Paul Vilars",
+          "Vincent Quoc-Huy Trinh",
+          "Maria Vakalopoulou",
+          "Dimitris Samaras",
+          "Stergios Christodoulidis",
+          "Mahdi S. Hosseini"
+        ],
+        "institutions": [
+          "Mila - Quebec Artificial Intelligence Institute",
+          "Concordia University",
+          "Stony Brook University"
+        ],
+        "affiliation_source_url": "https://openalex.org/W7240097158",
+        "affiliation_checked_at": "2026-11-30T21:23:46.294010+00:00",
+        "affiliation_fallback_checked_at": "2026-11-29T21:40:07.968633+00:00",
+        "affiliation_fallback_version": "arxiv-author-v4",
+        "source_verified_at": "2026-11-29T21:40:07.968633+00:00",
+        "publisher": "arXiv",
+        "source": "arxiv",
+        "research_label": "Preprint",
+        "evidence_scope": "paper_text",
+        "access": "Open paper",
+        "journal_reference": "",
+        "metadata_sha256": "1e3d5e51158bcf7c7992a375fba382254b5547e6d8fdfdb3017041762e6326ed",
+        "pdf_url": "https://arxiv.org/pdf/2611.34930v1",
+        "has_editorial": true,
+        "headline": "Eight pathology image models tracked cell-marker patterns better than three general image models",
+        "deck": "Task scores show a model’s usefulness, but not which cell patterns its images represent.",
+        "what_happened": "In a preprint, researchers developed a way to compare image models with gene activity linked to 52 cell identities in the same tissue. They tested eight pathology models and three general image models. All eight pathology models scored higher than all three general models.",
+        "why_it_matters": "The comparison offers another way to examine which cell identities a model’s image patterns track, beyond scores on tasks such as sorting images into categories.",
+        "body_paragraphs": [
+          "The researchers compared patterns inside each model with the locations of genes that mark cells across 27 sections from 13 organs. Neither the models nor the pattern-finding method used those gene measurements for training.",
+          "The comparison can show which of its 52 defined cell identities a model’s patterns track. It complements task scores, but the study did not test whether these models improve medical decisions."
+        ],
+        "limitation": "The results cover 52 defined cell identities across 27 sections from 13 organs, not all cell types or tissues.",
+        "summary_basis": "Summary of the paper",
+        "reading_minutes": 1,
+        "pmc_reader_version": 0,
+        "claim_status": "study",
+        "summary_status": "ready",
+        "prompt_version": "aieo-brief-editorial-v3-whole-evidence-independent-axes",
+        "model_revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "editorial_engine_version": "aieo-editorial-runtime-v14-source-specific-news",
+        "research_reading_version": "paper-practitioner-v1",
+        "pdf_reader_version": 2,
+        "html_reader_version": 1,
+        "full_text_status": "read",
+        "full_text_retry_after": "2026-12-03",
+        "paper_text_sha256": "b8c665526a2283f1811959bae3e74a6480d88aa31eb70234beba622124a3eac9",
+        "paper_pages": 32,
+        "kind": "research",
+        "slug": "paper-325ac19515b4f4e50a03db17",
+        "path": "research/paper-325ac19515b4f4e50a03db17/index.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "publisher": "arXiv",
+            "headline": "A gene informed benchmark for BioScoring of pathology foundation models",
+            "url": "https://arxiv.org/abs/2611.34930v1",
+            "date": "2026-11-25",
+            "language": "en"
+          }
+        ],
+        "display_date": "25 Nov 2026",
+        "markets": [],
+        "market_label": "Research",
+        "topic": "research",
+        "topic_label": "Science & research",
+        "human_direction": "unresolved",
+        "ai_direction": "unresolved",
+        "for_humans": "",
+        "for_ai": "",
+        "human_label": "",
+        "ai_label": "",
+        "evidence_complete": false,
+        "display_scope": "",
+        "edition": "2026-11",
+        "label": "Preprint"
+      },
+      {
+        "key": "paper:b6700b4cd5f6000376de6800",
+        "doi": "",
+        "arxiv_id": "2611.37948v1",
+        "original_headline": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+        "url": "https://arxiv.org/abs/2611.37948v1",
+        "date": "2026-11-27",
+        "authors": [
+          "Yaobo Liang",
+          "Lin Luo",
+          "Chengtang Yao",
+          "Zhenhua Liu",
+          "Xi Chen",
+          "Sicheng Xu",
+          "Xingyuming Liu",
+          "Qingwen Yang",
+          "Huizhi Liang",
+          "Lingyu Kong",
+          "Zili Lin",
+          "Huanshuo Dong",
+          "Zhiyan Zhang",
+          "Qixiu Li",
+          "ZhiYuan Feng",
+          "Yuchen Lin",
+          "Yizhong Zhang",
+          "Hao Chen",
+          "Lijun Sun",
+          "Chenren Xu",
+          "Ziqing GU",
+          "Xin Jin",
+          "Baining Guo",
+          "Jiaolong Yang"
+        ],
+        "institutions": [
+          "Microsoft Research Asia Peking University Tsinghua University Eastern Institute of Tech., Ningbo"
+        ],
+        "affiliation_source_url": "https://arxiv.org/html/2611.37948v1",
+        "affiliation_checked_at": "2026-11-30T21:42:59.643312+00:00",
+        "affiliation_fallback_checked_at": "2026-11-30T21:42:59.643312+00:00",
+        "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
+        "source_verified_at": "2026-11-30T21:42:59.643312+00:00",
+        "publisher": "arXiv",
+        "source": "arxiv",
+        "research_label": "Preprint",
+        "evidence_scope": "paper_text",
+        "access": "Open paper",
+        "journal_reference": "",
+        "metadata_sha256": "720d47845fa7eb504b0f2991b13549a30082805e4ea5650281c23711b88d753f",
+        "pdf_url": "https://arxiv.org/pdf/2611.37948v1",
+        "has_editorial": true,
+        "headline": "Model scored 94.6% and 74.0% on two robot-task tests",
+        "deck": "Microsoft Research Asia tested a model that guides robot movements using images and instructions.",
+        "what_happened": "In a preprint, researchers reported scores of 94.6% on one robot-task test and 74.0% on another. The tests used randomized scenes after training with clean scenes. The paper also reports tests on three robots.",
+        "why_it_matters": "The results suggest complex model designs are not the only route to strong scores on these tests. The authors point to data and training choices as important.",
+        "body_paragraphs": [
+          "The model learned from recorded robot demonstrations and movement suggestions made from still images, using details such as where objects were in a scene.",
+          "Image-based suggestions do not show that a robot carried out a movement successfully. The authors describe them as a complement to recorded robot interaction, not a replacement."
+        ],
+        "limitation": "This is a preprint. The findings concern the reported benchmark tests and robot tasks.",
+        "summary_basis": "Summary of the paper",
+        "reading_minutes": 1,
+        "pmc_reader_version": 0,
+        "claim_status": "study",
+        "summary_status": "ready",
+        "prompt_version": "aieo-brief-editorial-v3-whole-evidence-independent-axes",
+        "model_revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "editorial_engine_version": "aieo-editorial-runtime-v14-source-specific-news",
+        "research_reading_version": "paper-practitioner-v1",
+        "pdf_reader_version": 2,
+        "html_reader_version": 1,
+        "full_text_status": "read",
+        "full_text_retry_after": "2026-12-07",
+        "paper_text_sha256": "757f87c3fb2b70627c3e7cb71b75cdb2181b741e80432afb34336f8a8c4fff5f",
+        "paper_pages": 30,
+        "kind": "research",
+        "slug": "paper-b6700b4cd5f6000376de6800",
+        "path": "research/paper-b6700b4cd5f6000376de6800/index.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "publisher": "arXiv",
+            "headline": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+            "url": "https://arxiv.org/abs/2611.37948v1",
+            "date": "2026-11-27",
+            "language": "en"
+          }
+        ],
+        "display_date": "27 Nov 2026",
+        "markets": [],
+        "market_label": "Research",
+        "topic": "research",
+        "topic_label": "Science & research",
+        "human_direction": "unresolved",
+        "ai_direction": "unresolved",
+        "for_humans": "",
+        "for_ai": "",
+        "human_label": "",
+        "ai_label": "",
+        "evidence_complete": false,
+        "display_scope": "",
+        "edition": "2026-11",
+        "label": "Preprint"
+      }
+    ],
+    "paper_count": 25,
+    "affiliation_verified_count": 22,
+    "editorial_version": "kedma-weekly-v10",
+    "status": "ready",
+    "author": "Kedma Hamelberg",
+    "prose": [
+      [
+        {
+          "text": "A slide on a lab bench caught my eye this week as researchers compared patterns inside pathology images with gene activity that marks cells across organ sections. The study tested eight pathology models and found that these models scored higher on pattern tracking than three general image models, a detail that helps explain where the signals may travel next beyond task scores.",
+          "source_key": "paper:325ac19515b4f4e50a03db17",
+          "path": "research/paper-325ac19515b4f4e50a03db17/index.html"
+        }
+      ],
+      [
+        {
+          "text": "Meanwhile a separate look at robot learning shows that strong results can come from data and training choices, not only clever architecture. In clean test scenes the model reached ninety four point six percent on one task and seventy four point zero percent on another, with tests across multiple robots. The measurements invite careful interpretation about context and limits. What can be learned if the same approach is tried in real settings?",
+          "source_key": "paper:b6700b4cd5f6000376de6800",
+          "path": "research/paper-b6700b4cd5f6000376de6800/index.html"
+        }
+      ]
+    ],
+    "source_hashes": {
+      "paper:325ac19515b4f4e50a03db17": "5462b6deda1815500e15ea22b3bb6b41eaef6bba025f7e4de2c3082ecf4a64af",
+      "paper:b6700b4cd5f6000376de6800": "45d08b479ee59a6a38c98db89704c614fc955d5cd6e079ca6c2547ac7d342450"
+    },
+    "image_key": "culture:34ec102ce58daef092d0ff3e",
+    "image_work_key": "5ae9d8784514d208aaa64689f0326f787f9808ac420ca5f0bfd31de69faca62f",
+    "image_reason": "An arcing landscape echoes the shift from pattern sense to living action.",
+    "review_checks": {
+      "grounded": true,
+      "clear_high_school_language": true,
+      "coherent_prose": true,
+      "meaningful_connection": true,
+      "source_limits_preserved": true,
+      "no_invented_personal_experience": true,
+      "image_metaphor_supported": true
+    },
+    "human_approved": true
+  }
+}
