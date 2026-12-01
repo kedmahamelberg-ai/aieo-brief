@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-01T07:01:21.970674+00:00",
-  "last_checked_at": "2026-12-01T07:08:35.209505+00:00",
+  "monitor_as_of": "2026-12-01T08:00:00+00:00",
+  "last_checked_at": "2026-12-01T08:23:25.381639+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2480,6 +2480,18 @@
       "summary": "An upcoming Qiushi article by Xi Jinping calls for stronger cyberspace governance under Party leadership, support for AI and big-data applications in cyberspace, safeguards against technology misuse and cyber/data-security risks, and international cooperation against cybercrime.",
       "body_paragraphs": [],
       "input_fingerprint": "acfab9873b70c5f83eefb0a955c6d1c5519c41804642ac2129a63d62a0726e36"
+    },
+    "af739d2a974d89ba8d4a": {
+      "id": "af739d2a974d89ba8d4a",
+      "country": "Slovenia",
+      "country_code": "SI",
+      "url": "https://www.gov.si/novice/2026-10-05-premier-jansa-pri-papezu-leonu-xiv-slovenijo-in-sveti-sedez-povezujejo-trdni-odnosi-in-sodelovanje/",
+      "date": "2026-10-05",
+      "headline": "Janša highlights ethical guidance for AI and discusses peace, migration and bilateral relations with Pope Leo…",
+      "page_headline": "Janša highlights ethical guidance for AI and discusses peace, migration and bilateral relations with Pope Leo XIV.",
+      "summary": "Prime Minister Janez Janša met Pope Leo XIV at the Vatican to discuss Slovenia–Holy See relations and a possible agreement upgrade, urging the Holy See to appoint working-group members after Slovenia named its representatives. They also discussed AI ethics, peace, migration and the Western Balkans.",
+      "body_paragraphs": [],
+      "input_fingerprint": "6ca020e12d244eefed89ddb6a0a513b5acbff2664bca8c63fa30e2d9223bd281"
     }
   },
   "checked": {
@@ -2686,7 +2698,8 @@
     "0ff89a61c8493a77c910": "6f814bde55becb0d127638f8d8b9460992c86777c1916fd7a939c8c2006fd923",
     "821f8ce01f76985583ed": "e6f16818d9587fcaab19588b1ab4d4c88dfa9ee51a67a0500aa480152dc99757",
     "9eb49bf55d20a7f6c733": "f26020f81f24a7d5bb2b85b7308d1d4a2be1594fde65fccc1a5174375de5e3d2",
-    "3900cc5869efd3f37747": "acfab9873b70c5f83eefb0a955c6d1c5519c41804642ac2129a63d62a0726e36"
+    "3900cc5869efd3f37747": "acfab9873b70c5f83eefb0a955c6d1c5519c41804642ac2129a63d62a0726e36",
+    "af739d2a974d89ba8d4a": "6ca020e12d244eefed89ddb6a0a513b5acbff2664bca8c63fa30e2d9223bd281"
   },
   "retry": {},
   "pending": 0,
