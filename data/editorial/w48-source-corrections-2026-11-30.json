@@ -176,6 +176,78 @@
         "display_date": "Scheduled for 10 December 2026",
         "summary_basis": "Upcoming event notice"
       }
+    },
+    {
+      "key": "event:7d5a4590-1b80-4d7e-a283-d36c553ecd1f",
+      "source_urls": [
+        "https://www.lsbr.uk/news/retail-artificial-intelligence-worker-protections"
+      ],
+      "reason": "The selected LSBR page is a career digest. Its credited Bitcoin Foundation original returns HTTP403. Indexed partial text is not a complete source reading.",
+      "after": {
+        "headline": "Retail AI worker-protection report awaits access to its full source",
+        "deck": "Full original unavailable (HTTP403). The stable page retains the credited source while the article awaits review.",
+        "sources": [
+          {
+            "publisher": "Bitcoin Foundation",
+            "headline": "AFL-CIO Calls for Worker Protections as Retail AI Shapes Hiring and Scheduling",
+            "url": "https://bitcoinfoundation.org/news/ai/afl-cio-calls-for-worker-protections-as-retail-ai-shapes-hiring-and-scheduling/",
+            "date": "",
+            "language": "en"
+          }
+        ],
+        "source_count": 1,
+        "what_happened": "",
+        "why_it_matters": "",
+        "body_paragraphs": [],
+        "for_humans": "",
+        "for_ai": "",
+        "human_direction": "none",
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "none",
+          "ai": "none"
+        },
+        "has_editorial": false,
+        "evidence_complete": false,
+        "withdrawn": true,
+        "summary_basis": "Full original unavailable (HTTP403)"
+      }
+    },
+    {
+      "key": "event:bd2416c5-dbbb-4584-b9a7-9562319792fd",
+      "source_urls": [
+        "https://www.lsbr.uk/news/nh-s-business-artificial-intelligence-changing-the-way-new-hampshire-businesses-operate-2"
+      ],
+      "reason": "The selected LSBR page is a career digest. The WMUR source has only a brief written introduction and an embedded video; direct retrieval returns HTTP451. The official YouTube description is not a complete transcript.",
+      "after": {
+        "headline": "New Hampshire AI interview awaits a complete transcript",
+        "deck": "Full video transcript unavailable. The stable page retains the credited source while the article awaits review.",
+        "sources": [
+          {
+            "publisher": "WMUR",
+            "headline": "NH's Business: Artificial intelligence changing the way New Hampshire businesses operate",
+            "url": "https://www.wmur.com/article/nh-business-segment-11292026/74556677",
+            "date": "",
+            "language": "en"
+          }
+        ],
+        "source_count": 1,
+        "what_happened": "",
+        "why_it_matters": "",
+        "body_paragraphs": [],
+        "for_humans": "",
+        "for_ai": "",
+        "human_direction": "none",
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "none",
+          "ai": "none"
+        },
+        "has_editorial": false,
+        "evidence_complete": false,
+        "withdrawn": true,
+        "summary_basis": "Full video transcript unavailable"
+      }
     }
   ]
 }
