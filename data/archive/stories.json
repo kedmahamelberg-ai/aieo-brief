@@ -3076,61 +3076,6 @@
       "withdrawn": true
     },
     {
-      "key": "event:f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2",
-      "event_id": "f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2",
-      "kind": "news",
-      "slug": "taiga-great-model",
-      "path": "story/taiga-great-model/index.html",
-      "headline": "Dongfeng described its Taiji AI model in a March filing announcement",
-      "original_headline": "Taiga Great Model",
-      "deck": "Dongfeng's dated account says its automotive AI system passed China's generative AI service filing in March 2026.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
-      "for_humans": "",
-      "for_ai": "",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
-      "evidence_complete": false,
-      "display_scope": "",
-      "sources": [
-        {
-          "publisher": "Dongfeng Motor",
-          "headline": "东风太极大模型通过国家生成式人工智能服务备案",
-          "url": "https://etp.dfmc.com.cn/xydt/002002/20260319/9ddb6de6-feec-44e6-bfa4-5229879bd429.html",
-          "date": "2026-03-19",
-          "language": "zh"
-        }
-      ],
-      "source_count": 1,
-      "publisher": "东风汽车集团有限公司",
-      "date": "2026-03-19",
-      "display_date": "19 March 2026",
-      "markets": [
-        "CN"
-      ],
-      "market_label": "China",
-      "topic": "technology",
-      "topic_label": "AI & technology",
-      "reading_minutes": 0,
-      "summary_basis": "Dated March 2026 announcement; no new W48 event",
-      "claim_status": "reporting",
-      "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
-      "edition": "2026-W48",
-      "period_start": "2026-11-23",
-      "period_end": "2026-11-29",
-      "legacy_paths": [
-        "story/development-f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2/index.html"
-      ],
-      "url_slug_version": 1,
-      "summary": "",
-      "withdrawn": true
-    },
-    {
       "key": "event:7d5a4590-1b80-4d7e-a283-d36c553ecd1f",
       "event_id": "7d5a4590-1b80-4d7e-a283-d36c553ecd1f",
       "kind": "news",
@@ -29244,62 +29189,6 @@
         "story/development-07a3fcca-1961-474c-9abf-cc9e8635cab8/index.html"
       ],
       "url_slug_version": 1
-    },
-    {
-      "key": "event:1000c6be-1e4b-487d-a990-7d87fe76533c",
-      "event_id": "1000c6be-1e4b-487d-a990-7d87fe76533c",
-      "kind": "news",
-      "slug": "artificial-intelligence-health-future-our-brains-our-minds",
-      "path": "story/artificial-intelligence-health-future-our-brains-our-minds/index.html",
-      "headline": "Montpellier University listed a 6 May discussion of AI in health",
-      "original_headline": "Artificial Intelligence in Health. The Future of Our Brains: Are We Losing Our Minds?",
-      "deck": "The archived event notice asks how AI may affect medical care, learning and clinical judgment.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
-      "for_humans": "",
-      "for_ai": "",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
-      "evidence_complete": false,
-      "display_scope": "",
-      "sources": [
-        {
-          "publisher": "Université de Montpellier",
-          "headline": "Intelligence artificielle en santé. Futur de nos cerveaux : perdons-nous l’esprit ?",
-          "url": "https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit",
-          "date": "2026-05-06",
-          "language": "fr"
-        }
-      ],
-      "source_count": 1,
-      "publisher": "Université de Montpellier",
-      "date": "2026-05-06",
-      "display_date": "6 May 2026",
-      "markets": [
-        "FR"
-      ],
-      "market_label": "France",
-      "topic": "everyday",
-      "topic_label": "Everyday life",
-      "reading_minutes": 0,
-      "summary_basis": "Archived event listing, 6 May 2026",
-      "claim_status": "reporting",
-      "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
-      "edition": "2026-W48",
-      "period_start": "2026-11-23",
-      "period_end": "2026-11-29",
-      "legacy_paths": [
-        "story/development-1000c6be-1e4b-487d-a990-7d87fe76533c/index.html"
-      ],
-      "url_slug_version": 1,
-      "summary": "",
-      "withdrawn": true,
-      "location_label": "Montpellier, France"
     },
     {
       "book_title": "Essays",
@@ -135230,6 +135119,117 @@
         "story/report-ai-model-hub-hugging-face-exploring-sale-at-13b-valuation-ed6bf134/index.html"
       ],
       "url_slug_version": 1
+    },
+    {
+      "key": "event:1000c6be-1e4b-487d-a990-7d87fe76533c",
+      "event_id": "1000c6be-1e4b-487d-a990-7d87fe76533c",
+      "kind": "news",
+      "slug": "artificial-intelligence-health-future-our-brains-our-minds",
+      "path": "story/artificial-intelligence-health-future-our-brains-our-minds/index.html",
+      "headline": "Montpellier University listed a 6 May discussion of AI in health",
+      "original_headline": "Artificial Intelligence in Health. The Future of Our Brains: Are We Losing Our Minds?",
+      "deck": "The archived event notice asks how AI may affect medical care, learning and clinical judgment.",
+      "what_happened": "",
+      "why_it_matters": "",
+      "body_paragraphs": [],
+      "for_humans": "",
+      "for_ai": "",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "evidence_complete": false,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "Université de Montpellier",
+          "headline": "Intelligence artificielle en santé. Futur de nos cerveaux : perdons-nous l’esprit ?",
+          "url": "https://www.umontpellier.fr/agenda/intelligence-artificielle-en-sante-futur-de-nos-cerveaux-perdons-nous-lesprit",
+          "date": "2026-05-06",
+          "language": "fr"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "Université de Montpellier",
+      "date": "2026-05-06",
+      "display_date": "6 May 2026",
+      "markets": [
+        "FR"
+      ],
+      "market_label": "France",
+      "topic": "everyday",
+      "topic_label": "Everyday life",
+      "reading_minutes": 0,
+      "summary_basis": "Archived event listing, 6 May 2026",
+      "claim_status": "reporting",
+      "limitation": "",
+      "has_editorial": false,
+      "access_recovery_validated": false,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "legacy_paths": [
+        "story/development-1000c6be-1e4b-487d-a990-7d87fe76533c/index.html"
+      ],
+      "url_slug_version": 1,
+      "summary": "",
+      "withdrawn": true,
+      "location_label": "Montpellier, France"
+    },
+    {
+      "key": "event:f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2",
+      "event_id": "f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2",
+      "kind": "news",
+      "slug": "taiga-great-model",
+      "path": "story/taiga-great-model/index.html",
+      "headline": "Dongfeng described its Taiji AI model in a March filing announcement",
+      "original_headline": "Taiga Great Model",
+      "deck": "Dongfeng's dated account says its automotive AI system passed China's generative AI service filing in March 2026.",
+      "what_happened": "",
+      "why_it_matters": "",
+      "body_paragraphs": [],
+      "for_humans": "",
+      "for_ai": "",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "evidence_complete": false,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "Dongfeng Motor",
+          "headline": "东风太极大模型通过国家生成式人工智能服务备案",
+          "url": "https://etp.dfmc.com.cn/xydt/002002/20260319/9ddb6de6-feec-44e6-bfa4-5229879bd429.html",
+          "date": "2026-03-19",
+          "language": "zh"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "东风汽车集团有限公司",
+      "date": "2026-03-19",
+      "display_date": "19 March 2026",
+      "markets": [
+        "CN"
+      ],
+      "market_label": "China",
+      "topic": "technology",
+      "topic_label": "AI & technology",
+      "reading_minutes": 0,
+      "summary_basis": "Dated March 2026 announcement; no new W48 event",
+      "claim_status": "reporting",
+      "limitation": "",
+      "has_editorial": false,
+      "access_recovery_validated": false,
+      "edition": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "legacy_paths": [
+        "story/development-f77b3b13-d2c3-4f5d-bbdf-ebcde59053e2/index.html"
+      ],
+      "url_slug_version": 1,
+      "summary": "",
+      "withdrawn": true
     }
   ]
 }
