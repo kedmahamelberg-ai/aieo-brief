@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-11-30T14:00:00+00:00",
-  "last_checked_at": "2026-11-30T15:08:19.106922+00:00",
+  "monitor_as_of": "2026-12-01T07:01:21.970674+00:00",
+  "last_checked_at": "2026-12-01T07:08:35.209505+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2468,6 +2468,18 @@
       "summary": "The White House calls for AI in mortgage risk assessment and property valuation to lower borrowing costs. If the federal regulator approves a pilot, Fannie Mae and Freddie Mac would use automated valuations to identify borrowers who may qualify to cancel mortgage insurance.",
       "body_paragraphs": [],
       "input_fingerprint": "f26020f81f24a7d5bb2b85b7308d1d4a2be1594fde65fccc1a5174375de5e3d2"
+    },
+    "3900cc5869efd3f37747": {
+      "id": "3900cc5869efd3f37747",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202611/30/content_WS6b0d2fbfc6d00ca5f9a0ea8e.html",
+      "date": "2026-11-30",
+      "headline": "Xi's article urges AI applications in cyberspace alongside safeguards against misuse and cyber/data-security risks.",
+      "page_headline": "Xi's article urges AI applications in cyberspace alongside safeguards against misuse and cyber/data-security risks.",
+      "summary": "An upcoming Qiushi article by Xi Jinping calls for stronger cyberspace governance under Party leadership, support for AI and big-data applications in cyberspace, safeguards against technology misuse and cyber/data-security risks, and international cooperation against cybercrime.",
+      "body_paragraphs": [],
+      "input_fingerprint": "acfab9873b70c5f83eefb0a955c6d1c5519c41804642ac2129a63d62a0726e36"
     }
   },
   "checked": {
@@ -2673,7 +2685,8 @@
     "c4435a8043de106526e4": "f7cd5ee59517ecae185983f4eba2d95094e61f950dd4cc2978bc14fc91d9dfc6",
     "0ff89a61c8493a77c910": "6f814bde55becb0d127638f8d8b9460992c86777c1916fd7a939c8c2006fd923",
     "821f8ce01f76985583ed": "e6f16818d9587fcaab19588b1ab4d4c88dfa9ee51a67a0500aa480152dc99757",
-    "9eb49bf55d20a7f6c733": "f26020f81f24a7d5bb2b85b7308d1d4a2be1594fde65fccc1a5174375de5e3d2"
+    "9eb49bf55d20a7f6c733": "f26020f81f24a7d5bb2b85b7308d1d4a2be1594fde65fccc1a5174375de5e3d2",
+    "3900cc5869efd3f37747": "acfab9873b70c5f83eefb0a955c6d1c5519c41804642ac2129a63d62a0726e36"
   },
   "retry": {},
   "pending": 0,
