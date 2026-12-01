@@ -3078,18 +3078,18 @@
         "2640ba02a2637d857b5569fd51da11f32ee6c56b625a7cc6e0f469204ad0b1fb"
       ],
       "draft": {
-        "editorial_headline": "Review examines AI tools for analysing materials images",
-        "editorial_deck": "Some systems score highly on identifying structures and defects, but training data and validation remain obstacles.",
-        "what_happened": "Bioengineer.org reports a review of ninety-three studies on artificial intelligence (AI) for analysing microscope images of materials. It compares AI with simpler methods of processing those images.",
-        "why_it_matters": "Several systems exceed ninety percent accuracy on particular image-labeling or defect-detection tasks. That is not a single accuracy score for every method or material.",
+        "editorial_headline": "Review compares AI tools for reading microscope images",
+        "editorial_deck": "The review describes promising results on spotting structures and defects in materials, alongside weaknesses in how systems are tested.",
+        "what_happened": "Bioengineer.org reports on a review of ninety-three studies about artificial intelligence (AI) and microscope images. Researchers examined tools for finding patterns and defects in materials.",
+        "why_it_matters": "Some systems scored above ninety percent on specific tests of finding structures or defects. The review also identifies limits in the images used to build the tools and in how results are checked.",
         "for_humans": "",
         "for_ai": "",
         "body_paragraphs": [
-          "The review favours using AI alongside simpler image-processing methods. People still need to mark the correct structures in training images, which takes time and expertise.",
-          "Testing methods differ across the studies. Some systems are trained on small datasets, which can make them unreliable when used on unfamiliar images. Computer-generated material structures also need checks against physical behaviour."
+          "AI learns from examples in which people have marked the structures or defects. Making those examples takes time and specialist knowledge. The review favours combining AI with simpler ways of processing images.",
+          "Small collections of images may leave a tool unreliable on unfamiliar samples. Testing methods also vary across studies. Patterns created by AI still need comparison with how real materials behave."
         ],
         "claim_status": "study",
-        "limitation": "Research remains concentrated on metals; the review calls for work on other materials.",
+        "limitation": "Most work concerns metals; the review calls for studies of other materials.",
         "support": [
           {
             "field": "editorial_headline",
