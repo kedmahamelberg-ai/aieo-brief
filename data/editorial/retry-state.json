@@ -1,20 +1,14 @@
 {
-  "5dbcfdc87205a78637f65234870f23b45b1b345518b7d09b9fc652991bad824c": {
+  "5f1f9e98678b09da021a05d2fc9bec9fbfd17a3933abdb5a52e532222df5b6f2": {
     "attempts": 1,
-    "last_attempt": "2026-12-01T00:15:51.634975+00:00",
+    "last_attempt": "2026-12-01T00:25:41.173113+00:00",
     "last_code": "source_scope_review_failed",
     "stage": "generation"
   },
-  "b1fa560736800ad751b8f88bd12828ffc52a995873c753181cb8fc8774346bea": {
+  "157561af3c5e5b75e9f0e2e7c441059312cee1b2721e7a3ff131db0ed2cf6fbf": {
     "attempts": 1,
-    "last_attempt": "2026-12-01T00:16:03.091910+00:00",
-    "last_code": "source_scope_review_failed",
-    "stage": "generation"
-  },
-  "4b91efc8c76a7d90018406d9c468a5ad95def50e6195fca4e1a5d5612549d0fc": {
-    "attempts": 1,
-    "last_attempt": "2026-12-01T00:16:23.007554+00:00",
-    "last_code": "source_scope_review_failed",
+    "last_attempt": "2026-12-01T00:25:56.342206+00:00",
+    "last_code": "claim_grounding_failed",
     "stage": "generation"
   }
 }
