@@ -1,7 +1,7 @@
 {
   "schema_version": "aieo_research_inputs_v1",
-  "period_start": "2026-11-24",
-  "period_end": "2026-11-30",
+  "period_start": "2026-11-25",
+  "period_end": "2026-12-01",
   "providers": [
     {
       "source": "arxiv",
@@ -21,40 +21,40 @@
   ],
   "affiliation_enrichment": [
     {
-      "key": "paper:3e10f15775e9c444897844c4",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 5
-    },
-    {
-      "key": "paper:9f07b5507053a296e1d2ad09",
+      "key": "paper:56a2bfbbb8780764e1c6da7e",
       "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 1
     },
     {
-      "key": "paper:22081b6a34782dee20bea36d",
+      "key": "paper:4476cda4c4d5144ebab25982",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 2
+    },
+    {
+      "key": "paper:29cfbcf915cabfde9e315bba",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 2
+    },
+    {
+      "key": "paper:74d5fbb04c41368a27b6ec16",
       "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 1
     },
     {
-      "key": "paper:0a57f920105a32d3d87c94f0",
-      "status": "not_matched",
-      "source_verified": true,
-      "institutions": 0
-    },
-    {
-      "key": "paper:b6700b4cd5f6000376de6800",
+      "key": "paper:937da7647762c2141f895c03",
       "status": "arxiv_authors",
       "source_verified": true,
-      "institutions": 1
+      "institutions": 4
     },
     {
-      "key": "paper:c0bbe3ec9273699fc955c82d",
-      "status": "source_reviewed",
+      "key": "paper:d253ee6f824cf27face94723",
+      "status": "arxiv_authors",
       "source_verified": true,
-      "institutions": 1
+      "institutions": 6
     },
     {
       "key": "paper:537a51c08ecce1586bd16b18",
@@ -100,7 +100,7 @@
     },
     {
       "key": "paper:3ffa2d84b6e20da2db465da1",
-      "status": "matched",
+      "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 1
     }
