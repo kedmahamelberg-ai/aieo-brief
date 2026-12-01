@@ -812,6 +812,77 @@
       ]
     },
     {
+      "id": "3900cc5869efd3f37747",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202611/30/content_WS6b0d2fbfc6d00ca5f9a0ea8e.html",
+      "date": "2026-11-30",
+      "headline": "Xi's article urges AI applications in cyberspace alongside safeguards against misuse and cyber/data-security risks.",
+      "page_headline": "China — Xi's article urges AI applications in cyberspace alongside safeguards against misuse and cyber/data-security risks.",
+      "summary": "An upcoming Qiushi article by Xi Jinping calls for stronger cyberspace governance under Party leadership, support for AI and big-data applications in cyberspace, safeguards against technology misuse and cyber/data-security risks, and international cooperation against cybercrime.",
+      "body_paragraphs": [],
+      "input_fingerprint": "acfab9873b70c5f83eefb0a955c6d1c5519c41804642ac2129a63d62a0726e36",
+      "page_description": "An upcoming Qiushi article by Xi Jinping calls for stronger cyberspace governance under Party leadership, support for AI and big-data applications in cyberspace, safeguards against technology misuse and cyber/data-security risks, and international cooperation against cybercrime.",
+      "announcement_paragraphs": [
+        "An upcoming Qiushi article by Xi Jinping calls for stronger cyberspace governance under Party leadership, support for AI and big-data applications in cyberspace, safeguards against technology misuse and cyber/data-security risks, and international cooperation against cybercrime."
+      ],
+      "key": "event:80df2ae2-0d89-5161-ad55-aebb0b32f3af",
+      "kind": "news",
+      "section": "governments",
+      "slug": "xi-s-article-urges-ai-applications-data-security-risks",
+      "path": "story/xi-s-article-urges-ai-applications-data-security-risks/index.html",
+      "deck": "An upcoming Qiushi article by Xi Jinping calls for stronger cyberspace governance under Party leadership, support for AI and big-data applications in cyberspace, safeguards against technology misuse and cyber/data-security risks, and international cooperation against cybercrime.",
+      "publisher": "Government of China",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of China",
+          "headline": "Official government announcement",
+          "url": "https://english.www.gov.cn/news/202611/30/content_WS6b0d2fbfc6d00ca5f9a0ea8e.html",
+          "date": "2026-11-30",
+          "language": ""
+        }
+      ],
+      "display_date": "30 Nov 2026",
+      "markets": [],
+      "market_label": "China",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · AI topic label",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-11",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "subjects": [
+          "Xi Jinping"
+        ],
+        "path": "assets/spotlight/xi.jpg",
+        "width": 166,
+        "height": 227,
+        "alt": "Xi Jinping at the G20 summit in Bali.",
+        "caption": "Archive photograph · Xi Jinping in Bali, November 2022.",
+        "credit": "The White House",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_2022_G20_Bali_Summit_%28cropped%29.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "274bda4e511844bb099c2682a620787a5c9182d2fcf1cddf963a24f09ed46b7f"
+      },
+      "show_feed_photo": true,
+      "legacy_paths": [
+        "story/government-80df2ae2-0d89-5161-ad55-aebb0b32f3af/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "book_title": "The Book of Tea",
       "content_fingerprint": "7aff8fc58cc86f012d08b7204549eda02c7215f41fb25fc3ebed00453f42af2b",
       "creator": "Kakuzō Okakura",
@@ -14704,7 +14775,7 @@
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "sha256": "274bda4e511844bb099c2682a620787a5c9182d2fcf1cddf963a24f09ed46b7f"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-5c45a692-4890-5e52-8c00-b95cb4d48baf/index.html"
       ],
