@@ -166,7 +166,7 @@ def retain_withheld_news(old, current_keys, release_id):
     for original in old:
         item = copy.deepcopy(original)
         if (item.get('kind') == 'news' and item.get('edition') == release_id
-                and item.get('key') not in current_keys):
+                and item.get('key') not in current_keys and not item.get('withdrawn')):
             item.update(headline='Story awaiting source review',
                         deck='This story is being checked. Its source link remains available below.',
                         what_happened='', why_it_matters='', body_paragraphs=[],
