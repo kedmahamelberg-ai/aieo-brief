@@ -3000,6 +3000,114 @@
           }
         ]
       }
+    },
+    "b2297c59-ae73-4d04-9100-a70bebed3772": {
+      "evidence_sha256": [
+        "ff1ea73676b515b7ae253fb6780351fad7318fe72bd2187ce9a37b61834c402e"
+      ],
+      "draft": {
+        "editorial_headline": "Opinion: Assess students’ reasoning as AI changes university work",
+        "editorial_deck": "Mahmoud Mousa proposes grading how students reach an answer, alongside the work they submit.",
+        "what_happened": "In Al-Fanar Media, Mahmoud Mousa argues that universities should change assessment as artificial intelligence (AI) makes polished assignments easier to produce. He is an associate professor at Heriot-Watt University Dubai.",
+        "why_it_matters": "A convincing answer may conceal weak understanding. Mousa wants teachers to examine drafts, decisions and explanations.",
+        "for_humans": "",
+        "for_ai": "",
+        "body_paragraphs": [
+          "He proposes applied projects and short oral assessments alongside written work. Clear grading and support for different communication needs would make this approach more inclusive.",
+          "Students should also check AI-generated code, maths and research summaries for errors. His proposal puts critical judgment and intellectual independence at the centre of assessment."
+        ],
+        "claim_status": "opinion",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "Assessments should focus more on the process"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "digital tools capable of drafting essays"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "do not necessarily reflect how deeply a student understands"
+          }
+        ]
+      }
+    },
+    "cec0322a-9428-4b63-bf92-90897c8cb3af": {
+      "evidence_sha256": [
+        "87654d5d5736b3799dd6c94521d903ec5738be9a760aba241667f160e0ba57d7"
+      ],
+      "draft": {
+        "editorial_headline": "Opinion: Rachel Miner urges investment in AI for peace",
+        "editorial_deck": "The nonprofit founder calls for AI that supports humanitarian aid and conflict prevention, while warning about surveillance.",
+        "what_happened": "Rachel Miner argues in Deseret News that artificial intelligence (AI) should serve peace rather than conflict. Miner founded Bellwether International, a nonprofit working to prevent genocide.",
+        "why_it_matters": "She says the direction of AI depends on deliberate choices by innovators, investors and public institutions.",
+        "for_humans": "",
+        "for_ai": "",
+        "body_paragraphs": [
+          "Miner describes founders proposing technology for aid delivery and genocide prevention. She urges universities, governments and religious leaders to support such work.",
+          "She also warns that private conversations, social posts and online tracking can feed mass surveillance. Her argument combines support for peaceful AI uses with caution about sharing personal information."
+        ],
+        "claim_status": "opinion",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "harness artificial intelligence for war and conflict"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "harness its power for good"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "incentivize innovators, entrepreneurs, students"
+          }
+        ]
+      }
+    },
+    "e9d65f80-9613-47c8-b86f-499f88ced1cf": {
+      "evidence_sha256": [
+        "2640ba02a2637d857b5569fd51da11f32ee6c56b625a7cc6e0f469204ad0b1fb"
+      ],
+      "draft": {
+        "editorial_headline": "Review examines AI tools for analysing materials images",
+        "editorial_deck": "Some systems score highly on identifying structures and defects, but training data and validation remain obstacles.",
+        "what_happened": "Bioengineer.org reports a review of ninety-three studies on artificial intelligence (AI) for analysing microscope images of materials. It compares newer AI methods with simpler image-processing tools.",
+        "why_it_matters": "Several systems exceed ninety percent accuracy on particular image-labeling or defect-detection tasks. That is not a single accuracy score for every method or material.",
+        "for_humans": "",
+        "for_ai": "",
+        "body_paragraphs": [
+          "The review favours combinations of AI and conventional processing. It describes expert labelling as a bottleneck and warns that limited datasets can make systems unreliable on unfamiliar images.",
+          "Testing quality also varies. Some studies use stronger repeated evaluations, while others offer limited checks. Models that generate artificial material structures still need validation against physical behaviour."
+        ],
+        "claim_status": "study",
+        "limitation": "This account follows Bioengineer’s report of the review, rather than a separate reading of the research paper.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "microstructural segmentation and surface defect detection"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "93 studies met all systematic inclusion criteria"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "above ninety percent"
+          }
+        ]
+      }
     }
   }
 }

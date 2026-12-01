@@ -89,7 +89,10 @@ def fixed_relationship(row):
 
 def editorial_source_fingerprint(event, relationship):
     """Bind reuse to the full public event and its source/axis provenance."""
-    return digest({'event': event, 'relationship': relationship})
+    # A private drafting hint is not part of the public source identity.
+    # Including it makes an accepted seeded article disappear on the next edition.
+    public_event = {key: value for key, value in event.items() if key != 'draft_seed'}
+    return digest({'event': public_event, 'relationship': relationship})
 
 def safe_url(value, allow_mail=False, allow_http=False):
     value=str(value or '').strip()
