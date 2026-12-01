@@ -3008,7 +3008,7 @@
       "draft": {
         "editorial_headline": "Opinion: Assess students’ reasoning as AI changes university work",
         "editorial_deck": "Mahmoud Mousa proposes grading how students reach an answer, alongside the work they submit.",
-        "what_happened": "In Al-Fanar Media, Mahmoud Mousa argues that universities should change assessment as artificial intelligence (AI) makes polished assignments easier to produce. He is an associate professor at Heriot-Watt University Dubai.",
+        "what_happened": "In Al-Fanar Media, Mahmoud Mousa proposes changes to university assessment. Artificial intelligence (AI) tools can draft essays, solve maths problems and write code. Mousa is an associate professor at Heriot-Watt University Dubai.",
         "why_it_matters": "A convincing answer may conceal weak understanding. Mousa wants teachers to examine drafts, decisions and explanations.",
         "for_humans": "",
         "for_ai": "",
@@ -3039,7 +3039,7 @@
     },
     "cec0322a-9428-4b63-bf92-90897c8cb3af": {
       "evidence_sha256": [
-        "87654d5d5736b3799dd6c94521d903ec5738be9a760aba241667f160e0ba57d7"
+        "749d33ad9c1c1817c36184eb14adf0b072a05cecae8ac30b47ffe0cd7b6b9e40"
       ],
       "draft": {
         "editorial_headline": "Opinion: Rachel Miner urges investment in AI for peace",
@@ -3080,16 +3080,16 @@
       "draft": {
         "editorial_headline": "Review examines AI tools for analysing materials images",
         "editorial_deck": "Some systems score highly on identifying structures and defects, but training data and validation remain obstacles.",
-        "what_happened": "Bioengineer.org reports a review of ninety-three studies on artificial intelligence (AI) for analysing microscope images of materials. It compares newer AI methods with simpler image-processing tools.",
+        "what_happened": "Bioengineer.org reports a review of ninety-three studies on artificial intelligence (AI) for analysing microscope images of materials. It compares AI with simpler methods of processing those images.",
         "why_it_matters": "Several systems exceed ninety percent accuracy on particular image-labeling or defect-detection tasks. That is not a single accuracy score for every method or material.",
         "for_humans": "",
         "for_ai": "",
         "body_paragraphs": [
-          "The review favours combinations of AI and conventional processing. It describes expert labelling as a bottleneck and warns that limited datasets can make systems unreliable on unfamiliar images.",
-          "Testing quality also varies. Some studies use stronger repeated evaluations, while others offer limited checks. Models that generate artificial material structures still need validation against physical behaviour."
+          "The review favours using AI alongside simpler image-processing methods. People still need to mark the correct structures in training images, which takes time and expertise.",
+          "Testing methods differ across the studies. Some systems are trained on small datasets, which can make them unreliable when used on unfamiliar images. Computer-generated material structures also need checks against physical behaviour."
         ],
         "claim_status": "study",
-        "limitation": "This account follows Bioengineer’s report of the review, rather than a separate reading of the research paper.",
+        "limitation": "Research remains concentrated on metals; the review calls for work on other materials.",
         "support": [
           {
             "field": "editorial_headline",
