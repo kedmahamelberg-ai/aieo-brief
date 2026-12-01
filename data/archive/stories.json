@@ -1560,33 +1560,31 @@
       "kind": "news",
       "slug": "lsbr-page-review-found-ai-can-structural-patterns",
       "path": "story/lsbr-page-review-found-ai-can-structural-patterns/index.html",
-      "headline": "LSBR Page Says Review Found AI Can Read Tiny Structural Patterns",
-      "original_headline": "Review Finds Artificial Intelligence Surpasses Ninety Percent...",
-      "deck": "The page credits Bioengineer.org with reporting the review’s finding and links it to technical work involving precise structural checks.",
-      "what_happened": "A London School of Business and Research (LSBR) page says a review published by Bioengineer.org reported high accuracy by artificial intelligence (AI) systems in microstructure analysis. That term means examining very small details in a material or other structure.",
-      "why_it_matters": "The page connects the reported finding to work that relies on precise structural checks. It predicts that jobs focused on manual interpretation may fade, while roles combining subject knowledge with AI oversight may grow.",
-      "body_paragraphs": [
-        "The LSBR page describes the finding as part of a shift toward data-based decisions in technical work. It also advises workers to build data skills and learn to check AI results."
-      ],
-      "for_humans": "The page predicts manual interpretation jobs may fade, while roles combining subject knowledge with AI oversight may grow.",
-      "for_ai": "The reported review finding suggests AI systems can interpret complex patterns in very small structural details.",
-      "human_direction": "mixed",
-      "ai_direction": "gain",
-      "human_label": "Benefits and risks",
-      "ai_label": "Benefits",
+      "headline": "Review Finds Artificial Intelligence Surpasses Ninety Percent Accuracy in Microstructure Analysis",
+      "original_headline": "Review Finds Artificial Intelligence Surpasses Ninety Percent Accuracy in Microstructure Analysis",
+      "deck": "Original reporting at Bioengineer.org. No checked Brief article is available yet.",
+      "what_happened": "",
+      "why_it_matters": "",
+      "body_paragraphs": [],
+      "for_humans": "",
+      "for_ai": "",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
         {
-          "publisher": "London School of Business and Research (LSBR)",
-          "headline": "Review Finds Artificial Intelligence Surpasses Ninety Percent...",
-          "url": "https://www.lsbr.uk/news/review-finds-artificial-intelligence-surpasses-ninety-percent-accuracy-in-microstructure-analysis",
+          "publisher": "Bioengineer.org",
+          "headline": "Review Finds Artificial Intelligence Surpasses Ninety Percent Accuracy in Microstructure Analysis",
+          "url": "https://bioengineer.org/review-finds-artificial-intelligence-surpasses-ninety-percent-accuracy-in-microstructure-analysis/",
           "date": "2026-11-29",
-          "language": "un"
+          "language": "en"
         }
       ],
       "source_count": 1,
-      "publisher": "London School of Business and Research (LSBR)",
+      "publisher": "Bioengineer.org",
       "date": "2026-11-29",
       "display_date": "29 Nov 2026",
       "markets": [
@@ -1595,81 +1593,17 @@
       "market_label": "United Kingdom",
       "topic": "work",
       "topic_label": "Work & skills",
-      "reading_minutes": 1,
-      "summary_basis": "AIEO summary",
+      "reading_minutes": 0,
+      "summary_basis": "Publisher headline",
       "claim_status": "reporting",
-      "limitation": "The supplied LSBR page does not explain how the review measured accuracy.",
-      "has_editorial": true,
-      "access_recovery_validated": true,
+      "limitation": "",
+      "has_editorial": false,
+      "access_recovery_validated": false,
       "edition": "2026-W48",
       "period_start": "2026-11-23",
       "period_end": "2026-11-29",
-      "box_effects": {
-        "ai": "gain",
-        "human": "mixed"
-      },
       "legacy_paths": [
         "story/development-e9d65f80-9613-47c8-b86f-499f88ced1cf/index.html"
-      ],
-      "url_slug_version": 1
-    },
-    {
-      "key": "event:bd2416c5-dbbb-4584-b9a7-9562319792fd",
-      "event_id": "bd2416c5-dbbb-4584-b9a7-9562319792fd",
-      "kind": "news",
-      "slug": "lsbr-new-hampshire-businesses-bringing-ai-daily-work",
-      "path": "story/lsbr-new-hampshire-businesses-bringing-ai-daily-work/index.html",
-      "headline": "LSBR Says New Hampshire Businesses Are Bringing AI Into Daily Work",
-      "original_headline": "NH's Business: Artificial Intelligence Changing the Way N...",
-      "deck": "The business school’s page summarizes WMUR reporting and says firms are using AI to streamline work and support decisions.",
-      "what_happened": "London School of Business and Research (LSBR) says a WMUR report described New Hampshire businesses increasingly using artificial intelligence (AI) to streamline work, support decisions and improve efficiency. LSBR’s summary says these tools are moving from experiments toward wider use.",
-      "why_it_matters": "The summary presents AI use as a way for businesses to stay competitive. It also advises workers to build AI and data skills, but that advice is LSBR’s, not a reported finding about workers.",
-      "body_paragraphs": [
-        "LSBR describes traditional management practices as being supplemented or replaced by automated systems that use data. It also argues that workers who can connect technical tools with business planning may help companies improve efficiency.",
-        "The supplied page is LSBR’s summary of WMUR reporting, not the original WMUR story. Its career advice and claims about business adoption are presented here as LSBR’s account."
-      ],
-      "for_humans": "LSBR says workers who can use AI and interpret its results could become more valuable to employers.",
-      "for_ai": "The summary says New Hampshire businesses are using AI for work and decision-making, potentially widening its business use.",
-      "human_direction": "gain",
-      "ai_direction": "gain",
-      "human_label": "Benefits",
-      "ai_label": "Benefits",
-      "evidence_complete": false,
-      "display_scope": "",
-      "sources": [
-        {
-          "publisher": "London School of Business and Research (LSBR)",
-          "headline": "NH's Business: Artificial Intelligence Changing the Way N...",
-          "url": "https://www.lsbr.uk/news/nh-s-business-artificial-intelligence-changing-the-way-new-hampshire-businesses-operate-2",
-          "date": "2026-11-29",
-          "language": "un"
-        }
-      ],
-      "source_count": 1,
-      "publisher": "London School of Business and Research (LSBR)",
-      "date": "2026-11-29",
-      "display_date": "29 Nov 2026",
-      "markets": [
-        "GB"
-      ],
-      "market_label": "United Kingdom",
-      "topic": "business",
-      "topic_label": "Business & investment",
-      "reading_minutes": 1,
-      "summary_basis": "AIEO summary",
-      "claim_status": "reporting",
-      "limitation": "The supplied source is LSBR’s summary of WMUR reporting; the original WMUR story is not included.",
-      "has_editorial": true,
-      "access_recovery_validated": true,
-      "edition": "2026-W48",
-      "period_start": "2026-11-23",
-      "period_end": "2026-11-29",
-      "box_effects": {
-        "ai": "gain",
-        "human": "gain"
-      },
-      "legacy_paths": [
-        "story/development-bd2416c5-dbbb-4584-b9a7-9562319792fd/index.html"
       ],
       "url_slug_version": 1
     },
@@ -2699,33 +2633,31 @@
       "kind": "news",
       "slug": "london-school-business-research-summarizes-opinion-ai-work",
       "path": "story/london-school-business-research-summarizes-opinion-ai-work/index.html",
-      "headline": "London School of Business and Research summarizes opinion on AI and work",
-      "original_headline": "Opinion: Finding Hope in Artificial Intelligence",
-      "deck": "The Deseret News opinion says working with AI could boost productivity and open new opportunities.",
-      "what_happened": "London School of Business and Research summarizes a Deseret News opinion about artificial intelligence (AI) and work. The opinion argues that treating AI as a tool people can work alongside may help professionals handle workplace change and extend human abilities.",
-      "why_it_matters": "The opinion urges readers to look beyond fears of automation. It predicts that professionals who adapt may thrive, while those who resist could fall behind.",
-      "body_paragraphs": [
-        "The opinion also recommends developing skills such as critical thinking, emotional intelligence and oversight. It encourages professionals to find tasks AI could help with and keep learning about ethical questions in their field."
-      ],
-      "for_humans": "Professionals who adapt to working with AI may thrive, while those who resist could risk becoming outdated, the opinion predicts.",
-      "for_ai": "Working alongside people could help AI support productivity and extend human abilities, the opinion argues.",
-      "human_direction": "mixed",
-      "ai_direction": "gain",
-      "human_label": "Benefits and risks",
-      "ai_label": "Benefits",
+      "headline": "Opinion: Harness AI for peace, not conflict",
+      "original_headline": "Opinion: Harness AI for peace, not conflict",
+      "deck": "Original reporting at Deseret News. No checked Brief article is available yet.",
+      "what_happened": "",
+      "why_it_matters": "",
+      "body_paragraphs": [],
+      "for_humans": "",
+      "for_ai": "",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
         {
-          "publisher": "London School of Business and Research (LSBR)",
-          "headline": "Opinion: Finding Hope in Artificial Intelligence",
-          "url": "https://www.lsbr.uk/news/opinion-finding-hope-in-artificial-intelligence",
+          "publisher": "Deseret News",
+          "headline": "Opinion: Harness AI for peace, not conflict",
+          "url": "https://www.deseret.com/opinion/2026/11/28/hope-in-artificial-intelligence/",
           "date": "2026-11-28",
-          "language": "un"
+          "language": "en"
         }
       ],
       "source_count": 1,
-      "publisher": "London School of Business and Research (LSBR)",
+      "publisher": "Deseret News",
       "date": "2026-11-28",
       "display_date": "28 Nov 2026",
       "markets": [
@@ -2734,19 +2666,15 @@
       "market_label": "United Kingdom",
       "topic": "work",
       "topic_label": "Work & skills",
-      "reading_minutes": 1,
-      "summary_basis": "AIEO summary",
-      "claim_status": "opinion",
-      "limitation": "The supplied page summarizes the Deseret News opinion; its full text is not included.",
-      "has_editorial": true,
-      "access_recovery_validated": true,
+      "reading_minutes": 0,
+      "summary_basis": "Publisher headline",
+      "claim_status": "reporting",
+      "limitation": "",
+      "has_editorial": false,
+      "access_recovery_validated": false,
       "edition": "2026-W48",
       "period_start": "2026-11-23",
       "period_end": "2026-11-29",
-      "box_effects": {
-        "ai": "gain",
-        "human": "mixed"
-      },
       "legacy_paths": [
         "story/development-cec0322a-9428-4b63-bf92-90897c8cb3af/index.html"
       ],
@@ -2758,16 +2686,13 @@
       "kind": "news",
       "slug": "universities-rethink-assessment-ai-generated-content-becomes-more-common",
       "path": "story/universities-rethink-assessment-ai-generated-content-becomes-more-common/index.html",
-      "headline": "Universities Rethink Assessment as AI-Generated Content Becomes More Common",
-      "original_headline": "How Artificial Intelligence Is Reshaping University Assessments",
-      "deck": "LSBR’s page, credited to Al-Fanar Media, says universities are putting more weight on students’ reasoning and work process.",
-      "what_happened": "A page published by the London School of Business and Research (LSBR), credited to Al-Fanar Media, says artificial intelligence (AI) is changing how universities assess student work. It says universities are reconsidering traditional exams as AI-generated content becomes more common, with greater attention to students’ reasoning, process and understanding.",
-      "why_it_matters": "The shift described could change what university students are asked to show: not only a final answer, but their own thinking and how they reached it.",
-      "body_paragraphs": [
-        "The page says educators are designing assessments to check for human understanding rather than judging work only by its final output. It also describes a broader trend toward checking skills and original thinking in academic and professional qualifications.",
-        "In a career section, the page argues that critical thinking, ethical judgment and complex problem-solving are becoming more valuable. It advises workers to learn how to check and improve AI-generated insights."
-      ],
-      "for_humans": "University students may be assessed on their reasoning and work process, as well as their final answers.",
+      "headline": "How Artificial Intelligence Is Reshaping University Assessment",
+      "original_headline": "How Artificial Intelligence Is Reshaping University Assessment",
+      "deck": "Original reporting at Al-Fanar Media. No checked Brief article is available yet.",
+      "what_happened": "",
+      "why_it_matters": "",
+      "body_paragraphs": [],
+      "for_humans": "",
       "for_ai": "",
       "human_direction": "none",
       "ai_direction": "none",
@@ -2777,15 +2702,15 @@
       "display_scope": "",
       "sources": [
         {
-          "publisher": "London School of Business and Research (LSBR)",
-          "headline": "How Artificial Intelligence Is Reshaping University Assessments",
-          "url": "https://www.lsbr.uk/news/how-artificial-intelligence-is-reshaping-university-assessment",
-          "date": "2026-11-28",
-          "language": "un"
+          "publisher": "Al-Fanar Media",
+          "headline": "How Artificial Intelligence Is Reshaping University Assessment",
+          "url": "https://al-fanarmedia.org/2026/11/how-artificial-intelligence-is-reshaping-university-assessment/",
+          "date": "",
+          "language": "en"
         }
       ],
       "source_count": 1,
-      "publisher": "London School of Business and Research (LSBR)",
+      "publisher": "Al-Fanar Media",
       "date": "2026-11-28",
       "display_date": "28 Nov 2026",
       "markets": [
@@ -2794,80 +2719,17 @@
       "market_label": "United Kingdom",
       "topic": "work",
       "topic_label": "Work & skills",
-      "reading_minutes": 1,
-      "summary_basis": "AIEO summary",
+      "reading_minutes": 0,
+      "summary_basis": "Publisher headline",
       "claim_status": "reporting",
       "limitation": "",
-      "has_editorial": true,
-      "access_recovery_validated": true,
+      "has_editorial": false,
+      "access_recovery_validated": false,
       "edition": "2026-W48",
       "period_start": "2026-11-23",
       "period_end": "2026-11-29",
-      "box_effects": {
-        "ai": "none",
-        "human": "none"
-      },
       "legacy_paths": [
         "story/development-b2297c59-ae73-4d04-9100-a70bebed3772/index.html"
-      ],
-      "url_slug_version": 1
-    },
-    {
-      "key": "event:7d5a4590-1b80-4d7e-a283-d36c553ecd1f",
-      "event_id": "7d5a4590-1b80-4d7e-a283-d36c553ecd1f",
-      "kind": "news",
-      "slug": "lsbr-page-links-retail-ai-worker-growing-automation",
-      "path": "story/lsbr-page-links-retail-ai-worker-growing-automation/index.html",
-      "headline": "LSBR page links retail AI worker protections to growing automation",
-      "original_headline": "Retail Artificial Intelligence Worker Protections",
-      "deck": "It says recent Bitcoin Foundation reports highlight discussions about protecting employees as automation spreads through businesses.",
-      "what_happened": "The London School of Business and Research (LSBR) says recent Bitcoin Foundation reports highlight discussions about worker protections in retail as artificial intelligence (AI) becomes more common in businesses. The page suggests rules may be needed to protect employees as automation grows.",
-      "why_it_matters": "The page links worker protections and changing labour rights with the use of technology. It says industry leaders may reconsider operational policies.",
-      "body_paragraphs": [
-        "The page also advises people in retail and technology to watch for changing standards and learn about labour law, ethical choices in digital technology, and managing workplace change."
-      ],
-      "for_humans": "Stronger rules may help protect employees as automation becomes more common in businesses.",
-      "for_ai": "Growing AI use may prompt industry leaders to reconsider operational policies.",
-      "human_direction": "gain",
-      "ai_direction": "none",
-      "human_label": "Benefits",
-      "ai_label": "Context",
-      "evidence_complete": false,
-      "display_scope": "",
-      "sources": [
-        {
-          "publisher": "London School of Business and Research (LSBR)",
-          "headline": "Retail Artificial Intelligence Worker Protections",
-          "url": "https://www.lsbr.uk/news/retail-artificial-intelligence-worker-protections",
-          "date": "2026-11-28",
-          "language": "un"
-        }
-      ],
-      "source_count": 1,
-      "publisher": "London School of Business and Research (LSBR)",
-      "date": "2026-11-28",
-      "display_date": "28 Nov 2026",
-      "markets": [
-        "GB"
-      ],
-      "market_label": "United Kingdom",
-      "topic": "policy",
-      "topic_label": "Rules & rights",
-      "reading_minutes": 1,
-      "summary_basis": "AIEO summary",
-      "claim_status": "reporting",
-      "limitation": "The page does not identify the Bitcoin Foundation reports or describe the discussions in detail.",
-      "has_editorial": true,
-      "access_recovery_validated": true,
-      "edition": "2026-W48",
-      "period_start": "2026-11-23",
-      "period_end": "2026-11-29",
-      "box_effects": {
-        "ai": "none",
-        "human": "gain"
-      },
-      "legacy_paths": [
-        "story/development-7d5a4590-1b80-4d7e-a283-d36c553ecd1f/index.html"
       ],
       "url_slug_version": 1
     },
