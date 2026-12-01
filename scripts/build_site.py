@@ -160,6 +160,20 @@ def source_ready_for_editorial(axes, readiness):
     return int(readiness.get('full_source_count') or 0) > 0
 
 
+def merge_held_news_routes(old, held):
+    """Restore missing records and retain new aliases on already cached stories."""
+    records = {item['key']: copy.deepcopy(item) for item in old}
+    for seed in held:
+        existing = records.get(seed['key'])
+        if existing is None:
+            records[seed['key']] = copy.deepcopy(seed)
+            continue
+        paths = {existing['path'], seed['path'],
+                 *existing.get('legacy_paths', []), *seed.get('legacy_paths', [])}
+        existing['legacy_paths'] = sorted(paths - {existing['path']})
+    return list(records.values())
+
+
 def retain_withheld_news(old, current_keys, release_id):
     """Preserve shared URLs when a source hold removes a current-edition item."""
     retained = {}
@@ -453,8 +467,7 @@ def main():
     held=json.loads(held_path.read_text()) if held_path.exists() else {}
     if held and held.get('schema_version')!='brief_held_news_routes_v1':
         raise ValueError('Unknown held news route schema')
-    old_keys={item['key'] for item in old}
-    old.extend(item for item in held.get('stories',[]) if item['key'] not in old_keys)
+    old=merge_held_news_routes(old, held.get('stories',[]))
     current_keys={x['key'] for x in news}
     allitems=retain_withheld_news(old, current_keys, release['release_id'])
     governments=government_cards(ROOT)
