@@ -1,5 +1,8 @@
 name: Verify Live News Coverage
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-live-news-coverage.yml']
   # Independent fallback if a publisher or its workflow_run trigger is delayed.
   schedule:
     - cron: '31 * * * *'
@@ -12,7 +15,8 @@ permissions:
   actions: read
 concurrency:
   group: brief-live-news-coverage
-  cancel-in-progress: true
+  # A skip-only follow-up must not cancel an active deployment verification.
+  cancel-in-progress: false
 jobs:
   verify:
     # A writer may save and deploy partial progress before its overall run fails.
