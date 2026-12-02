@@ -121,7 +121,7 @@
 .culture-window .window-heading .eyebrow,.culture-preview-copy>.eyebrow,.culture-window .read-link,.culture-window .window-heading>a{color:var(--banner-red)}
 .culture-preview-image{background:#e5d9c1;border:5px solid #f9f4e9;border-radius:0;box-shadow:1px 2px 4px #473b2b40}
 .culture-preview-words,.culture-music .culture-preview-words{background:#e9dfcc;color:#3e3a31;border-radius:0;border-left:3px solid #a8583a}
-.research-window{background-color:#f3f0e2;background-image:url("banner-botanical.svg"),url("banner-paper.svg");background-repeat:no-repeat,repeat;background-position:right 15px top 14px,0 0;background-size:78px 114px,240px 240px;border-color:#94a28a}
+.research-window{background-color:#f3f0e2;background-image:url("banner-botanical.svg"),url("banner-paper.svg");background-repeat:no-repeat,repeat;background-position:right 15px top 14px,0 0;background-size:54px 78px,240px 240px;border-color:#94a28a}
 .research-window .window-heading{padding-right:100px}
 .research-window .window-heading .eyebrow,.research-window .read-link{color:var(--banner-green)}
 .research-meta,.research-preview-bottom>span,.research-preview>p{color:#465a49}
