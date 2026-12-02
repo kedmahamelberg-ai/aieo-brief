@@ -1,17 +1,17 @@
 {
   "schema_version": "aieo_research_inputs_v1",
-  "period_start": "2026-11-25",
-  "period_end": "2026-12-01",
+  "period_start": "2026-11-26",
+  "period_end": "2026-12-02",
   "providers": [
     {
       "source": "arxiv",
-      "status": "ok",
-      "count": 6
+      "status": "unavailable",
+      "error_type": "HTTPError"
     },
     {
       "source": "pnas",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "source": "ssrn",
@@ -21,45 +21,15 @@
   ],
   "affiliation_enrichment": [
     {
-      "key": "paper:56a2bfbbb8780764e1c6da7e",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 1
-    },
-    {
-      "key": "paper:4476cda4c4d5144ebab25982",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 2
-    },
-    {
-      "key": "paper:29cfbcf915cabfde9e315bba",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 2
-    },
-    {
-      "key": "paper:74d5fbb04c41368a27b6ec16",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 1
-    },
-    {
       "key": "paper:937da7647762c2141f895c03",
-      "status": "arxiv_authors",
+      "status": "cached",
       "source_verified": true,
       "institutions": 4
     },
     {
-      "key": "paper:d253ee6f824cf27face94723",
-      "status": "arxiv_authors",
+      "key": "paper:74d5fbb04c41368a27b6ec16",
+      "status": "cached",
       "source_verified": true,
-      "institutions": 6
-    },
-    {
-      "key": "paper:537a51c08ecce1586bd16b18",
-      "status": "matched",
-      "source_verified": false,
       "institutions": 1
     },
     {
@@ -82,7 +52,7 @@
     },
     {
       "key": "paper:7de8e086b715a97caa852c62",
-      "status": "cached",
+      "status": "matched",
       "source_verified": false,
       "institutions": 3
     },
@@ -100,13 +70,13 @@
     },
     {
       "key": "paper:3ffa2d84b6e20da2db465da1",
-      "status": "arxiv_authors",
+      "status": "matched",
       "source_verified": true,
       "institutions": 1
     }
   ],
   "recovery": {
-    "recovered": 7,
+    "recovered": 9,
     "unavailable": 0
   }
 }
