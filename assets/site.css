@@ -111,3 +111,36 @@
 .government-page .reading-layout{grid-template-columns:minmax(0,1fr);max-width:900px}
 
 .named-photo img{width:auto;max-width:100%;max-height:320px;object-fit:contain}
+
+
+/* Handcrafted home features: Agora, letterpress and a paper scrapbook. */
+.discovery-window,.support-teaser,.weekly-home{--banner-ink:#292821;--banner-red:#8e3b29;--banner-green:#315c3d;color:var(--banner-ink)}
+.discovery-window{border:1px solid #aa997c;border-radius:2px;background-color:#f5ecd9;background-image:url("banner-paper.svg");box-shadow:2px 3px 0 #d9cdb8}
+.discovery-window .window-heading h2,.discovery-window h3,.support-teaser h2,.weekly-home h2,.weekly-home h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+.culture-window .window-heading{padding-left:88px;background:url("banner-olive.svg") no-repeat 14px 10px;background-size:62px 95px}
+.culture-window .window-heading .eyebrow,.culture-preview-copy>.eyebrow,.culture-window .read-link,.culture-window .window-heading>a{color:var(--banner-red)}
+.culture-preview-image{background:#e5d9c1;border:5px solid #f9f4e9;border-radius:0;box-shadow:1px 2px 4px #473b2b40}
+.culture-preview-words,.culture-music .culture-preview-words{background:#e9dfcc;color:#3e3a31;border-radius:0;border-left:3px solid #a8583a}
+.research-window{background-color:#f3f0e2;background-image:url("banner-botanical.svg"),url("banner-paper.svg");background-repeat:no-repeat,repeat;background-position:right 15px top 14px,0 0;background-size:78px 114px,240px 240px;border-color:#94a28a}
+.research-window .window-heading{padding-right:100px}
+.research-window .window-heading .eyebrow,.research-window .read-link{color:var(--banner-green)}
+.research-meta,.research-preview-bottom>span,.research-preview>p{color:#465a49}
+.research-meta>span{border-color:#879e88;border-radius:1px}
+.carousel-controls{border-top:1px solid #796a4b70}
+.carousel-controls button{border:1px solid #8e826e;border-radius:2px;background:#fff9ed99}
+.carousel-controls button:hover{background:#fffaf0}
+.support-teaser{background-color:#efe3cb;background-image:url("banner-olive.svg"),url("banner-paper.svg");background-repeat:no-repeat,repeat;background-size:54px 80px,240px 240px;background-position:right 10px top 12px,0 0;border:1px solid #aa997c;border-top:4px solid #8e3b29;border-radius:1px;box-shadow:2px 3px 0 #d9cdb8}
+.support-teaser .eyebrow{display:block;max-width:80%;color:#783321}
+.support-teaser .read-link{color:#783321}
+.support-teaser .button{background:#873a29;border-color:#873a29;color:#fff}
+.support-teaser .button:hover{background:#652719;border-color:#652719}
+.weekly-home{background-color:#efe4d0;background-image:url("banner-paper.svg");border-block:2px solid #483d30;box-shadow:3px 4px 0 #d7cab4}
+.weekly-home-image{padding:10px 0 10px 10px}
+.weekly-home-image img{border:5px solid #faf5ea;box-shadow:1px 2px 5px #3f332d55}
+.weekly-home-main{background:#f9f3e7e8;border-right:1px dashed #aa997c}
+.weekly-home-research{background-color:#e4e9d8;background-image:url("banner-botanical.svg"),url("banner-paper.svg");background-repeat:no-repeat,repeat;background-position:right 10px bottom 12px,0 0;background-size:67px 98px,240px 240px;border-top:4px solid #416c4d}
+.weekly-home .eyebrow,.weekly-home .read-link,.weekly-market-chips strong{color:#783321}
+.weekly-home-research .eyebrow,.weekly-home-research .read-link{color:#315c3d}
+.weekly-market-chips span{background:#fcf8ee;border-color:#b8a992;border-radius:1px}
+@media(max-width:900px){.weekly-home-image{padding:10px}.weekly-home-main{border-right:1px dashed #aa997c}}
+@media(max-width:640px){.weekly-home-main{border-right:0;border-bottom:1px dashed #aa997c}}
