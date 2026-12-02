@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-01T14:00:00+00:00",
-  "last_checked_at": "2026-12-01T15:08:21.909365+00:00",
+  "monitor_as_of": "2026-12-02T08:16:42+00:00",
+  "last_checked_at": "2026-12-02T08:38:25.882786+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2552,6 +2552,18 @@
       "summary": "On November 30, 2026, Minister Mélanie Joly announced an additional $30 million for Montréal’s East End through March 31, 2029, extending ISEDMEE by two years; by September 30, 2026, it had funded 80 projects with $33.1 million, including SME projects involving artificial intelligence and productivity.",
       "body_paragraphs": [],
       "input_fingerprint": "14a93bcdd024940a27d11e68bbdd5c477ab1b9aa7a9124824a564fd0f20fe4b6"
+    },
+    "f915380b560f6db5bf22": {
+      "id": "f915380b560f6db5bf22",
+      "country": "Greece",
+      "country_code": "GR",
+      "url": "https://media.gov.gr/simeia-topothetisis-tou-yfypourgou-para-to-prothypourgo-kai-kyvernitikou-ekprosopou-pavlou-marinaki-sto-economic-summit-tou-ellinoamerikanikou-emporikou-epimelitiriou/",
+      "date": "2026-12-01",
+      "headline": "Greek spokesperson warns disinformation and unlabeled AI-generated election videos could distort democracy; calls for safeguards protecting…",
+      "page_headline": "Greek spokesperson warns disinformation and unlabeled AI-generated election videos could distort democracy; calls for safeguards protecting truth and free expression.",
+      "summary": "At the 1 November 2026 AmCham Greece Economic Summit, spokesperson Pavlos Marinakis warned that disinformation, including AI-generated or AI-assisted content, threatens public trust and elections. He cited media-literacy initiatives and called for stronger safeguards that protect press freedom.",
+      "body_paragraphs": [],
+      "input_fingerprint": "2f69f9ae4dbe636a5e36848b867ce3f43a91731d2f972fd24662d89310d20ac8"
     }
   },
   "checked": {
@@ -2764,7 +2776,8 @@
     "5123aa95cceb875dfe0f": "08f8455ff06cd40699b73280be362850a7a9e867532e17df1b55395e7848b50e",
     "43b6af9e08776057cf76": "13d301ed4ff8372e458d17c67a3fcbcbc63be319686f98812496b19fe77825d3",
     "be0a56b08b434894bc0a": "76c9db469d16ca33622aab561e4be7055e353b42712d3192e03ca16c6ba0cf8b",
-    "ed3d0baebbad45811a0c": "14a93bcdd024940a27d11e68bbdd5c477ab1b9aa7a9124824a564fd0f20fe4b6"
+    "ed3d0baebbad45811a0c": "14a93bcdd024940a27d11e68bbdd5c477ab1b9aa7a9124824a564fd0f20fe4b6",
+    "f915380b560f6db5bf22": "2f69f9ae4dbe636a5e36848b867ce3f43a91731d2f972fd24662d89310d20ac8"
   },
   "retry": {},
   "pending": 0,
