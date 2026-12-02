@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-02T08:16:42+00:00",
-  "last_checked_at": "2026-12-02T08:38:25.882786+00:00",
+  "monitor_as_of": "2026-12-02T14:00:00+00:00",
+  "last_checked_at": "2026-12-02T14:23:18.200026+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2564,6 +2564,30 @@
       "summary": "At the 1 November 2026 AmCham Greece Economic Summit, spokesperson Pavlos Marinakis warned that disinformation, including AI-generated or AI-assisted content, threatens public trust and elections. He cited media-literacy initiatives and called for stronger safeguards that protect press freedom.",
       "body_paragraphs": [],
       "input_fingerprint": "2f69f9ae4dbe636a5e36848b867ce3f43a91731d2f972fd24662d89310d20ac8"
+    },
+    "be274176bb8e19304ba9": {
+      "id": "be274176bb8e19304ba9",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/kazakstan-ortalyk-aziya-kytay-kolik-logistikalyk-dalizderin-damytu-strategiyasyn-azirleudi-usyndy-32185",
+      "date": "2026-12-02",
+      "headline": "Kazakhstan proposes regional water-security coordination and transport links, while preparing digital and AI cooperation with China.",
+      "page_headline": "Kazakhstan proposes regional water-security coordination and transport links, while preparing digital and AI cooperation with China.",
+      "summary": "At the December 1–2, 2026, Central Asia–China Forum in Nanjing, Kazakhstan Deputy Prime Minister Serik Zhumangarin proposed a transport-corridor strategy and water-security expert platform, and confirmed readiness for a 2027 China–Kazakhstan Year of Digital Partnership and Artificial Intelligence.",
+      "body_paragraphs": [],
+      "input_fingerprint": "8c8b37ed85bbf80253432a63322130acdbb425b6a0559444dfe9847580772de5"
+    },
+    "bbeda6f18e6d7870e40e": {
+      "id": "bbeda6f18e6d7870e40e",
+      "country": "Sweden",
+      "country_code": "SE",
+      "url": "https://www.regeringen.se/pressmeddelanden/2026/12/eu-minister-jessica-rosencrantz-till-paris-for-mote-om-ai-och-europeisk-konkurrenskraft/",
+      "date": "2026-12-02",
+      "headline": "Swedish minister Jessica Rosencrantz will join European leaders to discuss technology sovereignty and AI infrastructure.",
+      "page_headline": "Swedish minister Jessica Rosencrantz will join European leaders to discuss technology sovereignty and AI infrastructure.",
+      "summary": "On 2 December, Swedish EU Minister Jessica Rosencrantz will attend a Paris roundtable and working dinner hosted by French President Emmanuel Macron and Dutch Prime Minister Rob Jetten, discussing competitiveness, sovereignty, AI infrastructure, financing and regulation with leaders and technology firms, including Swedish AI companies.",
+      "body_paragraphs": [],
+      "input_fingerprint": "3314d3f19192178f65c3533554c556dda893fc970334956a2130909c752e1f65"
     }
   },
   "checked": {
@@ -2777,7 +2801,9 @@
     "43b6af9e08776057cf76": "13d301ed4ff8372e458d17c67a3fcbcbc63be319686f98812496b19fe77825d3",
     "be0a56b08b434894bc0a": "76c9db469d16ca33622aab561e4be7055e353b42712d3192e03ca16c6ba0cf8b",
     "ed3d0baebbad45811a0c": "14a93bcdd024940a27d11e68bbdd5c477ab1b9aa7a9124824a564fd0f20fe4b6",
-    "f915380b560f6db5bf22": "2f69f9ae4dbe636a5e36848b867ce3f43a91731d2f972fd24662d89310d20ac8"
+    "f915380b560f6db5bf22": "2f69f9ae4dbe636a5e36848b867ce3f43a91731d2f972fd24662d89310d20ac8",
+    "be274176bb8e19304ba9": "8c8b37ed85bbf80253432a63322130acdbb425b6a0559444dfe9847580772de5",
+    "bbeda6f18e6d7870e40e": "3314d3f19192178f65c3533554c556dda893fc970334956a2130909c752e1f65"
   },
   "retry": {},
   "pending": 0,
