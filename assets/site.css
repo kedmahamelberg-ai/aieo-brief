@@ -144,3 +144,6 @@
 .weekly-market-chips span{background:#fcf8ee;border-color:#b8a992;border-radius:1px}
 @media(max-width:900px){.weekly-home-image{padding:10px}.weekly-home-main{border-right:1px dashed #aa997c}}
 @media(max-width:640px){.weekly-home-main{border-right:0;border-bottom:1px dashed #aa997c}}
+
+/* Monitor links in sentences should flow with their surrounding text. */
+.government-page p .text-link{display:inline;margin:0;text-decoration:underline;text-underline-offset:3px}

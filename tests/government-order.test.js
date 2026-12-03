@@ -118,3 +118,8 @@ test('Quiet periods keep older announcements available with an explicit archive 
   page.buttons[1].events.click();
   assert.deepEqual(page.visible(),page.cards);
 });
+
+test('government Monitor links stay inline within sentences', () => {
+  const css = fs.readFileSync(require('node:path').join(__dirname, '../assets/site.css'), 'utf8');
+  assert.match(css, /\.government-page p \.text-link\{display:inline;margin:0;/);
+});
