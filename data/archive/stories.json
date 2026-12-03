@@ -864,7 +864,22 @@
       "edition": "Governments · 2026-12",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "subjects": [
+          "Jessica Rosencrantz"
+        ],
+        "path": "assets/spotlight/jessica-rosencrantz.jpg",
+        "width": 1600,
+        "height": 2200,
+        "alt": "Jessica Rosencrantz in 2012.",
+        "caption": "Archive photograph · Jessica Rosencrantz, 2012.",
+        "credit": "Johan Fredriksson",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jessica_Rosencrantz.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sha256": "3ab3b823887ef5901ea02b319eb041793128cd4aea74e5761cbd0bac64802c52"
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-bf2b3f2d-cfbf-5c45-9a7c-d81e774b9cd8/index.html"
       ],
@@ -1396,7 +1411,20 @@
       "edition": "Governments · 2026-12",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/athens.jpg",
+        "alt": "A view of Athens from the Acropolis. Geographic context, not the event.",
+        "credit": "Kurtkaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Athens_from_the_Acropolis.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "market": "GR",
+        "width": 1906,
+        "height": 2531,
+        "sha256": "25bf59ffb030f5e683aee0a523400c8ac0decfc352b4cbd31687f4f160e2d1c1",
+        "caption": "Greece · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-c7acec3d-3428-540b-93a6-536ea1eadd05/index.html"
       ],
@@ -2033,7 +2061,17 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-a9a2f7b9-216f-5d49-a9cf-9895ca790f64/index.html"
@@ -2090,7 +2128,17 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-1ed7deff-d509-57f9-bc54-9db87475cbad/index.html"
@@ -2147,7 +2195,17 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-1a42c3ea-ace2-5feb-b0b2-97e363446316/index.html"
@@ -3596,7 +3654,20 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-71f1e139-9485-5dec-b1d6-1c5abf854a68/index.html"
       ],
@@ -3652,7 +3723,20 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/athens.jpg",
+        "alt": "A view of Athens from the Acropolis. Geographic context, not the event.",
+        "credit": "Kurtkaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Athens_from_the_Acropolis.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "market": "GR",
+        "width": 1906,
+        "height": 2531,
+        "sha256": "25bf59ffb030f5e683aee0a523400c8ac0decfc352b4cbd31687f4f160e2d1c1",
+        "caption": "Greece · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-30e7a95a-404c-5324-9e3c-d9eb9a37ed91/index.html"
       ],
@@ -5490,8 +5574,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-b1ef3a7b-385a-56dc-a458-c7d18d25d49d/index.html"
       ],
@@ -7845,7 +7939,17 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-81aef893-aaec-5601-8c6a-fea673c43ede/index.html"
@@ -7902,8 +8006,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-135c8abc-7d1c-5f89-8414-f968c44f72e4/index.html"
       ],
@@ -7959,7 +8073,17 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-09915003-4a57-57ef-9dc2-5516ac00f790/index.html"
@@ -10762,7 +10886,17 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-6ff0977d-f726-57d5-a9f0-8d09ea715960/index.html"
@@ -10819,7 +10953,17 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-4f390175-e086-5258-a850-a626f90793ff/index.html"
@@ -12283,8 +12427,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-2c0cef8c-dced-55f6-8347-866e3da633a2/index.html"
       ],
@@ -12340,7 +12494,20 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-8dfecdb5-5135-5d38-a273-29185eec09cf/index.html"
       ],
@@ -12926,7 +13093,20 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-024a89e0-9fce-5efb-8766-addd35f7f294/index.html"
       ],
@@ -12982,8 +13162,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-644706a5-d315-5c24-898e-d0d0026d1060/index.html"
       ],
@@ -13039,7 +13229,17 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-4b29cedf-a713-50a0-a552-ac7cdb1098ca/index.html"
@@ -16112,7 +16312,7 @@
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "sha256": "274bda4e511844bb099c2682a620787a5c9182d2fcf1cddf963a24f09ed46b7f"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-5c45a692-4890-5e52-8c00-b95cb4d48baf/index.html"
       ],
@@ -16168,7 +16368,20 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-2133de9b-6728-5f0d-b7ca-6f49e6a1965c/index.html"
       ],
@@ -16239,7 +16452,7 @@
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "sha256": "dcd61ad41ecfc702f8115bf28a418c687a8d3750824778084c6b217c785eed79"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-23af75f7-7071-5ea6-bcf5-4fb9cdff7853/index.html"
       ],
@@ -16295,7 +16508,17 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-154d359c-da37-5ddd-95a9-112a0d402380/index.html"
@@ -18205,8 +18428,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-265dcbcf-cd80-5627-859f-9752269ecbd5/index.html"
       ],
@@ -18262,8 +18495,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-95566136-9f5c-5a94-80bf-2c101ee2a891/index.html"
       ],
@@ -18804,7 +19047,7 @@
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "sha256": "274bda4e511844bb099c2682a620787a5c9182d2fcf1cddf963a24f09ed46b7f"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-8cd5a029-3356-583e-8f5e-f0fd9b3564f2/index.html"
       ],
@@ -20429,8 +20672,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-06d17dcd-19cb-5dd7-abf0-48a7887c9660/index.html"
       ],
@@ -21030,7 +21283,20 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/athens.jpg",
+        "alt": "A view of Athens from the Acropolis. Geographic context, not the event.",
+        "credit": "Kurtkaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Athens_from_the_Acropolis.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "market": "GR",
+        "width": 1906,
+        "height": 2531,
+        "sha256": "25bf59ffb030f5e683aee0a523400c8ac0decfc352b4cbd31687f4f160e2d1c1",
+        "caption": "Greece · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-91c0db5c-337e-50cb-a509-3aaa262e4556/index.html"
       ],
@@ -22539,8 +22805,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-60188e28-2405-5cf0-9177-f54c964e00fc/index.html"
       ],
@@ -22596,8 +22872,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-2cd03941-2196-56f2-856f-98284eaa0423/index.html"
       ],
@@ -24540,7 +24826,20 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-1d400aee-3760-5712-bb95-b4a06448173a/index.html"
       ],
@@ -25232,7 +25531,17 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-2b37fb73-7a1a-5bfe-b123-416a1f5c863c/index.html"
@@ -27043,7 +27352,20 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-d2faf2d8-1bc1-53d9-855b-db926bc8c180/index.html"
       ],
@@ -32199,8 +32521,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-a340c352-58d1-57ca-b820-805461c37294/index.html"
       ],
@@ -33147,8 +33479,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-4b63b566-b056-5a2d-b154-14fbf9b0402d/index.html"
       ],
@@ -36421,8 +36763,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-55fb4534-2744-5980-8049-4761067b3d3c/index.html"
       ],
@@ -41483,8 +41835,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-a55a584b-0ea6-5ec6-a7e7-45e206e7525a/index.html"
       ],
@@ -44094,8 +44456,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-0aa23e75-9259-571b-a90c-43fb84ffdcdb/index.html"
       ],
@@ -45574,7 +45946,20 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/athens.jpg",
+        "alt": "A view of Athens from the Acropolis. Geographic context, not the event.",
+        "credit": "Kurtkaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Athens_from_the_Acropolis.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "market": "GR",
+        "width": 1906,
+        "height": 2531,
+        "sha256": "25bf59ffb030f5e683aee0a523400c8ac0decfc352b4cbd31687f4f160e2d1c1",
+        "caption": "Greece · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-69f4893f-78f6-5cd2-b6f0-5b76a7d42e87/index.html"
       ],
@@ -45686,8 +46071,18 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-b619f2fb-4596-5730-b204-50ff5138b5f7/index.html"
       ],
@@ -50977,7 +51372,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-69d88861-23c8-546a-8737-bd7e29211c58/index.html"
       ],
@@ -51145,8 +51553,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-5ac51691-e158-5611-80af-9612d2657948/index.html"
       ],
@@ -56176,8 +56594,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-4b797501-d13b-52f1-813f-b11badc26882/index.html"
       ],
@@ -58528,8 +58956,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-dcd273f6-ee32-5970-a414-c3cbba7d4329/index.html"
       ],
@@ -60547,7 +60985,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-600769b8-3009-5a83-86d7-d17a302e45a7/index.html"
       ],
@@ -60771,8 +61222,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-7f903c40-482a-5577-a940-ec7f59a81e57/index.html"
       ],
@@ -60828,7 +61289,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-5db13a69-9d27-5f5c-a60f-12dc38fc29ba/index.html"
@@ -60885,8 +61356,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-031e1094-6d3e-5d0b-991d-308c1a0a83de/index.html"
       ],
@@ -62345,7 +62826,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-3391394b-748a-59c7-ac72-9650eef77144/index.html"
       ],
@@ -63545,7 +64039,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-615b5e8f-c13b-55f8-8c18-79bd2ce3d60b/index.html"
       ],
@@ -63656,8 +64163,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-4ea6006c-c7fe-558a-902c-04bd34969295/index.html"
       ],
@@ -64889,8 +65406,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-3ba2633e-a146-5c36-9fb8-79a9fc7a7e15/index.html"
       ],
@@ -65002,7 +65529,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/athens.jpg",
+        "alt": "A view of Athens from the Acropolis. Geographic context, not the event.",
+        "credit": "Kurtkaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Athens_from_the_Acropolis.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "market": "GR",
+        "width": 1906,
+        "height": 2531,
+        "sha256": "25bf59ffb030f5e683aee0a523400c8ac0decfc352b4cbd31687f4f160e2d1c1",
+        "caption": "Greece · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-2b74284c-9603-5518-a5c0-95302141bdb1/index.html"
       ],
@@ -65172,8 +65712,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-1aac5d62-915d-5b1a-a8fd-3b0b999d3f79/index.html"
       ],
@@ -65930,7 +66480,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-8244fb14-61d8-5709-a071-2ae64329dbfc/index.html"
@@ -66961,7 +67521,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-bd4c5566-fd57-566d-900b-0c74365297bf/index.html"
       ],
@@ -67017,7 +67590,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-ad2895d1-574e-5089-9148-1997be7b0381/index.html"
@@ -72314,7 +72897,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-cf51a11e-9f53-544f-b8d4-461aa757d6bf/index.html"
       ],
@@ -72370,7 +72966,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-58d57a2f-97ab-551d-8a03-88b55f5e7c29/index.html"
       ],
@@ -72482,8 +73091,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-d2ce12e6-cf30-5ee9-accb-9b05686b028c/index.html"
       ],
@@ -72539,7 +73158,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-83d44112-b456-595e-b429-dff29ee37f90/index.html"
@@ -72596,7 +73225,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-52236643-a1b4-5539-8844-cb4f543b616c/index.html"
@@ -72653,7 +73292,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-763acdbc-7c3f-55e8-90fb-0b2c8b86f3f1/index.html"
@@ -74017,8 +74666,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-34ba06ae-b7b9-5183-9955-19657eca0042/index.html"
       ],
@@ -74074,8 +74733,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-e59d6b43-5ee3-594c-a929-17ed342bb262/index.html"
       ],
@@ -75674,8 +76343,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-0b420bcc-e50d-56f3-b506-8b0d682b53a8/index.html"
       ],
@@ -75898,8 +76577,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-e5350927-c270-5ea7-bd42-0ce50bce427b/index.html"
       ],
@@ -75955,8 +76644,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-eab40164-2997-5dff-874e-10467a108114/index.html"
       ],
@@ -76012,7 +76711,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-a8d4b811-034f-5dfc-baec-0aa2aab149f2/index.html"
@@ -76069,7 +76778,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-510eb7fa-aaa4-52b6-aec4-7e3a8fea5a56/index.html"
@@ -76126,7 +76845,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-2cdb0541-2453-5c0c-ae58-4a4014d1e620/index.html"
@@ -76183,7 +76912,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-d6a02cb9-a158-5d01-b84f-990187fd06bf/index.html"
@@ -79007,8 +79746,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-1d07e6ca-f67b-5fd3-ae1a-b22613e68ccf/index.html"
       ],
@@ -81418,7 +82167,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-b91537f1-18bd-5410-a67f-dbfb2ed33c43/index.html"
       ],
@@ -81530,8 +82292,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-2fe73627-929c-55e8-a773-65becb2337b7/index.html"
       ],
@@ -81587,8 +82359,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-703fc203-0d6d-5ae6-8ce8-ac230249f1cd/index.html"
       ],
@@ -83756,7 +84538,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-09957d53-0a9b-5f92-a6e1-96f9788ed9b8/index.html"
@@ -84910,7 +85702,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-d3c9c20e-de87-53ea-9cd4-69831f468023/index.html"
       ],
@@ -87905,7 +88710,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-f9935e70-9145-5f06-b4bc-8ef25742f4e5/index.html"
       ],
@@ -90690,7 +91508,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/athens.jpg",
+        "alt": "A view of Athens from the Acropolis. Geographic context, not the event.",
+        "credit": "Kurtkaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Athens_from_the_Acropolis.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "market": "GR",
+        "width": 1906,
+        "height": 2531,
+        "sha256": "25bf59ffb030f5e683aee0a523400c8ac0decfc352b4cbd31687f4f160e2d1c1",
+        "caption": "Greece · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-ab8b6098-192a-5e69-9e97-5b7f1330aebe/index.html"
       ],
@@ -92993,7 +93824,20 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "path": "assets/spotlight/valletta.jpg",
+        "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+        "credit": "Briangotts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "market": "MT",
+        "width": 2272,
+        "height": 1704,
+        "sha256": "9aff81d59b43a978e72d8154e37594d76ba45b65bea8882ede768c9dfadc95c9",
+        "caption": "Malta · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-97058a43-be94-5ec2-983f-981cf49279ef/index.html"
       ],
@@ -93107,8 +93951,18 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-d06ed021-3e5c-5636-b1af-fe202c5ab65f/index.html"
       ],
@@ -93164,7 +94018,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-6cf4c96a-0752-5653-8ea5-296e10b068d1/index.html"
@@ -93221,7 +94085,17 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-7627cc77-c710-53dc-b2b3-a71c5526a2a0/index.html"
