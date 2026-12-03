@@ -24,6 +24,24 @@ class WeeklyHandoff(unittest.TestCase):
             'directional_counts': validate_pair(self.release, self.sym),
             'story_count': len(self.release['evidence'])}
 
+    def test_reviewed_box_directions_use_the_same_policy_as_published_articles(self):
+        from check_observatory_update import expected_brief_counts
+        self.published['stories'] = [dict(event_id=str(row['event_id']), kind='news',
+            human_direction=row['axes']['human']['direction'], ai_direction=row['axes']['ai']['direction'],
+            for_humans='A reviewed effect for people.', for_ai='A reviewed effect for AI.',
+            box_effects={'human':'none', 'ai':'none'}) for row in self.sym['evidence']]
+        expected = expected_brief_counts(self.release, self.sym, self.published)
+        self.published['directional_counts'] = expected
+        self.assertFalse(needs_update(self.release, self.sym, self.published))
+        self.assertEqual(expected['human']['none'], len(self.release['evidence']))
+        self.published['directional_counts']['human']['gain'] += 1
+        self.assertTrue(needs_update(self.release, self.sym, self.published))
+
+    def test_balanced_duplicate_or_missing_live_story_ids_require_update(self):
+        self.published['stories'] = [dict(event_id=str(row['event_id'])) for row in self.sym['evidence']]
+        self.published['stories'][1] = dict(self.published['stories'][0])
+        self.assertTrue(needs_update(self.release, self.sym, self.published))
+
     def test_approved_direction_changes_do_not_repeat_generation(self):
         row = self.sym['evidence'][0]
         before = row['axes']['human']['direction']
