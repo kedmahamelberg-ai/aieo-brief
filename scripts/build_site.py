@@ -16,7 +16,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from brief_contract import validate_complete_export, validate_pair, load_config, safe_url, digest, editorial_source_fingerprint, relationship_fingerprint, MARKETS, PROMPT_VERSION
 from brief_database import dbmaps
 from news_notifications import public_settings
-from daily_selection import rotation_plan, reading_day
+from daily_selection import rotation_plan, reading_day, reading_time_slot
 from culture_library import publication as culture_publication, discoveries as culture_discoveries, summary as culture_summary
 from english_publication import EnglishPublication, content_version, LAYOUT
 from weekly_overviews import prepare_weekly_overviews, published_overviews, engagement_items, social_queue
@@ -563,9 +563,12 @@ def main():
     market_counts={code:sum(code in c['markets'] for c in news) for code,_ in MARKETS}
     rotation=rotation_plan(feed_news, release['release_id'], release['period_end'])
     featured_rotation=rotation_plan(featured_news, release['release_id'], release['period_end'])
+    feature_slot=reading_time_slot()
     for layout, featured_layout in zip(rotation['layouts'],featured_rotation['layouts']):
-        layout['lead']=featured_layout['lead']
-        layout['highlights']=featured_layout['highlights']
+        layout['feature_rotations']=featured_layout['feature_rotations']
+        selected=layout['feature_rotations'][feature_slot]
+        layout['lead']=selected['lead']
+        layout['highlights']=selected['highlights']
         statuses={item['key']:(item.get('edition')!=release['release_id'],not item.get('has_editorial')) for item in feed_news}
         layout['order'].sort(key=lambda key:statuses[key])
     day_layout=rotation['layouts'][rotation['slot']]
