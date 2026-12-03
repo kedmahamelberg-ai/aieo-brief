@@ -9,7 +9,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-from daily_selection import rotation_plan, reading_day
+from daily_selection import rotation_plan, reading_day, reading_time_slot
 from build_site import cards, culture_items
 from culture_library import audit, select, publication, connect, KINDS
 
@@ -47,6 +47,33 @@ class ReadingOrder(unittest.TestCase):
                 self.assertEqual(len(layout['order']),count)
                 self.assertEqual(len(layout['highlights']),max(0,min(count-1,2)))
         self.assertEqual(plan['slot'],0)
+
+    def test_five_daily_selections_use_current_batch_without_duplicates(self):
+        plan = rotation_plan(self.news, '2026-W35', '2026-08-30', '2026-09-06')
+        keys = {item['key'] for item in self.news}
+        for layout in plan['layouts']:
+            self.assertEqual(len(layout['feature_rotations']), 5)
+            chosen = []
+            for feature in layout['feature_rotations']:
+                group = [feature['lead'], *feature['highlights']]
+                self.assertEqual(len(group), 3)
+                self.assertTrue(set(group) <= keys)
+                chosen.extend(group)
+            self.assertEqual(len(set(chosen)), 15)
+        for count in (0, 1, 2):
+            small = rotation_plan(self.news[:count], 'small', '2026-08-30', '2026-09-06')
+            for layout in small['layouts']:
+                for feature in layout['feature_rotations']:
+                    group = ([feature['lead']] if feature['lead'] else []) + feature['highlights']
+                    self.assertEqual(len(set(group)), count)
+
+    def test_five_time_slots_use_amsterdam_time(self):
+        self.assertEqual(reading_time_slot(datetime(2026,12,3,3,59,tzinfo=timezone.utc)), 0)
+        self.assertEqual(reading_time_slot(datetime(2026,12,3,4,0,tzinfo=timezone.utc)), 1)
+        self.assertEqual(reading_time_slot(datetime(2026,12,3,9,0,tzinfo=timezone.utc)), 2)
+        self.assertEqual(reading_time_slot(datetime(2026,12,3,14,0,tzinfo=timezone.utc)), 3)
+        self.assertEqual(reading_time_slot(datetime(2026,12,3,19,0,tzinfo=timezone.utc)), 4)
+        self.assertEqual(reading_time_slot(datetime(2026,7,1,3,0,tzinfo=timezone.utc)), 1)
 
     def test_source_order_does_not_change_the_published_calendar(self):
         a = rotation_plan(self.news, '2026-W35', '2026-08-30', '2026-09-06')

@@ -14,6 +14,22 @@ def reading_day(now=None):
     return now.astimezone(ZoneInfo(TIMEZONE)).date()
 
 
+def reading_time_slot(now=None):
+    """Five local-time selections begin at midnight, 05:00, 10:00, 15:00 and 20:00."""
+    now = now or datetime.now(ZoneInfo(TIMEZONE))
+    return min(now.astimezone(ZoneInfo(TIMEZONE)).hour // 5, 4)
+
+
+def feature_rotations(ordered):
+    """Five consecutive, non-overlapping trios when the batch has at least 15 stories."""
+    count = len(ordered)
+    groups = []
+    for slot in range(5):
+        keys = [ordered[(slot * 3 + n) % count]['key'] for n in range(min(3, count))]
+        groups.append({'lead': keys[0] if keys else None, 'highlights': keys[1:]})
+    return groups
+
+
 def score(value):
     return hashlib.sha256(value.encode()).hexdigest()
 
@@ -69,6 +85,7 @@ def rotation_plan(items, edition, period_end, today=None):
                 highlights.append(item)
         layouts.append({'lead': lead['key'] if lead else None,
                         'highlights': [x['key'] for x in highlights],
+                        'feature_rotations': feature_rotations(rotated),
                         'order': [x['key'] for x in rotated]})
     slot = (today - anchor).days % 7
     return {'timezone': TIMEZONE, 'selection_date': today.isoformat(),
