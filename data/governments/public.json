@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-03T14:00:00+00:00",
-  "last_checked_at": "2026-12-03T15:08:42.545664+00:00",
+  "monitor_as_of": "2026-12-03T15:51:55.210714+00:00",
+  "last_checked_at": "2026-12-03T15:53:08.841291+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2624,6 +2624,30 @@
       "summary": "Congress sent Trump a permitting-reform bill on December 1 with data-center power-cost protections that supporters linked to AI competition with China. They framed the measures around energy security and infrastructure investment; the bill awaited his signature.",
       "body_paragraphs": [],
       "input_fingerprint": "1e21fa5ea73348719f0ce8e7d81015fb69f8a1967e8adb649da8e418ef23bbf8"
+    },
+    "3c82a1e41d612f0e9c0d": {
+      "id": "3c82a1e41d612f0e9c0d",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/backgrounder-canadian-funding-to-strengthen-ukraines-security-and-protect-civilians.html",
+      "date": "2026-12-03",
+      "headline": "Canada funds civilian protection addressing military AI risks in Ukraine.",
+      "page_headline": "Canada funds civilian protection addressing military AI risks in Ukraine.",
+      "summary": "Canada is funding civilian protection against risks from military AI and drones in Ukraine: $2.5 million through Geneva Call for 2026–2027. Separate grants provide up to $1.82 million for chemical-threat response and $4 million for National Guard checkpoint capacity.",
+      "body_paragraphs": [],
+      "input_fingerprint": "33c1b9112dbf15b0d1ca1569e0c7ecaa1a7ef4e4cbc4a10633178f95870f4bb9"
+    },
+    "69999d96b619824b7a35": {
+      "id": "69999d96b619824b7a35",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-announces-new-funding-to-strengthen-ukraines-security-and-protect-civilians.html",
+      "date": "2026-12-03",
+      "headline": "Canada funds civilian protection addressing military AI risks in Ukraine.",
+      "page_headline": "Canada funds civilian protection addressing military AI risks in Ukraine.",
+      "summary": "On December 3, 2026, Foreign Affairs Minister Anita Anand announced $8.32 million for three Ukraine security initiatives, including $2.5 million for Geneva Call’s civilian-protection work addressing the growing use of drones, artificial intelligence and other emerging military technologies.",
+      "body_paragraphs": [],
+      "input_fingerprint": "a83084da4720271fc97cc467abdcfbdde44e5f6cfd4a8608a7b9e0c0e887b516"
     }
   },
   "checked": {
@@ -2842,7 +2866,9 @@
     "bbeda6f18e6d7870e40e": "3314d3f19192178f65c3533554c556dda893fc970334956a2130909c752e1f65",
     "a094b80c268cf7c8172f": "cde9be7a774dc2d49ff94ead578e360cc0f933c26278e7defccc171575836e56",
     "c1281eb3b83764032e9e": "ea91961cc42314a741a1d42031c7df2f454d1fdd2ab46178a90d47bda46c07cb",
-    "139c3b85ce5fe531b487": "1e21fa5ea73348719f0ce8e7d81015fb69f8a1967e8adb649da8e418ef23bbf8"
+    "139c3b85ce5fe531b487": "1e21fa5ea73348719f0ce8e7d81015fb69f8a1967e8adb649da8e418ef23bbf8",
+    "3c82a1e41d612f0e9c0d": "33c1b9112dbf15b0d1ca1569e0c7ecaa1a7ef4e4cbc4a10633178f95870f4bb9",
+    "69999d96b619824b7a35": "a83084da4720271fc97cc467abdcfbdde44e5f6cfd4a8608a7b9e0c0e887b516"
   },
   "retry": {},
   "pending": 0,
