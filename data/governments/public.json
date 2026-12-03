@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-03T11:04:53.262756+00:00",
-  "last_checked_at": "2026-12-03T11:08:24.739718+00:00",
+  "monitor_as_of": "2026-12-03T11:59:30.270186+00:00",
+  "last_checked_at": "2026-12-03T12:08:18.041605+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2561,9 +2561,9 @@
       "date": "2026-12-01",
       "headline": "Greek spokesperson warns disinformation and unlabeled AI-generated election videos could distort democracy; calls for safeguards protecting…",
       "page_headline": "Greek spokesperson warns disinformation and unlabeled AI-generated election videos could distort democracy; calls for safeguards protecting truth and free expression.",
-      "summary": "At the 1 November 2026 AmCham Greece Economic Summit, spokesperson Pavlos Marinakis warned that disinformation, including AI-generated or AI-assisted content, threatens public trust and elections. He cited media-literacy initiatives and called for stronger safeguards that protect press freedom.",
+      "summary": "At the 1 December 2026 AmCham Greece Economic Summit, spokesperson Pavlos Marinakis warned that disinformation, including AI-generated or AI-assisted content, threatens public trust and elections. He cited media-literacy initiatives and called for stronger safeguards that protect press freedom.",
       "body_paragraphs": [],
-      "input_fingerprint": "2f69f9ae4dbe636a5e36848b867ce3f43a91731d2f972fd24662d89310d20ac8"
+      "input_fingerprint": "f7c550ea57d23802344a3f95bda0700a7a39affa287e16c0d5cded5ce948b19d"
     },
     "be274176bb8e19304ba9": {
       "id": "be274176bb8e19304ba9",
@@ -2575,7 +2575,7 @@
       "page_headline": "Kazakhstan proposes regional water-security coordination and transport links, while preparing digital and AI cooperation with China.",
       "summary": "At the December 1–2, 2026, Central Asia–China Forum in Nanjing, Kazakhstan Deputy Prime Minister Serik Zhumangarin proposed a transport-corridor strategy and water-security expert platform, and confirmed readiness for a 2027 China–Kazakhstan Year of Digital Partnership and Artificial Intelligence.",
       "body_paragraphs": [],
-      "input_fingerprint": "8c8b37ed85bbf80253432a63322130acdbb425b6a0559444dfe9847580772de5"
+      "input_fingerprint": "a11f3b6d91653014d1afb1c03836392fb8e1d3fd7440af0a621a0ec2d4d6512d"
     },
     "bbeda6f18e6d7870e40e": {
       "id": "bbeda6f18e6d7870e40e",
@@ -2612,6 +2612,18 @@
       "summary": "The European Commission positively assessed 141 milestones and targets in Spain’s €25.861 billion seventh Recovery Plan payment request, including AI research funding and Spain’s contribution to the EuroHPC AI Gigafactory; seven milestones remain partially fulfilled pending evidence within two months.",
       "body_paragraphs": [],
       "input_fingerprint": "ea91961cc42314a741a1d42031c7df2f454d1fdd2ab46178a90d47bda46c07cb"
+    },
+    "139c3b85ce5fe531b487": {
+      "id": "139c3b85ce5fe531b487",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/",
+      "date": "2026-12-01",
+      "headline": "Congress sends permitting reform to Trump; supporters link data-center power-cost protections to energy security and U.S.–China…",
+      "page_headline": "Congress sends permitting reform to Trump; supporters link data-center power-cost protections to energy security and U.S.–China AI competition.",
+      "summary": "Congress sent the Bipartisan American Affordability and Jobs Act to President Trump on December 1; it awaited his signature. Supporters linked permitting reform and data-center electricity-cost protections to energy security, infrastructure investment and U.S.–China competition in AI.",
+      "body_paragraphs": [],
+      "input_fingerprint": "6f284325d58ee73c8c4bc5726279ced0a89a0f31f5347397e3db6a6f9a642280"
     }
   },
   "checked": {
@@ -2825,11 +2837,12 @@
     "43b6af9e08776057cf76": "13d301ed4ff8372e458d17c67a3fcbcbc63be319686f98812496b19fe77825d3",
     "be0a56b08b434894bc0a": "76c9db469d16ca33622aab561e4be7055e353b42712d3192e03ca16c6ba0cf8b",
     "ed3d0baebbad45811a0c": "14a93bcdd024940a27d11e68bbdd5c477ab1b9aa7a9124824a564fd0f20fe4b6",
-    "f915380b560f6db5bf22": "2f69f9ae4dbe636a5e36848b867ce3f43a91731d2f972fd24662d89310d20ac8",
-    "be274176bb8e19304ba9": "8c8b37ed85bbf80253432a63322130acdbb425b6a0559444dfe9847580772de5",
+    "f915380b560f6db5bf22": "f7c550ea57d23802344a3f95bda0700a7a39affa287e16c0d5cded5ce948b19d",
+    "be274176bb8e19304ba9": "a11f3b6d91653014d1afb1c03836392fb8e1d3fd7440af0a621a0ec2d4d6512d",
     "bbeda6f18e6d7870e40e": "3314d3f19192178f65c3533554c556dda893fc970334956a2130909c752e1f65",
     "a094b80c268cf7c8172f": "cde9be7a774dc2d49ff94ead578e360cc0f933c26278e7defccc171575836e56",
-    "c1281eb3b83764032e9e": "ea91961cc42314a741a1d42031c7df2f454d1fdd2ab46178a90d47bda46c07cb"
+    "c1281eb3b83764032e9e": "ea91961cc42314a741a1d42031c7df2f454d1fdd2ab46178a90d47bda46c07cb",
+    "139c3b85ce5fe531b487": "6f284325d58ee73c8c4bc5726279ced0a89a0f31f5347397e3db6a6f9a642280"
   },
   "retry": {},
   "pending": 0,
