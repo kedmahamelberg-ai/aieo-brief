@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-03T15:51:55.210714+00:00",
-  "last_checked_at": "2026-12-03T15:53:08.841291+00:00",
+  "monitor_as_of": "2026-12-03T16:37:27.014372+00:00",
+  "last_checked_at": "2026-12-03T16:38:18.761069+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2648,6 +2648,18 @@
       "summary": "On December 3, 2026, Foreign Affairs Minister Anita Anand announced $8.32 million for three Ukraine security initiatives, including $2.5 million for Geneva Call’s civilian-protection work addressing the growing use of drones, artificial intelligence and other emerging military technologies.",
       "body_paragraphs": [],
       "input_fingerprint": "a83084da4720271fc97cc467abdcfbdde44e5f6cfd4a8608a7b9e0c0e887b516"
+    },
+    "85a56ea8e6c05b43b37a": {
+      "id": "85a56ea8e6c05b43b37a",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/11/ministers-miller-and-solomon-announce-members-of-the-advisory-council-on-artificial-intelligence-and-culture.html",
+      "date": "2026-11-19",
+      "headline": "Canada appoints a cultural advisory council to guide implementation of its national AI strategy.",
+      "page_headline": "Canada appoints a cultural advisory council to guide implementation of its national AI strategy.",
+      "summary": "Canada appointed a new AI and Culture advisory council and held its first meeting. Creators, researchers, labour and technology representatives will advise the national AI strategy, focusing on responsible adoption, cultural diversity and the value of human creativity.",
+      "body_paragraphs": [],
+      "input_fingerprint": "fd76ff86b04b072e44bf3269982be4b210f01a8b86f6d64bc9edf543875d9c7f"
     }
   },
   "checked": {
@@ -2868,7 +2880,8 @@
     "c1281eb3b83764032e9e": "ea91961cc42314a741a1d42031c7df2f454d1fdd2ab46178a90d47bda46c07cb",
     "139c3b85ce5fe531b487": "1e21fa5ea73348719f0ce8e7d81015fb69f8a1967e8adb649da8e418ef23bbf8",
     "3c82a1e41d612f0e9c0d": "33c1b9112dbf15b0d1ca1569e0c7ecaa1a7ef4e4cbc4a10633178f95870f4bb9",
-    "69999d96b619824b7a35": "a83084da4720271fc97cc467abdcfbdde44e5f6cfd4a8608a7b9e0c0e887b516"
+    "69999d96b619824b7a35": "a83084da4720271fc97cc467abdcfbdde44e5f6cfd4a8608a7b9e0c0e887b516",
+    "85a56ea8e6c05b43b37a": "fd76ff86b04b072e44bf3269982be4b210f01a8b86f6d64bc9edf543875d9c7f"
   },
   "retry": {},
   "pending": 0,
