@@ -90,6 +90,28 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Skyline-New-York-City.jpg",
       "license": "Public domain dedication by the photographer, worldwide",
       "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "athens": {
+      "path": "assets/spotlight/athens.jpg",
+      "alt": "A view of Athens from the Acropolis. Geographic context, not the event.",
+      "credit": "Kurtkaiser",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Athens_from_the_Acropolis.jpg",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "market": "GR",
+      "width": 1906,
+      "height": 2531
+    },
+    "valletta": {
+      "path": "assets/spotlight/valletta.jpg",
+      "alt": "Valletta skyline, Malta. Geographic context, not the event.",
+      "credit": "Briangotts",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Valletta.jpg",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "market": "MT",
+      "width": 2272,
+      "height": 1704
     }
   },
   "stories": {
@@ -130,6 +152,10 @@
       "context": [
         "Singapore"
       ]
+    },
+    "Jessica Rosencrantz": {
+      "country": "SE",
+      "short": "Rosencrantz"
     }
   },
   "named_photos": [
@@ -203,6 +229,20 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Meets_with_Slovak_Prime_Minister_%2855096167797%29.jpg",
       "license": "Public domain",
       "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "subjects": [
+        "Jessica Rosencrantz"
+      ],
+      "path": "assets/spotlight/jessica-rosencrantz.jpg",
+      "width": 1600,
+      "height": 2200,
+      "alt": "Jessica Rosencrantz in 2012.",
+      "caption": "Archive photograph · Jessica Rosencrantz, 2012.",
+      "credit": "Johan Fredriksson",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jessica_Rosencrantz.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
     }
   ]
 }

@@ -48,7 +48,7 @@ Reading, source links, sharing and device-local bookmarks work without an accoun
 5. Run `INSTALL-BRIEF.command` again. Select your **aieo-brief** repository, choose **Choose settings file**, then select `Brief-Settings.json`. Commit and push the changes in GitHub Desktop.
 6. On the published Brief, sign in with your own email. In the offline settings form, enter that email in the moderator section and copy its generated SQL into Supabase SQL Editor. Run it once. Your account can then open **Moderation** from the account page.
 
-Comments remain private until a moderator approves them. Readers can reply, report a comment and delete their own contributions. Moderation needs occasional attention even though collecting and publishing news is automatic. Likes require sign-in. “Most read” uses measured reading sessions after consent, not invented numbers or claims about unique people.
+Comments remain private until a moderator approves them. Readers can reply, report a comment and delete their own contributions. Moderation needs occasional attention even though collecting and publishing news is automatic. Likes and sharing are open without sign-in; commenting requires sign-in. “Most read” uses measured reading sessions after consent, not invented numbers or claims about unique people.
 
 If you already set `BRIEF_SITE_URL`, `BRIEF_COMMUNITY_ENABLED`, `SUPABASE_PUBLISHABLE_KEY` or `GA4_MEASUREMENT_ID` as GitHub Actions **variables**, they override the corresponding settings file values. Keep one set of settings consistent.
 

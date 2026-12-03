@@ -156,8 +156,8 @@ def cards(root=ROOT):
                        'edition': 'Governments · ' + row['date'][:7], 'publication_language': 'en',
                        'english_status': 'checked', 'government_photo': None})
     result.sort(key=lambda x: (x['date'], x['country'], x['key']), reverse=True)
-    used = set()
-    for item in result:
+    last_used = {}
+    for position, item in enumerate(result):
         options = named_photos(item, registry)
         if item['id'] == '7c371c86683310ec946f':
             # This archived UK Armed Forces image supplies documentary context
@@ -166,17 +166,18 @@ def cards(root=ROOT):
                         'alt': 'British service members march in London on Armistice Day 2025; archival context, not the drone announcement.',
                         'caption': 'UK Armed Forces in London, 2025 · Archive photograph; not the drone announcement.'}]
         if not options:
-            country_photo = photos.get({'FR':'fr', 'US':'us', 'CA':'quebec', 'CN':'beijing'}.get(item['country_code']))
+            country_photo = photos.get({'FR':'fr', 'US':'us', 'CA':'quebec', 'CN':'beijing', 'GR':'athens', 'MT':'valletta'}.get(item['country_code']))
             if country_photo:
                 options = [{**country_photo, 'caption': item['country'] + ' · Archive image for country context.'}]
         if options:
-            # The article can retain its relevant photograph. The listing gives
-            # a photograph to the newest matching story first, across both filters.
-            photo = next((p for p in options if p['sha256'] not in used), None)
-            item['government_photo'] = photo or (options[0] if options[0].get('subjects') else None)
+            # Avoid repeating an image nearby, but do not suppress it for the
+            # whole archive: older items and filtered views still need context.
+            photo = next((p for p in options if position - last_used.get(p['sha256'], -1000) >= 5), None)
+            item['government_photo'] = options[0]
             item['show_feed_photo'] = photo is not None
             if photo:
-                used.add(photo['sha256'])
+                item['government_photo'] = photo
+                last_used[photo['sha256']] = position
     return result
 
 

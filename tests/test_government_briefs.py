@@ -145,6 +145,20 @@ class GovernmentBriefsTests(unittest.TestCase):
         self.assertEqual(a['section'], 'governments')
         self.assertEqual(a['summary_basis'], 'Monitor government narrative · AI topic label')
 
+    def test_swedish_minister_portrait_and_spaced_reuse(self):
+        from unittest.mock import patch
+        stories = [source(id=str(i), country='Sweden', country_code='SE',
+                          ticker_message='Jessica Rosencrantz discusses AI',
+                          english_summary='Swedish minister Jessica Rosencrantz attends a meeting.')
+                   for i in range(7)]
+        with patch.object(gov, 'load', return_value=gov.refresh(snapshot(*stories), {})):
+            cards = gov.cards()
+        self.assertEqual(cards[0]['government_photo']['subjects'], ['Jessica Rosencrantz'])
+        self.assertTrue(cards[0]['show_feed_photo'])
+        self.assertTrue(all(not card['show_feed_photo'] for card in cards[1:5]))
+        self.assertTrue(cards[5]['show_feed_photo'])
+        self.assertTrue(all(card['government_photo'] for card in cards))
+
     def test_photo_selection_and_unique_listing(self):
         from unittest.mock import patch
         stories = [
