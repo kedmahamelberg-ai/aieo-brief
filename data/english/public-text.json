@@ -7889,6 +7889,27 @@
       },
       "output_sha256": "2d5aaf42b9488b3a59752a425f39dd0c64f336af7e7bd7d84911e162bf4f7f92",
       "policy": "brief-english-display-v1"
+    },
+    "e033a152ca0df97f573742e5081202d4d4bc39317cd8684f8de7eee51c9d5779": {
+      "english": {
+        "0": "Relics of the Old House · a short reading",
+        "1": "A passage from Relics of the Old House.",
+        "2": "Relics of the Old House",
+        "3": "The life began again so happily, as before,—she said that there was more. Indeed, the wife's passion was violent, and the husband returned to inflame it as in former times. They lived thus for two years. At the end of that time, the ardors of the husband had diminished; some passing loves came to set themselves between them. Maria Cora, contrary to what she had said, forgave these faults, which, besides, did not have the extent nor the weight of Dolores's adventure. The misfortunes, however, appeared and were great. There were violent scenes. It seems she arrived more than once at threatening that she would kill herself; but, since she did not lack the necessary courage, she did not make any attempt, to such a point did it pain her to abandon the very cause of the ill, which was the husband. João da Fonseca perceived this, and by chance explored the fascination he exercised on the woman."
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "7fefb528fa75a21f11ecbb3ec0280f74527f9afe21f57c9722f1e0f34169e1f6",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
