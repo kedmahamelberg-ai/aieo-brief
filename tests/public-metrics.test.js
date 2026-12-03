@@ -85,7 +85,7 @@ test('Like, Discuss and duplicate read labels share the threshold',()=>{
 });
 test('public comments and popularity also use the same threshold',()=>{
  assert.ok(app.includes('Core.publicMetricNumber(rows.length)!==null'));
- assert.ok(app.includes('.filter(i=>Core.publicMetricNumber(metrics[i.key]?.reads)!==null)'));
+ assert.ok(app.includes('Core.mostViewed(feedItems,metrics)'));
  assert.ok(app.includes("window.addEventListener('brief-metrics',"));
 });
 test('shared template hides initial placeholders without hiding action buttons',()=>{
@@ -106,4 +106,25 @@ test('dislike uses a monochrome outline icon',()=>{
  const t=fs.readFileSync(path.join(root,'templates/components.html'),'utf8');
  assert.match(t,/<svg class="dislike-icon" aria-hidden="true"[^>]+stroke="currentColor"/);
  assert.ok(!t.includes('👎'));
+});
+
+
+test('home ranking uses 30-day page views and survives partial metric refreshes',()=>{
+ const list={children:[],replaceChildren(){this.children=[]},appendChild(n){this.children.push(n)}};
+ const empty={hidden:false};
+ const feedItems=[{key:'a',headline:'Alpha',path:'a/',date:'2026-12-01'},{key:'b',headline:'Beta',path:'b/',date:'2026-12-02'},{key:'c',headline:'Gamma',path:'c/',date:'2026-12-03'}];
+ const nodes={'popular-list':list,'popular-empty':empty};let handler;
+ const context={Core,feedItems,metrics:{},byId:id=>nodes[id],rootURL:'https://brief.example/',URL,Intl,
+  el:(tag,text,cls)=>({tag,textContent:text,className:cls,children:[],append(...xs){this.children.push(...xs)}}),
+  refreshButtons:()=>{},pagePopular:()=>{},window:{addEventListener:(name,fn)=>{if(name==='brief-metrics')handler=fn}}};
+ const popular=app.split('\n').find(line=>line.startsWith(' function popular(){'));
+ const listener=app.split('\n').find(line=>line.startsWith(" window.addEventListener('brief-metrics',"));
+ vm.runInNewContext(popular+'\n'+listener,context);
+ handler({detail:{a:{page_views:9},b:{page_views:15},c:{page_views:2}}});
+ assert.deepEqual(list.children.map(n=>n.children[0].textContent),['Beta','Alpha']);
+ assert.equal(list.children[0].children[1].textContent,'15 views');assert.equal(empty.hidden,true);
+ handler({detail:{a:{page_views:10}}});
+ assert.deepEqual(list.children.map(n=>n.children[0].textContent),['Beta','Alpha']);
+ handler({detail:{a:{page_views:1},b:{page_views:1}}});
+ assert.equal(list.children.length,0);assert.equal(empty.hidden,false);
 });
