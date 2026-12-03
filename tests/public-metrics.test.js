@@ -72,7 +72,7 @@ function badgeHarness(m){
  const key='test',read={dataset:{readCount:key},textContent:'',hidden:true},like={dataset:{likeCount:key}},comment={dataset:{commentCount:key}};
  const buttons=[{dataset:{key},setAttribute:()=>{}}];
  const document={querySelectorAll:s=>s==='[data-read-count]'?[read]:s==='[data-like-count]'?[like]:s==='[data-comment-count]'?[comment]:buttons};
- const context={document,Core,metrics:{[key]:m},isSaved:()=>false};
+ const context={document,Core,metrics:{[key]:m},isSaved:()=>false,deviceLikes:()=>new Set()};
  const line=app.split('\n').find(s=>s.startsWith(' function refreshButtons(){'));
  assert.ok(line);vm.runInNewContext(line+';refreshButtons();',context);return {read,like,comment};
 }
