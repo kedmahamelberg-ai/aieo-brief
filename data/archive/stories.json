@@ -1143,7 +1143,7 @@
         "Victor Parada"
       ],
       "institutions": [],
-      "affiliation_checked_at": "2026-12-03T16:22:33.640664+00:00",
+      "affiliation_checked_at": "2026-12-03T16:39:01.599167+00:00",
       "source_verified_at": "2026-12-03T15:05:37.651316+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
@@ -21389,6 +21389,73 @@
       "show_feed_photo": false,
       "legacy_paths": [
         "story/government-06d17dcd-19cb-5dd7-abf0-48a7887c9660/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "id": "85a56ea8e6c05b43b37a",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/canadian-heritage/news/2026/11/ministers-miller-and-solomon-announce-members-of-the-advisory-council-on-artificial-intelligence-and-culture.html",
+      "date": "2026-11-19",
+      "headline": "Canada appoints a cultural advisory council to guide implementation of its national AI strategy.",
+      "page_headline": "Canada appoints a cultural advisory council to guide implementation of its national AI strategy.",
+      "summary": "Canada appointed a new AI and Culture advisory council and held its first meeting. Creators, researchers, labour and technology representatives will advise the national AI strategy, focusing on responsible adoption, cultural diversity and the value of human creativity.",
+      "body_paragraphs": [],
+      "input_fingerprint": "fd76ff86b04b072e44bf3269982be4b210f01a8b86f6d64bc9edf543875d9c7f",
+      "page_description": "Canada appointed a new AI and Culture advisory council and held its first meeting.",
+      "announcement_paragraphs": [
+        "Canada appointed a new AI and Culture advisory council and held its first meeting. Creators, researchers, labour and technology representatives will advise the national AI strategy, focusing on responsible adoption, cultural diversity and the value of human creativity."
+      ],
+      "key": "event:3a425570-32f4-552d-a0e9-ecdb1bcebe9a",
+      "kind": "news",
+      "section": "governments",
+      "slug": "canada-appoints-cultural-advisory-council-guide-ai-strategy",
+      "path": "story/canada-appoints-cultural-advisory-council-guide-ai-strategy/index.html",
+      "deck": "Canada appointed a new AI and Culture advisory council and held its first meeting. Creators, researchers, labour and technology representatives will advise the national AI strategy, focusing on responsible adoption, cultural diversity and the value of human creativity.",
+      "publisher": "Government of Canada",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of Canada",
+          "headline": "Official government announcement",
+          "url": "https://www.canada.ca/en/canadian-heritage/news/2026/11/ministers-miller-and-solomon-announce-members-of-the-advisory-council-on-artificial-intelligence-and-culture.html",
+          "date": "2026-11-19",
+          "language": ""
+        }
+      ],
+      "display_date": "19 Nov 2026",
+      "markets": [],
+      "market_label": "Canada",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · AI topic label",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-11",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": false,
+      "legacy_paths": [
+        "story/government-3a425570-32f4-552d-a0e9-ecdb1bcebe9a/index.html"
       ],
       "url_slug_version": 1
     },
