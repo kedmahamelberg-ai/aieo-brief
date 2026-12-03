@@ -147,3 +147,14 @@
 
 /* Monitor links in sentences should flow with their surrounding text. */
 .government-page p .text-link{display:inline;margin:0;text-decoration:underline;text-underline-offset:3px}
+
+/* Keep the government overview concise while preserving readable controls. */
+.government-page .research-intro{padding:24px 0 12px}
+.government-page .research-intro h1{margin-bottom:12px}
+.government-page .research-intro p{margin-bottom:0}
+.government-page #government-sync{margin:8px 0 0}
+.government-page .reading-layout{padding-top:16px}
+.government-page .government-controls{padding-top:0}
+.government-page .government-controls .market-tabs{padding-bottom:2px}
+.government-page .government-group-title{padding-top:1rem}
+.story-actions .dislike-icon{width:1.05em;height:1.05em;vertical-align:-.15em;margin-right:4px}

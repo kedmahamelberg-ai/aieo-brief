@@ -73,11 +73,10 @@ test('Monday imports keep the preceding six days visible and every older card ac
   const page = overview(rows);
   assert.deepEqual(page.visible().map(card=>card.dataset.key),rows.slice(2).map(row=>row.key));
   assert.deepEqual(page.feed.children.filter(group=>!group.hidden).map(group=>group.children[0].textContent),['2026-11-16','2026-11-15','2026-11-10']);
-  assert.match(page.status.textContent,/4 Monitor AI narratives · last 7 days/);
-  assert.match(page.status.html,/href="https:\/\/monitor\.hamelberg-ai\.com\/#government"/);
+  assert.match(page.status.textContent,/4 in the last 7 days/);
   page.buttons[1].events.click();
   assert.deepEqual(page.visible(),page.cards.slice(0,2));
-  assert.match(page.status.textContent,/2 Monitor AI narratives · older announcements/);
+  assert.match(page.status.textContent,/2 older announcements/);
   const displayed = page.feed.children.flatMap(group=>group.children.slice(1));
   assert.equal(new Set(displayed).size,6);
   assert.ok(page.cards.every(card=>displayed.includes(card)));

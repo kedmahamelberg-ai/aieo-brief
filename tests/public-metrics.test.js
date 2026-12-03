@@ -101,3 +101,9 @@ test('shared template hides initial placeholders without hiding action buttons',
 });
 
 test('engagement counts appear only above five',()=>{for(const field of ['likes','dislikes','shares','saves']){assert.equal(Core.publicCount(5,field),null);assert.equal(Core.publicCount(6,field),6);}assert.equal(Core.publicCount(3,'page_views'),3);});
+
+test('dislike uses a monochrome outline icon',()=>{
+ const t=fs.readFileSync(path.join(root,'templates/components.html'),'utf8');
+ assert.match(t,/<svg class="dislike-icon" aria-hidden="true"[^>]+stroke="currentColor"/);
+ assert.ok(!t.includes('👎'));
+});

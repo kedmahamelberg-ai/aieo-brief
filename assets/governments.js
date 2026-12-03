@@ -55,11 +55,9 @@
     feed.replaceChildren(fragment);
     buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.governmentView === view)));
     const todayCount = cards.filter(card => card.dataset.date === today).length;
-    const latest = checkedToday ? (todayCount ? `${todayCount} Monitor AI announcement${todayCount === 1 ? '' : 's'} dated today as of the last check.` : 'No Monitor AI announcements dated today as of the last check.') : 'Today’s Monitor import has not been checked yet.';
-    const browsing = selected.length ? `${selected.length} Monitor AI narrative${selected.length === 1 ? '' : 's'} · ${view === 'day' ? 'last 7 days' : 'older announcements'}` : view === 'day' ? 'No Monitor AI narratives in the last 7 days. Select Older to browse earlier announcements.' : 'No older Monitor AI narratives yet.';
-    // These sentences contain only fixed wording and counts generated above.
-    const status = document.getElementById('government-status');
-    status.innerHTML = `${latest} ${browsing}`.replaceAll('Monitor', '<a class="text-link" href="https://monitor.hamelberg-ai.com/#government">Monitor</a>');
+    const latest = checkedToday ? (todayCount ? `${todayCount} today` : 'None today') : 'Not checked today';
+    const browsing = selected.length ? `${selected.length} ${view === 'day' ? 'in the last 7 days' : 'older announcements'}` : view === 'day' ? 'None in the last 7 days · Select Older for earlier announcements' : 'No older announcements';
+    document.getElementById('government-status').textContent = `${latest} · ${browsing}`;
     history.replaceState(null, '', location.pathname + '?' + new URLSearchParams({view}).toString() + location.hash);
     if (measure) window.BriefAnalytics?.event('feed_filter', {kind:'government', market:'all', sort:view});
   }

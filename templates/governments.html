@@ -3,8 +3,8 @@
 {% block description %}Read what governments announce about AI, with dates and links to their official statements. Explore what is planned, being tested or already in use.{% endblock %}
 {% block content %}
 <main id="main-content" class="page-shell government-page">
-<header class="research-intro"><span class="eyebrow">GOVERNMENTS & AI</span><h1>What do governments say?</h1><p>AI-related announcements from across the <a class="text-link" href="https://monitor.hamelberg-ai.com/#government">Monitor’s government coverage</a>.</p></header>
-{% if government_status.last_checked_at %}<p class="small-copy" id="government-sync" data-monitor-as-of="{{ government_status.monitor_as_of }}" data-last-checked="{{ government_status.last_checked_at }}">Brief checked the <a class="text-link" href="https://monitor.hamelberg-ai.com/#government">Monitor</a> on <time datetime="{{ government_status.last_checked_at }}">{{ government_status.last_checked_at[:16]|replace('T', ' ') }} UTC</time>. Announcements are grouped by their original publication date.</p>{% endif %}
+<header class="research-intro"><span class="eyebrow">GOVERNMENTS & AI</span><h1>What do governments say?</h1><p>AI announcements from the <a class="text-link" href="https://monitor.hamelberg-ai.com/#government">Monitor’s government coverage</a>.</p></header>
+{% if government_status.last_checked_at %}<p class="small-copy" id="government-sync" data-monitor-as-of="{{ government_status.monitor_as_of }}" data-last-checked="{{ government_status.last_checked_at }}">Last checked <time datetime="{{ government_status.last_checked_at }}">{{ government_status.last_checked_at[:16]|replace('T', ' ') }} UTC</time>.</p>{% endif %}
 <div class="reading-layout">
 <section class="feed-column" aria-label="Government AI announcements">
 <div class="feed-controls government-controls" data-government-controls hidden>
@@ -28,5 +28,5 @@
 </section>
 
 </div></main>
-<script src="{{ local('assets/government-order.js') }}" defer></script><script src="{{ local('assets/governments.js') }}?v=20261203-monitor-link" defer></script>
+<script src="{{ local('assets/government-order.js') }}" defer></script><script src="{{ local('assets/governments.js') }}?v=20261203-compact" defer></script>
 {% endblock %}
