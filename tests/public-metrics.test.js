@@ -95,7 +95,7 @@ test('shared template hides initial placeholders without hiding action buttons',
  assert.match(t,/data-like-count="\{\{ item.key \}\}" hidden/);
  assert.match(t,/data-comment-count="\{\{ item.key \}\}" hidden/);
  for(const action of ['like','dislike','share','save'])assert.match(t,new RegExp('<button[^>]+data-action="'+action+'"'));
- assert.match(t,/data-metric="page_views"><\/strong> page views \(30d\)/);
+ assert.match(t,/data-metric="page_views"><\/strong> page views<\/span>/);
  assert.match(t,/data-metric="views"><\/strong> reading views/);
  assert.ok(t.includes('Discuss'));assert.ok(!t.includes('>—</strong>'));
 });
