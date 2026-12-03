@@ -128,3 +128,18 @@ test('home ranking uses 30-day page views and survives partial metric refreshes'
  handler({detail:{a:{page_views:1},b:{page_views:1}}});
  assert.equal(list.children.length,0);assert.equal(empty.hidden,false);
 });
+
+
+test('government ranking uses government stories and their page-view totals',()=>{
+ const list={children:[],replaceChildren(){this.children=[]},appendChild(n){this.children.push(n)}};
+ const empty={hidden:false};
+ const stories=[{key:'gov1',headline:'First',path:'first/',date:'2026-12-01'},{key:'gov2',headline:'Second',path:'second/',date:'2026-12-02'}];
+ const index=new Map(stories.map(item=>[item.key,item]));
+ const context={page:'governments',Core,index,feedItems:[{key:'news',headline:'Unrelated',path:'news/'}],metrics:{gov1:{page_views:4},gov2:{page_views:9},news:{page_views:99}},
+  document:{querySelectorAll:()=>[{dataset:{key:'gov1'}},{dataset:{key:'gov2'}}]},byId:id=>id==='governments-popular-list'?list:empty,rootURL:'https://brief.example/',URL,Intl,
+  el:(tag,text,cls)=>({tag,textContent:text,className:cls,children:[],append(...xs){this.children.push(...xs)}})};
+ const renderer=app.split('\n').find(line=>line.startsWith(' function pagePopular(){'));
+ vm.runInNewContext(renderer+'\npagePopular();',context);
+ assert.deepEqual(list.children.map(n=>n.children[0].textContent),['Second','First']);
+ assert.equal(list.children[0].children[1].textContent,'9 views');assert.equal(empty.hidden,true);
+});
