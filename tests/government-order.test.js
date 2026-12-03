@@ -43,6 +43,7 @@ function overview(rows, search = '?view=day', now = '2026-11-16T12:00:00Z') {
   country.options = ['all',...new Set(rows.map(row=>row.country))].map(value=>({value}));
   const buttons = ['day','older'].map(view=>({...makeNode(),dataset:{governmentView:view}}));
   const status = makeNode(), controls = makeNode(), countryControl = makeNode();
+  Object.defineProperty(status,'innerHTML',{set(value){this.html=value;this.textContent=value.replace(/<[^>]*>/g,'');}});
   const document = {
     getElementById: id => ({'government-feed':feed,'government-country':country,'government-status':status})[id],
     querySelectorAll: () => buttons,
@@ -73,6 +74,7 @@ test('Monday imports keep the preceding six days visible and every older card ac
   assert.deepEqual(page.visible().map(card=>card.dataset.key),rows.slice(2).map(row=>row.key));
   assert.deepEqual(page.feed.children.filter(group=>!group.hidden).map(group=>group.children[0].textContent),['2026-11-16','2026-11-15','2026-11-10']);
   assert.match(page.status.textContent,/4 Monitor AI narratives · last 7 days/);
+  assert.match(page.status.html,/href="https:\/\/monitor\.hamelberg-ai\.com\/#government"/);
   page.buttons[1].events.click();
   assert.deepEqual(page.visible(),page.cards.slice(0,2));
   assert.match(page.status.textContent,/2 Monitor AI narratives · older announcements/);

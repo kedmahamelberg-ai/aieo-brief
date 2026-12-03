@@ -23,4 +23,18 @@ await assert.rejects(()=>db.query('select public.brief_anonymous_like($1,$2,true
 await like(secret,true); await like(secret,true); await like(other,true);
 let r=await db.query('select public.brief_community_metrics($1) as m',[[key]]);assert.equal(r.rows[0].m[key].likes,2);
 await like(secret,false);r=await db.query('select public.brief_community_metrics($1) as m',[[key]]);assert.equal(r.rows[0].m[key].likes,1);
+await db.exec('reset role');
+await db.exec(readFileSync('supabase/migrations/20261203111859_brief_device_reactions.sql','utf8'));
+await db.exec('set role anon');
+const react=(s,kind,active)=>db.query('select public.brief_device_reaction($1,$2,$3,$4)',[key,s,kind,active]);
+await assert.rejects(()=>db.query('select * from public.brief_device_reactions'));
+await assert.rejects(()=>react(secret,'other',true));
+await assert.rejects(()=>react('bad','dislike',true));
+await react(secret,'dislike',true); await react(secret,'dislike',true); await react(other,'dislike',true);
+await react(secret,'save',true); await react(other,'save',true);
+r=await db.query('select public.brief_community_metrics($1) as m',[[key]]);
+assert.equal(r.rows[0].m[key].dislikes,2);assert.equal(r.rows[0].m[key].saves,2);assert.equal(r.rows[0].m[key].likes,1);
+await react(secret,'dislike',false);await react(secret,'save',false);
+r=await db.query('select public.brief_community_metrics($1) as m',[[key]]);
+assert.equal(r.rows[0].m[key].dislikes,1);assert.equal(r.rows[0].m[key].saves,1);
 await db.close();console.log('Anonymous likes, counts, validation and access controls verified.');

@@ -4,6 +4,7 @@
  // Presentation only. Never alter stored counts or fabricate a minimum.
  const MIN_PUBLIC_METRIC=3;
  function publicMetricNumber(value){return typeof value==='number'&&Number.isSafeInteger(value)&&value>=MIN_PUBLIC_METRIC?value:null;}
+ function publicCount(value,field){return ['likes','dislikes','shares','saves'].includes(field)?(typeof value==='number'&&Number.isSafeInteger(value)&&value>5?value:null):publicMetricNumber(value);}
  function filterItems(items,query={}){const search=String(query.search||'').trim().toLocaleLowerCase();return items.filter(i=>(!query.edition||query.edition==='all'||(query.edition==='current'?i.edition===query.currentEdition:i.edition!==query.currentEdition))&&(!query.market||query.market==='all'||(i.markets||[]).includes(query.market))&&(!query.topic||query.topic==='all'||i.topic===query.topic)&&(!query.direction||query.direction==='all'||i.human_direction===query.direction)&&(!search||[i.headline,i.deck,i.publisher,i.creator,i.creator_origin].join(' ').toLocaleLowerCase().includes(search)));}
  function sortItems(items,order='latest',metrics={}){return [...items].sort((a,b)=>{if(order==='daily'){const d=safeNumber(a.daily_rank)-safeNumber(b.daily_rank);if(d)return d;}if(['reads','likes','comments'].includes(order)){const d=safeNumber(metrics[b.key]?.[order])-safeNumber(metrics[a.key]?.[order]);if(d)return d;}return String(b.date).localeCompare(String(a.date))||a.key.localeCompare(b.key);});}
  function mostViewed(items,metrics={},limit=5){return items.filter(i=>publicMetricNumber(metrics[i.key]?.page_views)!==null).sort((a,b)=>metrics[b.key].page_views-metrics[a.key].page_views||String(b.date).localeCompare(String(a.date))||a.key.localeCompare(b.key)).slice(0,limit);}
@@ -11,5 +12,5 @@
  function consentValid(c,now=Date.now()){return !!c&&c.version===1&&typeof c.analytics==='boolean'&&Number.isFinite(c.at)&&now-c.at<180*86400000&&c.at<=now;}
  function qualifiedRead(seconds,progress,consent){return consent===true&&seconds>=20&&seconds<=3600&&progress>=.5&&progress<=1;}
  function publicURL(config={},item={},locationHref=''){if(!item.path||!config||config.is_preview)return null;const path=item.path.replace(/index\.html$/,'');const u=config.site_url?new URL(config.site_url.replace(/\/$/,'')+'/'+path):/^https?:/.test(locationHref)?new URL(path,locationHref):null;if(!u||(config.site_url&&u.protocol!=='https:'))return null;if(item.anchor)u.hash=item.anchor;return u.href;}
- return {filterItems,sortItems,mostViewed,shareLinks,consentValid,qualifiedRead,publicURL,safeNumber,publicMetricNumber,MIN_PUBLIC_METRIC};
+ return {filterItems,sortItems,mostViewed,shareLinks,consentValid,qualifiedRead,publicURL,safeNumber,publicMetricNumber,publicCount,MIN_PUBLIC_METRIC};
 });

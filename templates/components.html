@@ -10,10 +10,11 @@
 {%- endmacro %}
 {% macro actions(item, full=false) -%}
 <div class="public-metrics" data-public-metrics="{{ item.key }}" aria-label="Public readership and engagement" hidden>
-{% if item.kind in ('weekly_news', 'weekly_research') %}<span hidden><strong data-metric="views"></strong> reading views</span>{% else %}{{ recent_views() }}{% endif %}<span hidden><strong data-metric="likes"></strong> likes</span><span hidden><strong data-metric="comments"></strong> comments</span><span hidden><strong data-metric="shares"></strong> share actions</span><span hidden><strong data-metric="saves"></strong> account saves</span><span hidden><strong data-metric="reads"></strong> engaged reads (7d)</span><a href="{{ local('privacy/index.html') }}#public-counts" aria-label="How these numbers are measured">ⓘ</a>
+{% if item.kind in ('weekly_news', 'weekly_research') %}<span hidden><strong data-metric="views"></strong> reading views</span>{% else %}{{ recent_views() }}{% endif %}<span hidden><strong data-metric="likes"></strong> likes</span><span hidden><strong data-metric="dislikes"></strong> dislikes</span><span hidden><strong data-metric="comments"></strong> comments</span><span hidden><strong data-metric="shares"></strong> share actions</span><span hidden><strong data-metric="saves"></strong> saves</span><span hidden><strong data-metric="reads"></strong> engaged reads (7d)</span><a href="{{ local('privacy/index.html') }}#public-counts" aria-label="How these numbers are measured">ⓘ</a>
 </div>
 <div class="story-actions" data-key="{{ item.key }}">
 <button data-action="like" data-key="{{ item.key }}" aria-pressed="false"><span aria-hidden="true">♡</span> Like <span data-like-count="{{ item.key }}" hidden></span></button>
+<button data-action="dislike" data-key="{{ item.key }}" aria-pressed="false"><span aria-hidden="true">👎</span> Dislike <span data-dislike-count="{{ item.key }}" hidden></span></button>
 <a href="{{ local(item.path) }}#{{ item.get('conversation_anchor', 'conversation') }}" class="comment-link"><span aria-hidden="true">▤</span> Discuss <span data-comment-count="{{ item.key }}" hidden></span></a>
 <button data-action="share" data-key="{{ item.key }}"><span aria-hidden="true">↗</span> Share</button>
 <button data-action="save" data-key="{{ item.key }}" aria-pressed="false"><span aria-hidden="true">▱</span> Save</button>

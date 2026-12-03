@@ -19,7 +19,7 @@
       const item = metrics?.[row.dataset.publicMetrics];
       let visible = false;
       row.querySelectorAll('[data-metric]').forEach(n => {
-        const number = window.BriefCore.publicMetricNumber(item?.[n.dataset.metric]);
+        const number = window.BriefCore.publicCount(item?.[n.dataset.metric], n.dataset.metric);
         const show = number !== null;
         n.parentElement.hidden = !show;
         n.textContent = show ? new Intl.NumberFormat().format(number) : '';

@@ -20,7 +20,7 @@ test('weekly sharing points to the selected reading',()=>{
 });
 function makeRow(key){
  const viewMetric=key.startsWith('weekly:')?'views':'page_views';
- const names=[viewMetric,'likes','comments','shares','saves','reads'];
+ const names=[viewMetric,'likes','dislikes','comments','shares','saves','reads'];
  const nodes=names.map(metric=>({dataset:{metric},textContent:'',parentElement:{hidden:true}}));
  return {dataset:{publicMetrics:key},hidden:true,nodes,querySelectorAll:()=>nodes};
 }
@@ -38,10 +38,10 @@ function engagementHarness(key='event:00000000-0000-0000-0000-000000000000'){
 }
 test('each statistic is independently hidden; no empty strip or info link',async()=>{
  const h=engagementHarness();await h.tick();
- h.window.dispatchEvent({type:'brief-metrics',detail:{[h.key]:{views:2,page_views:20,likes:2,comments:0,shares:3,saves:1,reads:2}}});
+ h.window.dispatchEvent({type:'brief-metrics',detail:{[h.key]:{views:2,page_views:20,likes:2,dislikes:6,comments:0,shares:3,saves:6,reads:2}}});
  assert.equal(h.row.hidden,false);
- assert.deepEqual(h.row.nodes.map(n=>!n.parentElement.hidden),[true,false,false,true,false,false]);
- assert.deepEqual(h.row.nodes.map(n=>n.textContent),['20','','','3','','']);
+ assert.deepEqual(h.row.nodes.map(n=>!n.parentElement.hidden),[true,false,true,false,false,true,false]);
+ assert.deepEqual(h.row.nodes.map(n=>n.textContent),['20','','6','','','6','']);
  h.window.dispatchEvent({type:'brief-metrics',detail:{[h.key]:{views:30,page_views:2,shares:2}}});
  assert.equal(h.row.hidden,true);
  assert.ok(h.row.nodes.every(n=>n.textContent===''&&n.parentElement.hidden));
@@ -53,9 +53,9 @@ test('polling announces updated metrics to both display renderers',async()=>{
 });
 test('weekly readings use the same public count baseline',async()=>{
  const h=engagementHarness('weekly:2026-W42:markets');await h.tick();
- h.window.dispatchEvent({type:'brief-metrics',detail:{[h.key]:{views:2,page_views:12,likes:3}}});
+ h.window.dispatchEvent({type:'brief-metrics',detail:{[h.key]:{views:2,page_views:12,likes:6}}});
  assert.equal(h.row.nodes[0].parentElement.hidden,true);
- assert.equal(h.row.nodes[1].textContent,'3');
+ assert.equal(h.row.nodes[1].textContent,'6');
  assert.equal(h.row.hidden,false);
 });
 test('unavailable metrics do not fabricate zero counts',async()=>{
@@ -71,16 +71,16 @@ const app=fs.readFileSync(path.join(root,'assets/app.js'),'utf8');
 function badgeHarness(m){
  const key='test',read={dataset:{readCount:key},textContent:'',hidden:true},like={dataset:{likeCount:key}},comment={dataset:{commentCount:key}};
  const buttons=[{dataset:{key},setAttribute:()=>{}}];
- const document={querySelectorAll:s=>s==='[data-read-count]'?[read]:s==='[data-like-count]'?[like]:s==='[data-comment-count]'?[comment]:buttons};
- const context={document,Core,metrics:{[key]:m},isSaved:()=>false,deviceLikes:()=>new Set()};
+ const document={querySelectorAll:s=>s==='[data-read-count]'?[read]:s==='[data-like-count]'?[like]:s==='[data-comment-count]'?[comment]:s==='[data-dislike-count]'?[]:buttons};
+ const context={document,Core,metrics:{[key]:m},isSaved:()=>false,deviceLikes:()=>new Set(),deviceDislikes:()=>new Set()};
  const line=app.split('\n').find(s=>s.startsWith(' function refreshButtons(){'));
  assert.ok(line);vm.runInNewContext(line+';refreshButtons();',context);return {read,like,comment};
 }
 test('Like, Discuss and duplicate read labels share the threshold',()=>{
  const low=badgeHarness({reads:2,likes:1,comments:0});
  assert.ok(Object.values(low).every(n=>n.hidden&&n.textContent===''));
- const high=badgeHarness({reads:3,likes:4,comments:5});
- assert.equal(high.read.textContent,'3 reads this week');assert.equal(high.like.textContent,'4');assert.equal(high.comment.textContent,'5');
+ const high=badgeHarness({reads:3,likes:6,comments:5});
+ assert.equal(high.read.textContent,'3 reads this week');assert.equal(high.like.textContent,'6');assert.equal(high.comment.textContent,'5');
  assert.ok(Object.values(high).every(n=>!n.hidden));
 });
 test('public comments and popularity also use the same threshold',()=>{
@@ -91,11 +91,13 @@ test('public comments and popularity also use the same threshold',()=>{
 test('shared template hides initial placeholders without hiding action buttons',()=>{
  const t=fs.readFileSync(path.join(root,'templates/components.html'),'utf8');
  assert.match(t,/data-public-metrics="\{\{ item.key \}\}"[^>]+hidden>/);
- assert.equal((t.match(/<span hidden><strong data-metric=/g)||[]).length,7);
+ assert.equal((t.match(/<span hidden><strong data-metric=/g)||[]).length,8);
  assert.match(t,/data-like-count="\{\{ item.key \}\}" hidden/);
  assert.match(t,/data-comment-count="\{\{ item.key \}\}" hidden/);
- for(const action of ['like','share','save'])assert.match(t,new RegExp('<button[^>]+data-action="'+action+'"'));
+ for(const action of ['like','dislike','share','save'])assert.match(t,new RegExp('<button[^>]+data-action="'+action+'"'));
  assert.match(t,/data-metric="page_views"><\/strong> page views \(30d\)/);
  assert.match(t,/data-metric="views"><\/strong> reading views/);
  assert.ok(t.includes('Discuss'));assert.ok(!t.includes('>—</strong>'));
 });
+
+test('engagement counts appear only above five',()=>{for(const field of ['likes','dislikes','shares','saves']){assert.equal(Core.publicCount(5,field),null);assert.equal(Core.publicCount(6,field),6);}assert.equal(Core.publicCount(3,'page_views'),3);});
