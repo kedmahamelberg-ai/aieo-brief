@@ -12,6 +12,7 @@ from build_site import inputs
 from source_chronology import public_event_ids, public_directional_counts
 from editorial_corrections import corrections
 from daily_selection import reading_day
+from news_reading import prepare_display as prepare_news_display
 
 
 def expected_period(now=None):
@@ -20,19 +21,32 @@ def expected_period(now=None):
     return (end - timedelta(days=6)).isoformat(), end.isoformat()
 
 
-def expected_brief_counts(release, relationship):
-    """Apply the same approved direction overrides used by the Brief publisher."""
+def expected_brief_counts(release, relationship, published=None):
+    """Count approved source directions with the publisher's final box policy."""
     counts = public_directional_counts(release, relationship)
     eligible = public_event_ids(release)
     approved = corrections()
+    same_source = (published and published.get('release_id') == release['release_id']
+                   and published.get('source_release_sha256') == release['content_sha256']
+                   and published.get('source_relationship_sha256') == relationship_fingerprint(relationship))
+    published_rows = {str(row.get('event_id')): row for row in
+                      (published.get('stories') or [])} if same_source else {}
     for row in relationship['evidence']:
         event_id = str(row['event_id'])
         if event_id not in eligible:
             continue
         override = approved.get('event:' + event_id, {})
+        # Final independently reviewed box effects supersede upstream readings.
+        # Never use the published aggregate or its direction fields as the expectation.
+        display = dict(published_rows[event_id]) if event_id in published_rows else None
+        if display is not None:
+            display['kind'] = 'news'
+            for axis in counts:
+                display[axis + '_direction'] = override.get(axis + '_direction', row['axes'][axis]['direction'])
+            prepare_news_display([display])
         for axis in counts:
             before = row['axes'][axis]['direction']
-            after = override.get(axis + '_direction', before)
+            after = display[axis + '_direction'] if display is not None else override.get(axis + '_direction', before)
             if after not in counts[axis]:
                 raise ValueError('Invalid approved ' + axis + ' direction: ' + event_id)
             counts[axis][before] -= 1
@@ -42,7 +56,12 @@ def expected_brief_counts(release, relationship):
 
 def needs_update(release, relationship, published):
     validate_pair(release, relationship)
-    counts = expected_brief_counts(release, relationship)
+    counts = expected_brief_counts(release, relationship, published)
+    stories = published.get('stories')
+    if stories is not None:
+        actual_ids = [str(row.get('event_id')) for row in stories]
+        if len(actual_ids) != len(set(actual_ids)) or set(actual_ids) != public_event_ids(release):
+            return True
     return any((
         published.get('release_id') != release['release_id'],
         published.get('source_release_sha256') != release['content_sha256'],
