@@ -25,7 +25,7 @@
 <h2><a href="{{ local(item.path) }}">{{ item.headline }}</a></h2><p class="story-deck">{{ item.deck }}</p>
 {% if item.kind=='culture' %}<p class="creator-origin">{{ item.creator_origin or 'Origin not recorded in the source' }}{% if item.language %} · {{ item.language }}{% endif %}</p>{% endif %}
 <div class="source-line"><span>{{ item.creator if item.kind=='culture' else item.publisher }}</span><time datetime="{{ item.date }}">{% if item.kind=='culture' %}Selected {% endif %}{{ item.display_date }}</time><span data-read-count="{{ item.key }}" hidden></span>{% if item.summary_basis and item.kind!='culture' %}<span>{{ item.summary_basis }}</span>{% endif %}</div>
-{% if item.kind!='news' or item.has_editorial %}{{ actions(item) }}{% else %}<a class="read-link" href="{{ item.sources[0].url }}" target="_blank" rel="noopener noreferrer" data-source-link>Read at {{ item.publisher }} ↗</a>{% endif %}
+{{ actions(item) }}{% if item.kind=='news' and not item.has_editorial %}<a class="read-link" href="{{ item.sources[0].url }}" target="_blank" rel="noopener noreferrer" data-source-link>Read at {{ item.publisher }} ↗</a>{% endif %}
 </article>
 {%- endmacro %}
 

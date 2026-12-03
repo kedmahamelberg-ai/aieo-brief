@@ -5,7 +5,7 @@
 <main class="page-shell" id="main-content"><div class="article-layout">
 <article id="article-content">
 <div class="breadcrumb"><a href="{{ local('research/index.html' if story.kind=='research' else 'index.html') }}">← {{ 'Research' if story.kind=='research' else 'The news' }}</a></div>
-<header class="article-header"><div class="story-kicker">{% if story.kind=='research' %}<span>{{ story.research_label }}</span>{% elif story.kind=='news' and not story.has_editorial %}<span>Original source</span>{% elif story.location_label %}<span>{{ story.location_label }}</span>{% endif %}<span>{{ story.topic_label }}</span>{% if story.has_editorial %}<span>{{ story.reading_minutes }} min read</span>{% endif %}</div><h1>{{ story.headline }}</h1><p class="deck">{{ story.deck }}</p><div class="source-line"><span>{{ story.publisher }}</span><time datetime="{{ story.date }}">{{ story.display_date }}</time><span data-read-count="{{ story.key }}" hidden></span><span>{{ story.summary_basis }}</span></div>{% if story.has_editorial or story.kind!='news' %}{{ actions(story,true) }}{% endif %}</header>
+<header class="article-header"><div class="story-kicker">{% if story.kind=='research' %}<span>{{ story.research_label }}</span>{% elif story.kind=='news' and not story.has_editorial %}<span>Original source</span>{% elif story.location_label %}<span>{{ story.location_label }}</span>{% endif %}<span>{{ story.topic_label }}</span>{% if story.has_editorial %}<span>{{ story.reading_minutes }} min read</span>{% endif %}</div><h1>{{ story.headline }}</h1><p class="deck">{{ story.deck }}</p><div class="source-line"><span>{{ story.publisher }}</span><time datetime="{{ story.date }}">{{ story.display_date }}</time><span data-read-count="{{ story.key }}" hidden></span><span>{{ story.summary_basis }}</span></div>{{ actions(story,true) }}</header>
 {% if story.has_editorial %}<div class="reading-options"><span>Choose your read</span><button data-read-mode="quick" aria-pressed="false">30 seconds</button><button data-read-mode="full" aria-pressed="true">The full brief</button></div>{% endif %}
 {% if story.brief_translation_note %}<p class="small-copy">{{ story.brief_translation_note }}</p>{% endif %}
 <div class="article-body">
@@ -24,7 +24,7 @@
 {% if story.source_replacement_note %}<p class="source-note">{{ story.source_replacement_note }}</p>{% endif %}
 {% if story.limitation %}<section><h2>{{ 'What remains uncertain' if story.kind=='research' else 'Reading notes' }}</h2><p>{{ story.limitation }}</p></section>{% endif %}
 </div>
-{% if story.kind!='news' or story.has_editorial %}{{ conversation(story) }}{% endif %}</article>
+{{ conversation(story) }}</article>
 <aside class="article-rail"><section class="rail-section"><span class="eyebrow">KEEP READING</span>{% for item in related %}<a class="ranked-story" href="{{ local(item.path) }}"><h2>{{ item.headline }}</h2><p>{{ item.reading_minutes }} min read · {{ item.publisher }}</p></a>{% endfor %}{% if not related %}<p>Explore the other stories in this edition.</p>{% endif %}<a class="text-link" href="{{ local('index.html') }}">Back to the news →</a></section>{% if story.kind!='news' or story.has_editorial %}<section class="rail-section"><h2>A calmer way to stay informed.</h2><p>You can save a story and return to it whenever you have time.</p><button class="button secondary" data-action="save" data-key="{{ story.key }}" aria-pressed="false">Save this story</button></section>{% endif %}</aside>
 </div></main>
 {% endblock %}

@@ -8,3 +8,10 @@ test('share URLs encode title and canonical destination',()=>{const links=C.shar
 test('public URL does not share a local filesystem path',()=>{assert.equal(C.publicURL({},{path:'story/a/index.html'},'file:///preview/'),null);});
 test('daily order and newest reporting remain independent',()=>{const rows=items.map((x,i)=>({...x,daily_rank:i}));assert.deepEqual(C.sortItems(rows,'daily',{}).map(x=>x.key),['a','b']);assert.deepEqual(C.sortItems(rows,'latest',{}).map(x=>x.key),['b','a']);assert.deepEqual(rows.map(x=>x.date),['2026-09-01','2026-09-02']);});
 test('cultural search includes the creator and cultural origin',()=>{const rows=[{...items[0],creator:'Kakuzō Okakura',creator_origin:'Japanese'}];assert.equal(C.filterItems(rows,{search:'Japanese'}).length,1);assert.equal(C.filterItems(rows,{search:'Okakura'}).length,1);});
+
+test('culture ranking orders measured page views and hides low or missing counts',()=>{
+ const items=[{key:'a',date:'2026-12-01'},{key:'b',date:'2026-12-02'},{key:'c',date:'2026-12-03'},{key:'d',date:'2026-12-04'}];
+ const metrics={a:{page_views:9},b:{page_views:12},c:{page_views:2},d:{}};
+ assert.deepEqual(C.mostViewed(items,metrics).map(x=>x.key),['b','a']);
+ assert.deepEqual(C.mostViewed(items,metrics,1).map(x=>x.key),['b']);
+});
