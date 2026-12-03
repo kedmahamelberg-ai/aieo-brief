@@ -26,7 +26,9 @@
 </div>
 {% if not items %}<div class="empty-state"><h2>No AI narratives yet.</h2><p>New items appear after the <a class="text-link" href="https://monitor.hamelberg-ai.com/#government">Monitor</a> labels them as artificial intelligence. You can also <a class="text-link" href="https://monitor.hamelberg-ai.com/#government">visit the Monitor’s collected announcements</a>.</p></div>{% endif %}
 </section>
-
+<aside class="reading-rail" aria-label="Most viewed government announcements">
+<section class="rail-section most-read-rail" aria-labelledby="governments-popular-title"><span class="eyebrow">READERS ARE OPENING</span><h2 id="governments-popular-title">Most viewed</h2><p class="small-copy">Government announcements · last 30 days</p><ol id="governments-popular-list"></ol><p class="small-copy" id="governments-popular-empty">Readership data isn’t available yet.</p></section>
+</aside>
 </div></main>
 <script src="{{ local('assets/government-order.js') }}" defer></script><script src="{{ local('assets/governments.js') }}?v=20261203-compact" defer></script>
 {% endblock %}

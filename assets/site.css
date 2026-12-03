@@ -164,3 +164,8 @@
 .most-read-rail li{padding:10px 0 12px 4px;border-bottom:1px solid var(--line);font-size:.92rem;line-height:1.4}
 .most-read-rail li::marker{font-family:Georgia,serif;font-size:1.2rem;font-weight:700;color:#8e3b29}
 .most-read-rail li a{font-weight:700}.most-read-count{display:block;color:var(--muted);font-size:.75rem;font-weight:400;margin-top:4px}
+
+/* Keep the government readership ranking beside its feed on wide screens. */
+.government-page .reading-layout{grid-template-columns:minmax(0,1fr) 280px;max-width:none}
+@media(max-width:950px){.government-page .reading-layout{grid-template-columns:minmax(0,1fr) 230px}}
+@media(max-width:720px){.government-page .reading-layout{grid-template-columns:minmax(0,1fr)}}
