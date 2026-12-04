@@ -2228,9 +2228,9 @@
       "country_code": "SI",
       "url": "https://www.gov.si/novice/2026-12-02-predsednik-vlade-janez-jansa-z-uspesnim-gospodarstvom-do-uspesne-slovenije/",
       "date": "2026-12-02",
-      "headline": "Janša calls for vocational education to adapt to rapid AI development.",
+      "headline": "Government announcement being checked",
       "page_headline": "Slovenia — Janša calls for vocational education to adapt to rapid AI development.",
-      "summary": "Prime Minister Janez Janša praised Slovenian craftspeople and promoted the Development Act and business reforms. He said vocational and technical education must adapt to rapid AI development while retaining practical skills and professional competence.",
+      "summary": "",
       "body_paragraphs": [],
       "input_fingerprint": "e17954191f4fd3af6dce072afd0a7135474f53ac671ea88f5d3fb124c96d0eb5",
       "page_description": "Prime Minister Janez Janša praised Slovenian craftspeople and promoted the Development Act and business reforms.",
@@ -2242,7 +2242,7 @@
       "section": "governments",
       "slug": "jansa-calls-vocational-education-adapt-rapid-ai-development",
       "path": "story/jansa-calls-vocational-education-adapt-rapid-ai-development/index.html",
-      "deck": "Prime Minister Janez Janša praised Slovenian craftspeople and promoted the Development Act and business reforms. He said vocational and technical education must adapt to rapid AI development while retaining practical skills and professional competence.",
+      "deck": "We are checking this announcement again. The official source remains available below.",
       "publisher": "Government of Slovenia",
       "source_count": 1,
       "sources": [
@@ -2265,10 +2265,10 @@
       "ai_label": "Context",
       "for_humans": "",
       "for_ai": "",
-      "has_editorial": true,
+      "has_editorial": false,
       "evidence_complete": false,
       "summary_basis": "Monitor government narrative · AI topic label",
-      "reading_minutes": 1,
+      "reading_minutes": 0,
       "edition": "Governments · 2026-12",
       "publication_language": "en",
       "english_status": "checked",
@@ -2276,7 +2276,11 @@
       "legacy_paths": [
         "story/government-f39a6529-f28f-51bf-b265-e01fd7f41309/index.html"
       ],
-      "url_slug_version": 1
+      "url_slug_version": 1,
+      "withdrawn": true,
+      "what_happened": "",
+      "why_it_matters": "",
+      "limitation": ""
     },
     {
       "id": "5323f9a64c9e82550898",
@@ -2400,6 +2404,62 @@
       "government_photo": null,
       "legacy_paths": [
         "story/government-46183c08-bf48-5745-9c99-c2576bbab134/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "id": "295afe6eafaf2900447e",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/02-luxembourg-decennie-numerique.html",
+      "date": "2026-12-02",
+      "headline": "Luxembourg submitted a revised digital roadmap with planned AI and cybersecurity initiatives.",
+      "page_headline": "Luxembourg submitted a revised digital roadmap with planned AI and cybersecurity initiatives.",
+      "summary": "On 2 December 2026, Luxembourg submitted a revised Digital Decade roadmap to the European Commission, adding 44 measures toward 2030 targets, including AI deployment and facilities and academies for AI, cybersecurity and quantum computing. The Commission will review it; another revision is due in 2028.",
+      "body_paragraphs": [],
+      "input_fingerprint": "43eed04bb3344d941de19a6482129b83f31a03a44b90478450ffb7ba85f93359",
+      "page_description": "On 2 December 2026, Luxembourg submitted a revised Digital Decade roadmap to the European Commission, adding 44 measures toward 2030 targets, including AI deployment and facilities and academies for AI, cybersecurity and quantum computing. The Commission will review it; another revision is due in 2028.",
+      "announcement_paragraphs": [
+        "On 2 December 2026, Luxembourg submitted a revised Digital Decade roadmap to the European Commission, adding 44 measures toward 2030 targets, including AI deployment and facilities and academies for AI, cybersecurity and quantum computing. The Commission will review it; another revision is due in 2028."
+      ],
+      "key": "event:352d1543-805b-5449-9b47-3842293dacaf",
+      "kind": "news",
+      "section": "governments",
+      "slug": "luxembourg-submitted-revised-digital-roadmap-planned-cybersecurity-initiatives",
+      "path": "story/luxembourg-submitted-revised-digital-roadmap-planned-cybersecurity-initiatives/index.html",
+      "deck": "On 2 December 2026, Luxembourg submitted a revised Digital Decade roadmap to the European Commission, adding 44 measures toward 2030 targets, including AI deployment and facilities and academies for AI, cybersecurity and quantum computing. The Commission will review it; another revision is due in 2028.",
+      "publisher": "Government of Luxembourg",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of Luxembourg",
+          "headline": "Official government announcement",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/02-luxembourg-decennie-numerique.html",
+          "date": "2026-12-02",
+          "language": ""
+        }
+      ],
+      "display_date": "2 Dec 2026",
+      "markets": [],
+      "market_label": "Luxembourg",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · AI topic label",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-12",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": null,
+      "legacy_paths": [
+        "story/government-352d1543-805b-5449-9b47-3842293dacaf/index.html"
       ],
       "url_slug_version": 1
     },
@@ -3012,62 +3072,6 @@
       "government_photo": null,
       "legacy_paths": [
         "story/government-f6208bcc-0500-5a4a-8a7b-1dd26f64d256/index.html"
-      ],
-      "url_slug_version": 1
-    },
-    {
-      "id": "295afe6eafaf2900447e",
-      "country": "Luxembourg",
-      "country_code": "LU",
-      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/02-luxembourg-decennie-numerique.html",
-      "date": "2026-12-01",
-      "headline": "Luxembourg submitted a revised digital roadmap with planned AI and cybersecurity initiatives.",
-      "page_headline": "Luxembourg submitted a revised digital roadmap with planned AI and cybersecurity initiatives.",
-      "summary": "On 2 December 2026, Luxembourg submitted a revised Digital Decade roadmap to the European Commission, adding 44 measures toward 2030 targets, including AI deployment and facilities and academies for AI, cybersecurity and quantum computing. The Commission will review it; another revision is due in 2028.",
-      "body_paragraphs": [],
-      "input_fingerprint": "56c3e96f1666a331efcf2634817d7b4e4bbdd20baacaf8edc09b7de204f0a202",
-      "page_description": "On 2 December 2026, Luxembourg submitted a revised Digital Decade roadmap to the European Commission, adding 44 measures toward 2030 targets, including AI deployment and facilities and academies for AI, cybersecurity and quantum computing. The Commission will review it; another revision is due in 2028.",
-      "announcement_paragraphs": [
-        "On 2 December 2026, Luxembourg submitted a revised Digital Decade roadmap to the European Commission, adding 44 measures toward 2030 targets, including AI deployment and facilities and academies for AI, cybersecurity and quantum computing. The Commission will review it; another revision is due in 2028."
-      ],
-      "key": "event:352d1543-805b-5449-9b47-3842293dacaf",
-      "kind": "news",
-      "section": "governments",
-      "slug": "luxembourg-submitted-revised-digital-roadmap-planned-cybersecurity-initiatives",
-      "path": "story/luxembourg-submitted-revised-digital-roadmap-planned-cybersecurity-initiatives/index.html",
-      "deck": "On 2 December 2026, Luxembourg submitted a revised Digital Decade roadmap to the European Commission, adding 44 measures toward 2030 targets, including AI deployment and facilities and academies for AI, cybersecurity and quantum computing. The Commission will review it; another revision is due in 2028.",
-      "publisher": "Government of Luxembourg",
-      "source_count": 1,
-      "sources": [
-        {
-          "publisher": "Government of Luxembourg",
-          "headline": "Official government announcement",
-          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/02-luxembourg-decennie-numerique.html",
-          "date": "2026-12-01",
-          "language": ""
-        }
-      ],
-      "display_date": "1 Dec 2026",
-      "markets": [],
-      "market_label": "Luxembourg",
-      "topic": "policy",
-      "topic_label": "Government & AI",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
-      "for_humans": "",
-      "for_ai": "",
-      "has_editorial": true,
-      "evidence_complete": false,
-      "summary_basis": "Monitor government narrative · AI topic label",
-      "reading_minutes": 1,
-      "edition": "Governments · 2026-12",
-      "publication_language": "en",
-      "english_status": "checked",
-      "government_photo": null,
-      "legacy_paths": [
-        "story/government-352d1543-805b-5449-9b47-3842293dacaf/index.html"
       ],
       "url_slug_version": 1
     },
@@ -54909,6 +54913,62 @@
       "url_slug_version": 1
     },
     {
+      "id": "e6b2633a1a881dafde66",
+      "country": "Austria",
+      "country_code": "AT",
+      "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/10/proell-zu-smartglasses.html",
+      "date": "2026-10-28",
+      "headline": "Austria proposes privacy rules for AI-enabled smart glasses and covert recording.",
+      "page_headline": "Austria proposes privacy rules for AI-enabled smart glasses and covert recording.",
+      "summary": "Austria proposed tiered privacy rules for smart glasses with cameras, microphones and AI functions. The plan would bar use in sensitive places and require visible recording indicators in public.",
+      "body_paragraphs": [],
+      "input_fingerprint": "30e94a5bd8655666426ec23e66f3a69268cbe47958dad8b14f33b75a9bfe71cb",
+      "page_description": "Austria proposed tiered privacy rules for smart glasses with cameras, microphones and AI functions.",
+      "announcement_paragraphs": [
+        "Austria proposed tiered privacy rules for smart glasses with cameras, microphones and AI functions. The plan would bar use in sensitive places and require visible recording indicators in public."
+      ],
+      "key": "event:8a37d2fb-be2d-5c64-876f-c35c513888a9",
+      "kind": "news",
+      "section": "governments",
+      "slug": "austria-proposes-tiered-smart-glasses-rules-prevent-sensitive-places",
+      "path": "story/austria-proposes-tiered-smart-glasses-rules-prevent-sensitive-places/index.html",
+      "deck": "Austria proposed tiered privacy rules for smart glasses with cameras, microphones and AI functions. The plan would bar use in sensitive places and require visible recording indicators in public.",
+      "publisher": "Government of Austria",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of Austria",
+          "headline": "Official government announcement",
+          "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/10/proell-zu-smartglasses.html",
+          "date": "2026-10-28",
+          "language": ""
+        }
+      ],
+      "display_date": "28 Oct 2026",
+      "markets": [],
+      "market_label": "Austria",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · AI topic label",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-10",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": null,
+      "legacy_paths": [
+        "story/government-8a37d2fb-be2d-5c64-876f-c35c513888a9/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/3/36/22_-_Mut_%28BK_2967-1%2C_ER_275%29.flac",
       "creator": "Franz Schubert",
       "creator_origin": "Austrian",
@@ -56232,62 +56292,6 @@
       "what_happened": "",
       "why_it_matters": "",
       "limitation": ""
-    },
-    {
-      "id": "e6b2633a1a881dafde66",
-      "country": "Austria",
-      "country_code": "AT",
-      "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/10/proell-zu-smartglasses.html",
-      "date": "2026-10-27",
-      "headline": "Austria proposes privacy rules for AI-enabled smart glasses and covert recording.",
-      "page_headline": "Austria proposes privacy rules for AI-enabled smart glasses and covert recording.",
-      "summary": "Austria proposed tiered privacy rules for smart glasses with cameras, microphones and AI functions. The plan would bar use in sensitive places and require visible recording indicators in public.",
-      "body_paragraphs": [],
-      "input_fingerprint": "c23bd3135833d120a661b4f1b738e2ea9d16882934ecdce58d61c4a6eb193140",
-      "page_description": "Austria proposed tiered privacy rules for smart glasses with cameras, microphones and AI functions.",
-      "announcement_paragraphs": [
-        "Austria proposed tiered privacy rules for smart glasses with cameras, microphones and AI functions. The plan would bar use in sensitive places and require visible recording indicators in public."
-      ],
-      "key": "event:8a37d2fb-be2d-5c64-876f-c35c513888a9",
-      "kind": "news",
-      "section": "governments",
-      "slug": "austria-proposes-tiered-smart-glasses-rules-prevent-sensitive-places",
-      "path": "story/austria-proposes-tiered-smart-glasses-rules-prevent-sensitive-places/index.html",
-      "deck": "Austria proposed tiered privacy rules for smart glasses with cameras, microphones and AI functions. The plan would bar use in sensitive places and require visible recording indicators in public.",
-      "publisher": "Government of Austria",
-      "source_count": 1,
-      "sources": [
-        {
-          "publisher": "Government of Austria",
-          "headline": "Official government announcement",
-          "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/10/proell-zu-smartglasses.html",
-          "date": "2026-10-27",
-          "language": ""
-        }
-      ],
-      "display_date": "27 Oct 2026",
-      "markets": [],
-      "market_label": "Austria",
-      "topic": "policy",
-      "topic_label": "Government & AI",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
-      "for_humans": "",
-      "for_ai": "",
-      "has_editorial": true,
-      "evidence_complete": false,
-      "summary_basis": "Monitor government narrative · AI topic label",
-      "reading_minutes": 1,
-      "edition": "Governments · 2026-10",
-      "publication_language": "en",
-      "english_status": "checked",
-      "government_photo": null,
-      "legacy_paths": [
-        "story/government-8a37d2fb-be2d-5c64-876f-c35c513888a9/index.html"
-      ],
-      "url_slug_version": 1
     },
     {
       "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Overture_in_C_minor%2C_TH_38_-_Pyotr_Ilyich_Tchaikovsky.ogg",
@@ -63384,6 +63388,62 @@
       "url_slug_version": 1
     },
     {
+      "id": "c059d2bf95b3a10a9438",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/22-obertin-visite-royaume-uni.html",
+      "date": "2026-10-22",
+      "headline": "Luxembourg discusses public-sector AI, research and digital sovereignty with UK partners.",
+      "page_headline": "Luxembourg discusses public-sector AI, research and digital sovereignty with UK partners.",
+      "summary": "Minister Stéphanie Obertin visited London and Cambridge to strengthen Luxembourg–UK cooperation in research, higher education, AI, data and digital sovereignty. Meetings covered public-sector AI, research infrastructure, genomic and health data, computing, innovation and trustworthy AI, while highlighting international partnerships.",
+      "body_paragraphs": [],
+      "input_fingerprint": "81e5e00fc908d08ef9b293b6f9f7d3e530f7b5979b753aae1d6f0f210a3a248c",
+      "page_description": "Minister Stéphanie Obertin visited London and Cambridge to strengthen Luxembourg–UK cooperation in research, higher education, AI, data and digital sovereignty.",
+      "announcement_paragraphs": [
+        "Minister Stéphanie Obertin visited London and Cambridge to strengthen Luxembourg–UK cooperation in research, higher education, AI, data and digital sovereignty. Meetings covered public-sector AI, research infrastructure, genomic and health data, computing, innovation and trustworthy AI, while highlighting international partnerships."
+      ],
+      "key": "event:8641a274-b144-540a-8234-645bfe2330cc",
+      "kind": "news",
+      "section": "governments",
+      "slug": "luxembourg-discusses-public-sector-ai-research-digital-uk-partners",
+      "path": "story/luxembourg-discusses-public-sector-ai-research-digital-uk-partners/index.html",
+      "deck": "Minister Stéphanie Obertin visited London and Cambridge to strengthen Luxembourg–UK cooperation in research, higher education, AI, data and digital sovereignty. Meetings covered public-sector AI, research infrastructure, genomic and health data, computing, innovation and trustworthy AI, while highlighting international partnerships.",
+      "publisher": "Government of Luxembourg",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of Luxembourg",
+          "headline": "Official government announcement",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/22-obertin-visite-royaume-uni.html",
+          "date": "2026-10-22",
+          "language": ""
+        }
+      ],
+      "display_date": "22 Oct 2026",
+      "markets": [],
+      "market_label": "Luxembourg",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · AI topic label",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-10",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": null,
+      "legacy_paths": [
+        "story/government-8641a274-b144-540a-8234-645bfe2330cc/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "alt": "Landscape of the Four Seasons",
       "art_type": "Painting",
       "balance_origin": "Korea",
@@ -65021,62 +65081,6 @@
       "government_photo": null,
       "legacy_paths": [
         "story/government-e3dcfe70-53c2-5718-92c4-e8715d3302d5/index.html"
-      ],
-      "url_slug_version": 1
-    },
-    {
-      "id": "c059d2bf95b3a10a9438",
-      "country": "Luxembourg",
-      "country_code": "LU",
-      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/22-obertin-visite-royaume-uni.html",
-      "date": "2026-10-21",
-      "headline": "Luxembourg discusses public-sector AI, research and digital sovereignty with UK partners.",
-      "page_headline": "Luxembourg discusses public-sector AI, research and digital sovereignty with UK partners.",
-      "summary": "Minister Stéphanie Obertin visited London and Cambridge to strengthen Luxembourg–UK cooperation in research, higher education, AI, data and digital sovereignty. Meetings covered public-sector AI, research infrastructure, genomic and health data, computing, innovation and trustworthy AI, while highlighting international partnerships.",
-      "body_paragraphs": [],
-      "input_fingerprint": "e65e951246a0fba62a46553737efac5e59ce68c26e29389af62c7d9d68784969",
-      "page_description": "Minister Stéphanie Obertin visited London and Cambridge to strengthen Luxembourg–UK cooperation in research, higher education, AI, data and digital sovereignty.",
-      "announcement_paragraphs": [
-        "Minister Stéphanie Obertin visited London and Cambridge to strengthen Luxembourg–UK cooperation in research, higher education, AI, data and digital sovereignty. Meetings covered public-sector AI, research infrastructure, genomic and health data, computing, innovation and trustworthy AI, while highlighting international partnerships."
-      ],
-      "key": "event:8641a274-b144-540a-8234-645bfe2330cc",
-      "kind": "news",
-      "section": "governments",
-      "slug": "luxembourg-discusses-public-sector-ai-research-digital-uk-partners",
-      "path": "story/luxembourg-discusses-public-sector-ai-research-digital-uk-partners/index.html",
-      "deck": "Minister Stéphanie Obertin visited London and Cambridge to strengthen Luxembourg–UK cooperation in research, higher education, AI, data and digital sovereignty. Meetings covered public-sector AI, research infrastructure, genomic and health data, computing, innovation and trustworthy AI, while highlighting international partnerships.",
-      "publisher": "Government of Luxembourg",
-      "source_count": 1,
-      "sources": [
-        {
-          "publisher": "Government of Luxembourg",
-          "headline": "Official government announcement",
-          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/10-octobre/22-obertin-visite-royaume-uni.html",
-          "date": "2026-10-21",
-          "language": ""
-        }
-      ],
-      "display_date": "21 Oct 2026",
-      "markets": [],
-      "market_label": "Luxembourg",
-      "topic": "policy",
-      "topic_label": "Government & AI",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
-      "for_humans": "",
-      "for_ai": "",
-      "has_editorial": true,
-      "evidence_complete": false,
-      "summary_basis": "Monitor government narrative · AI topic label",
-      "reading_minutes": 1,
-      "edition": "Governments · 2026-10",
-      "publication_language": "en",
-      "english_status": "checked",
-      "government_photo": null,
-      "legacy_paths": [
-        "story/government-8641a274-b144-540a-8234-645bfe2330cc/index.html"
       ],
       "url_slug_version": 1
     },
@@ -96169,6 +96173,62 @@
       "url_slug_version": 1
     },
     {
+      "id": "7caba08fbe4c1a5e96fb",
+      "country": "Austria",
+      "country_code": "AT",
+      "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/10/gemeindepaket-im-rahmen-der-reformpartnerschaft-auf-den-weg-gebracht.html",
+      "date": "2026-10-01",
+      "headline": "Austria launches municipal reform package to modernize local administration with digitalization and AI initiatives.",
+      "page_headline": "Austria launches municipal reform package to modernize local administration with digitalization and AI initiatives.",
+      "summary": "Austria's municipal reform package includes a Public AI Initiative: shared infrastructure, governance and training coordinated across federal, state and local administrations. The wider package also proposes a municipal data platform, digital workshops and simpler procedures.",
+      "body_paragraphs": [],
+      "input_fingerprint": "c8e0f9a2be6d03e4a6134643363de528e8322261f9a4fdf44231af572eb160cf",
+      "page_description": "Austria's municipal reform package includes a Public AI Initiative: shared infrastructure, governance and training coordinated across federal, state and local administrations. The wider package also proposes a municipal data platform, digital workshops and simpler procedures.",
+      "announcement_paragraphs": [
+        "Austria's municipal reform package includes a Public AI Initiative: shared infrastructure, governance and training coordinated across federal, state and local administrations. The wider package also proposes a municipal data platform, digital workshops and simpler procedures."
+      ],
+      "key": "event:08ec962a-0eb7-5bbb-b7b9-97dc0d92b9ad",
+      "kind": "news",
+      "section": "governments",
+      "slug": "austria-launches-municipal-reform-package-modernize-ai-initiatives",
+      "path": "story/austria-launches-municipal-reform-package-modernize-ai-initiatives/index.html",
+      "deck": "Austria's municipal reform package includes a Public AI Initiative: shared infrastructure, governance and training coordinated across federal, state and local administrations. The wider package also proposes a municipal data platform, digital workshops and simpler procedures.",
+      "publisher": "Government of Austria",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of Austria",
+          "headline": "Official government announcement",
+          "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/10/gemeindepaket-im-rahmen-der-reformpartnerschaft-auf-den-weg-gebracht.html",
+          "date": "2026-10-01",
+          "language": ""
+        }
+      ],
+      "display_date": "1 Oct 2026",
+      "markets": [],
+      "market_label": "Austria",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · AI topic label",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-10",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": null,
+      "legacy_paths": [
+        "story/government-08ec962a-0eb7-5bbb-b7b9-97dc0d92b9ad/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "alt": "Nurnbergische Hesperides: La Luchetta Imoperiale",
       "art_type": "Print",
       "balance_origin": "Hungary",
@@ -97936,62 +97996,6 @@
       "period_end": "2026-10-04",
       "legacy_paths": [
         "story/development-056dd714-3c54-4048-a9fd-dacafd5b9a04/index.html"
-      ],
-      "url_slug_version": 1
-    },
-    {
-      "id": "7caba08fbe4c1a5e96fb",
-      "country": "Austria",
-      "country_code": "AT",
-      "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/10/gemeindepaket-im-rahmen-der-reformpartnerschaft-auf-den-weg-gebracht.html",
-      "date": "2026-09-30",
-      "headline": "Austria launches municipal reform package to modernize local administration with digitalization and AI initiatives.",
-      "page_headline": "Austria launches municipal reform package to modernize local administration with digitalization and AI initiatives.",
-      "summary": "Austria's municipal reform package includes a Public AI Initiative: shared infrastructure, governance and training coordinated across federal, state and local administrations. The wider package also proposes a municipal data platform, digital workshops and simpler procedures.",
-      "body_paragraphs": [],
-      "input_fingerprint": "789f7c27444b623384077bd551c36e0db451cb1d581d80dded29710a1940f627",
-      "page_description": "Austria's municipal reform package includes a Public AI Initiative: shared infrastructure, governance and training coordinated across federal, state and local administrations. The wider package also proposes a municipal data platform, digital workshops and simpler procedures.",
-      "announcement_paragraphs": [
-        "Austria's municipal reform package includes a Public AI Initiative: shared infrastructure, governance and training coordinated across federal, state and local administrations. The wider package also proposes a municipal data platform, digital workshops and simpler procedures."
-      ],
-      "key": "event:08ec962a-0eb7-5bbb-b7b9-97dc0d92b9ad",
-      "kind": "news",
-      "section": "governments",
-      "slug": "austria-launches-municipal-reform-package-modernize-ai-initiatives",
-      "path": "story/austria-launches-municipal-reform-package-modernize-ai-initiatives/index.html",
-      "deck": "Austria's municipal reform package includes a Public AI Initiative: shared infrastructure, governance and training coordinated across federal, state and local administrations. The wider package also proposes a municipal data platform, digital workshops and simpler procedures.",
-      "publisher": "Government of Austria",
-      "source_count": 1,
-      "sources": [
-        {
-          "publisher": "Government of Austria",
-          "headline": "Official government announcement",
-          "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/10/gemeindepaket-im-rahmen-der-reformpartnerschaft-auf-den-weg-gebracht.html",
-          "date": "2026-09-30",
-          "language": ""
-        }
-      ],
-      "display_date": "30 Sep 2026",
-      "markets": [],
-      "market_label": "Austria",
-      "topic": "policy",
-      "topic_label": "Government & AI",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
-      "for_humans": "",
-      "for_ai": "",
-      "has_editorial": true,
-      "evidence_complete": false,
-      "summary_basis": "Monitor government narrative · AI topic label",
-      "reading_minutes": 1,
-      "edition": "Governments · 2026-09",
-      "publication_language": "en",
-      "english_status": "checked",
-      "government_photo": null,
-      "legacy_paths": [
-        "story/government-08ec962a-0eb7-5bbb-b7b9-97dc0d92b9ad/index.html"
       ],
       "url_slug_version": 1
     },
