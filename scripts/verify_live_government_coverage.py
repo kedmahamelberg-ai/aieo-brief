@@ -15,7 +15,7 @@ from urllib.parse import urljoin, urlsplit
 import requests
 from bs4 import BeautifulSoup
 
-from government_briefs import FEED, POLICY, candidate, clean, fingerprint, monitor_record, page_headline
+from government_briefs import FEED, POLICY, candidate, clean, fingerprint, monitor_record, page_headline, published_day
 
 ROOT = Path(__file__).resolve().parents[1]
 BRIEF = (os.environ.get('BRIEF_SITE_URL') or
@@ -75,7 +75,7 @@ def verify(snapshot, state, public, html):
         for field, value in canonical.items():
             if record.get(field) != value:
                 raise ValueError(f'Saved Brief record {ident} does not mechanically reuse Monitor {field}')
-        if (record.get('date') != (item.get('published_date') or str(item.get('published_at') or '')[:10]) or
+        if (record.get('date') != published_day(item) or
                 any(record.get(field) != item.get(field) for field in ('country', 'country_code', 'url'))):
             raise ValueError(f'Saved Brief record {ident} has mismatched source, country or date')
     governments = public.get('governments') or []
@@ -209,7 +209,7 @@ def sync_held_issue(snapshot):
         lines = ['These Monitor records carry an AI label but remain unpublished because Monitor marked them `needs_review`.',
                  'Review each complete original source before changing its label or published copy. The Brief must not make a second AI judgment.', '']
         for item in held:
-            lines.append(f"- `{item['id']}` · {item.get('country_code', '?')} · {item.get('published_date') or str(item.get('published_at') or '')[:10]} · {item.get('url', '')}")
+            lines.append(f"- `{item['id']}` · {item.get('country_code', '?')} · {published_day(item)} · {item.get('url', '')}")
         body = '\n'.join(lines) + '\n'
         if issue:
             if issue.get('body') != body:
