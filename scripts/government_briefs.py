@@ -8,6 +8,7 @@ import re
 import uuid
 from datetime import date, datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from urllib.parse import urlsplit
 
 from story_photos import named_photos, photo_registry
@@ -17,6 +18,8 @@ FEED = 'https://monitor.hamelberg-ai.com/government-data.json'
 POLICY = 'government-ai-brief-v4'
 PREVIOUS_POLICY = 'government-ai-brief-v2'
 INTERMEDIATE_POLICY = 'government-ai-brief-v3'
+# Publisher publication zones, not event locations or visitor timezones.
+PUBLICATION_TIMEZONES = {'AD': 'Europe/Andorra', 'AM': 'Asia/Yerevan', 'AT': 'Europe/Vienna', 'BA': 'Europe/Sarajevo', 'BE': 'Europe/Brussels', 'BG': 'Europe/Sofia', 'BY': 'Europe/Minsk', 'EE': 'Europe/Tallinn', 'GE': 'Asia/Tbilisi', 'GR': 'Europe/Athens', 'HR': 'Europe/Zagreb', 'IS': 'Atlantic/Reykjavik', 'IT': 'Europe/Rome', 'MT': 'Europe/Malta', 'GB': 'Europe/London', 'MD': 'Europe/Chisinau', 'NL': 'Europe/Amsterdam', 'NO': 'Europe/Oslo', 'RS': 'Europe/Belgrade', 'DE': 'Europe/Berlin', 'SE': 'Europe/Stockholm', 'DK': 'Europe/Copenhagen', 'SI': 'Europe/Ljubljana', 'SK': 'Europe/Bratislava', 'PL': 'Europe/Warsaw', 'CZ': 'Europe/Prague', 'HU': 'Europe/Budapest', 'PT': 'Europe/Lisbon', 'MK': 'Europe/Skopje', 'KZ': 'Asia/Almaty', 'LI': 'Europe/Vaduz', 'RO': 'Europe/Bucharest', 'MC': 'Europe/Monaco', 'ME': 'Europe/Podgorica', 'LU': 'Europe/Luxembourg', 'AZ': 'Asia/Baku', 'XK': 'Europe/Belgrade', 'ES': 'Europe/Madrid', 'TR': 'Europe/Istanbul', 'UA': 'Europe/Kyiv', 'CH': 'Europe/Zurich', 'US': 'America/New_York', 'CA': 'America/Toronto', 'CN': 'Asia/Shanghai', 'SM': 'Europe/Rome', 'VA': 'Europe/Rome'}
 
 
 def clean(value):
@@ -24,11 +27,26 @@ def clean(value):
 
 
 def published_day(item):
-    # The publisher's local publication date takes precedence over UTC midnight.
-    value = item.get('published_date') or str(item.get('published_at') or '')[:10]
+    """Reuse the native source day; UTC midnight can belong to the day before."""
+    value = item.get('published_date')
+    if value:
+        try:
+            return date.fromisoformat(value).isoformat()
+        except (ValueError, TypeError):
+            return ''
+    stamp = str(item.get('published_at') or '')
+    if re.fullmatch(r'\d{4}-\d{2}-\d{2}', stamp):
+        try:
+            return date.fromisoformat(stamp).isoformat()
+        except ValueError:
+            return ''
+    zone = item.get('publication_timezone') or PUBLICATION_TIMEZONES.get(item.get('country_code'))
     try:
-        return date.fromisoformat(value).isoformat()
-    except (ValueError, TypeError):
+        instant = datetime.fromisoformat(stamp.replace('Z', '+00:00'))
+        if not zone or instant.tzinfo is None:
+            return ''
+        return instant.astimezone(ZoneInfo(zone)).date().isoformat()
+    except (ValueError, TypeError, ZoneInfoNotFoundError):
         return ''
 
 

@@ -22,6 +22,16 @@ def snapshot(*items):
 
 
 class GovernmentBriefsTests(unittest.TestCase):
+    def test_legacy_utc_midnight_uses_publisher_native_day(self):
+        for country, stamp, expected in [('LU', '2026-12-01T23:00:00Z', '2026-12-02'),
+                                         ('LU', '2026-06-30T22:00:00Z', '2026-07-01'),
+                                         ('US', '2026-12-04T02:00:00Z', '2026-12-03')]:
+            item = source(country_code=country, published_date=None, published_at=stamp)
+            self.assertEqual(gov.published_day(item), expected)
+            self.assertEqual(gov.refresh(snapshot(item), {})['records']['ai-item']['date'], expected)
+        self.assertEqual(gov.published_day(source(published_date='2026-11-14')), '2026-11-14')
+        self.assertEqual(gov.published_day(source(published_date=None, published_at='2026-12-02T00:00:00')), '')
+
     def test_only_monitor_ai_topic_decides_inclusion(self):
         self.assertTrue(gov.candidate(source(english_summary='The government met with regional leaders.')))
         self.assertFalse(gov.candidate(source(topics=['diplomacy_alliances'],
