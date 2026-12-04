@@ -31,7 +31,7 @@ from research_reading import restore_reading_scope, withhold_abstract_summary
 from research_affiliations import clean_institutions, apply_reviewed_affiliations
 from source_evidence_quality import assess_body
 from source_chronology import older_source_year
-from government_briefs import cards as government_cards, load as government_state
+from government_briefs import cards as government_cards, load as government_state, withdraw_record
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'_site'
 OBS=os.environ.get('OBSERVATORY_BASE_URL','https://observatory.hamelberg-ai.com').rstrip('/')
@@ -478,9 +478,7 @@ def main():
         if item.get('section')=='governments' and key not in government_keys:
             # Keep previously shared URLs and discussion identities, while
             # withdrawing text whose corrected source has not passed review.
-            item.update(headline='Government announcement being checked',
-                        deck='We are checking this announcement again. The official source remains available below.',
-                        summary='',body_paragraphs=[],has_editorial=False,withdrawn=True,government_photo=None)
+            withdraw_record(item)
     for item in news+research+culture+governments:
         previous=allitems.get(item['key'])
         if previous and previous.get('path') and re.fullmatch(r'(story|research|culture)/[a-zA-Z0-9_-]+/index.html',previous['path']):

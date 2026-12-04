@@ -32,6 +32,26 @@ class GovernmentBriefsTests(unittest.TestCase):
         self.assertEqual(gov.published_day(source(published_date='2026-11-14')), '2026-11-14')
         self.assertEqual(gov.published_day(source(published_date=None, published_at='2026-12-02T00:00:00')), '')
 
+    def test_withdrawn_shared_route_clears_all_old_editorial_fields(self):
+        item = {'id': 'withdrawn', 'key': 'stable-community-id', 'country': 'Slovenia',
+                'url': 'https://www.gov.si/original',
+                'path': 'story/old-shared-title/index.html', 'date': '2026-12-02',
+                'headline': 'Old AI claim', 'page_headline': 'Old AI claim',
+                'page_description': 'Old AI claim', 'deck': 'Old AI claim',
+                'summary': 'Old AI claim', 'announcement_paragraphs': ['Old AI claim'],
+                'body_paragraphs': ['Old AI claim'], 'ticker_message': 'Old AI claim',
+                'summary_basis': 'Monitor AI label', 'topic_label': 'Government & AI',
+                'government_photo': {'src': 'old.jpg'}}
+        gov.withdraw_record(item)
+        self.assertNotIn('Old AI claim', str(item))
+        self.assertEqual(item['path'], 'story/old-shared-title/index.html')
+        self.assertEqual(item['key'], 'stable-community-id')
+        self.assertEqual(item['url'], 'https://www.gov.si/original')
+        self.assertTrue(item['withdrawn'])
+        self.assertFalse(item['has_editorial'])
+        self.assertEqual(item['announcement_paragraphs'], [])
+        self.assertIsNone(item['government_photo'])
+
     def test_only_monitor_ai_topic_decides_inclusion(self):
         self.assertTrue(gov.candidate(source(english_summary='The government met with regional leaders.')))
         self.assertFalse(gov.candidate(source(topics=['diplomacy_alliances'],
