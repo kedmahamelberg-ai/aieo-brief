@@ -54,6 +54,13 @@ async function verifySite(browser, [host, path, measurement, counter]) {
       assert.deepEqual(views, [[measurement, canonical]], 'expected one GA4 view at the canonical URL');
       if (counter) assert.deepEqual(counts, [path], 'expected one first-party page view at the canonical URL');
     };
+    // The personal site loads GA only after a visitor explicitly opts in.
+    // Verify that no page view is sent before consent, then test the real button.
+    if (host === 'kedmahamelberg.com') {
+      await page.waitForTimeout(1500);
+      assert.deepEqual(views, [], 'personal site must not send a GA4 page view before consent');
+      await page.getByRole('button', {name: 'Allow analytics cookies'}).click();
+    }
     await check();
     await page.goto(origin + '/', {waitUntil: 'domcontentloaded'});
     await page.waitForTimeout(12000);
