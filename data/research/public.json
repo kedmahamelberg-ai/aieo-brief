@@ -15,8 +15,10 @@
         "Adolfo Gonzalez",
         "Victor Parada"
       ],
-      "institutions": [],
-      "affiliation_checked_at": "2026-12-04T09:54:36.736301+00:00",
+      "institutions": [
+        "Universidad de Santiago de Chile"
+      ],
+      "affiliation_checked_at": "2026-12-04T11:23:09.098159+00:00",
       "source_verified_at": "2026-12-03T15:05:37.651316+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
@@ -50,7 +52,8 @@
       "full_text_status": "read",
       "full_text_retry_after": "2026-12-10",
       "paper_text_sha256": "964758bdc51d3804865e411776370dc5ca843bf2d96a2d56bd16ee9b2ec4b918",
-      "paper_pages": 33
+      "paper_pages": 33,
+      "affiliation_source_url": "https://openalex.org/W7242454817"
     },
     {
       "key": "paper:cda6a9d2333603119e3db633",
