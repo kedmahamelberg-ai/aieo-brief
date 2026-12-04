@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-04T11:23:02.537816+00:00",
-  "last_checked_at": "2026-12-04T11:23:18.369047+00:00",
+  "monitor_as_of": "2026-12-04T13:11:07.870901+00:00",
+  "last_checked_at": "2026-12-04T13:23:32.794673+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2828,6 +2828,18 @@
       "summary": "Italy advances digital-product cybersecurity rules, environmental remediation, hydrogeological-risk mitigation, and safeguards for workplace AI use.",
       "body_paragraphs": [],
       "input_fingerprint": "691b54b1f29f98daa66aca0c2b3151834c37f9554081384e647c792b8d03ba42"
+    },
+    "14eba3b00aa4ccf7b120": {
+      "id": "14eba3b00aa4ccf7b120",
+      "country": "Austria",
+      "country_code": "AT",
+      "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/11/kipppunkt-proell-legt-oesterreichische-agenda-fuer-kuenstliche-intelligenz-vor.html",
+      "date": "2026-11-19",
+      "headline": "Austria proposes shared European AI computing, international risk cooperation and safeguards for human control.",
+      "page_headline": "Austria proposes shared European AI computing, international risk cooperation and safeguards for human control.",
+      "summary": "Austria’s proposed AI agenda calls for shared European computing capacity, European control of TikTok, a UN-linked AI centre in Vienna and human responsibility for consequential AI decisions. Public consultation will inform a coordinated strategy targeted for the first half of 2027.",
+      "body_paragraphs": [],
+      "input_fingerprint": "b0d91acf88da6b0ce928110aefd19117076cc1fda11ecf2072b2861775182721"
     }
   },
   "checked": {
@@ -3063,7 +3075,8 @@
     "f4eedc33fc38793be612": "05be08ed8db4e8eabe98ccf32e891afab3955df1dcbe192fa14a19c503c5e4fd",
     "99894c1f050ada68f935": "80f6bca02fffcc09bda0001a0bef29143052fa91e6a7dbe980beda639b9ba71d",
     "57c967ecedd5289c5698": "60afef091d37d1e8e1eccbd04fabd359844d69fa3bb2382d975eda1b7d589f92",
-    "81a38d804782d9fab41c": "691b54b1f29f98daa66aca0c2b3151834c37f9554081384e647c792b8d03ba42"
+    "81a38d804782d9fab41c": "691b54b1f29f98daa66aca0c2b3151834c37f9554081384e647c792b8d03ba42",
+    "14eba3b00aa4ccf7b120": "b0d91acf88da6b0ce928110aefd19117076cc1fda11ecf2072b2861775182721"
   },
   "retry": {},
   "pending": 0,
