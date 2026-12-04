@@ -143,6 +143,18 @@ def page_headline(record):
     return heading
 
 
+def withdraw_record(item):
+    """Keep the shared route and source while clearing withdrawn editorial copy."""
+    heading = 'Government announcement removed from this feed'
+    message = ('This announcement is not included in the current Governments say feed. '
+               'The official source remains available.')
+    item.update(headline=heading, page_headline=heading, deck=message,
+                page_description=message, summary='', body_paragraphs=[],
+                announcement_paragraphs=[], ticker_message='', has_editorial=False,
+                summary_basis='Archived government announcement',
+                topic_label='Government announcement', withdrawn=True, government_photo=None)
+
+
 def cards(root=ROOT):
     result = []
     registry = photo_registry(root)
