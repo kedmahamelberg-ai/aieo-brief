@@ -25,6 +25,7 @@ SOURCE_AUDITS = ('data/editorial/source-audit-corrections-2026-11-02.json',
                  'data/editorial/research-scope-corrections-2026-11-25.json',
                  'data/editorial/research-source-corrections-2026-11-26.json')
 SOURCE_AUDITS += ('data/editorial/w48-source-corrections-2026-11-30.json',)
+SOURCE_AUDITS += ('data/editorial/research-completion-2026-12-05.json',)
 
 
 def reading_proof(key, root=ROOT):
@@ -103,11 +104,17 @@ def is_locked(key, root=ROOT):
 
 def apply_corrections(rows, root=ROOT):
     approved = corrections(root)
+    reviewed_path = Path(root) / 'data/editorial/research-completion-2026-12-05.json'
+    reviewed_metadata = ({r['key']: r['reviewed_metadata_sha256']
+                          for r in json.loads(reviewed_path.read_text()).get('research', [])}
+                         if reviewed_path.exists() else {})
     citation_path = Path(root) / CITATION_MANIFEST
     citation_guards = ({row['key']: row for row in json.loads(citation_path.read_text()).get('news', [])}
                        if citation_path.exists() else {})
     for row in rows:
         if row.get('key') in approved:
+            if row['key'] in reviewed_metadata and row.get('metadata_sha256') != reviewed_metadata[row['key']]:
+                raise ValueError(row['key'] + ': research source changed after full-paper review')
             if row['key'] in citation_guards:
                 guard = citation_guards[row['key']]
                 current_urls = [source.get('url') for source in row.get('sources', [])]
