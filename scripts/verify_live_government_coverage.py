@@ -24,15 +24,20 @@ BRIEF = (os.environ.get('BRIEF_SITE_URL') or
          'https://brief.hamelberg-ai.com').rstrip('/') + '/'
 MAX_SNAPSHOT_BYTES = 25_000_000
 HELD_ISSUE_TITLE = 'Government AI labels held for source review'
+# An AI-specific guard can withhold the label and remove AI from its saved copy.
+# Keep that unresolved stage visible without making it an inclusion decision.
+AI_REVIEW_ERRORS = frozenset({'invalid_focused_ai_evidence_or_copy',
+                              'ai_topic_without_explicit_published_connection'})
 
 
 def held_ai_review_items(snapshot):
-    """Surface unfinished AI mentions without judging their eligibility."""
+    """Surface unfinished AI mentions or failed AI checks without judging eligibility."""
     mentions = re.compile(r'\b(?:AI|AGI|ASI|GenAI|generative AI|artificial intelligence|superintelligence)\b', re.I)
     return sorted((item for item in snapshot['items']
                    if item.get('classification_status') in ('needs_review', 'pending_classification')
                    and ('artificial_intelligence' in ((item.get('topics') or []) + (item.get('proposed_topics') or []))
-                        or mentions.search(' '.join(str(item.get(k) or '') for k in ('english_summary', 'ticker_message'))))),
+                        or mentions.search(' '.join(str(item.get(k) or '') for k in ('english_summary', 'ticker_message')))
+                        or item.get('classification_error') in AI_REVIEW_ERRORS)),
                   key=lambda item: str(item.get('id') or ''))
 
 
@@ -217,7 +222,7 @@ def sync_held_issue(snapshot):
                 response = session.patch(issue['url'], json={'state': 'closed', 'state_reason': 'completed'}, timeout=20)
                 response.raise_for_status()
             return
-        lines = ['These unfinished Monitor records carry an AI label, proposed label, or AI mention in their saved English copy.',
+        lines = ['These unfinished Monitor records carry an AI label, proposed label, AI mention in saved English copy, or unresolved AI-specific review failure.',
                  'Mentions are review candidates, not qualified AI announcements; some may correctly remain excluded.',
                  'Review each complete original source before changing its label or published copy. The Brief must not make a second AI judgment.', '']
         for item in held:

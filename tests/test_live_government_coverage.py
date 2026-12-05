@@ -5,7 +5,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from government_briefs import fingerprint, monitor_record
-from verify_live_government_coverage import verify, verify_article_page, sync_held_issue
+from verify_live_government_coverage import verify, verify_article_page, sync_held_issue, held_ai_review_items
 
 
 class LiveGovernmentCoverageTests(unittest.TestCase):
@@ -29,6 +29,18 @@ class LiveGovernmentCoverageTests(unittest.TestCase):
         self.sync = '<p id="government-sync" data-monitor-as-of="2026-11-23T08:00:00Z" data-last-checked="2026-11-23T09:00:00Z"></p>'
         self.card = '<article class="feed-story government-card" data-key="government-card-key" data-date="2026-11-22"></article>'
         self.html = self.sync + self.card
+
+    def test_ai_stage_failure_stays_visible_when_label_and_ai_copy_are_absent(self):
+        rows = [dict(id='gac-held', classification_status='needs_review', classification_error='invalid_focused_ai_evidence_or_copy', english_summary='A cyber incident update.'),
+                dict(id='connection-held', classification_status='needs_review', classification_error='ai_topic_without_explicit_published_connection'),
+                dict(id='generic-api-error', classification_status='needs_review', classification_error='http_400_invalid_prompt'),
+                dict(id='accepted-exclusion', classification_status='provisional', classification_error='invalid_focused_ai_evidence_or_copy', topics=[])]
+        import copy
+        original = copy.deepcopy(rows)
+        self.assertEqual([x['id'] for x in held_ai_review_items({'items': rows})], ['connection-held', 'gac-held'])
+        self.assertEqual(rows, original)
+        from government_briefs import candidate
+        self.assertFalse(any(candidate(row) for row in rows))
 
     def test_exact_monitor_saved_public_and_card_ids_pass(self):
         result = verify(self.snapshot, self.state, self.public, self.html)
