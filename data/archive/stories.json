@@ -927,6 +927,73 @@
       "url_slug_version": 1
     },
     {
+      "id": "480256fbf2342b2514fa",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-joins-g7-counterparts-in-discussion-of-competition-in-ai-related-markets.html",
+      "date": "2026-12-04",
+      "headline": "Canada joined G7 partners to discuss AI-market competition, access to essential inputs and cross-border cooperation.",
+      "page_headline": "Canada joined G7 partners to discuss AI-market competition, access to essential inputs and cross-border cooperation.",
+      "summary": "On December 4, 2026, the Competition Bureau joined G7 counterparts at a summit hosted in Paris by France’s Autorité de la concurrence to discuss competition in AI-related markets, including access to key inputs for advanced AI and cross-border cooperation on competition concerns.",
+      "body_paragraphs": [],
+      "input_fingerprint": "4326ef62b18f3c6a164789588cc76dacf0c8b66ade4fb7577b102a8e9e40eb08",
+      "page_description": "On December 4, 2026, the Competition Bureau joined G7 counterparts at a summit hosted in Paris by France’s Autorité de la concurrence to discuss competition in AI-related markets, including access to key inputs for advanced AI and cross-border cooperation on competition concerns.",
+      "announcement_paragraphs": [
+        "On December 4, 2026, the Competition Bureau joined G7 counterparts at a summit hosted in Paris by France’s Autorité de la concurrence to discuss competition in AI-related markets, including access to key inputs for advanced AI and cross-border cooperation on competition concerns."
+      ],
+      "key": "event:7e2d4708-c27c-5e16-9387-450ee4851ae4",
+      "kind": "news",
+      "section": "governments",
+      "slug": "canada-joined-g7-partners-discuss-ai-market-cross-border-cooperation",
+      "path": "story/canada-joined-g7-partners-discuss-ai-market-cross-border-cooperation/index.html",
+      "deck": "On December 4, 2026, the Competition Bureau joined G7 counterparts at a summit hosted in Paris by France’s Autorité de la concurrence to discuss competition in AI-related markets, including access to key inputs for advanced AI and cross-border cooperation on competition concerns.",
+      "publisher": "Government of Canada",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of Canada",
+          "headline": "Official government announcement",
+          "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-joins-g7-counterparts-in-discussion-of-competition-in-ai-related-markets.html",
+          "date": "2026-12-04",
+          "language": ""
+        }
+      ],
+      "display_date": "4 Dec 2026",
+      "markets": [],
+      "market_label": "Canada",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · AI topic label",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-12",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "market": "CA",
+        "path": "assets/spotlight/quebec.jpg",
+        "alt": "Jacques-Cartier National Park, Quebec. Geographic context, not a photograph of judges or an AI facility.",
+        "credit": "Wilfredor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Jacques-Cartier_National_Park_from_the_Wolves_peak_(Les_Loups),_Quebec,_Canada.jpg",
+        "license": "CC0 1.0 Universal",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
+        "caption": "Canada · Archive image for country context."
+      },
+      "show_feed_photo": true,
+      "legacy_paths": [
+        "story/government-7e2d4708-c27c-5e16-9387-450ee4851ae4/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/5/55/Scott_Joplin_-_Augustan_Club_Waltz_%281901%29.ogg",
       "creator": "Scott Joplin",
       "creator_origin": "American",
@@ -1370,7 +1437,7 @@
         "sha256": "c4b7f2a56be34c5d83981f94a341a488ea3cf2a70029989b958cf665c96d4503",
         "caption": "Canada · Archive image for country context."
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-bb6fba28-989d-58a9-a0cc-83f69035bf95/index.html"
       ],
