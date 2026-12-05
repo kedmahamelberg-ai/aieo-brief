@@ -1,40 +1,26 @@
 {
   "paper:3ffa2d84b6e20da2db465da1": {
-    "attempts": 50,
-    "last_attempt": "2026-12-04T21:05:59.308601+00:00"
+    "attempts": 51,
+    "last_attempt": "2026-12-05T20:32:05.902096+00:00"
   },
   "paper:beaf7b4a534a2a4135c21b97": {
-    "attempts": 53,
-    "last_attempt": "2026-12-04T21:06:11.045793+00:00"
+    "attempts": 54,
+    "last_attempt": "2026-12-05T20:32:07.327658+00:00"
   },
   "paper:be49d96abd2a3f5b615d1f08": {
     "attempts": 2,
     "last_attempt": "2026-11-03T19:50:31.264602+00:00"
   },
   "paper:7cba509615081b2bc0d1faf2": {
-    "attempts": 41,
-    "last_attempt": "2026-12-04T21:04:48.122150+00:00"
+    "attempts": 42,
+    "last_attempt": "2026-12-05T20:31:52.267288+00:00"
   },
   "paper:7de8e086b715a97caa852c62": {
-    "attempts": 41,
-    "last_attempt": "2026-12-04T21:05:12.173396+00:00"
+    "attempts": 42,
+    "last_attempt": "2026-12-05T20:32:04.739947+00:00"
   },
   "paper:565eb5d350d80d2a2f647f6b": {
-    "attempts": 41,
-    "last_attempt": "2026-12-04T21:05:25.990391+00:00"
-  },
-  "paper:937da7647762c2141f895c03": {
-    "attempts": 1,
-    "last_attempt": "2026-12-01T02:15:00.659090+00:00",
-    "last_diagnostic": {
-      "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "no_unstated_effects"
-      ]
-    },
-    "rejected_fingerprint": "aae947bbf902f8b1a935e2a6bf6ceae7dce171569db33b3c4074b09c3c9ea34a"
+    "attempts": 42,
+    "last_attempt": "2026-12-05T20:32:05.199012+00:00"
   }
 }

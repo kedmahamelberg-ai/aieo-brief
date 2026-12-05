@@ -1,7 +1,7 @@
 {
   "schema_version": "aieo_research_inputs_v1",
-  "period_start": "2026-11-28",
-  "period_end": "2026-12-04",
+  "period_start": "2026-11-29",
+  "period_end": "2026-12-05",
   "providers": [
     {
       "source": "arxiv",
@@ -22,51 +22,39 @@
   "affiliation_enrichment": [
     {
       "key": "paper:74f124fda13601c0aaef1771",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 1
-    },
-    {
-      "key": "paper:61f487562d4948d14b55bb64",
-      "status": "arxiv_authors",
+      "status": "matched",
       "source_verified": true,
       "institutions": 3
     },
     {
-      "key": "paper:3222bc402465751843b9fed1",
-      "status": "not_matched",
+      "key": "paper:61f487562d4948d14b55bb64",
+      "status": "matched",
       "source_verified": true,
-      "institutions": 0
+      "institutions": 2
+    },
+    {
+      "key": "paper:3222bc402465751843b9fed1",
+      "status": "matched",
+      "source_verified": true,
+      "institutions": 4
     },
     {
       "key": "paper:19922f4cc54016825e1e8d0d",
-      "status": "arxiv_authors",
+      "status": "matched",
       "source_verified": true,
       "institutions": 1
     },
     {
       "key": "paper:943665eafdcbc00f38a638a1",
-      "status": "not_matched",
+      "status": "matched",
       "source_verified": true,
-      "institutions": 0
+      "institutions": 1
     },
     {
       "key": "paper:86be8f88ba1af8045bab2462",
-      "status": "arxiv_authors",
+      "status": "matched",
       "source_verified": true,
       "institutions": 1
-    },
-    {
-      "key": "paper:cda6a9d2333603119e3db633",
-      "status": "cached",
-      "source_verified": true,
-      "institutions": 1
-    },
-    {
-      "key": "paper:937da7647762c2141f895c03",
-      "status": "cached",
-      "source_verified": true,
-      "institutions": 4
     },
     {
       "key": "paper:d5c89b3070353457efa8c3a8",
@@ -112,7 +100,7 @@
     }
   ],
   "recovery": {
-    "recovered": 9,
+    "recovered": 7,
     "unavailable": 0
   }
 }

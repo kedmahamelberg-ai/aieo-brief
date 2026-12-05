@@ -1,8 +1,8 @@
 {
   "schema_version": "aieo_research_public_v1",
-  "period_start": "2026-11-28",
-  "period_end": "2026-12-04",
-  "generated_at": "2026-12-04T21:06:11.900519+00:00",
+  "period_start": "2026-11-29",
+  "period_end": "2026-12-05",
+  "generated_at": "2026-12-05T20:32:08.722098+00:00",
   "papers": [
     {
       "key": "paper:943665eafdcbc00f38a638a1",
@@ -16,11 +16,13 @@
         "Ying Shen",
         "Ismini Lourentzou"
       ],
-      "institutions": [],
-      "affiliation_checked_at": "2026-12-04T20:53:01.269640+00:00",
+      "institutions": [
+        "University of Illinois Urbana-Champaign"
+      ],
+      "affiliation_checked_at": "2026-12-05T20:31:44.507061+00:00",
       "affiliation_fallback_checked_at": "2026-12-04T20:53:01.269640+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-04T20:53:01.269640+00:00",
+      "source_verified_at": "2026-12-05T20:31:44.507061+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -53,7 +55,8 @@
       "full_text_status": "read",
       "full_text_retry_after": "2026-12-11",
       "paper_text_sha256": "c9b1cdf2e2e794a6fd8472bd296a0c020a8a3ea220252101980f44f8a26feb41",
-      "paper_pages": 18
+      "paper_pages": 18,
+      "affiliation_source_url": "https://openalex.org/W7242640993"
     },
     {
       "key": "paper:86be8f88ba1af8045bab2462",
@@ -69,14 +72,13 @@
         "Tom Goldstein"
       ],
       "institutions": [
-        "University of Maryland",
-        "Meta"
+        "University of Maryland, College Park"
       ],
-      "affiliation_source_url": "https://arxiv.org/pdf/2612.06311v1",
-      "affiliation_checked_at": "2026-12-04T20:53:01.269640+00:00",
+      "affiliation_source_url": "https://openalex.org/W7242620555",
+      "affiliation_checked_at": "2026-12-05T20:31:44.507061+00:00",
       "affiliation_fallback_checked_at": "2026-12-04T20:53:01.269640+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-04T20:53:01.269640+00:00",
+      "source_verified_at": "2026-12-05T20:31:44.507061+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -137,16 +139,15 @@
         "Min-Hung Chen"
       ],
       "institutions": [
-        "NVIDIA",
-        "University of Michigan, Ann Arbor",
-        "Purdue University",
-        "KAIST"
+        "Korea Advanced Institute of Science and Technology",
+        "University of Michigan",
+        "Purdue University West Lafayette"
       ],
-      "affiliation_source_url": "https://arxiv.org/pdf/2612.06322v1",
-      "affiliation_checked_at": "2026-12-04T20:53:01.269640+00:00",
+      "affiliation_source_url": "https://openalex.org/W7242566754",
+      "affiliation_checked_at": "2026-12-05T20:31:44.507061+00:00",
       "affiliation_fallback_checked_at": "2026-12-04T20:53:01.269640+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-04T20:53:01.269640+00:00",
+      "source_verified_at": "2026-12-05T20:31:44.507061+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -193,15 +194,14 @@
         "Kentaro Inui"
       ],
       "institutions": [
-        "RIKEN",
         "Tohoku University",
-        "MBZUAI"
+        "RIKEN"
       ],
-      "affiliation_source_url": "https://arxiv.org/pdf/2612.06321v1",
-      "affiliation_checked_at": "2026-12-04T20:53:01.269640+00:00",
+      "affiliation_source_url": "https://openalex.org/W7242578491",
+      "affiliation_checked_at": "2026-12-05T20:31:44.507061+00:00",
       "affiliation_fallback_checked_at": "2026-12-04T20:53:01.269640+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-04T20:53:01.269640+00:00",
+      "source_verified_at": "2026-12-05T20:31:44.507061+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -253,11 +253,16 @@
         "Hannaneh Hajishirzi",
         "Luke Zettlemoyer"
       ],
-      "institutions": [],
-      "affiliation_checked_at": "2026-12-04T20:53:01.269640+00:00",
+      "institutions": [
+        "University of Washington",
+        "Allen Institute for Artificial Intelligence",
+        "Johns Hopkins University",
+        "Carnegie Mellon University"
+      ],
+      "affiliation_checked_at": "2026-12-05T20:31:44.507061+00:00",
       "affiliation_fallback_checked_at": "2026-12-04T20:53:01.269640+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-04T20:53:01.269640+00:00",
+      "source_verified_at": "2026-12-05T20:31:44.507061+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -290,7 +295,8 @@
       "full_text_status": "read",
       "full_text_retry_after": "2026-12-11",
       "paper_text_sha256": "ff9d8f3be0b4f7561870b76b5e156de1a93a01e4e2d0fcb8f666996915dfe67f",
-      "paper_pages": 32
+      "paper_pages": 32,
+      "affiliation_source_url": "https://openalex.org/W7242614093"
     },
     {
       "key": "paper:19922f4cc54016825e1e8d0d",
@@ -308,13 +314,13 @@
         "Yu-Lun Liu"
       ],
       "institutions": [
-        "Department of Computer Science, National Yang Ming Chiao Tung University"
+        "National Yang Ming Chiao Tung University"
       ],
-      "affiliation_source_url": "https://arxiv.org/html/2612.06318v1",
-      "affiliation_checked_at": "2026-12-04T20:53:01.269640+00:00",
+      "affiliation_source_url": "https://openalex.org/W7242623630",
+      "affiliation_checked_at": "2026-12-05T20:31:44.507061+00:00",
       "affiliation_fallback_checked_at": "2026-12-04T20:53:01.269640+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-04T20:53:01.269640+00:00",
+      "source_verified_at": "2026-12-05T20:31:44.507061+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
