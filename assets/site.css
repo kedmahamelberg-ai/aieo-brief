@@ -169,3 +169,6 @@
 .government-page .reading-layout{grid-template-columns:minmax(0,1fr) 280px;max-width:none}
 @media(max-width:950px){.government-page .reading-layout{grid-template-columns:minmax(0,1fr) 230px}}
 @media(max-width:720px){.government-page .reading-layout{grid-template-columns:minmax(0,1fr)}}
+
+/* View counters share one monochrome, text-colour eye. */
+.view-icon{display:inline-block;vertical-align:-.2em;flex:none}.view-symbol{display:inline-flex;vertical-align:middle}
