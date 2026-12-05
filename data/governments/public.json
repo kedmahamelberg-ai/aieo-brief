@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-05T01:01:58.412542+00:00",
-  "last_checked_at": "2026-12-05T01:05:02.693133+00:00",
+  "monitor_as_of": "2026-12-05T01:11:48+00:00",
+  "last_checked_at": "2026-12-05T01:23:16.278528+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2852,6 +2852,18 @@
       "summary": "Greek spokesperson Pavlos Marinakis endorsed POESY’s code of ethics for AI use in media while defending press freedom and safeguards against abusive lawsuits. He also cited joint training for war correspondents.",
       "body_paragraphs": [],
       "input_fingerprint": "44f5bfaa3a13e0375a300a2287d33493d8ff2afbfe5a90431ad8fe8a6b1ea78a"
+    },
+    "480256fbf2342b2514fa": {
+      "id": "480256fbf2342b2514fa",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-joins-g7-counterparts-in-discussion-of-competition-in-ai-related-markets.html",
+      "date": "2026-12-04",
+      "headline": "Canada joined G7 partners to discuss AI-market competition, access to essential inputs and cross-border cooperation.",
+      "page_headline": "Canada joined G7 partners to discuss AI-market competition, access to essential inputs and cross-border cooperation.",
+      "summary": "On December 4, 2026, the Competition Bureau joined G7 counterparts at a summit hosted in Paris by France’s Autorité de la concurrence to discuss competition in AI-related markets, including access to key inputs for advanced AI and cross-border cooperation on competition concerns.",
+      "body_paragraphs": [],
+      "input_fingerprint": "4326ef62b18f3c6a164789588cc76dacf0c8b66ade4fb7577b102a8e9e40eb08"
     }
   },
   "checked": {
@@ -3089,7 +3101,8 @@
     "57c967ecedd5289c5698": "60afef091d37d1e8e1eccbd04fabd359844d69fa3bb2382d975eda1b7d589f92",
     "81a38d804782d9fab41c": "691b54b1f29f98daa66aca0c2b3151834c37f9554081384e647c792b8d03ba42",
     "14eba3b00aa4ccf7b120": "b0d91acf88da6b0ce928110aefd19117076cc1fda11ecf2072b2861775182721",
-    "6cd0b4437ab11eee529c": "44f5bfaa3a13e0375a300a2287d33493d8ff2afbfe5a90431ad8fe8a6b1ea78a"
+    "6cd0b4437ab11eee529c": "44f5bfaa3a13e0375a300a2287d33493d8ff2afbfe5a90431ad8fe8a6b1ea78a",
+    "480256fbf2342b2514fa": "4326ef62b18f3c6a164789588cc76dacf0c8b66ade4fb7577b102a8e9e40eb08"
   },
   "retry": {},
   "pending": 0,
