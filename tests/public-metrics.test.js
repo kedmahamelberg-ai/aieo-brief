@@ -95,8 +95,8 @@ test('shared template hides initial placeholders without hiding action buttons',
  assert.match(t,/data-like-count="\{\{ item.key \}\}" hidden/);
  assert.match(t,/data-comment-count="\{\{ item.key \}\}" hidden/);
  for(const action of ['like','dislike','share','save'])assert.match(t,new RegExp('<button[^>]+data-action="'+action+'"'));
- assert.match(t,/data-metric="page_views"><\/strong> page views<\/span>/);
- assert.match(t,/data-metric="views"><\/strong> reading views/);
+ assert.match(t,/data-metric="page_views"><\/strong> <svg class="view-icon" aria-hidden="true"[\s\S]*?<span class="sr-only"> page views<\/span>/);
+ assert.match(t,/data-metric="views"><\/strong> <svg class="view-icon" aria-hidden="true"[\s\S]*?<span class="sr-only"> reading views/);
  assert.ok(t.includes('Discuss'));assert.ok(!t.includes('>—</strong>'));
 });
 
@@ -115,14 +115,15 @@ test('home ranking uses 30-day page views and survives partial metric refreshes'
  const feedItems=[{key:'a',headline:'Alpha',path:'a/',date:'2026-12-01'},{key:'b',headline:'Beta',path:'b/',date:'2026-12-02'},{key:'c',headline:'Gamma',path:'c/',date:'2026-12-03'}];
  const nodes={'popular-list':list,'popular-empty':empty};let handler;
  const context={Core,feedItems,metrics:{},byId:id=>nodes[id],rootURL:'https://brief.example/',URL,Intl,
-  el:(tag,text,cls)=>({tag,textContent:text,className:cls,children:[],append(...xs){this.children.push(...xs)}}),
+  el:(tag,text,cls)=>({tag,textContent:text,className:cls,children:[],append(...xs){this.children.push(...xs)},setAttribute(name,value){this[name]=value}}),
   refreshButtons:()=>{},pagePopular:()=>{},window:{addEventListener:(name,fn)=>{if(name==='brief-metrics')handler=fn}}};
+ const viewCount=app.split('\n').find(line=>line.startsWith(' function viewCount('));
  const popular=app.split('\n').find(line=>line.startsWith(' function popular(){'));
  const listener=app.split('\n').find(line=>line.startsWith(" window.addEventListener('brief-metrics',"));
- vm.runInNewContext(popular+'\n'+listener,context);
+ vm.runInNewContext(viewCount+'\n'+popular+'\n'+listener,context);
  handler({detail:{a:{page_views:9},b:{page_views:15},c:{page_views:2}}});
  assert.deepEqual(list.children.map(n=>n.children[0].textContent),['Beta','Alpha']);
- assert.equal(list.children[0].children[1].textContent,'15 views');assert.equal(empty.hidden,true);
+ assert.equal(list.children[0].children[1].textContent,'15 ');assert.equal(list.children[0].children[1].children[0]['aria-hidden'],'true');assert.match(list.children[0].children[1].children[0].innerHTML,/class="view-icon"/);assert.equal(empty.hidden,true);
  handler({detail:{a:{page_views:10}}});
  assert.deepEqual(list.children.map(n=>n.children[0].textContent),['Beta','Alpha']);
  handler({detail:{a:{page_views:1},b:{page_views:1}}});
@@ -137,9 +138,10 @@ test('government ranking uses government stories and their page-view totals',()=
  const index=new Map(stories.map(item=>[item.key,item]));
  const context={page:'governments',Core,index,feedItems:[{key:'news',headline:'Unrelated',path:'news/'}],metrics:{gov1:{page_views:4},gov2:{page_views:9},news:{page_views:99}},
   document:{querySelectorAll:()=>[{dataset:{key:'gov1'}},{dataset:{key:'gov2'}}]},byId:id=>id==='governments-popular-list'?list:empty,rootURL:'https://brief.example/',URL,Intl,
-  el:(tag,text,cls)=>({tag,textContent:text,className:cls,children:[],append(...xs){this.children.push(...xs)}})};
+  el:(tag,text,cls)=>({tag,textContent:text,className:cls,children:[],append(...xs){this.children.push(...xs)},setAttribute(name,value){this[name]=value}})};
  const renderer=app.split('\n').find(line=>line.startsWith(' function pagePopular(){'));
- vm.runInNewContext(renderer+'\npagePopular();',context);
+ const viewCount=app.split('\n').find(line=>line.startsWith(' function viewCount('));
+ vm.runInNewContext(viewCount+'\n'+renderer+'\npagePopular();',context);
  assert.deepEqual(list.children.map(n=>n.children[0].textContent),['Second','First']);
- assert.equal(list.children[0].children[1].textContent,'9 views');assert.equal(empty.hidden,true);
+ assert.equal(list.children[0].children[1].textContent,'9 ');assert.equal(list.children[0].children[1].children[1].textContent,' views');assert.equal(empty.hidden,true);
 });
