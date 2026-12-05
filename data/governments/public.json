@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-05T07:55:35.996936+00:00",
-  "last_checked_at": "2026-12-05T07:59:34.533729+00:00",
+  "monitor_as_of": "2026-12-05T08:00:00+00:00",
+  "last_checked_at": "2026-12-05T08:23:33.042723+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2876,6 +2876,18 @@
       "summary": "Andorra called for responsible classroom AI use at a Council of Europe education conference, presenting a technology-use plan that prioritises teacher training, student wellbeing and personal-data protection. It also presented its model of democratic participation in education.",
       "body_paragraphs": [],
       "input_fingerprint": "8ccf4dde2a6e7d83e118f285911f23bda6aa677889726b34fbb7589fd51acafb"
+    },
+    "7e1004058fd363c66a72": {
+      "id": "7e1004058fd363c66a72",
+      "country": "Armenia",
+      "country_code": "AM",
+      "url": "https://www.primeminister.am/en/press-release/item/2026/12/04/Nikol-Pashinyan-online-course/",
+      "date": "2026-12-04",
+      "headline": "Armenia launches Oxford-designed AI policymaking programme on responsible adoption, governance benefits and ethical and technological risks.",
+      "page_headline": "Armenia launches Oxford-designed AI policymaking programme on responsible adoption, governance benefits and ethical and technological risks.",
+      "summary": "Prime Minister Nikol Pashinyan and Armenian public-authority leaders joined the online launch of the Oxford Internet Institute’s “AI for Policymaking” programme, which explores AI’s role in governance, evidence-based policymaking and public services, alongside responsible adoption and related risks.",
+      "body_paragraphs": [],
+      "input_fingerprint": "108fd7590d42c4aa83cb2eb974b8eda4753a7b669914517ce33a89b68b3e4d3a"
     }
   },
   "checked": {
@@ -3115,7 +3127,8 @@
     "14eba3b00aa4ccf7b120": "b0d91acf88da6b0ce928110aefd19117076cc1fda11ecf2072b2861775182721",
     "6cd0b4437ab11eee529c": "44f5bfaa3a13e0375a300a2287d33493d8ff2afbfe5a90431ad8fe8a6b1ea78a",
     "480256fbf2342b2514fa": "4326ef62b18f3c6a164789588cc76dacf0c8b66ade4fb7577b102a8e9e40eb08",
-    "4382e3d7c0f6a2acc89d": "8ccf4dde2a6e7d83e118f285911f23bda6aa677889726b34fbb7589fd51acafb"
+    "4382e3d7c0f6a2acc89d": "8ccf4dde2a6e7d83e118f285911f23bda6aa677889726b34fbb7589fd51acafb",
+    "7e1004058fd363c66a72": "108fd7590d42c4aa83cb2eb974b8eda4753a7b669914517ce33a89b68b3e4d3a"
   },
   "retry": {},
   "pending": 0,
