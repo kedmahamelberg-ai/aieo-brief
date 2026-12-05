@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-04T14:00:00+00:00",
-  "last_checked_at": "2026-12-04T15:08:22.160714+00:00",
+  "monitor_as_of": "2026-12-05T01:01:58.412542+00:00",
+  "last_checked_at": "2026-12-05T01:05:02.693133+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2840,6 +2840,18 @@
       "summary": "Austria’s proposed AI agenda calls for shared European computing capacity, European control of TikTok, a UN-linked AI centre in Vienna and human responsibility for consequential AI decisions. Public consultation will inform a coordinated strategy targeted for the first half of 2027.",
       "body_paragraphs": [],
       "input_fingerprint": "b0d91acf88da6b0ce928110aefd19117076cc1fda11ecf2072b2861775182721"
+    },
+    "6cd0b4437ab11eee529c": {
+      "id": "6cd0b4437ab11eee529c",
+      "country": "Greece",
+      "country_code": "GR",
+      "url": "https://media.gov.gr/omilia-yfypourgou-para-to-prothypourgo-kai-kyvernitikou-ekprosopou-pavlou-marinaki-stin-ekpaideftiki-imerida-tou-symvouliou-tis-evropis-kai-tis-poesy-gia-tis-katachristikes-agoges-slapps/",
+      "date": "2026-12-04",
+      "headline": "Greek spokesperson endorses a media AI code of ethics alongside press-freedom safeguards.",
+      "page_headline": "Greek spokesperson endorses a media AI code of ethics alongside press-freedom safeguards.",
+      "summary": "Greek spokesperson Pavlos Marinakis endorsed POESY’s code of ethics for AI use in media while defending press freedom and safeguards against abusive lawsuits. He also cited joint training for war correspondents.",
+      "body_paragraphs": [],
+      "input_fingerprint": "44f5bfaa3a13e0375a300a2287d33493d8ff2afbfe5a90431ad8fe8a6b1ea78a"
     }
   },
   "checked": {
@@ -3076,7 +3088,8 @@
     "99894c1f050ada68f935": "80f6bca02fffcc09bda0001a0bef29143052fa91e6a7dbe980beda639b9ba71d",
     "57c967ecedd5289c5698": "60afef091d37d1e8e1eccbd04fabd359844d69fa3bb2382d975eda1b7d589f92",
     "81a38d804782d9fab41c": "691b54b1f29f98daa66aca0c2b3151834c37f9554081384e647c792b8d03ba42",
-    "14eba3b00aa4ccf7b120": "b0d91acf88da6b0ce928110aefd19117076cc1fda11ecf2072b2861775182721"
+    "14eba3b00aa4ccf7b120": "b0d91acf88da6b0ce928110aefd19117076cc1fda11ecf2072b2861775182721",
+    "6cd0b4437ab11eee529c": "44f5bfaa3a13e0375a300a2287d33493d8ff2afbfe5a90431ad8fe8a6b1ea78a"
   },
   "retry": {},
   "pending": 0,
