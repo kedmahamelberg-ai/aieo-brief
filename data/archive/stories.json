@@ -858,6 +858,75 @@
       ]
     },
     {
+      "id": "6cd0b4437ab11eee529c",
+      "country": "Greece",
+      "country_code": "GR",
+      "url": "https://media.gov.gr/omilia-yfypourgou-para-to-prothypourgo-kai-kyvernitikou-ekprosopou-pavlou-marinaki-stin-ekpaideftiki-imerida-tou-symvouliou-tis-evropis-kai-tis-poesy-gia-tis-katachristikes-agoges-slapps/",
+      "date": "2026-12-04",
+      "headline": "Greek spokesperson endorses a media AI code of ethics alongside press-freedom safeguards.",
+      "page_headline": "Greece — Greek spokesperson endorses a media AI code of ethics alongside press-freedom safeguards.",
+      "summary": "Greek spokesperson Pavlos Marinakis endorsed POESY’s code of ethics for AI use in media while defending press freedom and safeguards against abusive lawsuits. He also cited joint training for war correspondents.",
+      "body_paragraphs": [],
+      "input_fingerprint": "44f5bfaa3a13e0375a300a2287d33493d8ff2afbfe5a90431ad8fe8a6b1ea78a",
+      "page_description": "Greek spokesperson Pavlos Marinakis endorsed POESY’s code of ethics for AI use in media while defending press freedom and safeguards against abusive lawsuits.",
+      "announcement_paragraphs": [
+        "Greek spokesperson Pavlos Marinakis endorsed POESY’s code of ethics for AI use in media while defending press freedom and safeguards against abusive lawsuits. He also cited joint training for war correspondents."
+      ],
+      "key": "event:b16027fc-3873-5b7c-94a9-da3a76d1b2c4",
+      "kind": "news",
+      "section": "governments",
+      "slug": "greek-spokesperson-endorses-media-ai-code-press-freedom-safeguards",
+      "path": "story/greek-spokesperson-endorses-media-ai-code-press-freedom-safeguards/index.html",
+      "deck": "Greek spokesperson Pavlos Marinakis endorsed POESY’s code of ethics for AI use in media while defending press freedom and safeguards against abusive lawsuits. He also cited joint training for war correspondents.",
+      "publisher": "Government of Greece",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of Greece",
+          "headline": "Official government announcement",
+          "url": "https://media.gov.gr/omilia-yfypourgou-para-to-prothypourgo-kai-kyvernitikou-ekprosopou-pavlou-marinaki-stin-ekpaideftiki-imerida-tou-symvouliou-tis-evropis-kai-tis-poesy-gia-tis-katachristikes-agoges-slapps/",
+          "date": "2026-12-04",
+          "language": ""
+        }
+      ],
+      "display_date": "4 Dec 2026",
+      "markets": [],
+      "market_label": "Greece",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · AI topic label",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-12",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "path": "assets/spotlight/athens.jpg",
+        "alt": "A view of Athens from the Acropolis. Geographic context, not the event.",
+        "credit": "Kurtkaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Athens_from_the_Acropolis.jpg",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "market": "GR",
+        "width": 1906,
+        "height": 2531,
+        "sha256": "25bf59ffb030f5e683aee0a523400c8ac0decfc352b4cbd31687f4f160e2d1c1",
+        "caption": "Greece · Archive image for country context."
+      },
+      "show_feed_photo": true,
+      "legacy_paths": [
+        "story/government-b16027fc-3873-5b7c-94a9-da3a76d1b2c4/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/5/55/Scott_Joplin_-_Augustan_Club_Waltz_%281901%29.ogg",
       "creator": "Scott Joplin",
       "creator_origin": "American",
@@ -3292,7 +3361,7 @@
         "sha256": "25bf59ffb030f5e683aee0a523400c8ac0decfc352b4cbd31687f4f160e2d1c1",
         "caption": "Greece · Archive image for country context."
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-d5d6d044-9f4c-5ceb-bc2f-f3823ffe13eb/index.html"
       ],
