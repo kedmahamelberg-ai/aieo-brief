@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-05T01:11:48+00:00",
-  "last_checked_at": "2026-12-05T01:23:16.278528+00:00",
+  "monitor_as_of": "2026-12-05T07:55:35.996936+00:00",
+  "last_checked_at": "2026-12-05T07:59:34.533729+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2864,6 +2864,18 @@
       "summary": "On December 4, 2026, the Competition Bureau joined G7 counterparts at a summit hosted in Paris by France’s Autorité de la concurrence to discuss competition in AI-related markets, including access to key inputs for advanced AI and cross-border cooperation on competition concerns.",
       "body_paragraphs": [],
       "input_fingerprint": "4326ef62b18f3c6a164789588cc76dacf0c8b66ade4fb7577b102a8e9e40eb08"
+    },
+    "4382e3d7c0f6a2acc89d": {
+      "id": "4382e3d7c0f6a2acc89d",
+      "country": "Andorra",
+      "country_code": "AD",
+      "url": "https://www.govern.ad/ca/w/andorra-defensa-davant-del-consell-d-europa-un-model-educatiu-que-dona-veu-als-joves-i-els-fa-particips-de-les-decisions",
+      "date": "2026-12-04",
+      "headline": "Andorra backs safeguards for classroom AI use, including personal-data protection and teacher training.",
+      "page_headline": "Andorra backs safeguards for classroom AI use, including personal-data protection and teacher training.",
+      "summary": "Andorra called for responsible classroom AI use at a Council of Europe education conference, presenting a technology-use plan that prioritises teacher training, student wellbeing and personal-data protection. It also presented its model of democratic participation in education.",
+      "body_paragraphs": [],
+      "input_fingerprint": "8ccf4dde2a6e7d83e118f285911f23bda6aa677889726b34fbb7589fd51acafb"
     }
   },
   "checked": {
@@ -3102,7 +3114,8 @@
     "81a38d804782d9fab41c": "691b54b1f29f98daa66aca0c2b3151834c37f9554081384e647c792b8d03ba42",
     "14eba3b00aa4ccf7b120": "b0d91acf88da6b0ce928110aefd19117076cc1fda11ecf2072b2861775182721",
     "6cd0b4437ab11eee529c": "44f5bfaa3a13e0375a300a2287d33493d8ff2afbfe5a90431ad8fe8a6b1ea78a",
-    "480256fbf2342b2514fa": "4326ef62b18f3c6a164789588cc76dacf0c8b66ade4fb7577b102a8e9e40eb08"
+    "480256fbf2342b2514fa": "4326ef62b18f3c6a164789588cc76dacf0c8b66ade4fb7577b102a8e9e40eb08",
+    "4382e3d7c0f6a2acc89d": "8ccf4dde2a6e7d83e118f285911f23bda6aa677889726b34fbb7589fd51acafb"
   },
   "retry": {},
   "pending": 0,
