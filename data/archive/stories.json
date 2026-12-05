@@ -1050,6 +1050,77 @@
       "url_slug_version": 1
     },
     {
+      "id": "7e1004058fd363c66a72",
+      "country": "Armenia",
+      "country_code": "AM",
+      "url": "https://www.primeminister.am/en/press-release/item/2026/12/04/Nikol-Pashinyan-online-course/",
+      "date": "2026-12-04",
+      "headline": "Armenia launches Oxford-designed AI policymaking programme on responsible adoption, governance benefits and ethical and technological risks.",
+      "page_headline": "Armenia launches Oxford-designed AI policymaking programme on responsible adoption, governance benefits and ethical and technological risks.",
+      "summary": "Prime Minister Nikol Pashinyan and Armenian public-authority leaders joined the online launch of the Oxford Internet Institute’s “AI for Policymaking” programme, which explores AI’s role in governance, evidence-based policymaking and public services, alongside responsible adoption and related risks.",
+      "body_paragraphs": [],
+      "input_fingerprint": "108fd7590d42c4aa83cb2eb974b8eda4753a7b669914517ce33a89b68b3e4d3a",
+      "page_description": "Prime Minister Nikol Pashinyan and Armenian public-authority leaders joined the online launch of the Oxford Internet Institute’s “AI for Policymaking” programme, which explores AI’s role in governance, evidence-based policymaking and public services, alongside responsible adoption and related risks.",
+      "announcement_paragraphs": [
+        "Prime Minister Nikol Pashinyan and Armenian public-authority leaders joined the online launch of the Oxford Internet Institute’s “AI for Policymaking” programme, which explores AI’s role in governance, evidence-based policymaking and public services, alongside responsible adoption and related risks."
+      ],
+      "key": "event:17f6c10d-cb17-56ee-b3bf-e5ebe45740f0",
+      "kind": "news",
+      "section": "governments",
+      "slug": "armenia-launches-oxford-designed-ai-policymaking-programme-technological-risks",
+      "path": "story/armenia-launches-oxford-designed-ai-policymaking-programme-technological-risks/index.html",
+      "deck": "Prime Minister Nikol Pashinyan and Armenian public-authority leaders joined the online launch of the Oxford Internet Institute’s “AI for Policymaking” programme, which explores AI’s role in governance, evidence-based policymaking and public services, alongside responsible adoption and related risks.",
+      "publisher": "Government of Armenia",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of Armenia",
+          "headline": "Official government announcement",
+          "url": "https://www.primeminister.am/en/press-release/item/2026/12/04/Nikol-Pashinyan-online-course/",
+          "date": "2026-12-04",
+          "language": ""
+        }
+      ],
+      "display_date": "4 Dec 2026",
+      "markets": [],
+      "market_label": "Armenia",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · AI topic label",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-12",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "subjects": [
+          "Nikol Pashinyan"
+        ],
+        "path": "assets/spotlight/pashinyan.jpg",
+        "width": 259,
+        "height": 327,
+        "alt": "Nikol Pashinyan in the Oval Office.",
+        "caption": "Archive photograph · Nikol Pashinyan in Washington, August 2025.",
+        "credit": "Daniel Torok / The White House",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nikol_Pashinyan_%2808-08-2025%29_%28cropped%29.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "30cfce7e6e4acec06a7c707a75d0ff090333b813127f8cd6599c81c6e371454b"
+      },
+      "show_feed_photo": true,
+      "legacy_paths": [
+        "story/government-17f6c10d-cb17-56ee-b3bf-e5ebe45740f0/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/5/55/Scott_Joplin_-_Augustan_Club_Waltz_%281901%29.ogg",
       "creator": "Scott Joplin",
       "creator_origin": "American",
@@ -18180,7 +18251,7 @@
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "sha256": "30cfce7e6e4acec06a7c707a75d0ff090333b813127f8cd6599c81c6e371454b"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-1c15a2ed-2dd1-59fa-8c8b-2e82fdd913e6/index.html"
       ],
