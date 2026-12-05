@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -23,6 +24,16 @@ BRIEF = (os.environ.get('BRIEF_SITE_URL') or
          'https://brief.hamelberg-ai.com').rstrip('/') + '/'
 MAX_SNAPSHOT_BYTES = 25_000_000
 HELD_ISSUE_TITLE = 'Government AI labels held for source review'
+
+
+def held_ai_review_items(snapshot):
+    """Surface unfinished AI mentions without judging their eligibility."""
+    mentions = re.compile(r'\b(?:AI|AGI|ASI|GenAI|generative AI|artificial intelligence|superintelligence)\b', re.I)
+    return sorted((item for item in snapshot['items']
+                   if item.get('classification_status') in ('needs_review', 'pending_classification')
+                   and ('artificial_intelligence' in ((item.get('topics') or []) + (item.get('proposed_topics') or []))
+                        or mentions.search(' '.join(str(item.get(k) or '') for k in ('english_summary', 'ticker_message'))))),
+                  key=lambda item: str(item.get('id') or ''))
 
 
 class GovernmentCards(HTMLParser):
@@ -106,6 +117,7 @@ def verify(snapshot, state, public, html):
     held = [item for item in snapshot['items']
             if 'artificial_intelligence' in (item.get('topics') or [])
             and item.get('classification_status') == 'needs_review']
+    review_candidates = held_ai_review_items(snapshot)
     return {'monitor_as_of': snapshot['as_of'],
             'brief_import_as_of': state.get('monitor_as_of'),
             'snapshot_timestamp_only_advance': state.get('monitor_as_of') != snapshot['as_of'],
@@ -114,6 +126,8 @@ def verify(snapshot, state, public, html):
             'brief_live_cards': len(parser.cards),
             'monitor_ai_held_for_review': len(held),
             'held_ids': [str(item['id']) for item in held],
+            'monitor_unclassified_ai_review_candidates': len(review_candidates),
+            'unclassified_ai_review_ids': [str(item['id']) for item in review_candidates],
             'external_benchmarks': {code: sum(item.get('country_code') == code for item in expected.values())
                                     for code in ('US', 'CA', 'CN')}}
 
@@ -184,10 +198,7 @@ def sync_held_issue(snapshot):
     token, repo = os.environ.get('GITHUB_TOKEN'), os.environ.get('GITHUB_REPOSITORY')
     if not token or not repo:
         return
-    held = sorted((item for item in snapshot['items']
-                   if 'artificial_intelligence' in (item.get('topics') or [])
-                   and item.get('classification_status') == 'needs_review'),
-                  key=lambda item: str(item.get('id') or ''))
+    held = held_ai_review_items(snapshot)
     base = f'https://api.github.com/repos/{repo}/issues'
     with requests.Session() as session:
         session.headers.update({'Authorization': f'Bearer {token}',
@@ -206,7 +217,8 @@ def sync_held_issue(snapshot):
                 response = session.patch(issue['url'], json={'state': 'closed', 'state_reason': 'completed'}, timeout=20)
                 response.raise_for_status()
             return
-        lines = ['These Monitor records carry an AI label but remain unpublished because Monitor marked them `needs_review`.',
+        lines = ['These unfinished Monitor records carry an AI label, proposed label, or AI mention in their saved English copy.',
+                 'Mentions are review candidates, not qualified AI announcements; some may correctly remain excluded.',
                  'Review each complete original source before changing its label or published copy. The Brief must not make a second AI judgment.', '']
         for item in held:
             lines.append(f"- `{item['id']}` · {item.get('country_code', '?')} · {published_day(item)} · {item.get('url', '')}")
@@ -233,6 +245,8 @@ def main():
             sync_held_issue(snapshot)
             if report['monitor_ai_held_for_review']:
                 print(f"::warning::{report['monitor_ai_held_for_review']} AI-labelled Monitor announcements are held for source review and correctly absent from the Brief; IDs: {', '.join(report['held_ids'])}")
+            if report['monitor_unclassified_ai_review_candidates']:
+                print(f"::warning::{report['monitor_unclassified_ai_review_candidates']} unfinished Monitor records mention AI and need source review; these are not qualified announcements. IDs: {', '.join(report['unclassified_ai_review_ids'])}")
             report['live_article_routes_verified'] = verify_article_routes(state, public)
             report['checked_at'] = datetime.now(timezone.utc).isoformat()
             print(json.dumps(report, indent=2))
