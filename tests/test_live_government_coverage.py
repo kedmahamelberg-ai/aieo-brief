@@ -4,7 +4,7 @@ from unittest.mock import patch
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from government_briefs import fingerprint, monitor_record
+from government_briefs import POLICY, fingerprint, monitor_record
 from verify_live_government_coverage import verify, verify_article_page, sync_held_issue, held_ai_review_items
 
 
@@ -19,7 +19,7 @@ class LiveGovernmentCoverageTests(unittest.TestCase):
         self.snapshot = {'as_of': '2026-11-23T08:00:00Z', 'items': [self.item]}
         sha = fingerprint(self.item)
         self.record = monitor_record(self.item, sha)
-        self.state = {'policy': 'government-ai-brief-v4',
+        self.state = {'policy': POLICY,
                       'monitor_as_of': self.snapshot['as_of'],
                       'last_checked_at': '2026-11-23T09:00:00Z',
                       'records': {'lu-item': self.record}, 'checked': {'lu-item': sha}}

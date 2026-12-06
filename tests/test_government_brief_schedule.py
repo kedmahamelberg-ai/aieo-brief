@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from datetime import datetime
 from government_brief_schedule import is_due, import_due, feed_has_changes, verify_slot
-from government_briefs import fingerprint, monitor_record
+from government_briefs import POLICY, fingerprint, monitor_record
 
 class GovernmentBriefScheduleTests(unittest.TestCase):
     def test_later_monitor_corrections_are_due_once(self):
@@ -90,16 +90,16 @@ class GovernmentBriefScheduleTests(unittest.TestCase):
         self.assertTrue(is_due({}, datetime.fromisoformat("2026-07-14T14:05:00+00:00")))
 
     def test_repeated_and_delayed_triggers_do_not_repeat_today(self):
-        state = {"policy": "government-ai-brief-v4", "last_checked_at": "2026-11-14T15:30:00+00:00"}
+        state = {"policy": POLICY, "last_checked_at": "2026-11-14T15:30:00+00:00"}
         self.assertFalse(is_due(state, datetime.fromisoformat("2026-11-14T22:20:00+00:00")))
 
     def test_yesterday_and_checks_before_target_do_not_block_today(self):
         now = datetime.fromisoformat("2026-11-14T18:20:00+00:00")
         for checked in ("2026-11-13T19:34:14+00:00", "2026-11-14T08:00:00+00:00"):
-            self.assertTrue(is_due({"policy": "government-ai-brief-v4", "last_checked_at": checked}, now))
+            self.assertTrue(is_due({"policy": POLICY, "last_checked_at": checked}, now))
 
     def test_next_day_runs_again(self):
-        self.assertTrue(is_due({"policy": "government-ai-brief-v4", "last_checked_at": "2026-11-14T15:30:00Z"},
+        self.assertTrue(is_due({"policy": POLICY, "last_checked_at": "2026-11-14T15:30:00Z"},
                                datetime.fromisoformat("2026-11-15T15:05:00+00:00")))
 
     def test_policy_change_gets_one_same_day_catch_up(self):
@@ -112,16 +112,21 @@ class GovernmentBriefScheduleTests(unittest.TestCase):
                                 "last_checked_at": "2026-11-14T17:55:40Z"},
                                datetime.fromisoformat("2026-11-14T18:00:00+00:00")))
 
+    def test_v4_import_gets_same_day_ai_label_update(self):
+        self.assertTrue(is_due({"policy": "government-ai-brief-v4",
+                                "last_checked_at": "2026-11-14T17:55:40Z"},
+                               datetime.fromisoformat("2026-11-14T18:00:00+00:00")))
+
     def test_invalid_saved_time_fails_instead_of_hiding_work(self):
         with self.assertRaises(ValueError):
-            is_due({"policy": "government-ai-brief-v4", "last_checked_at": "2026-11-14T17:30:00"},
+            is_due({"policy": POLICY, "last_checked_at": "2026-11-14T17:30:00"},
                    datetime.fromisoformat("2026-11-14T18:20:00+00:00"))
 
     def test_manual_force_refresh_bypasses_saved_date_gate(self):
         with tempfile.TemporaryDirectory() as folder:
             state = Path(folder) / 'state.json'
             output = Path(folder) / 'github-output'
-            state.write_text(json.dumps({'policy': 'government-ai-brief-v4',
+            state.write_text(json.dumps({'policy': POLICY,
                                          'last_checked_at': '2099-12-31T23:59:59Z'}))
             env = {**os.environ, 'GITHUB_OUTPUT': str(output)}
             command = [sys.executable, str(Path(__file__).resolve().parents[1] / 'scripts' /
@@ -134,7 +139,7 @@ class GovernmentBriefScheduleTests(unittest.TestCase):
 
     def test_pre_due_wakeup_imports_late_monitor_item_without_model_judgment(self):
         from unittest.mock import patch
-        state = {'policy': 'government-ai-brief-v4',
+        state = {'policy': POLICY,
                  'last_checked_at': '2026-11-21T15:20:00Z'}
         now = datetime.fromisoformat('2026-11-22T10:35:00+00:00')
         self.assertFalse(is_due(state, now))

@@ -15,7 +15,7 @@ from story_photos import named_photos, photo_registry
 
 ROOT = Path(__file__).resolve().parents[1]
 FEED = 'https://monitor.hamelberg-ai.com/government-data.json'
-POLICY = 'government-ai-brief-v4'
+POLICY = 'government-ai-brief-v5'
 PREVIOUS_POLICY = 'government-ai-brief-v2'
 INTERMEDIATE_POLICY = 'government-ai-brief-v3'
 # Publisher publication zones, not event locations or visitor timezones.
@@ -51,24 +51,36 @@ def published_day(item):
 
 
 def candidate(item):
-    """The Monitor's AI topic label is the sole editorial inclusion decision."""
+    """Use the Monitor's independent, source-checked AI announcement label."""
     url = urlsplit(str(item.get('url') or ''))
     topics = item.get('topics')
+    ai = item.get('ai_announcement') or {}
+    if ai.get('status') in ('included', 'excluded'):
+        eligible = (ai['status'] == 'included'
+                    and clean(ai.get('evidence_quote'))
+                    and clean(ai.get('headline')) and clean(ai.get('summary')))
+    else:
+        # Preserve already published security-topic records while the Monitor
+        # finishes its checkpointed, full-archive AI review.
+        eligible = isinstance(topics, list) and 'artificial_intelligence' in topics
     return bool(item.get('id') and published_day(item) and item.get('country')
                 and re.fullmatch(r'[A-Z]{2}', str(item.get('country_code', '')))
                 and url.scheme == 'https' and url.hostname and not url.username
                 and item.get('translation_complete') is True
+                and not item.get('source_revision_pending')
                 and item.get('classification_status') in ('provisional', 'human_reviewed')
-                and isinstance(topics, list) and 'artificial_intelligence' in topics
+                and eligible
                 and clean(item.get('english_summary')))
 
 
 def fingerprint(item, policy=POLICY):
     fields = {k: item.get(k) for k in ('id', 'country', 'country_code', 'url', 'english_summary')}
     fields['date'] = published_day(item)
-    if policy in (POLICY, INTERMEDIATE_POLICY):
+    if policy in (POLICY, 'government-ai-brief-v4', INTERMEDIATE_POLICY):
         fields['ticker_message'] = item.get('ticker_message')
         fields['topics'] = item.get('topics')
+    if policy == POLICY:
+        fields['ai_announcement'] = item.get('ai_announcement')
     return hashlib.sha256(json.dumps([policy, fields], sort_keys=True).encode()).hexdigest()
 
 
@@ -85,14 +97,20 @@ def within_brief_limits(record):
 
 def monitor_record(item, sha):
     """Reuse Monitor wording and retain any full summary shortened on a card."""
-    full_summary = clean(item['english_summary'])
-    source_headline = clean(item.get('ticker_message')) or re.split(r'(?<=[.!?])\s+', full_summary, maxsplit=1)[0]
+    ai = item.get('ai_announcement') or {}
+    full_summary = clean(ai.get('summary') if ai.get('status') == 'included'
+                         else item['english_summary'])
+    source_headline = (clean(ai.get('headline') if ai.get('status') == 'included'
+                             else item.get('ticker_message'))
+                       or re.split(r'(?<=[.!?])\s+', full_summary, maxsplit=1)[0])
     summary = brief_length(full_summary, 45)
     return {'id': str(item['id']), 'country': clean(item['country']),
             'country_code': item['country_code'], 'url': item['url'],
             'date': published_day(item), 'headline': brief_length(source_headline, 16),
             'page_headline': source_headline,
             'summary': summary,
+            'ai_announcement_evidence_quote': (clean(ai.get('evidence_quote'))
+                                               if ai.get('status') == 'included' else ''),
             'body_paragraphs': [full_summary] if summary != full_summary else [],
             'input_fingerprint': sha}
 
@@ -182,7 +200,9 @@ def cards(root=ROOT):
                        'human_direction': 'none', 'ai_direction': 'none', 'human_label': 'No direction stated',
                        'ai_label': 'No direction stated', 'for_humans': '', 'for_ai': '',
                        'has_editorial': True, 'evidence_complete': False, 'body_paragraphs': row.get('body_paragraphs', []),
-                       'summary_basis': 'Monitor government narrative · AI topic label', 'reading_minutes': 1,
+                       'summary_basis': ('Monitor government narrative · source-checked AI announcement'
+                                         if row.get('ai_announcement_evidence_quote') else
+                                         'Monitor government narrative · AI topic label'), 'reading_minutes': 1,
                        'edition': 'Governments · ' + row['date'][:7], 'publication_language': 'en',
                        'english_status': 'checked', 'government_photo': None})
     result.sort(key=lambda x: (x['date'], x['country'], x['key']), reverse=True)
