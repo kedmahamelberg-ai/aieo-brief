@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-06T04:23:34.759900+00:00",
-  "last_checked_at": "2026-12-06T04:38:13.449065+00:00",
+  "monitor_as_of": "2026-12-06T12:05:18.713210+00:00",
+  "last_checked_at": "2026-12-06T12:08:12.284305+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2912,6 +2912,18 @@
       "summary": "Global Affairs Canada says its NEXCOL breach affected approximately 4,600 individuals or organizations and 125,000 documents. It warns AI will make cyber attacks more pervasive and plans NATO talks on a collective response.",
       "body_paragraphs": [],
       "input_fingerprint": "debaa2f3970bac4e89343bf54023eeb16508ec142a8e1f34506c8ede880fce8e"
+    },
+    "174464bb312521e4c770": {
+      "id": "174464bb312521e4c770",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/kazakstanda-ondiris-kolemi-10-ayda-93-ga-osti-onerkasip-zhane-kurylys-ministrligi-32126",
+      "date": "2026-11-17",
+      "headline": "Kazakhstan plans AI enterprise analysis alongside domestic-production checks and measures to reduce construction-material import dependence.",
+      "page_headline": "Kazakhstan plans AI enterprise analysis alongside domestic-production checks and measures to reduce construction-material import dependence.",
+      "summary": "Kazakhstan plans AI analysis of enterprise operations alongside digital inspections and stronger localization checks for domestic production. Its wider programme builds local supply chains and targets import-dependent construction materials, aiming to raise domestic-market share from 73% to 80% within three years.",
+      "body_paragraphs": [],
+      "input_fingerprint": "700378a60aa96dc3fd36a744ceed91b82aa18a0c9bc518375bf69147d2b6fbec"
     }
   },
   "checked": {
@@ -3154,7 +3166,8 @@
     "7e1004058fd363c66a72": "108fd7590d42c4aa83cb2eb974b8eda4753a7b669914517ce33a89b68b3e4d3a",
     "453b12bee87e642ba1ea": "c58827968cfb17719306bcf323ac159055bd8f2e1c81896439ecba34fe9608f9",
     "3de396828d8b7fa9825c": "f69e60238adf9bf9d97b127c42a8169fb9b7f275e2d1a6b29678b2f6b8b99de5",
-    "26da0837661c36258ead": "debaa2f3970bac4e89343bf54023eeb16508ec142a8e1f34506c8ede880fce8e"
+    "26da0837661c36258ead": "debaa2f3970bac4e89343bf54023eeb16508ec142a8e1f34506c8ede880fce8e",
+    "174464bb312521e4c770": "700378a60aa96dc3fd36a744ceed91b82aa18a0c9bc518375bf69147d2b6fbec"
   },
   "retry": {},
   "pending": 0,
