@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-06T12:05:18.713210+00:00",
-  "last_checked_at": "2026-12-06T12:08:12.284305+00:00",
+  "monitor_as_of": "2026-12-06T12:35:47.889547+00:00",
+  "last_checked_at": "2026-12-06T12:38:15.794400+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2924,6 +2924,18 @@
       "summary": "Kazakhstan plans AI analysis of enterprise operations alongside digital inspections and stronger localization checks for domestic production. Its wider programme builds local supply chains and targets import-dependent construction materials, aiming to raise domestic-market share from 73% to 80% within three years.",
       "body_paragraphs": [],
       "input_fingerprint": "700378a60aa96dc3fd36a744ceed91b82aa18a0c9bc518375bf69147d2b6fbec"
+    },
+    "30c54a1f8f4df1f5cfb0": {
+      "id": "30c54a1f8f4df1f5cfb0",
+      "country": "Iceland",
+      "country_code": "IS",
+      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-02-franska-sendiradid-og-business-france-heimsottu-stafraent-island",
+      "date": "2026-12-02",
+      "headline": "Iceland and French visitors discuss Mistral AI use to reduce dependence on non-European technology.",
+      "page_headline": "Iceland and French visitors discuss Mistral AI use to reduce dependence on non-European technology.",
+      "summary": "France’s ambassador and Business France representatives visited Digital Iceland on 1 December. They discussed digital sovereignty and dependence on non-European technology, with France’s use of Mistral AI cited as a way to reduce that dependence, and explored possible digital-services cooperation.",
+      "body_paragraphs": [],
+      "input_fingerprint": "90db8826a8ee8931f2a30733c8cce7f33b021223cdd487bac1184f61f223e5aa"
     }
   },
   "checked": {
@@ -3167,7 +3179,8 @@
     "453b12bee87e642ba1ea": "c58827968cfb17719306bcf323ac159055bd8f2e1c81896439ecba34fe9608f9",
     "3de396828d8b7fa9825c": "f69e60238adf9bf9d97b127c42a8169fb9b7f275e2d1a6b29678b2f6b8b99de5",
     "26da0837661c36258ead": "debaa2f3970bac4e89343bf54023eeb16508ec142a8e1f34506c8ede880fce8e",
-    "174464bb312521e4c770": "700378a60aa96dc3fd36a744ceed91b82aa18a0c9bc518375bf69147d2b6fbec"
+    "174464bb312521e4c770": "700378a60aa96dc3fd36a744ceed91b82aa18a0c9bc518375bf69147d2b6fbec",
+    "30c54a1f8f4df1f5cfb0": "90db8826a8ee8931f2a30733c8cce7f33b021223cdd487bac1184f61f223e5aa"
   },
   "retry": {},
   "pending": 0,
