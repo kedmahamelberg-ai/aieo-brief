@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-06T23:24:30+00:00",
-  "last_checked_at": "2026-12-06T23:31:43.924537+00:00",
+  "monitor_as_of": "2026-12-06T23:46:03.743654+00:00",
+  "last_checked_at": "2026-12-06T23:53:13.680055+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5063,6 +5063,19 @@
       "ai_announcement_evidence_quote": "It will also strengthen collaborations with Canadian universities, research institutions and small and medium-sized enterprises, focusing on areas such as artificial intelligence–assisted diagnostics and nuclear medicine research.",
       "body_paragraphs": [],
       "input_fingerprint": "8f6b3d1dcfe8d83418d800673e999631175e8d981929b7e6c46a8fab8f5e07f6"
+    },
+    "18a35add3581da1674b9": {
+      "id": "18a35add3581da1674b9",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-secures-historic-economic-deals-for-american-workers-and-strengthens-americas-leadership-in-asia/",
+      "date": "2026-11-18",
+      "headline": "U.S. and Philippines Agree to Supply Sovereign Cloud With Super Intelligence Technology",
+      "page_headline": "U.S. and Philippines Agree to Supply Sovereign Cloud With Super Intelligence Technology",
+      "summary": "The White House says the United States and the Philippines agreed to partner on supplying the Philippines’ sovereign cloud infrastructure with trusted U.S. Super Intelligence technology through the SI Exports Program.",
+      "ai_announcement_evidence_quote": "The United States and the Philippines agreed to partner on supply the Philippines’ sovereign cloud infrastructure with trusted U.S. Super Intelligence technology through the United States’ SI Exports Program.",
+      "body_paragraphs": [],
+      "input_fingerprint": "75706ee7ea08450c8361648e6480492baa1a6a099456c8c0984e9a6c7fc0de93"
     }
   },
   "checked": {
@@ -5452,7 +5465,8 @@
     "38aa0e5164b166945def": "2f37b68cecea7c7ada1193b852aab2c1cb47b05f59a372c394720c1074834ed5",
     "209d952368139f5d7c3a": "e9c9a50d1296b6df4bb0d1bf7d3bf8a1a7df6874fc81f3e4374e7896f2456d74",
     "d0f11ce8a984a159c6e7": "116f0e0e92c866002b607301ff09e35cdeac530bfefa62efd2d7b212032e5561",
-    "3bce561ce5a447dea084": "8f6b3d1dcfe8d83418d800673e999631175e8d981929b7e6c46a8fab8f5e07f6"
+    "3bce561ce5a447dea084": "8f6b3d1dcfe8d83418d800673e999631175e8d981929b7e6c46a8fab8f5e07f6",
+    "18a35add3581da1674b9": "75706ee7ea08450c8361648e6480492baa1a6a099456c8c0984e9a6c7fc0de93"
   },
   "retry": {},
   "pending": 0,
