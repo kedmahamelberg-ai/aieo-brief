@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-06T01:27:41.432408+00:00",
-  "last_checked_at": "2026-12-06T01:38:24.145089+00:00",
+  "monitor_as_of": "2026-12-06T04:23:34.759900+00:00",
+  "last_checked_at": "2026-12-06T04:38:13.449065+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -2673,18 +2673,6 @@
       "body_paragraphs": [],
       "input_fingerprint": "e93129515a90670adbe456504dc72ce5bd129bda8eddec6bb6bffd5b90cda208"
     },
-    "1c15621d5086e47a1d81": {
-      "id": "1c15621d5086e47a1d81",
-      "country": "Canada",
-      "country_code": "CA",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-valdez-announces-funding-for-the-women-entrepreneurship-knowledge-hub-and-launches-the-2026-state-of-womens-entrepreneurship-in-canada-report.html",
-      "date": "2026-12-03",
-      "headline": "Canada renews $7 million for women’s entrepreneurship research, including study of AI’s impact on businesses.",
-      "page_headline": "Canada renews $7 million for women’s entrepreneurship research, including study of AI’s impact on businesses.",
-      "summary": "Canada renews $7 million for women’s entrepreneurship research, including study of AI’s impact on businesses.",
-      "body_paragraphs": [],
-      "input_fingerprint": "adb211fc4d4d527398401c2a4becae42e73194e6e85635e05fb20a756e0e4fbd"
-    },
     "686d0a550b911411160c": {
       "id": "686d0a550b911411160c",
       "country": "Canada",
@@ -2912,6 +2900,18 @@
       "summary": "Kazakhstan is equipping police with smart badges enabling AI use and rapid coordination. Its AntiCallCentre project targets internet fraud, blocking over 1.6 million scam calls and 766 loans worth 389 million tenge. The measures form part of a wider law-and-order programme.",
       "body_paragraphs": [],
       "input_fingerprint": "f69e60238adf9bf9d97b127c42a8169fb9b7f275e2d1a6b29678b2f6b8b99de5"
+    },
+    "26da0837661c36258ead": {
+      "id": "26da0837661c36258ead",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html",
+      "date": "2026-12-02",
+      "headline": "Canada warns of growing AI cyber risks and plans NATO talks after a Global Affairs breach.",
+      "page_headline": "Canada warns of growing AI cyber risks and plans NATO talks after a Global Affairs breach.",
+      "summary": "Global Affairs Canada says its NEXCOL breach affected approximately 4,600 individuals or organizations and 125,000 documents. It warns AI will make cyber attacks more pervasive and plans NATO talks on a collective response.",
+      "body_paragraphs": [],
+      "input_fingerprint": "debaa2f3970bac4e89343bf54023eeb16508ec142a8e1f34506c8ede880fce8e"
     }
   },
   "checked": {
@@ -3135,7 +3135,6 @@
     "69999d96b619824b7a35": "a83084da4720271fc97cc467abdcfbdde44e5f6cfd4a8608a7b9e0c0e887b516",
     "85a56ea8e6c05b43b37a": "fd76ff86b04b072e44bf3269982be4b210f01a8b86f6d64bc9edf543875d9c7f",
     "83570562038b2182027a": "e93129515a90670adbe456504dc72ce5bd129bda8eddec6bb6bffd5b90cda208",
-    "1c15621d5086e47a1d81": "adb211fc4d4d527398401c2a4becae42e73194e6e85635e05fb20a756e0e4fbd",
     "686d0a550b911411160c": "32c9ada1b4fd121ecc58bd0f19fce91ec80b42a4845fcd23ca2b30deaa7de406",
     "5323f9a64c9e82550898": "ca6adcd5fd0aa1e3d7a97a3997a3191137fe14af18681208d7b38ca5fbcf2578",
     "295afe6eafaf2900447e": "43eed04bb3344d941de19a6482129b83f31a03a44b90478450ffb7ba85f93359",
@@ -3154,7 +3153,8 @@
     "4382e3d7c0f6a2acc89d": "8ccf4dde2a6e7d83e118f285911f23bda6aa677889726b34fbb7589fd51acafb",
     "7e1004058fd363c66a72": "108fd7590d42c4aa83cb2eb974b8eda4753a7b669914517ce33a89b68b3e4d3a",
     "453b12bee87e642ba1ea": "c58827968cfb17719306bcf323ac159055bd8f2e1c81896439ecba34fe9608f9",
-    "3de396828d8b7fa9825c": "f69e60238adf9bf9d97b127c42a8169fb9b7f275e2d1a6b29678b2f6b8b99de5"
+    "3de396828d8b7fa9825c": "f69e60238adf9bf9d97b127c42a8169fb9b7f275e2d1a6b29678b2f6b8b99de5",
+    "26da0837661c36258ead": "debaa2f3970bac4e89343bf54023eeb16508ec142a8e1f34506c8ede880fce8e"
   },
   "retry": {},
   "pending": 0,
