@@ -9,7 +9,7 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 from time import sleep
 from zoneinfo import ZoneInfo
-from government_briefs import FEED, candidate, fingerprint, monitor_record
+from government_briefs import FEED, POLICY, candidate, fingerprint, monitor_record
 
 AMSTERDAM = ZoneInfo("Europe/Amsterdam")
 MAX_SNAPSHOT_BYTES = 25_000_000
@@ -77,7 +77,7 @@ def is_due(state, now):
     if local < due_at:
         return False
     # A changed import policy needs one catch-up even after an earlier same-day check.
-    if state.get("policy") != "government-ai-brief-v4":
+    if state.get("policy") != POLICY:
         return True
     checked = state.get("last_checked_at")
     if not checked:
