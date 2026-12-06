@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v4",
-  "monitor_as_of": "2026-12-05T14:00:00+00:00",
-  "last_checked_at": "2026-12-05T15:08:08.075212+00:00",
+  "monitor_as_of": "2026-12-06T01:27:41.432408+00:00",
+  "last_checked_at": "2026-12-06T01:38:24.145089+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -827,11 +827,11 @@
       "country_code": "PT",
       "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/orientacoes-para-uso-responsavel-da-inteligencia-artificial-na-educacao-em-consulta-publica-por-30-dias",
       "date": "2026-10-15",
-      "headline": "Ministry issues final responsible AI use guidelines for schools, emphasizing safety, data protection, and critical understanding.",
-      "page_headline": "Ministry issues final responsible AI use guidelines for schools, emphasizing safety, data protection, and critical understanding.",
-      "summary": "The Ministry of Education outlines final AI use guidelines for schools from January 2027, promoting responsible, age-appropriate integration that supports learning while safeguarding student autonomy, data privacy, and equity. Five support tools accompany the guidelines, currently under public consultation until finalized later in 2026.",
+      "headline": "Portugal consults on school AI safeguards before final guidance due in January 2027.",
+      "page_headline": "Portugal consults on school AI safeguards before final guidance due in January 2027.",
+      "summary": "Portugal’s EduQA opened a 30-day consultation on school AI guidance covering pupils’ data privacy, age-appropriate use and safeguards against harmful synthetic media. The final version was due to reach schools from 4 January 2027; schools could already try the draft.",
       "body_paragraphs": [],
-      "input_fingerprint": "2c3864a8c10cb43dfff2942fddd12ef563e7b199c077df9605f7fb7a7f371154"
+      "input_fingerprint": "e2b045b99815d94194537bcdfb64b32f31c0364bc32ea467aa860253df94d55a"
     },
     "748096ce065aed7e9845": {
       "id": "748096ce065aed7e9845",
@@ -2888,6 +2888,30 @@
       "summary": "Prime Minister Nikol Pashinyan and Armenian public-authority leaders joined the online launch of the Oxford Internet Institute’s “AI for Policymaking” programme, which explores AI’s role in governance, evidence-based policymaking and public services, alongside responsible adoption and related risks.",
       "body_paragraphs": [],
       "input_fingerprint": "108fd7590d42c4aa83cb2eb974b8eda4753a7b669914517ce33a89b68b3e4d3a"
+    },
+    "453b12bee87e642ba1ea": {
+      "id": "453b12bee87e642ba1ea",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "url": "https://www.gov.uk/government/news/uk-and-norway-further-boost-ukrainian-navy-at-coalition-of-the-willing-meeting--2",
+      "date": "2026-11-19",
+      "headline": "The UK and Norway back Ukrainian naval defences and deepen cooperation on defensive battlefield AI.",
+      "page_headline": "The UK and Norway back Ukrainian naval defences and deepen cooperation on defensive battlefield AI.",
+      "summary": "The UK and Norway announced joint funding for two UK-built fast attack boats for Ukraine, protecting Black Sea defences and grain routes. They also committed to deeper artificial intelligence cooperation, including defensive battlefield AI.",
+      "body_paragraphs": [],
+      "input_fingerprint": "c58827968cfb17719306bcf323ac159055bd8f2e1c81896439ecba34fe9608f9"
+    },
+    "3de396828d8b7fa9825c": {
+      "id": "3de396828d8b7fa9825c",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/olzhas-bektenov-zan-men-tartip-konstituciyalyk-kagidatyn-zhuzege-asyru-turaly-kukyktyk-tartipti-saktamay-eldin-ekonomikalyk-zhane-aleumettik-maksattaryna-kol-zhetkizu-mumkin-emes-32037",
+      "date": "2026-10-27",
+      "headline": "Kazakhstan equips police with AI-enabled smart badges and blocks scam calls through AntiCallCentre.",
+      "page_headline": "Kazakhstan equips police with AI-enabled smart badges and blocks scam calls through AntiCallCentre.",
+      "summary": "Kazakhstan is equipping police with smart badges enabling AI use and rapid coordination. Its AntiCallCentre project targets internet fraud, blocking over 1.6 million scam calls and 766 loans worth 389 million tenge. The measures form part of a wider law-and-order programme.",
+      "body_paragraphs": [],
+      "input_fingerprint": "f69e60238adf9bf9d97b127c42a8169fb9b7f275e2d1a6b29678b2f6b8b99de5"
     }
   },
   "checked": {
@@ -2958,7 +2982,7 @@
     "582eff31df24c1cb8313": "f49702c7967d67716b43fc7be3bd8493cd3a4297fd15a73bdc8eab3ee0fb5d0b",
     "4978ee190a18a2ac8680": "1c8f0b82945d4eebc7b7e02d95dde9da770f225224398a4f28ea27d1cd3232cf",
     "6ea280d1c63883355247": "1523a8ea5e0aac94c7c0804f90854ff9d3772ade89bf1273d2a3f0f1cf27804e",
-    "358e1296b7c84431a78a": "2c3864a8c10cb43dfff2942fddd12ef563e7b199c077df9605f7fb7a7f371154",
+    "358e1296b7c84431a78a": "e2b045b99815d94194537bcdfb64b32f31c0364bc32ea467aa860253df94d55a",
     "748096ce065aed7e9845": "ff905b5d06eb140a772776ab1123627a3a130817c1eeef93fb35921c2a4c5169",
     "d599b9765a58f8977a2c": "bf7c74250fb653101d31ef9f533279920f6085bbe93390466d343ac0bab17161",
     "1a6e6a1257d7a963e080": "d0c5052c6ec41311b258014fdd5dd94640562ee7f8d8f75d7dde8443ab257e70",
@@ -3128,7 +3152,9 @@
     "6cd0b4437ab11eee529c": "44f5bfaa3a13e0375a300a2287d33493d8ff2afbfe5a90431ad8fe8a6b1ea78a",
     "480256fbf2342b2514fa": "4326ef62b18f3c6a164789588cc76dacf0c8b66ade4fb7577b102a8e9e40eb08",
     "4382e3d7c0f6a2acc89d": "8ccf4dde2a6e7d83e118f285911f23bda6aa677889726b34fbb7589fd51acafb",
-    "7e1004058fd363c66a72": "108fd7590d42c4aa83cb2eb974b8eda4753a7b669914517ce33a89b68b3e4d3a"
+    "7e1004058fd363c66a72": "108fd7590d42c4aa83cb2eb974b8eda4753a7b669914517ce33a89b68b3e4d3a",
+    "453b12bee87e642ba1ea": "c58827968cfb17719306bcf323ac159055bd8f2e1c81896439ecba34fe9608f9",
+    "3de396828d8b7fa9825c": "f69e60238adf9bf9d97b127c42a8169fb9b7f275e2d1a6b29678b2f6b8b99de5"
   },
   "retry": {},
   "pending": 0,
