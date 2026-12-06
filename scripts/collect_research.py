@@ -9,7 +9,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 from urllib.parse import quote
 import requests
-from research_affiliations import enrich_affiliations
+from research_affiliations import enrich_affiliations, prefer_primary_affiliations
 from research_recovery import recover_unfinished
 from research_reading import publisher_pdf_urls, PNAS_ARXIV_MANUSCRIPTS
 ROOT=Path(__file__).resolve().parents[1]
@@ -84,6 +84,10 @@ def main():
    continue
   key=r['key'];old=unique.get(key)
   if not old or (r['source']=='pnas' and r.get('abstract')):unique[key]=r
+ published_path=ROOT/'data/research/public.json'
+ published=json.loads(published_path.read_text()) if published_path.exists() else {'papers':[]}
+ previous={paper['key']:paper for paper in published.get('papers',[])}
+ unique={key:prefer_primary_affiliations(previous.get(key,{}),paper) for key,paper in unique.items()}
  affiliation_status=enrich_affiliations(list(unique.values()),contact=os.environ.get('RESEARCH_CONTACT_EMAIL',''))
  payload={'schema_version':'aieo_research_inputs_v1','period_start':start,'period_end':end,'providers':status,'affiliation_enrichment':affiliation_status,'recovery':recovery_status,'papers':list(unique.values())}
  (private/'inputs.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n')

@@ -16,6 +16,7 @@ permissions:
   contents: write
 jobs:
   research:
+    if: github.event_name != 'push' || !contains(github.event.head_commit.message, '[no-cost-build]')
     uses: ./.github/workflows/generate-brief-editorial.yml
     with:
       research_only: true
