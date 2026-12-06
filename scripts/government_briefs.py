@@ -66,11 +66,12 @@ def candidate(item):
     return bool(item.get('id') and published_day(item) and item.get('country')
                 and re.fullmatch(r'[A-Z]{2}', str(item.get('country_code', '')))
                 and url.scheme == 'https' and url.hostname and not url.username
-                and item.get('translation_complete') is True
                 and not item.get('source_revision_pending')
-                and item.get('classification_status') in ('provisional', 'human_reviewed')
                 and eligible
-                and clean(item.get('english_summary')))
+                and (ai.get('status') == 'included'
+                     or (item.get('translation_complete') is True
+                         and item.get('classification_status') in ('provisional', 'human_reviewed')
+                         and clean(item.get('english_summary')))))
 
 
 def fingerprint(item, policy=POLICY):
