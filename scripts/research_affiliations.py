@@ -45,6 +45,48 @@ def _plain(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
 
+AFFILIATION_FIELDS = ('institutions', 'affiliation_source_url', 'affiliation_checked_at',
+                      'affiliation_fallback_checked_at', 'affiliation_fallback_version',
+                      'affiliation_manuscript_sha256')
+
+
+def has_primary_affiliations(paper):
+    """Recognise evidence tied to an immutable manuscript, not an index match."""
+    version = str(paper.get('arxiv_id') or '')
+    if not re.fullmatch(r'\d{4}\.\d{4,5}v\d+', version):
+        return False
+    primary = paper.get('affiliation_source_url') in {
+        'https://arxiv.org/pdf/' + version, 'https://arxiv.org/html/' + version}
+    verified = ((paper.get('full_text_status') == 'read' and paper.get('paper_text_sha256'))
+                or paper.get('affiliation_manuscript_sha256')
+                or paper.get('affiliation_fallback_version') == AFFILIATION_PARSER_VERSION)
+    return bool(primary and verified and paper.get('institutions'))
+
+
+def prefer_primary_affiliations(prior, incoming):
+    """Keep a paper-derived byline when fresh discovery has only partial indexes."""
+    result = dict(incoming)
+    if apply_reviewed_affiliations(result):
+        return result
+    if (not has_primary_affiliations(prior) or has_primary_affiliations(incoming)
+            or prior.get('key') != incoming.get('key')
+            or prior.get('arxiv_id') != incoming.get('arxiv_id')
+            or prior.get('pdf_url') != incoming.get('pdf_url')
+            or (incoming.get('paper_text_sha256') and
+                incoming['paper_text_sha256'] != prior.get('paper_text_sha256'))):
+        return result
+    for field in AFFILIATION_FIELDS:
+        if field in prior:
+            result[field] = prior[field]
+        else:
+            result.pop(field, None)
+    if prior.get('full_text_status') == 'read' and prior.get('paper_text_sha256'):
+        # Carry byline provenance through abstract-only discovery without
+        # claiming that discovery itself has read the complete manuscript.
+        result['affiliation_manuscript_sha256'] = prior['paper_text_sha256']
+    return result
+
+
 def _normal(value):
     return re.sub(r"[^a-z0-9]+", " ", _plain(value).casefold()).strip()
 
@@ -328,6 +370,10 @@ def enrich_affiliations(papers, *, contact="", refresh_days=30):
             continue
 
         affiliation_age = _age_days(paper.get("affiliation_checked_at"), now)
+        if has_primary_affiliations(paper):
+            status.append({"key": paper.get("key"), "status": "primary_paper",
+                           "source_verified": source_ok, "institutions": len(paper["institutions"])})
+            continue
         fallback_age = _age_days(paper.get("affiliation_fallback_checked_at"), now)
         old_html_parser = (str(paper.get("affiliation_source_url", "")).startswith("https://arxiv.org/html/")
                            and paper.get("affiliation_fallback_version") != AFFILIATION_PARSER_VERSION)

@@ -15,7 +15,7 @@ from editorial_engine import write_story,failure_diagnostic,EditorialError,ENGIN
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE_REJECTIONS={'source_scope_review_failed','claim_grounding_failed','draft_quote_unsupported',
                    'unsupported_number','source_wording_copied'}
-from research_affiliations import apply_reviewed_affiliations, numbered_pdf_affiliations
+from research_affiliations import apply_reviewed_affiliations, numbered_pdf_affiliations, prefer_primary_affiliations
 
 PUBLIC_FIELDS=('key','doi','arxiv_id','original_headline','url','date','authors','institutions','affiliation_source_url','affiliation_checked_at','affiliation_fallback_checked_at','affiliation_fallback_version','source_verified_at','publisher','source','research_label','evidence_scope','access','journal_reference','license_urls','metadata_sha256','pdf_url','abstract_source_url','abstract_format')
 
@@ -69,7 +69,7 @@ def public_record(p):
 def unchanged_record(prior, paper):
     # Discovery's evidence_scope describes its abstract input. It must never
     # overwrite the scope proven by a previously published paper reading.
-    metadata=public_record(paper)
+    metadata=public_record(prefer_primary_affiliations(prior,paper))
     metadata.pop('evidence_scope',None)
     metadata.pop('pdf_url',None)
     return {**prior,**metadata}
@@ -134,6 +134,8 @@ def main():
         if not safe_url(p.get('url')):continue
         prior=old.get(p['key'],{})
         reviewed_affiliations = apply_reviewed_affiliations(p)
+        if not reviewed_affiliations:
+            p = prefer_primary_affiliations(prior, p)
         if not reviewed_affiliations and not p.get('institutions') and prior.get('institutions'):
             p={**p,'institutions':prior['institutions'],
                'affiliation_source_url':prior.get('affiliation_source_url',''),
