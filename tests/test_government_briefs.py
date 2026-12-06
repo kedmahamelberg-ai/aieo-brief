@@ -58,6 +58,25 @@ class GovernmentBriefsTests(unittest.TestCase):
                                               english_summary='The government discussed AI.')))
         self.assertFalse(gov.candidate(source(topics=[])))
 
+    def test_independent_ai_announcement_includes_non_security_release(self):
+        item = source(topics=[], relevance='not_related',
+                      ticker_message='Government discusses general technology',
+                      english_summary='The government announced a technology programme.',
+                      ai_announcement={'status': 'included',
+                                       'evidence_quote': 'The government launched its AI strategy.',
+                                       'headline': 'Government launches AI strategy',
+                                       'summary': 'The government launched an AI strategy for public services.'})
+        self.assertTrue(gov.candidate(item))
+        row = gov.refresh(snapshot(item), {})['records']['ai-item']
+        self.assertEqual(row['headline'], 'Government launches AI strategy')
+        self.assertEqual(row['summary'], item['ai_announcement']['summary'])
+        self.assertEqual(row['ai_announcement_evidence_quote'],
+                         item['ai_announcement']['evidence_quote'])
+        item['ai_announcement'] = {'status': 'excluded', 'reason': 'incidental_ai_reference'}
+        self.assertFalse(gov.candidate(item))
+        item['ai_announcement'] = {'status': 'unverified', 'reason': 'source_unavailable'}
+        self.assertFalse(gov.candidate(item))
+
     def test_incomplete_or_unsafe_records_are_not_published(self):
         for changes in ({'translation_complete': False}, {'classification_status': 'needs_review'},
                         {'url': 'javascript:alert(1)'}, {'published_date': 'unknown'},
