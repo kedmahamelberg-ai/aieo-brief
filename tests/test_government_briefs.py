@@ -77,6 +77,19 @@ class GovernmentBriefsTests(unittest.TestCase):
         item['ai_announcement'] = {'status': 'unverified', 'reason': 'source_unavailable'}
         self.assertFalse(gov.candidate(item))
 
+    def test_source_checked_ai_can_publish_while_security_review_is_held(self):
+        item = source(topics=[], classification_status='needs_review',
+                      translation_complete=None, english_summary='',
+                      ai_announcement={'status': 'included',
+                                       'evidence_quote': 'The government launched an AI strategy.',
+                                       'headline': 'Government launches AI strategy',
+                                       'summary': 'The government launched an AI strategy for public services.'})
+        self.assertTrue(gov.candidate(item))
+        self.assertEqual(gov.refresh(snapshot(item), {})['records']['ai-item']['headline'],
+                         'Government launches AI strategy')
+        item['source_revision_pending'] = True
+        self.assertFalse(gov.candidate(item))
+
     def test_incomplete_or_unsafe_records_are_not_published(self):
         for changes in ({'translation_complete': False}, {'classification_status': 'needs_review'},
                         {'url': 'javascript:alert(1)'}, {'published_date': 'unknown'},
