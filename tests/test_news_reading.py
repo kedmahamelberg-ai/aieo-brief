@@ -37,7 +37,7 @@ class NewsReading(unittest.TestCase):
         with self.assertRaises(engine.EditorialError) as caught:
             engine.validate_draft(draft, sources)
         self.assertEqual(caught.exception.code, 'unsupported_number')
-        for text in ('千余', '千万不能', '数千余年', '三千余人'):
+        for text in ('千余', '千万不能', '数千余年', '三千余人', '两千余人', '数千余人'):
             self.assertNotIn('1000', engine.source_numeric_aliases(text))
 
     def test_model_label_does_not_authorize_parameter_expansion(self):
