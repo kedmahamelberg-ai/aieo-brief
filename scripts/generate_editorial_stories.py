@@ -14,7 +14,7 @@ from supabase import create_client
 from brief_contract import PROMPT_VERSION,digest,editorial_source_fingerprint,fixed_relationship,validate_pair,safe_url
 from brief_database import current_maps
 from build_site import inputs,version_valid
-from editorial_engine import write_story,failure_diagnostic,EditorialError,ENGINE_VERSION
+from editorial_engine import write_story,failure_diagnostic,EditorialError,ENGINE_VERSION,VALIDATION_CODES
 from source_evidence_quality import assess_body
 from source_supplements import verified_text
 from source_chronology import older_source_year
@@ -25,6 +25,9 @@ SOURCE_REJECTIONS={'source_scope_review_failed','claim_grounding_failed','draft_
                    'unsupported_number','source_wording_copied','evidence_reading_budget_exceeded',
                    'model_context_budget_exceeded','grounding_context_budget'}
 FEEDBACK_REPAIR_CODES={'source_scope_review_failed','claim_grounding_failed'}
+# A focused correction may end in a different deterministic validation error.
+# Keep that same input held instead of reopening it because its code changed.
+SOURCE_REJECTIONS |= set(VALIDATION_CODES.values())
 
 def source_payload(rows, allowed=None, fingerprints=None):
     result=[]
