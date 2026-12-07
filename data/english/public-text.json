@@ -8069,6 +8069,100 @@
       },
       "output_sha256": "dd2b89af9a13e21e80b65b7b4afbf6c360a8efb07227aa2813f8a693449f5b06",
       "policy": "brief-english-display-v1"
+    },
+    "10f94d3393df994a2d497fe206d81a1195c2a27376c40d1a270e0640d7c59d88": {
+      "english": {
+        "0": "China Xiong'an Official Website",
+        "1": "China Xiong'an Official Website"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "10150a6cbb5819dd6de6dd6d46d5c1c568f3949d43afd18c87f823489fe8b680",
+      "policy": "brief-english-display-v1"
+    },
+    "1682f8921fbefc5948ad6d1030a85f7052db33694be8b0a44fa9b4e1f227b3f8": {
+      "english": {
+        "0": "Le Devoir op-ed urges rules for AI recommendations of culture"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "6b7aaf0564bec301ee1958a645bd96f0dec19181358fcb246a0bdefeb357bb2c",
+      "policy": "brief-english-display-v1"
+    },
+    "890febf3f9bdc47ce0310510e139fff58910909b542b581f4fc7baa66f983523": {
+      "english": {
+        "0": "French Tech Picardie plans Compiègne event on AI for small businesses",
+        "1": "Compiègne: French Tech Picardie hosts a night dedicated to artificial intelligence",
+        "2": "Compiègne: French Tech Picardie hosts a night dedicated to artificial intelligence"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "e3e6716ed4544c63078ad86fc72393359b8c01209fe9d6659aedddfdc1a2da87",
+      "policy": "brief-english-display-v1"
+    },
+    "c201b2b4af833612b288f496081c29079ef616c36682144ca94738de2de8b756": {
+      "english": {
+        "0": "Argentina’s Argentine Journalism Forum (FOPEA) condemned the video and Milei’s decision to share it on X."
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "ef9b768f299d31d29e0094a6814e4476c93c9eda817932eac418390655cdff80",
+      "policy": "brief-english-display-v1"
+    },
+    "a3cc8f3217352819928d823b275eb97a729457ee054bdb1546c4b908d87605f8": {
+      "english": {
+        "0": "Guangdong-Hong-Kong-Macao Greater Bay Area Portal",
+        "1": "Guangdong-Hong-Kong-Macao Greater Bay Area Portal"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "a9f10f2c0f679fa3fc46c4dabe392bd6c2634cccc4f5f1a634e885ca90c6bfe3",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
