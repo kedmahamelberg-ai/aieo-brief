@@ -141,7 +141,7 @@ def review_html(batch, folder, artifact_url, *, image_mode='data', review_url=''
         parts.append('</div>')
         rights = rows[0].get('photo_rights')
         if rights:
-            parts.append('<p>Illustrative photograph · ' + esc(rights['title']) + ' · ' + esc(rights['creator']) + ' · ' + esc(rights['rights_status']) + ' · <a href="' + esc(rights['source_url'], quote=True) + '">Rights source</a></p>')
+            parts.append('<p>Photo: ' + esc(rights['title']) + ' · ' + esc(rights['creator']) + ' · ' + esc(rights['rights_status']) + ' · <a href="' + esc(rights['source_url'], quote=True) + '">Rights source</a></p>')
         parts.append('<p>Evidence: ' + esc(topic.get('evidence', '')) + '</p><p>' + esc(topic.get('source_limitation', '')) + '</p>')
         for source in topic.get('source_urls', []):
             parts.append('<a href="' + esc(source, quote=True) + '">' + esc(source) + '</a><br>')
@@ -161,7 +161,7 @@ def email_content(batch, folder, artifact_url, review_url=''):
             '<p><a href="' + esc(artifact_url, quote=True) + '">Download the complete batch and full-resolution media</a></p><ul>']
     for topic in batch['topics']:
         body.append('<li>' + esc(topic['date'] + ' ' + topic['time'] + ' · ' + topic['kind'] + ' · ' + topic['headline']) + '</li>')
-    body.extend(['</ul><p>Review copy, claims, geography, visuals and hashtags. Branded artwork does not depict reported events' + ('; credited photographs are illustrative' if has_photos else '') + '.</p>',
+    body.extend(['</ul><p>Review copy, claims, geography, visuals, photo credits and hashtags.</p>',
                  '<p>After review, give your publishing chat this explicit approval: <strong>' + esc(batch['approval_phrase']) + '</strong>.</p>',
                  '<p>This email requests review only. It does not approve, publish or schedule any social posts.</p>'])
     if review_url:
