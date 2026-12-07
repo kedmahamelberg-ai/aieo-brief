@@ -2,6 +2,7 @@
 """Check that every eligible Monitor government record reached the live Brief."""
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import re
@@ -17,6 +18,8 @@ import requests
 from bs4 import BeautifulSoup
 
 from government_briefs import FEED, POLICY, candidate, clean, fingerprint, monitor_record, page_headline, published_day
+
+from publication_status import deferred_verification
 
 ROOT = Path(__file__).resolve().parents[1]
 BRIEF = (os.environ.get('BRIEF_SITE_URL') or
@@ -237,7 +240,42 @@ def sync_held_issue(snapshot):
             response.raise_for_status()
 
 
+def defer_for_active_publication(error):
+    token, repo = os.environ.get('GITHUB_TOKEN'), os.environ.get('GITHUB_REPOSITORY')
+    if not token or not repo:
+        return None
+    base = 'https://api.github.com/repos/' + repo
+    with requests.Session() as session:
+        session.headers.update({'Authorization': 'Bearer ' + token,
+                                'Accept': 'application/vnd.github+json'})
+        response = session.get(base + '/actions/runs', params={'per_page': 100}, timeout=30)
+        response.raise_for_status()
+        runs = response.json()['workflow_runs']
+        def jobs(run_id):
+            result = []
+            for page in range(1, 11):
+                response = session.get(base + '/actions/runs/' + str(int(run_id)) + '/jobs',
+                                       params={'per_page': 100, 'page': page}, timeout=30)
+                response.raise_for_status()
+                batch = response.json()['jobs']
+                result.extend(batch)
+                if len(batch) < 100:
+                    return result
+            raise ValueError('Publication job list exceeds bounded pagination')
+        return deferred_verification(error, runs, jobs, os.environ.get('GITHUB_RUN_ID'))
+
+
+def save_report(report):
+    report['checked_at'] = datetime.now(timezone.utc).isoformat()
+    (ROOT / 'government-live-parity-check.json').write_text(
+        json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+
+
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--defer-while-publishing", action="store_true",
+                        help="Report unverified/pending only while another production publisher is active")
+    args = parser.parse_args()
     error = None
     for attempt in range(5):
         try:
@@ -253,7 +291,9 @@ def main():
             if report['monitor_unclassified_ai_review_candidates']:
                 print(f"::warning::{report['monitor_unclassified_ai_review_candidates']} unfinished Monitor records mention AI and need source review; these are not qualified announcements. IDs: {', '.join(report['unclassified_ai_review_ids'])}")
             report['live_article_routes_verified'] = verify_article_routes(state, public)
-            report['checked_at'] = datetime.now(timezone.utc).isoformat()
+            report['status'] = 'verified'
+            report['verification_passed'] = True
+            save_report(report)
             print(json.dumps(report, indent=2))
             if os.environ.get('GITHUB_STEP_SUMMARY'):
                 with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
@@ -267,9 +307,28 @@ def main():
             error = exc
             if attempt < 4:
                 time.sleep(15)
+    if args.defer_while_publishing:
+        try:
+            deferred = defer_for_active_publication(error)
+        except (ValueError, KeyError, TypeError, requests.RequestException) as exc:
+            # Missing/failed API evidence never turns a real mismatch into success.
+            print('::warning::Could not establish an active publisher: ' + type(exc).__name__)
+            deferred = None
+        if deferred:
+            save_report(deferred)
+            print('::notice::Government parity is deferred, not verified: another production publisher is active.')
+            print(json.dumps(deferred, indent=2))
+            if os.environ.get('GITHUB_STEP_SUMMARY'):
+                with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+                    summary.write('Government parity **deferred, not verified** while publication runs '
+                                  + ', '.join(map(str, deferred['publication_run_ids']))
+                                  + ' are active. The existing completion trigger checks the deployed result.\n')
+            return
+    save_report({'status': 'failed', 'verification_passed': False, 'error': str(error)})
     print(f'::error::Monitor–Brief government coverage mismatch: {error}')
     raise SystemExit(1)
 
 
 if __name__ == '__main__':
     main()
+
