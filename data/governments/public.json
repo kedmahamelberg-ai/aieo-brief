@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-07T09:16:32+00:00",
-  "last_checked_at": "2026-12-07T09:20:30.188632+00:00",
+  "monitor_as_of": "2026-12-07T09:32:18+00:00",
+  "last_checked_at": "2026-12-07T09:37:57.898449+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5544,6 +5544,19 @@
       "ai_announcement_evidence_quote": "In his address, Nikol Pashinyan touched upon the importance of data accessibility for the effective application of artificial intelligence and for enhancing the targeted nature of economic policy.",
       "body_paragraphs": [],
       "input_fingerprint": "c479a61c08508bdf3ce819c12cb72bea574a4a31a937135070a9d801d7eaff26"
+    },
+    "bcc90ac529236339ad7e": {
+      "id": "bcc90ac529236339ad7e",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/zhana-ondiris-kun-elektr-stansasy-zhane-sport-keshenderi-kazakstan-onirlerinde-kanday-nysandar-iske-kosyldy-32193",
+      "date": "2026-12-07",
+      "headline": "AI-assisted public-service office opens in Kostanay",
+      "page_headline": "AI-assisted public-service office opens in Kostanay",
+      "summary": "An official regional-project update says a digital office in Kostanay uses artificial intelligence for public services. Its eGov GPT assistant helps users choose a service and complete applications through to receiving results.",
+      "ai_announcement_evidence_quote": "In Kostanay, a digital office has opened at a multifunctional Public Service Center, where artificial intelligence is used to provide government services.",
+      "body_paragraphs": [],
+      "input_fingerprint": "eec9be9ef54c478bf9dd8e40dd2f5aeb2581c74b2181e9f4d14389a9168063bf"
     }
   },
   "checked": {
@@ -5970,7 +5983,8 @@
     "f593301ff426ab7794a8": "b04a21eb136993c094d2dbc7880b659731e3a703ae6aff59b95e6a4c5f2fe655",
     "e35232e902a0bcc3e9d1": "d3c3ea815afbdefe19c9835919b61a9d4776d3e8e445cc5ccd408ac1c2a847bb",
     "3bb0b529c177ee709677": "534e7a2d36b6352ec9c45a18740bf48d4143c2fd758ee9cabbe488cfb83381c4",
-    "ea5fdead96fcb4967c72": "c479a61c08508bdf3ce819c12cb72bea574a4a31a937135070a9d801d7eaff26"
+    "ea5fdead96fcb4967c72": "c479a61c08508bdf3ce819c12cb72bea574a4a31a937135070a9d801d7eaff26",
+    "bcc90ac529236339ad7e": "eec9be9ef54c478bf9dd8e40dd2f5aeb2581c74b2181e9f4d14389a9168063bf"
   },
   "retry": {},
   "pending": 0,
