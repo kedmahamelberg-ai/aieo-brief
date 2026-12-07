@@ -1,0 +1,82 @@
+{
+  "release_id": "2026-W49",
+  "market_keys": {
+    "US": "event:a1c492ee-f575-497f-ba7c-a710380434c2",
+    "CA": "event:f788a993-1b97-44d8-8b69-1f7651f2eb47",
+    "CN": "event:cf8ae93c-9647-4250-809c-e726d4203205",
+    "FR": "event:b80019e8-d8b4-4159-a5e9-e197d0117a98",
+    "GB": "event:528833d5-a186-4cb6-bc1e-91ea3892a42a"
+  },
+  "paper_keys": [
+    "paper:3222bc402465751843b9fed1",
+    "paper:028cb683a95b9e12326ff0a2"
+  ],
+  "markets": {
+    "title": "The choices that come with AI",
+    "paragraphs": [
+      [
+        {
+          "text": "A pause can be as revealing as a launch.",
+          "source_key": ""
+        },
+        {
+          "text": "Anthropic’s chief executive says the company has delayed its next model’s training while raising safety and security requirements.",
+          "source_key": "event:a1c492ee-f575-497f-ba7c-a710380434c2"
+        },
+        {
+          "text": "At Guangzhou’s medical AI conference, Zhong Nanshan called for careful checks before tools are used more widely in local care.",
+          "source_key": "event:cf8ae93c-9647-4250-809c-e726d4203205"
+        }
+      ],
+      [
+        {
+          "text": "Some Etsy sellers are closing shops during Christmas trading because new terms would allow their work to train AI.",
+          "source_key": "event:528833d5-a186-4cb6-bc1e-91ea3892a42a"
+        },
+        {
+          "text": "North Korea’s Fountain of Wisdom chatbot screens questions and bars political and social topics.",
+          "source_key": "event:b80019e8-d8b4-4159-a5e9-e197d0117a98"
+        },
+        {
+          "text": "Solomon says Canada sees an urgent need for a global AI safety body, but its creation remains unconfirmed.",
+          "source_key": "event:f788a993-1b97-44d8-8b69-1f7651f2eb47"
+        }
+      ],
+      [
+        {
+          "text": "These stories concern different choices about testing, permission and control. Keeping those differences visible matters when we judge what progress means for people.",
+          "source_key": ""
+        }
+      ]
+    ],
+    "image_key": "culture:d41ffcd32d495fdb7abecd30",
+    "image_reason": "An interior offers a quiet metaphor for the choices surrounding how AI enters everyday life."
+  },
+  "research": {
+    "title": "Rewarding AI for what happens along the way",
+    "paragraphs": [
+      [
+        {
+          "text": "A final score can hide the decisions that led to it. Two preprints explore more targeted ways to train AI systems.",
+          "source_key": ""
+        },
+        {
+          "text": "One trains a note-writing AI by rewarding updates that help a separate system on later tasks. It improved later success in three simulations, with transfer to other tests in most cases.",
+          "source_key": "paper:3222bc402465751843b9fed1"
+        }
+      ],
+      [
+        {
+          "text": "The other trains computer models by rewarding actions that match the current screen, using text and image comparisons. Two tested models completed more tasks on a computer test.",
+          "source_key": "paper:028cb683a95b9e12326ff0a2"
+        },
+        {
+          "text": "The common thread is feedback tied to a useful contribution along the way, whether a saved lesson or an action. Both studies remain limited to their tested settings; their results do not establish everyday performance.",
+          "source_key": ""
+        }
+      ]
+    ],
+    "image_key": "culture:1620d585744da1a088fc329a",
+    "image_reason": "A flower study offers a metaphor for careful attention to small details when judging a larger result."
+  }
+}
