@@ -27032,9 +27032,77 @@
         "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
         "caption": "China · Archive image for country context."
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-454973fd-aded-5ada-a89f-85a4d0d58eba/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "id": "33523e11f9723918c0c2",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202611/21/content_WS6b00f602c6d00ca5f9a0e8d0.html",
+      "date": "2026-11-21",
+      "headline": "China and Australia agree to dialogue on AI safety and governance",
+      "page_headline": "China and Australia agree to dialogue on AI safety and governance",
+      "summary": "China and Australia agreed to establish a dialogue on artificial intelligence safety, governance and application. The joint statement also sets out cooperation on climate and clean energy, steel decarbonisation and cross-border crime.",
+      "ai_announcement_evidence_quote": "The two sides agreed on the establishment of an AI dialogue, to exchange respective views on AI safety, governance and application.",
+      "body_paragraphs": [],
+      "input_fingerprint": "11cbf288d90b085ae1436b4414a2c2e762e66019381c27778387f9d3739b3681",
+      "page_description": "China and Australia agreed to establish a dialogue on artificial intelligence safety, governance and application.",
+      "announcement_paragraphs": [
+        "China and Australia agreed to establish a dialogue on artificial intelligence safety, governance and application. The joint statement also sets out cooperation on climate and clean energy, steel decarbonisation and cross-border crime."
+      ],
+      "key": "event:5606202a-acd6-5fb0-ae05-399ddcd6790e",
+      "kind": "news",
+      "section": "governments",
+      "slug": "china-australia-agree-dialogue-ai-safety-governance",
+      "path": "story/china-australia-agree-dialogue-ai-safety-governance/index.html",
+      "deck": "China and Australia agreed to establish a dialogue on artificial intelligence safety, governance and application. The joint statement also sets out cooperation on climate and clean energy, steel decarbonisation and cross-border crime.",
+      "publisher": "Government of China",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of China",
+          "headline": "Official government announcement",
+          "url": "https://english.www.gov.cn/news/202611/21/content_WS6b00f602c6d00ca5f9a0e8d0.html",
+          "date": "2026-11-21",
+          "language": ""
+        }
+      ],
+      "display_date": "21 Nov 2026",
+      "markets": [],
+      "market_label": "China",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · source-checked AI announcement",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-11",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
+      "legacy_paths": [
+        "story/government-5606202a-acd6-5fb0-ae05-399ddcd6790e/index.html"
       ],
       "url_slug_version": 1
     },
