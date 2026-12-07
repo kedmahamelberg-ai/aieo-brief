@@ -2,54 +2,30 @@
   "release_id": "2026-W49",
   "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
   "counts": {
-    "unchanged": 59,
+    "unchanged": 63,
     "source_not_ready": 0,
     "source_date_mismatch": 0,
-    "new_registry": 16,
-    "needs_model": 16,
+    "new_registry": 12,
+    "needs_model": 12,
     "needs_rebind": 0,
     "blocked_rejections": 0,
-    "selected": 16,
-    "generated": 4,
+    "selected": 12,
+    "generated": 5,
     "rebound": 0,
-    "failed": 12,
+    "failed": 7,
     "deferred": 0
   },
   "failure_counts": {
-    "source_scope_review_failed": 12
+    "claim_grounding_failed": 2,
+    "source_scope_review_failed": 5
   },
   "failed_items": [
-    {
-      "event_id": "cf8ae93c-9647-4250-809c-e726d4203205",
-      "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "headline_supported",
-        "no_unstated_effects"
-      ]
-    },
     {
       "event_id": "384282b7-fb73-4aea-8111-ea6406b7704d",
       "error_type": "EditorialError",
       "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "no_unstated_effects",
-        "plain_english"
-      ]
-    },
-    {
-      "event_id": "fee66790-d43f-4e3a-83de-30385527d8b8",
-      "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "plain_english"
-      ]
+      "code": "claim_grounding_failed",
+      "engine_version": "aieo-editorial-runtime-v14-source-specific-news"
     },
     {
       "event_id": "fb2dbe14-e34f-45bd-a09e-ba2c0229e83c",
@@ -58,19 +34,15 @@
       "code": "source_scope_review_failed",
       "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
       "failed_checks": [
-        "no_unstated_effects",
-        "plain_english"
+        "no_unstated_effects"
       ]
     },
     {
       "event_id": "4fb7a965-3a25-42af-bbf2-b84f63588cc6",
       "error_type": "EditorialError",
       "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "plain_english"
-      ]
+      "code": "claim_grounding_failed",
+      "engine_version": "aieo-editorial-runtime-v14-source-specific-news"
     },
     {
       "event_id": "f788a993-1b97-44d8-8b69-1f7651f2eb47",
@@ -79,7 +51,6 @@
       "code": "source_scope_review_failed",
       "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
       "failed_checks": [
-        "no_unstated_effects",
         "plain_english"
       ]
     },
@@ -90,7 +61,6 @@
       "code": "source_scope_review_failed",
       "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
       "failed_checks": [
-        "no_unstated_effects",
         "plain_english"
       ]
     },
@@ -101,7 +71,8 @@
       "code": "source_scope_review_failed",
       "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
       "failed_checks": [
-        "no_unstated_effects"
+        "population_preserved",
+        "plain_english"
       ]
     },
     {
@@ -113,37 +84,7 @@
       "failed_checks": [
         "no_unstated_effects"
       ]
-    },
-    {
-      "event_id": "1c7b5468-6f9b-449e-bbd5-470c904aa801",
-      "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "plain_english"
-      ]
-    },
-    {
-      "event_id": "57987076-ad4d-4a7d-bdec-26e5accb0d06",
-      "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "plain_english"
-      ]
-    },
-    {
-      "event_id": "3ee37c62-a639-43dc-b68b-1da887b8a8f0",
-      "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "plain_english"
-      ]
     }
   ],
-  "updated_at": "2026-12-07T10:24:49.258533+00:00"
+  "updated_at": "2026-12-07T10:37:59.744520+00:00"
 }
