@@ -94,6 +94,7 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: read
+      actions: read
       issues: write
     steps:
       - uses: actions/checkout@v6
@@ -117,4 +118,13 @@ jobs:
         env:
           BRIEF_SITE_URL: ${{ vars.BRIEF_SITE_URL }}
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/verify_live_government_coverage.py
+        run: python scripts/verify_live_government_coverage.py --defer-while-publishing
+
+
+      - name: Retain the explicit verified, deferred or failed result
+        if: always() && steps.slot.outputs.verify == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: government-live-parity-check
+          path: government-live-parity-check.json
+          if-no-files-found: ignore
