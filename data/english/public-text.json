@@ -8317,6 +8317,44 @@
       },
       "output_sha256": "54cd2731db7086da48272e3376021d0431ef4530eaeb9ae341d9e42953c358fc",
       "policy": "brief-english-display-v1"
+    },
+    "b0589802fa35ca367a22b449409a0080c8b9e94bd1c3c58857a98858029fe01c": {
+      "english": {
+        "0": "University of International Business and Economics News Network",
+        "1": "University of International Business and Economics News Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "5072f6c96553aabff67f08f7ee4e2d70308eec92f719ace87b62b085c44fc27d",
+      "policy": "brief-english-display-v1"
+    },
+    "ff57fc2ea4c062d8820c582e1003ce09f337f152a77dea5d971e845420ea822d": {
+      "english": {
+        "0": "Shanghai International Talent Network",
+        "1": "Shanghai International Talent Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "7fc866201004f4e711f23222433bff1f80078cec502588a27792e6fb806b3c22",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {

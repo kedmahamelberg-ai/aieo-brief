@@ -10754,8 +10754,8 @@
       "key": "event:3ee37c62-a639-43dc-b68b-1da887b8a8f0",
       "event_id": "3ee37c62-a639-43dc-b68b-1da887b8a8f0",
       "kind": "news",
-      "slug": "development-3ee37c62-a639-43dc-b68b-1da887b8a8f0",
-      "path": "story/development-3ee37c62-a639-43dc-b68b-1da887b8a8f0/index.html",
+      "slug": "shanghai-discusses-using-ai-develop-new-materials",
+      "path": "story/shanghai-discusses-using-ai-develop-new-materials/index.html",
       "headline": "Shanghai discusses using AI to develop new materials",
       "original_headline": "Accelerating the advancement of “AI +”, a symposium on AI-driven new materials industry was held today.",
       "deck": "Companies raised practical issues; the city plans more shared access to research resources.",
@@ -10804,7 +10804,11 @@
       "box_effects": {
         "ai": "gain",
         "human": "none"
-      }
+      },
+      "legacy_paths": [
+        "story/development-3ee37c62-a639-43dc-b68b-1da887b8a8f0/index.html"
+      ],
+      "url_slug_version": 1
     },
     {
       "key": "event:2ad3175e-fbca-470e-895c-6bf179272c54",
