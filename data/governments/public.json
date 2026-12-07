@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-07T11:34:00+00:00",
-  "last_checked_at": "2026-12-07T11:38:28.322922+00:00",
+  "monitor_as_of": "2026-12-07T14:00:00+00:00",
+  "last_checked_at": "2026-12-07T14:23:14.474159+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5570,6 +5570,45 @@
       "ai_announcement_evidence_quote": "The two sides agreed on the establishment of an AI dialogue, to exchange respective views on AI safety, governance and application.",
       "body_paragraphs": [],
       "input_fingerprint": "11cbf288d90b085ae1436b4414a2c2e762e66019381c27778387f9d3739b3681"
+    },
+    "3d9326a010ef5593044e": {
+      "id": "3d9326a010ef5593044e",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/07/nederland-versterkt-positie-als-koploper-in-agrifoodinnovatie",
+      "date": "2026-12-07",
+      "headline": "Dutch Agrifood Innovation Agenda Promotes AI Applications in Agriculture",
+      "page_headline": "Dutch Agrifood Innovation Agenda Promotes AI Applications in Agriculture",
+      "summary": "The Dutch government’s multi-year innovation agenda encourages further development and application of AgTech, including artificial intelligence, to make agriculture smarter and more efficient. The agenda also seeks to speed innovation and strengthen investment and international competitiveness.",
+      "ai_announcement_evidence_quote": "AgTech: Digitalisation, artificial intelligence, robotics and sensor technology are making agriculture smarter and more efficient.",
+      "body_paragraphs": [],
+      "input_fingerprint": "eb5fdc8b9c1c73baf99b3fa525a05faf0ca417ae550214f47581fa2fe56ae288"
+    },
+    "7f935463e5ac2278620e": {
+      "id": "7f935463e5ac2278620e",
+      "country": "Iceland",
+      "country_code": "IS",
+      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-04-haustuthlutun-taeknithrounarsjods-2026",
+      "date": "2026-12-07",
+      "headline": "Iceland’s Technology Development Fund Approves Grants for AI-Related Projects",
+      "page_headline": "Iceland’s Technology Development Fund Approves Grants for AI-Related Projects",
+      "summary": "Iceland’s Technology Development Fund board approved inviting representatives of 45 projects to enter grant agreements in its autumn 2026 allocation. The listed projects include Vegvísa 2.0, which proposes an artificial intelligence layer for quality work in schools, and an AI-controlled waterjet robot for fish processing.",
+      "ai_announcement_evidence_quote": "| Vegvísa 2.0 – A traceable artificial intelligence layer for quality work in schools | Kristrún Lind Birgisdóttir",
+      "body_paragraphs": [],
+      "input_fingerprint": "5128828f07cc49bba74d44506118f96bcc8a4264de87885accad09c079f31c64"
+    },
+    "6682721c47b35f596130": {
+      "id": "6682721c47b35f596130",
+      "country": "Croatia",
+      "country_code": "HR",
+      "url": "https://vlada.gov.hr/u-novim-geopolitickim-okolnostima-europa-mora-jacati-svoju-stratesku-autonomiju-energetsku-neovisnost-i-sigurnost/47716",
+      "date": "2026-12-07",
+      "headline": "Croatian Prime Minister Announces AI Development Plan with €1 Billion in Planned Investment",
+      "page_headline": "Croatian Prime Minister Announces AI Development Plan with €1 Billion in Planned Investment",
+      "summary": "Prime Minister Andrej Plenković announced the presentation of Croatia’s National Artificial Intelligence Development Plan to 2032, which provides for €1 billion in investment. The proposed plan would support digital skills, infrastructure, regulation and responsible AI use.",
+      "ai_announcement_evidence_quote": "Speaking about priorities for Croatia and its economy in the coming years, the prime minister announced the presentation of the National Artificial Intelligence Development Plan to 2032, which provides for investments of one billion euros.",
+      "body_paragraphs": [],
+      "input_fingerprint": "3e9bca98326e04f9c7b900eac09164926adde64fba2505742a27c86035173008"
     }
   },
   "checked": {
@@ -5998,7 +6037,10 @@
     "3bb0b529c177ee709677": "4a3217516579e7fde6343760027ea6e52b829b8456a2895e5025d6fefa5e3386",
     "ea5fdead96fcb4967c72": "c479a61c08508bdf3ce819c12cb72bea574a4a31a937135070a9d801d7eaff26",
     "bcc90ac529236339ad7e": "eec9be9ef54c478bf9dd8e40dd2f5aeb2581c74b2181e9f4d14389a9168063bf",
-    "33523e11f9723918c0c2": "11cbf288d90b085ae1436b4414a2c2e762e66019381c27778387f9d3739b3681"
+    "33523e11f9723918c0c2": "11cbf288d90b085ae1436b4414a2c2e762e66019381c27778387f9d3739b3681",
+    "3d9326a010ef5593044e": "eb5fdc8b9c1c73baf99b3fa525a05faf0ca417ae550214f47581fa2fe56ae288",
+    "7f935463e5ac2278620e": "5128828f07cc49bba74d44506118f96bcc8a4264de87885accad09c079f31c64",
+    "6682721c47b35f596130": "3e9bca98326e04f9c7b900eac09164926adde64fba2505742a27c86035173008"
   },
   "retry": {},
   "pending": 0,
