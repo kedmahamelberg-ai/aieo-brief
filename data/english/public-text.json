@@ -8163,6 +8163,141 @@
       },
       "output_sha256": "a9f10f2c0f679fa3fc46c4dabe392bd6c2634cccc4f5f1a634e885ca90c6bfe3",
       "policy": "brief-english-display-v1"
+    },
+    "b942bc0f4f9ecdeced679089675e2890eaa7781993abf838092a61fd023cdc99": {
+      "english": {
+        "0": "Original reporting at China Science and Technology Network. No checked brief article is available yet.",
+        "1": "China Science and Technology Network",
+        "2": "China Science and Technology Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "cec50a9892e1b0d202bcc9f6b22194bd1ddb44e780cd3f6182eaac3340afe5a8",
+      "policy": "brief-english-display-v1"
+    },
+    "2cb1fce9fb2a09d21f51638e669f72136fc15467c9ec32615cb1e37a99eafaca": {
+      "english": {
+        "0": "Original reporting at Beijing Municipal People's Government Portal. No checked Brief article is available yet.",
+        "1": "Beijing Municipal People's Government Portal",
+        "2": "Beijing Municipal People's Government Portal"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "b61daabebc8bf5a3fa2881df7db1b0e1be0c8638f291af28887c3968a28d546d",
+      "policy": "brief-english-display-v1"
+    },
+    "9e4a99303ac979000989c4fe6a7d6ba2ea1fc2823185ad9d8e45b8cb08996a67": {
+      "english": {
+        "0": "Original reporting at People's Daily. No checked Brief article is available yet.",
+        "1": "People's Daily",
+        "2": "People's Daily"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "d51a3dc4e526eb1a3dc26e2e0a92cb2158b4bbea64600d9fe31b9ec87a3c45c6",
+      "policy": "brief-english-display-v1"
+    },
+    "785a0ccde09e274cbb3ac8b9758a42c315312fde82a20660b70313b88a537fad": {
+      "english": {
+        "0": "Congress of Mayors 2026: artificial intelligence takes permanent hold in municipalities"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "de7cf2561fbc33a8bc5ee92625b495560466554004a97556a9a346d3c0eb2c3f",
+      "policy": "brief-english-display-v1"
+    },
+    "6b1a4869dc2696d3cf5837ba4d4893bee5678cc781ab4a87aff60dcb347ef12e": {
+      "english": {
+        "0": "The New York Times Chinese Website",
+        "1": "The New York Times Chinese Website"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "e342bac02886d8dd60d92d5bebb7c790f9d36e39979500dc2026303bcb80ed29",
+      "policy": "brief-english-display-v1"
+    },
+    "79aeccb7fb177a7b8727c585b6ab378f2d956802e26e26f685fcf4093d88d0d8": {
+      "english": {
+        "0": "International Science and Technology Innovation Center",
+        "1": "International Science and Technology Innovation Center"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "bd77bc276fbae806d965cdab31bf96c922d747d8ec3c5879738ffb1b5f2f5e73",
+      "policy": "brief-english-display-v1"
+    },
+    "531a88f45478fcdcc79bf854422af9680ad621c52bcf6d684514ae7d26fe2acf": {
+      "english": {
+        "0": "Xi'an Jiaotong-Liverpool University",
+        "1": "Xi'an Jiaotong-Liverpool University"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "cbbc3659b1d9a3f77760629da776614cac320d9497b227b384bebff4d3ff0245",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
@@ -8173,21 +8308,14 @@
     "07c1586d24de75dba818cb0f7bbddfbddd1b4cd34ac003c63d34ac73b405c4f2": "brief-english-failure-v1",
     "f593db2026d7536acf7bc92f8737791c29794de877552db85d01543608ccc090": "brief-english-failure-v1",
     "e8d6be36562d85a08e037979085ad8fe4b1080a47d36514f168724b4b75fa12b": "brief-english-failure-v1",
-    "9e4a99303ac979000989c4fe6a7d6ba2ea1fc2823185ad9d8e45b8cb08996a67": "brief-english-failure-v1",
     "68ec1f5011e57ba581fa3dba49621a5051cfc3972999a1348651c1aa99c896d1": "brief-english-failure-v1",
     "7995e01a621af0e55bef0f6696dc5a51ea49d01ad7666968805a44fdd7fc5b8c": "brief-english-failure-v1",
-    "2cb1fce9fb2a09d21f51638e669f72136fc15467c9ec32615cb1e37a99eafaca": "brief-english-failure-v1",
     "40fd5b43dbdf649fd188a8d8fff2f5112848f40aadab3d2834decc93a47f80a5": "brief-english-failure-v1",
-    "79aeccb7fb177a7b8727c585b6ab378f2d956802e26e26f685fcf4093d88d0d8": "brief-english-failure-v1",
-    "531a88f45478fcdcc79bf854422af9680ad621c52bcf6d684514ae7d26fe2acf": "brief-english-failure-v1",
     "47a47aafb490333d51387ea646024857284e5400b8817ba6ab5309c3204a3c25": "brief-english-failure-v1",
     "d61260076260a4f9af1ed9a92856baebd7a8c5f8f95d6725902479cd2e7db027": "brief-english-failure-v1",
     "21a0174435573e581e4a90c75c41bd92d41b7706a69ce05090f4d2d6a33d24e4": "brief-english-failure-v1",
     "17dd8bee780e81277e0360a0176bdb069572c5d4c1b484fbdfe5e6b48e779e07": "brief-english-failure-v1",
-    "b942bc0f4f9ecdeced679089675e2890eaa7781993abf838092a61fd023cdc99": "brief-english-failure-v1",
     "3ed3980026e46ea883acc6922a85933c141ad68990962f5adf0fe733fbf906c9": "brief-english-failure-v1",
-    "6b1a4869dc2696d3cf5837ba4d4893bee5678cc781ab4a87aff60dcb347ef12e": "brief-english-failure-v1",
-    "785a0ccde09e274cbb3ac8b9758a42c315312fde82a20660b70313b88a537fad": "brief-english-failure-v1",
     "c682ffaf5af1be26fafdb78f7817083c75ebd0dc28cc567c27582f061d6d15b0": "brief-english-failure-v1",
     "a6404c49ca691af277b49173273942f63cf9678295e1963607a82936cdc466d6": "brief-english-failure-v1",
     "b453a9314535ccb1b1015d15fe0264586e559bf01cb9f14f78377f61b1276473": "brief-english-failure-v1",

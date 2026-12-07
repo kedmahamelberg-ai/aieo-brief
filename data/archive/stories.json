@@ -962,8 +962,8 @@
       "key": "event:cf8ae93c-9647-4250-809c-e726d4203205",
       "event_id": "cf8ae93c-9647-4250-809c-e726d4203205",
       "kind": "news",
-      "slug": "development-cf8ae93c-9647-4250-809c-e726d4203205",
-      "path": "story/development-cf8ae93c-9647-4250-809c-e726d4203205/index.html",
+      "slug": "2026-greater-bay-area-guanzhou-medical-conference-held",
+      "path": "story/2026-greater-bay-area-guanzhou-medical-conference-held/index.html",
       "headline": "2026 Greater Bay Area (Guanzhou) Medical Artificial Intelligence Conference Held",
       "original_headline": "2026 Greater Bay Area (Guanzhou) Medical Artificial Intelligence Conference Held",
       "deck": "Original reporting at 中国科技网. No checked Brief article is available yet.",
@@ -1005,7 +1005,11 @@
       "access_recovery_validated": false,
       "edition": "2026-W49",
       "period_start": "2026-11-30",
-      "period_end": "2026-12-06"
+      "period_end": "2026-12-06",
+      "legacy_paths": [
+        "story/development-cf8ae93c-9647-4250-809c-e726d4203205/index.html"
+      ],
+      "url_slug_version": 1
     },
     {
       "key": "event:6687c020-e01d-430b-9e33-ae7c0a4a7dba",
@@ -3291,8 +3295,8 @@
       "key": "event:fb2dbe14-e34f-45bd-a09e-ba2c0229e83c",
       "event_id": "fb2dbe14-e34f-45bd-a09e-ba2c0229e83c",
       "kind": "news",
-      "slug": "development-fb2dbe14-e34f-45bd-a09e-ba2c0229e83c",
-      "path": "story/development-fb2dbe14-e34f-45bd-a09e-ba2c0229e83c/index.html",
+      "slug": "central-bank-will-steadily-promote-application-capital-window",
+      "path": "story/central-bank-will-steadily-promote-application-capital-window/index.html",
       "headline": "The central bank will steadily promote the application of artificial intelligence in the financial sector _ announcement notice _ Capital Window",
       "original_headline": "The central bank will steadily promote the application of artificial intelligence in the financial sector _ announcement notice _ Capital Window",
       "deck": "Original reporting at 北京市人民政府门户网站. No checked Brief article is available yet.",
@@ -3334,7 +3338,11 @@
       "access_recovery_validated": false,
       "edition": "2026-W49",
       "period_start": "2026-11-30",
-      "period_end": "2026-12-06"
+      "period_end": "2026-12-06",
+      "legacy_paths": [
+        "story/development-fb2dbe14-e34f-45bd-a09e-ba2c0229e83c/index.html"
+      ],
+      "url_slug_version": 1
     },
     {
       "key": "event:fad3716e-2d1a-4670-bed2-e833aa2948f5",
@@ -4232,17 +4240,20 @@
       "kind": "news",
       "slug": "young-workers-generative-ai-assistant-not-replacement",
       "path": "story/young-workers-generative-ai-assistant-not-replacement/index.html",
-      "headline": "Young workers and generative AI: an assistant, not a replacement",
+      "headline": "Study finds young workers use generative AI mainly as an assistant",
       "original_headline": "Young workers and generative AI: an assistant, not a replacement",
-      "deck": "Original reporting at La Liberté. No checked Brief article is available yet.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
-      "for_humans": "",
-      "for_ai": "",
-      "human_direction": "none",
+      "deck": "Workers in the study used it for writing, summaries, editing and information searches, while checking what it produced.",
+      "what_happened": "A study for the Interuniversity Research Centre on Globalization and Work (CRIMT), with IVADO also taking part, examined young workers’ use of artificial intelligence (AI) at work. Participants mainly used generative AI to write, summarize, revise and search for information; most used it for a quarter or less of their tasks.",
+      "why_it_matters": "The study describes workers choosing when to use AI and checking its output. Some also turned to it to avoid disturbing experienced colleagues, while researcher Éliane Racine said it does not replace mentorship.",
+      "body_paragraphs": [
+        "The study was published in November for CRIMT. Participants kept work diaries for five days, and many also took part in individual interviews. More than two-thirds had five years of work experience or less.",
+        "Racine said some workers use AI when workloads are heavy, while others avoid it for tasks they want to learn themselves. Some participants had workplace AI rules but did not know what those rules said."
+      ],
+      "for_humans": "Young workers can choose which tasks to give AI, but they need to check its output.",
+      "for_ai": "In this study, workers mainly used AI for writing, summaries, revisions and information searches.",
+      "human_direction": "mixed",
       "ai_direction": "none",
-      "human_label": "Context",
+      "human_label": "Benefits and risks",
       "ai_label": "Context",
       "evidence_complete": true,
       "display_scope": "",
@@ -4265,15 +4276,19 @@
       "market_label": "Canada",
       "topic": "work",
       "topic_label": "Work & skills",
-      "reading_minutes": 0,
-      "summary_basis": "Publisher headline",
-      "claim_status": "reporting",
-      "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "study",
+      "limitation": "The findings describe the young workers who took part in the diaries and interviews.",
+      "has_editorial": true,
+      "access_recovery_validated": true,
       "edition": "2026-W49",
       "period_start": "2026-11-30",
       "period_end": "2026-12-06",
+      "box_effects": {
+        "ai": "none",
+        "human": "mixed"
+      },
       "legacy_paths": [
         "story/development-3854338a-a0bb-40e4-9c73-5f5afa0958b4/index.html"
       ],
@@ -4343,20 +4358,22 @@
       "key": "event:13455ed0-efde-4f5a-a00f-cb09d22dc8ea",
       "event_id": "13455ed0-efde-4f5a-a00f-cb09d22dc8ea",
       "kind": "news",
-      "slug": "development-13455ed0-efde-4f5a-a00f-cb09d22dc8ea",
-      "path": "story/development-13455ed0-efde-4f5a-a00f-cb09d22dc8ea/index.html",
-      "headline": "“2026 International Forum on Artificial Intelligence Cooperation and Governance” was held in Hong Kong",
+      "slug": "three-universities-hold-global-ai-rules-hong-kong",
+      "path": "story/three-universities-hold-global-ai-rules-hong-kong/index.html",
+      "headline": "Three universities hold global AI rules forum in Hong Kong",
       "original_headline": "“2026 International Forum on Artificial Intelligence Cooperation and Governance” was held in Hong Kong",
-      "deck": "Original reporting at 人民日报. No checked Brief article is available yet.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
-      "for_humans": "",
-      "for_ai": "",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
+      "deck": "Sessions covered what people need to know about AI, learning and thinking.",
+      "what_happened": "Tsinghua University, the Hong Kong University of Science and Technology, and the National University of Singapore held an international forum on artificial intelligence (AI) in Hong Kong on Dec. 2. People's Daily reported that government, academic, business and international organization representatives discussed AI’s effects on global rules, education and children’s well-being.",
+      "why_it_matters": "The forum put global AI rules and AI’s role in learning and thinking on the agenda. Tsinghua official Yang Bin said the university had helped colleges across China build more than 70,000 courses supported by AI.",
+      "body_paragraphs": [
+        "The program included two main discussions and four topic sessions. Experts from mainland China, Singapore, the United Kingdom and international organizations discussed global AI rules, what people need to know about AI, and how people think."
+      ],
+      "for_humans": "National University of Singapore official Chen Xiwen said universities should teach students to use AI while helping them develop independent thinking.",
+      "for_ai": "Hong Kong’s justice chief said the city could help promote responsible AI development and use through global cooperation.",
+      "human_direction": "gain",
+      "ai_direction": "gain",
+      "human_label": "Benefits",
+      "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -4378,15 +4395,23 @@
       "market_label": "China",
       "topic": "policy",
       "topic_label": "Rules & rights",
-      "reading_minutes": 0,
-      "summary_basis": "Publisher headline",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
       "claim_status": "reporting",
       "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
+      "has_editorial": true,
+      "access_recovery_validated": true,
       "edition": "2026-W49",
       "period_start": "2026-11-30",
-      "period_end": "2026-12-06"
+      "period_end": "2026-12-06",
+      "box_effects": {
+        "ai": "gain",
+        "human": "gain"
+      },
+      "legacy_paths": [
+        "story/development-13455ed0-efde-4f5a-a00f-cb09d22dc8ea/index.html"
+      ],
+      "url_slug_version": 1
     },
     {
       "key": "event:04fc341f-fe3c-4d3a-b01a-9ee1ac157c6a",
@@ -6178,18 +6203,20 @@
       "kind": "news",
       "slug": "deep-power-qin-yue-breaking-through-large-models",
       "path": "story/deep-power-qin-yue-breaking-through-large-models/index.html",
-      "headline": "Deep Power Qin Yue: Breaking through AI hallucination and accelerating the implementation of energy large models",
+      "headline": "Energy company says its AI checks electricity rules to improve reliability",
       "original_headline": "Deep Power Qin Yue: Breaking through AI hallucination and accelerating the implementation of energy large models",
-      "deck": "Original reporting at 新华网. No checked Brief article is available yet.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
-      "for_humans": "",
-      "for_ai": "",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
+      "deck": "The company says its model helps schedule electricity supply and trade power around the clock; its Omi assistant is available to industry subscribers.",
+      "what_happened": "At a forum in Boao, company chairman Qin Yue discussed the company’s energy models, which use artificial intelligence (AI) for electricity-related tasks. Xinhuanet reported that the company says its models check whether their results follow the physical rules of electricity, improving reliability. The company also says its models can schedule electricity supply and support power trading around the clock, and that its Omi assistant can handle long-running tasks.",
+      "why_it_matters": "Qin presented energy models as a way to link AI computing needs with power systems. The examples show how the company says it is using those models to schedule electricity supply and trade power.",
+      "body_paragraphs": [
+        "Qin described two uses: coordinating energy supply with computing, and running city-scale virtual power plants, systems that coordinate energy from different sources and trade electricity. He said the company plans to develop an energy world model, meaning a model intended to reproduce a power system."
+      ],
+      "for_humans": "The company says its Omi assistant can help staff who schedule electricity supply and trade power work more efficiently.",
+      "for_ai": "The company says its models can check results against electricity rules and schedule power supply around the clock.",
+      "human_direction": "gain",
+      "ai_direction": "gain",
+      "human_label": "Benefits",
+      "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -6211,15 +6238,19 @@
       "market_label": "China",
       "topic": "business",
       "topic_label": "Business & investment",
-      "reading_minutes": 0,
-      "summary_basis": "Publisher headline",
-      "claim_status": "reporting",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "company_claim",
       "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
+      "has_editorial": true,
+      "access_recovery_validated": true,
       "edition": "2026-W49",
       "period_start": "2026-11-30",
       "period_end": "2026-12-06",
+      "box_effects": {
+        "ai": "gain",
+        "human": "gain"
+      },
       "legacy_paths": [
         "story/development-8748fb27-d687-42cb-a33b-dce4661de221/index.html"
       ],
@@ -6342,8 +6373,8 @@
       "key": "event:5b7d4d5f-2bae-41a9-912b-16793005a9da",
       "event_id": "5b7d4d5f-2bae-41a9-912b-16793005a9da",
       "kind": "news",
-      "slug": "development-5b7d4d5f-2bae-41a9-912b-16793005a9da",
-      "path": "story/development-5b7d4d5f-2bae-41a9-912b-16793005a9da/index.html",
+      "slug": "initiation-national-tour-over-20-000-capital-window",
+      "path": "story/initiation-national-tour-over-20-000-capital-window/index.html",
       "headline": "Initiation of a National Tour for Over 20,000 SMEs Empowered by AI _ Central Government Departments’ News _ Capital Window",
       "original_headline": "Initiation of a National Tour for Over 20,000 SMEs Empowered by AI _ Central Government Departments’ News _ Capital Window",
       "deck": "Original reporting at 北京市人民政府门户网站. No checked Brief article is available yet.",
@@ -6385,7 +6416,11 @@
       "access_recovery_validated": false,
       "edition": "2026-W49",
       "period_start": "2026-11-30",
-      "period_end": "2026-12-06"
+      "period_end": "2026-12-06",
+      "legacy_paths": [
+        "story/development-5b7d4d5f-2bae-41a9-912b-16793005a9da/index.html"
+      ],
+      "url_slug_version": 1
     },
     {
       "key": "event:5ac52577-2ba6-4544-8fcb-70338b948426",
@@ -10292,8 +10327,8 @@
       "key": "event:57987076-ad4d-4a7d-bdec-26e5accb0d06",
       "event_id": "57987076-ad4d-4a7d-bdec-26e5accb0d06",
       "kind": "news",
-      "slug": "development-57987076-ad4d-4a7d-bdec-26e5accb0d06",
-      "path": "story/development-57987076-ad4d-4a7d-bdec-26e5accb0d06/index.html",
+      "slug": "artificial-intelligence-consumption-cultivates-new-consumption-in-depth-analysis",
+      "path": "story/artificial-intelligence-consumption-cultivates-new-consumption-in-depth-analysis/index.html",
       "headline": "“Artificial Intelligence + Consumption” Cultivates New Consumption Growth Points (In-depth Analysis)",
       "original_headline": "“Artificial Intelligence + Consumption” Cultivates New Consumption Growth Points (In-depth Analysis)",
       "deck": "Original reporting at 人民日报. No checked Brief article is available yet.",
@@ -10335,7 +10370,11 @@
       "access_recovery_validated": false,
       "edition": "2026-W49",
       "period_start": "2026-11-30",
-      "period_end": "2026-12-06"
+      "period_end": "2026-12-06",
+      "legacy_paths": [
+        "story/development-57987076-ad4d-4a7d-bdec-26e5accb0d06/index.html"
+      ],
+      "url_slug_version": 1
     },
     {
       "key": "event:52b26584-358f-4085-b536-78a50bac85c1",
