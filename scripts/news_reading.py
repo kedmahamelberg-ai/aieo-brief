@@ -2,6 +2,14 @@
 import re
 
 VERSION = 'news-concise-effects-v3'
+
+
+def expand_opening_ai(draft):
+    """Expand existing vocabulary after edits; never infer a new AI claim."""
+    opening = draft.get('what_happened', '')
+    if re.search(r'\bAI\b', opening) and not re.search(r'artificial intelligence', opening, re.I):
+        draft['what_happened'] = re.sub(r'\bAI\b', 'artificial intelligence (AI)', opening, count=1)
+    return draft
 EFFECT_LABELS = {'gain': 'Benefits', 'loss': 'Risks', 'mixed': 'Benefits and risks',
                  'none': 'Context', 'unresolved': 'Context'}
 INSTRUCTIONS = '''NEWS READER CONTRACT: Write for a high-school reader aged 14-18 with no AI or business background. Use familiar words in every public field, including the headline and both implication boxes. Explain a necessary technical term where it first appears. Prefer concrete people, actions and effects over abstract claims. For example: rules for AI use, rather than governance; put into use, rather than deployment; companies that run AI, rather than operators; models for a particular industry, rather than sector-specific models. Each implication box is one sentence of at most 25 words. for_humans says who is affected and how. for_ai describes a supported change in what AI can do, where it is used, or the position of companies that build or run it. Advice to a user is not an outcome for AI. Never describe the quality of this summary (for example, a plain-language look). Keep claims attributed and distinguish plans, opinions and reported results. If a dimension has relevant source context but no supported benefit or risk, state that context and label it none. Leave it empty only if there is no relevant source material; never invent an effect or caveat to fill the box. A qualitative effect or an explicitly proposed benefit is not absent merely because the source reports no measured outcome. Read the complete supplied article, not just its title, introduction or segment notes. Preserve the source's criticism and uncertainty when simplifying. All readability edits must pass the final independent review against the original sources.'''
@@ -120,3 +128,7 @@ INSTRUCTIONS += (' Expand AI once as artificial intelligence (AI) in the opening
 INSTRUCTIONS += (' Preserve the named publisher of the supplied page. If an aggregator credits '
                  'another outlet, do not attribute the aggregator\'s summary to that outlet '
                  'or imply you read the credited outlet\'s full original article.')
+INSTRUCTIONS += (' Keep the publisher, the writer and the study organizers distinct. '
+                 'A guest article does not make its publisher a researcher or the writer an employee of that publisher. '
+                 'Name study participants only when the original identifies them; otherwise attribute the findings to the source report. '
+                 'Do not invent an affiliation from where an article was published.')

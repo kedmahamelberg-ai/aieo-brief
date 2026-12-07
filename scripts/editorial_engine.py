@@ -526,8 +526,7 @@ Aim for 8-14 words in the headline, allowing more if attribution or scope requir
    draft=resolve_support(draft,catalog)
    if kind in ('preprint','abstract','paper'):
     draft=preserve_research_publication_status(draft,event.get('research_label'))
-   if kind=='news' and re.search(r'\bAI\b',draft.get('what_happened','')) and not re.search(r'artificial intelligence',draft.get('what_happened',''),re.I):
-    draft['what_happened']=re.sub(r'\bAI\b','artificial intelligence (AI)',draft['what_happened'],count=1)
+   if kind=='news':draft=news_reading.expand_opening_ai(draft)
    if kind=='news' and news_reading.style_problem(draft):
     readable_schema=copy.deepcopy(SCHEMA)
     readable_schema['properties'].pop('support')
@@ -590,6 +589,9 @@ Aim for 8-14 words in the headline, allowing more if attribution or scope requir
      raise ValueError('Provide three to six private source support entries.')
     draft['support']=resolve_support({'support':repaired['support']},catalog)['support']
    for rewrite in range(3):
+    # Readability and paraphrase edits may remove an earlier expansion.
+    # Restore vocabulary only, before every final validation/source review.
+    if kind=='news':draft=news_reading.expand_opening_ai(draft)
     try:
      draft=validate_draft(draft,sources,kind)
      break

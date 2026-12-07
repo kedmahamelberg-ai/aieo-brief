@@ -1,0 +1,24 @@
+{
+  "schema_version": "brief_source_copy_reviews_v1",
+  "authorization": "Owner standing authorization for bounded source-proven factual repairs; agent review is not signed human approval.",
+  "news": [
+    {
+      "key": "event:83beca40-7389-4f10-bb49-a7d4b9617fc4",
+      "review_origin": "source_reviewed_agent",
+      "source_reading_complete": true,
+      "source_urls": [
+        "https://www.financexmagazine.com/post/beyond-traditional-financial-pr-communicating-in-the-age-of-artificial-intelligence"
+      ],
+      "source_fingerprints": {
+        "1a370fdc64231236617a072cc131602e": "2784eb0cca8272e02ca16dd80230b5c2d289878d7d24519700734552e08b3e1d"
+      },
+      "reason": "Complete exact FinanceX source identifies the joint study as Finvictum and Backstage Communication; its native byline names Gunther De Backer, Managing Partner at Backstage Communication. FinanceX Magazine is the publisher, not the research organization. Correct only the opening attribution, retaining all accepted results, qualifications, body and source identity.",
+      "before": {
+        "what_happened": "A study by the author of FinanceX Magazine and Belgian technology firm Finvictum examined 1,332 artificial intelligence (AI) responses to 444 questions about 37 listed Belgian companies. An automated check flagged 200 factual inconsistencies and recommended extra human review for 33.6% of the questions."
+      },
+      "after": {
+        "what_happened": "Backstage Communication and Belgian financial technology firm Finvictum examined 1,332 artificial intelligence (AI) responses to 444 questions about 37 listed Belgian companies. An automated check flagged 200 factual inconsistencies and recommended extra human review for 33.6% of the questions."
+      }
+    }
+  ]
+}
