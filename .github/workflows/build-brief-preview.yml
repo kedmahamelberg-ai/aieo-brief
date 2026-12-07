@@ -94,7 +94,7 @@ jobs:
           echo "AIEO_AI_LEDGER=$RUNNER_TEMP/ai-usage/english.json" >> "$GITHUB_ENV"
       - name: Build the source-bound site and preserve past editions
         env:
-        BRIEF_RETRY_FAILED_TRANSLATIONS: ${{ github.event_name == 'workflow_dispatch' && inputs.retry_failed_translations && 'true' || 'false' }}
+          BRIEF_RETRY_FAILED_TRANSLATIONS: ${{ github.event_name == 'workflow_dispatch' && inputs.retry_failed_translations && 'true' || 'false' }}
           BRIEF_SITE_URL: ${{ vars.BRIEF_SITE_URL || steps.pages.outputs.base_url }}
         run: python scripts/build_site.py --update-archive
       - name: Show English coverage and revenue readiness
