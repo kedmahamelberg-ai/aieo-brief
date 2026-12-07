@@ -26,3 +26,15 @@ class NewsVerificationDue(unittest.TestCase):
     def test_failed_deployment_is_not_treated_as_new_live_data(self):
         fetch=Mock(return_value=[{'name':'deploy','conclusion':'failure'}])
         self.assertFalse(verification_due('workflow_run',{'workflow_run':{'id':123}},fetch))
+
+    def test_government_deployment_does_not_repeat_unrelated_news_failure(self):
+        fetch=Mock(side_effect=AssertionError('Government parity owns this publication'))
+        event={'workflow_run':{'id':123,'name':'Update Brief Government AI Announcements'}}
+        self.assertFalse(verification_due('workflow_run',event,fetch))
+        fetch.assert_not_called()
+
+    def test_actual_news_checkpoint_still_verifies_its_deployed_partial_progress(self):
+        fetch=Mock(return_value=[{'name':'publish / deploy','conclusion':'success'}])
+        event={'workflow_run':{'id':124,'name':'Publish Saved News Checkpoints'}}
+        self.assertTrue(verification_due('workflow_run',event,fetch))
+        fetch.assert_called_once_with(124)
