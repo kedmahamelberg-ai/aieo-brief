@@ -151,7 +151,7 @@ def validate(site):
  if len(governments)!=payload.get('government_count',0):raise ValueError('Inconsistent government count')
  if not (site/'governments-say/index.html').is_file():raise ValueError('Government page missing')
  government_feed=(site/'governments-say/index.html').read_text()
- feed_photo_hashes=set()
+ feed_photo_hashes_by_date={}
  for item in governments:
   if item.get('section')!='governments' or not re.fullmatch(r'[A-Z]{2}',item.get('country_code','')) or not item.get('country') or len(item.get('deck','').split())>45 or len(item.get('headline','').split())>16:raise ValueError('Government brief lacks country or exceeds brief limits')
   if len(item.get('body_paragraphs',[]))>2 or sum(len(p.split()) for p in item.get('body_paragraphs',[]))>90:raise ValueError('Government article exceeds its concise detail limit')
@@ -174,7 +174,10 @@ def validate(site):
     if min(feed_order)<0 or feed_order!=tuple(sorted(feed_order)):
      raise ValueError('Government feed photograph must follow the headline and precede the text')
     fingerprint=hashlib.sha256(path.read_bytes()).hexdigest()
-    if fingerprint in feed_photo_hashes:raise ValueError('Repeated government feed photograph')
+    # Each day is a separate reading group. Reusing an approved archive
+    # image on another day must not suppress that day's only photograph.
+    feed_photo_hashes=feed_photo_hashes_by_date.setdefault(item['date'],set())
+    if fingerprint in feed_photo_hashes:raise ValueError('Repeated government feed photograph within a publication day')
     feed_photo_hashes.add(fingerprint)
  overview=payload.get('weekly_overview') or {}
  if overview.get('schema_version')!='aieo_weekly_overview_v1':raise ValueError('Weekly overview missing')
