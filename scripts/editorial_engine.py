@@ -217,7 +217,7 @@ def source_numeric_aliases(text):
   aliases.update({str(value),format(value,',')})
  # The same qualifier can follow the count: 千余人 means over a thousand
  # people. A classifier is still mandatory; 千余 alone grants no alias.
- for match in re.finditer(r'(?<![\d一二三四五六七八九十百千万亿])(千万|百万|十万|百|千|万|亿)余(?=[个名人项家元])',text):
+ for match in re.finditer(r'(?<![\d零〇一二两三四五六七八九十百千万亿数几壹贰叁肆伍陆柒捌玖拾佰仟萬億])(千万|百万|十万|百|千|万|亿)余(?=[个名人项家元])',text):
   value={'百':100,'千':1000,'万':10000,'十万':100000,'百万':1000000,
          '千万':10000000,'亿':100000000}[match.group(1)]
   aliases.update({str(value),format(value,',')})
