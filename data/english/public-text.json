@@ -8298,6 +8298,25 @@
       },
       "output_sha256": "cbbc3659b1d9a3f77760629da776614cac320d9497b227b384bebff4d3ff0245",
       "policy": "brief-english-display-v1"
+    },
+    "4b6cfba327129cb49dc906664224a916b73bf8774fea259be335408b083265c1": {
+      "english": {
+        "0": "Google Unveils CellGemma AI Model",
+        "1": "Google Unveils CellGemma AI Model"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "54cd2731db7086da48272e3376021d0431ef4530eaeb9ae341d9e42953c358fc",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
