@@ -3108,6 +3108,88 @@
           }
         ]
       }
+    },
+    "83beca40-7389-4f10-bb49-a7d4b9617fc4": {
+      "evidence_sha256": [
+        "2784eb0cca8272e02ca16dd80230b5c2d289878d7d24519700734552e08b3e1d"
+      ],
+      "draft": {
+        "for_ai": "ChatGPT, Claude and MIRA were used to interpret financial information about publicly traded companies.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "quote": "An automated assessment identified 200 factual inconsistencies between responses and recommended additional human verification for 33.6% of the questions.",
+            "source_number": 1
+          },
+          {
+            "field": "what_happened",
+            "quote": "Our research analysed 1,332 responses to 444 financial questions across three AI systems: ChatGPT, Claude and MIRA.",
+            "source_number": 1
+          },
+          {
+            "field": "what_happened",
+            "quote": "What particularly struck me was that 57% of the identified inconsistencies concerned financial interpretation and judgement rather than core financial figures.",
+            "source_number": 1
+          },
+          {
+            "field": "why_it_matters",
+            "quote": "Although these findings are indicative rather than independently audited error rates, they illustrate an important challenge: a correct financial figure presented in the wrong context can be just as misleading as an invented one.",
+            "source_number": 1
+          },
+          {
+            "field": "why_it_matters",
+            "quote": "Companies must increasingly consider not only what they communicate, but also how their information is discovered, processed and interpreted by machines.",
+            "source_number": 1
+          }
+        ],
+        "for_humans": "Investors risk getting misleading explanations when financial figures appear in the wrong context.",
+        "limitation": "The findings were not independently audited. Finvictum built MIRA and partnered in the study, so the comparison is not independent. An inconsistency alone does not establish which answer is wrong.",
+        "claim_status": "study",
+        "what_happened": "A study involving Finvictum compared 1,332 answers from the artificial intelligence (AI) systems ChatGPT, Claude and MIRA to 444 questions about 37 Belgian companies whose shares are traded publicly. An automated check flagged 200 factual inconsistencies between answers and marked 33.6% of questions for human checking.",
+        "editorial_deck": "Many flagged differences concerned how financial figures were interpreted. The comparison was not independently audited.",
+        "why_it_matters": "Investors can be misled when an answer puts a correct financial figure in the wrong context. A FinanceX commentary argues that companies should check how AI interprets their reports.",
+        "body_paragraphs": [
+          "The researchers put 57% of the flagged inconsistencies in the category of financial interpretation and judgement. Examples included assigning a subsidiary’s debt to the whole company group and using a forecast that had already been revised.",
+          "The proposed remedies include clearer labels for different profit measures, dated forecasts and consistent reports across company channels. The commentary also recommends monitoring the answers that AI systems give investors."
+        ],
+        "editorial_headline": "Study flags 200 inconsistencies in AI answers about Belgian companies"
+      }
+    },
+    "509c3190-9aa0-4e13-95cd-7841b025c0a0": {
+      "evidence_sha256": [
+        "074636fdbf4b40f1cf2c68ad1e9bc01d6cbabac77df07918964d1fe9b2a9bc89"
+      ],
+      "draft": {
+        "for_ai": "Claude is reported to have helped develop a proposed solution to a major maths problem.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "今年11月，一位数学专家宣布，他使用了Anthropic尚未发布的Claude聊天机器人版本，最终破解了这个问题。"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "这一刻让克莱数学研究所进入未知领域，一旦正式验证程序完成，该把功劳颁给谁呢？“讨论仍在进行。我们尚未决定，”研究所主席马丁·布里奇森教授（Prof Martin Bridson）告诉BBC，并解释这是前所未有的情况。"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "他说：“奖项规则是在前AI时代制定的。”他形容过去几个月AI在数学上的进展预示着一个“新纪元”。"
+          }
+        ],
+        "for_humans": "Mathematicians face an open question about who gets credit and the prize if the reported proof is accepted.",
+        "limitation": "",
+        "claim_status": "reporting",
+        "what_happened": "BBC reports that mathematician Levent Alpöge used an unreleased version of Anthropic’s artificial intelligence (AI) chatbot Claude in a proposed solution to the Riemann hypothesis, a question about patterns in prime numbers. The proof still needs checking, and the Clay Mathematics Institute has not decided who would receive its $1 million prize.",
+        "editorial_deck": "The Clay Mathematics Institute is considering who should receive credit for the reported result.",
+        "why_it_matters": "The case raises a question about who gets credit when a chatbot plays a central role in a discovery. The institute’s prize rules predate AI, its chair told BBC.",
+        "body_paragraphs": [
+          "The Riemann hypothesis has challenged mathematicians for more than 160 years. It is among seven problems for which the institute offers a $1 million prize. Alpöge works at Anthropic and has described Claude’s part in the work.",
+          "Oxford mathematician James Maynard told BBC he was excited by the announcement but found a proof that people did not fully understand less satisfying. The report describes mixed reactions within mathematics."
+        ],
+        "editorial_headline": "Mathematician says Claude helped solve Riemann hypothesis; prize decision stays open"
+      }
     }
   }
 }
