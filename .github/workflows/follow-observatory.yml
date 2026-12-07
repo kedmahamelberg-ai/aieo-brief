@@ -3,9 +3,16 @@ on:
   schedule:
     - cron: '41 * * * *'
   workflow_dispatch:
+  # The existing external checkpoint clock also wakes the source handoff.
+  # GitHub's cron alone may arrive before the new Observatory edition.
+  workflow_run:
+    workflows: ['Publish Saved News Checkpoints']
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths:
+      - '.github/workflows/follow-observatory.yml'
       - 'scripts/editorial_engine.py'
       - 'scripts/news_reading.py'
       - 'data/editorial/news-seeds.json'
@@ -18,6 +25,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   check:
+    # Only a successful trusted-main checkpoint may wake this handoff. The
+    # existing comparison, evidence gates and serial generation lock still apply.
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     outputs:
@@ -57,3 +67,4 @@ jobs:
     if: always() && needs.check.result == 'success' && (needs.check.outputs.needs_update == 'true' || needs.check.outputs.needs_daily_refresh == 'true' || needs.check.outputs.needs_weekly_review == 'true' || needs.check.outputs.needs_editorial_retry == 'true')
     uses: ./.github/workflows/build-brief-preview.yml
     secrets: inherit
+
