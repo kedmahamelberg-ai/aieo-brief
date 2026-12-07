@@ -29,12 +29,12 @@
             "name": "China",
             "count": 27,
             "topic": "Business And Investment",
-            "sentence": "China: the discovery stream centred most often on business and investment, including “People’s Daily says Europe needs open cooperation to strengthen its AI….”",
+            "sentence": "China: the discovery stream centred most often on business and investment, including “Nine Chinese Departments Set a 2030 Target for AI in City….”",
             "story": {
-              "headline": "People’s Daily says Europe needs open cooperation to strengthen its AI industry",
-              "path": "story/peoples-daily-europe-needs-open-cooperation-ai-industry/index.html",
-              "publisher": "People's Daily",
-              "source_url": ""
+              "headline": "Nine Chinese Departments Set a 2030 Target for AI in City Management",
+              "path": "story/9-departments-jointly-launch-artificial-intelligence-agent-way/index.html",
+              "publisher": "China Daily Network",
+              "source_url": "https://cn.chinadaily.com.cn/a/202612/03/WS6b11716fe4b0e14252fcf3b9.html"
             }
           },
           {
@@ -42,12 +42,12 @@
             "name": "United States",
             "count": 16,
             "topic": "Rules And Rights",
-            "sentence": "United States: selected reporting leaned toward rules and rights, with “UNC-linked report finds generative AI may disrupt students’ deeper thinking” as one visible signal.",
+            "sentence": "United States: selected reporting leaned toward rules and rights, with “Study finds AI model spots hard-to-diagnose prostate cancer type” as one visible signal.",
             "story": {
-              "headline": "UNC-linked report finds generative AI may disrupt students’ deeper thinking",
-              "path": "story/potential-risks-generative-ai-education/index.html",
-              "publisher": "WFAE 90.7",
-              "source_url": "https://www.wfae.org/show/charlotte-talks-with-mike-collins/2026-12-04/the-potential-risks-of-generative-ai-in-education"
+              "headline": "Study finds AI model spots hard-to-diagnose prostate cancer type",
+              "path": "story/ai-model-accurately-identifies-aggressive-prostate-cancer-subtype/index.html",
+              "publisher": "Cornell Chronicle",
+              "source_url": "https://news.cornell.edu/stories/2026/12/ai-model-accurately-identifies-aggressive-prostate-cancer-subtype"
             }
           },
           {
@@ -55,12 +55,12 @@
             "name": "United Kingdom",
             "count": 13,
             "topic": "Rules And Rights",
-            "sentence": "United Kingdom: the discovery stream centred most often on rules and rights, including “Godsiff and Mulligan say AI draws on unrecognized human knowledge.”",
+            "sentence": "United Kingdom: the discovery stream centred most often on rules and rights, including “Researchers’ LUNA model rebuilds mouse brain cell layouts from gene activity.”",
             "story": {
-              "headline": "Godsiff and Mulligan say AI draws on unrecognized human knowledge",
-              "path": "story/ai-power-transform-society/index.html",
-              "publisher": "The Guardian",
-              "source_url": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society"
+              "headline": "Researchers’ LUNA model rebuilds mouse brain cell layouts from gene activity",
+              "path": "story/generative-ai-can-predict-how-millions-within-tissue/index.html",
+              "publisher": "Phys.org",
+              "source_url": "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html"
             }
           },
           {
@@ -81,12 +81,12 @@
             "name": "Canada",
             "count": 28,
             "topic": "Rules And Rights",
-            "sentence": "Canada: rules and rights stood out in the selected coverage; one example was “Economist Dambisa Moyo says AI leaders must face public fears.”",
+            "sentence": "Canada: rules and rights stood out in the selected coverage; one example was “Study finds AI model spots hard-to-diagnose prostate cancer type.”",
             "story": {
-              "headline": "Economist Dambisa Moyo says AI leaders must face public fears",
-              "path": "story/fears-about-artificial-intelligence-cannot-ignored/index.html",
-              "publisher": "Taipei Times",
-              "source_url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/06/2003868953"
+              "headline": "Study finds AI model spots hard-to-diagnose prostate cancer type",
+              "path": "story/ai-model-accurately-identifies-aggressive-prostate-cancer-subtype/index.html",
+              "publisher": "Cornell Chronicle",
+              "source_url": "https://news.cornell.edu/stories/2026/12/ai-model-accurately-identifies-aggressive-prostate-cancer-subtype"
             }
           }
         ],
@@ -96,7 +96,7 @@
         "prose": [],
         "papers": [],
         "pending_reason": "generation_pending",
-        "input_hash": "acaf40b703feec4eb0b95c745d0b17f4be215e6338001dcfd8a2c4815478ea11",
+        "input_hash": "abd449509b610ea31d86684186adfb39a0bfbe6a64a43861104f5a98779816fc",
         "attempts": 0
       },
       "research": {
@@ -126,7 +126,7 @@
       },
       "editorial_version": "kedma-weekly-v10",
       "editorial_status": "pending",
-      "content_sha256": "33bf5254fa4325abded18287fb061ae772286a02907823030557633350338ef6"
+      "content_sha256": "57b6e98ee50dc6f1d3fb5c61fa152a7826cb5355efe82ef5e72d5fb333c7ef99"
     },
     {
       "schema_version": "aieo_weekly_overview_v1",
