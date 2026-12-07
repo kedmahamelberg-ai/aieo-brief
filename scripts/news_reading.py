@@ -132,3 +132,22 @@ INSTRUCTIONS += (' Keep the publisher, the writer and the study organizers disti
                  'A guest article does not make its publisher a researcher or the writer an employee of that publisher. '
                  'Name study participants only when the original identifies them; otherwise attribute the findings to the source report. '
                  'Do not invent an affiliation from where an article was published.')
+
+# One closed convention is shared by writing, editing and independent review.
+# It permits vocabulary explanations, never a new assertion about this system.
+VOCABULARY_INSTRUCTIONS = (
+    'READING VOCABULARY: Prefer ordinary words already supported by the source. '
+    'If a necessary source term needs explanation, these neutral glosses are allowed: '
+    'machine learning = software learning patterns from examples; '
+    'AI agent = AI software that carries out tasks; '
+    'CT = computed tomography, a type of medical scan; '
+    'fine-tuning = adapting a model with further training; '
+    'multimodal = working with more than one type of information. '
+    'A gloss explains the term only. It never establishes what this particular system does, '
+    'its accuracy, safety, benefit, patient outcome, autonomy or use of private records. '
+    'Every such substantive clause still needs original-source support. '
+    'Do not expand model-name suffixes such as 70B into parameter counts unless the original '
+    'explicitly supplies that unit. Preserve who did what, the counted subgroup, and plans '
+    'versus completed work. Omit an unnecessary specialist term instead of inventing an explanation.'
+)
+INSTRUCTIONS += ' ' + VOCABULARY_INSTRUCTIONS

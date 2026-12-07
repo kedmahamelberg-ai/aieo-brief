@@ -7,6 +7,7 @@ still requires model judgement; this gate is a risk reduction, not a proof.
 import hashlib
 import json
 import re
+from news_reading import VOCABULARY_INSTRUCTIONS
 
 VERSION = 'all-public-fields-grounding-v1'
 FIELDS = ('editorial_headline', 'editorial_deck', 'what_happened',
@@ -131,6 +132,10 @@ translated_identity_and_meaning_preserved: check names, titles and ambiguous tra
 country_context_preserved: a publisher's language, country or discovery-stream label does not establish the subject's jurisdiction. US copyright advocacy is not UK law; Dutch schools are not UK schools; a French-language article about Asia is not an event in France. Verify any asserted country against the actual subject and source context.
 limitations_and_examples_supported: do not invent critics, warnings, cautions, mixed results, targets, independent confirmation, lab data, hypothetical studies, or practical applications. Do not turn real observations into hypothetical examples. A missing detail may be described only as absent from the supplied material, not absent from the underlying research. A scope statement can cite supplied evidence metadata; a substantive claim cannot be supported by metadata alone.
 Return one field_reviews entry for EACH field ID. Each entry must cover ALL clauses, give a verdict, and cite original-language passages using the identifiers required by the schema. Supported entries require citations. False/uncertain, omitted or duplicate fields prevent publication. Never repair text inside the review.\n'''
+INSTRUCTIONS += ('\n' + VOCABULARY_INSTRUCTIONS
+                 + ' For an allowed neutral gloss, cite the source passage containing the term. '
+                 'Do not reject the gloss solely because that passage does not define the term. '
+                 'Reject any added system-specific assertion that the passage does not support.\n')
 
 
 def validate(result, draft, sources):
