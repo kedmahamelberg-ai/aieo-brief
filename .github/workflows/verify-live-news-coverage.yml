@@ -6,8 +6,10 @@ on:
   # Independent fallback if a publisher or its workflow_run trigger is delayed.
   schedule:
     - cron: '31 * * * *'
+  # Government imports already verify every government body and source.
+  # They do not change ordinary news and must not fan out duplicate failures.
   workflow_run:
-    workflows: ['Build and Publish AIEO Brief', 'Follow Observatory Editions', 'Publish Saved News Checkpoints', 'Update Brief Government AI Announcements']
+    workflows: ['Build and Publish AIEO Brief', 'Follow Observatory Editions', 'Publish Saved News Checkpoints']
     types: [completed]
     branches: [main]
 permissions:
