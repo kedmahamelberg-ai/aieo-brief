@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-07T10:37:25+00:00",
-  "last_checked_at": "2026-12-07T10:43:44.422815+00:00",
+  "monitor_as_of": "2026-12-07T11:34:00+00:00",
+  "last_checked_at": "2026-12-07T11:38:28.322922+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5557,6 +5557,19 @@
       "ai_announcement_evidence_quote": "In Kostanay, a digital office has opened at a multifunctional Public Service Center, where artificial intelligence is used to provide government services.",
       "body_paragraphs": [],
       "input_fingerprint": "eec9be9ef54c478bf9dd8e40dd2f5aeb2581c74b2181e9f4d14389a9168063bf"
+    },
+    "33523e11f9723918c0c2": {
+      "id": "33523e11f9723918c0c2",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202611/21/content_WS6b00f602c6d00ca5f9a0e8d0.html",
+      "date": "2026-11-21",
+      "headline": "China and Australia agree to dialogue on AI safety and governance",
+      "page_headline": "China and Australia agree to dialogue on AI safety and governance",
+      "summary": "China and Australia agreed to establish a dialogue on artificial intelligence safety, governance and application. The joint statement also sets out cooperation on climate and clean energy, steel decarbonisation and cross-border crime.",
+      "ai_announcement_evidence_quote": "The two sides agreed on the establishment of an AI dialogue, to exchange respective views on AI safety, governance and application.",
+      "body_paragraphs": [],
+      "input_fingerprint": "11cbf288d90b085ae1436b4414a2c2e762e66019381c27778387f9d3739b3681"
     }
   },
   "checked": {
@@ -5984,7 +5997,8 @@
     "e35232e902a0bcc3e9d1": "d3c3ea815afbdefe19c9835919b61a9d4776d3e8e445cc5ccd408ac1c2a847bb",
     "3bb0b529c177ee709677": "4a3217516579e7fde6343760027ea6e52b829b8456a2895e5025d6fefa5e3386",
     "ea5fdead96fcb4967c72": "c479a61c08508bdf3ce819c12cb72bea574a4a31a937135070a9d801d7eaff26",
-    "bcc90ac529236339ad7e": "eec9be9ef54c478bf9dd8e40dd2f5aeb2581c74b2181e9f4d14389a9168063bf"
+    "bcc90ac529236339ad7e": "eec9be9ef54c478bf9dd8e40dd2f5aeb2581c74b2181e9f4d14389a9168063bf",
+    "33523e11f9723918c0c2": "11cbf288d90b085ae1436b4414a2c2e762e66019381c27778387f9d3739b3681"
   },
   "retry": {},
   "pending": 0,
