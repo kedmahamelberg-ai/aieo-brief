@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-07T01:15:00+00:00",
-  "last_checked_at": "2026-12-07T01:23:30.390776+00:00",
+  "monitor_as_of": "2026-12-07T04:27:30+00:00",
+  "last_checked_at": "2026-12-07T04:38:19.103379+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5505,6 +5505,19 @@
       "ai_announcement_evidence_quote": "Бүгінде жасанды интеллект тексеру жүргізілгенге дейінгі кезеңнің өзінде қолданылады.",
       "body_paragraphs": [],
       "input_fingerprint": "b04a21eb136993c094d2dbc7880b659731e3a703ae6aff59b95e6a4c5f2fe655"
+    },
+    "e35232e902a0bcc3e9d1": {
+      "id": "e35232e902a0bcc3e9d1",
+      "country": "Poland",
+      "country_code": "PL",
+      "url": "https://www.gov.pl/web/premier/wspolne-oswiadczenie-premierow-polski-i-indii",
+      "date": "2026-10-23",
+      "headline": "Poland and India agree joint artificial intelligence research",
+      "page_headline": "Poland and India agree joint artificial intelligence research",
+      "summary": "Poland and India agreed to collaborate on artificial intelligence research alongside semiconductors and quantum technologies. Their joint statement links AI and digital technologies to economic growth, productivity and public services and calls for closer ties between research institutions and businesses.",
+      "ai_announcement_evidence_quote": "both leaders also agreed to undertake collaborative research on AI, semiconductors and Quantum technologies as well as to enhance Startup partnerships.",
+      "body_paragraphs": [],
+      "input_fingerprint": "d3c3ea815afbdefe19c9835919b61a9d4776d3e8e445cc5ccd408ac1c2a847bb"
     }
   },
   "checked": {
@@ -5928,7 +5941,8 @@
     "a3b6c222742d10eed35e": "addab6eb3e779d6e2cf997b58df703d38d34e5a6c4e513a2415eb1b6885271c1",
     "2833b878da2db4752195": "c7b611da446a78f678cabe217f940cdd517cc4999b9fb101ee509b76f6ed1cfb",
     "e405c25f2512e5221f22": "d38e71ad88808a3034c2a60d5665767207fd8fed083b1d93666503db40dda4b5",
-    "f593301ff426ab7794a8": "b04a21eb136993c094d2dbc7880b659731e3a703ae6aff59b95e6a4c5f2fe655"
+    "f593301ff426ab7794a8": "b04a21eb136993c094d2dbc7880b659731e3a703ae6aff59b95e6a4c5f2fe655",
+    "e35232e902a0bcc3e9d1": "d3c3ea815afbdefe19c9835919b61a9d4776d3e8e445cc5ccd408ac1c2a847bb"
   },
   "retry": {},
   "pending": 0,
