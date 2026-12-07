@@ -61,6 +61,362 @@
       "url_slug_version": 1
     },
     {
+      "book_title": "The Book of Tea",
+      "content_fingerprint": "fe49782e95262c6aae8bfef6e80a7095dad10cf0d1d276f2639a4f7f9f849874",
+      "creator": "Kakuzō Okakura",
+      "creator_origin": "Japanese",
+      "culture_type": "text",
+      "deck": "A passage from The Book of Tea.",
+      "excerpt": "One is reminded in this connection of a story concerning Kobori-Enshiu. Enshiu was complimented by his disciples on the admirable taste he had displayed in the choice of his collection. Said they, \"Each piece is such that no one could help admiring. It shows that you had better taste than had Rikiu, for his collection could only be appreciated by one beholder in a thousand.\" Sorrowfully Enshiu replied: \"This only proves how commonplace I am. The great Rikiu dared to love only those objects which personally appealed to him, whereas I unconsciously cater to the taste of the majority. Verily, Rikiu was one in a thousand among tea-masters.\"",
+      "headline": "The Book of Tea · a short reading",
+      "key": "culture:b637906d3a35364b4d8d8400",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:769:passage:fe49782e95262c6aae8bfef6e80a7095dad10cf0d1d276f2639a4f7f9f849874",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 1913. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/769"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "5a2758728da8a4aa7927cd77a98894f192fe8b2beaf1499a71700efd1312ee37",
+      "source_locator": "I. The Cup of Humanity; paragraph 87 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/769",
+      "translator": "",
+      "work_date": "1906",
+      "date": "2026-12-08",
+      "selected_on": "2026-12-08",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-b637906d3a35364b4d8d8400",
+      "path": "culture/culture-b637906d3a35364b4d8d8400/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "The Book of Tea · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/769",
+          "date": "1906",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "8 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-08",
+      "summary_basis": "Selected 8 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "One is reminded in this connection of a story concerning Kobori-Enshiu. Enshiu was complimented by his disciples on the admirable taste he had displayed in the choice of his collection. Said they, \"Each piece is such that no one could help admiring. It shows that you had better taste than had Rikiu, for his collection could only be appreciated by one beholder in a thousand.\" Sorrowfully Enshiu replied: \"This only proves how commonplace I am. The great Rikiu dared to love only those objects which personally appealed to him, whereas I unconsciously cater to the taste of the majority. Verily, Rikiu was one in a thousand among tea-masters.\"",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "95dfdd6150b13968fb4202636bf8bcdf3c98e37e846082bc7a3f36a87493ad17",
+      "creator": "Omar Khayyam, after Edward FitzGerald",
+      "creator_origin": "Iranian · Persian",
+      "culture_type": "poetry",
+      "deck": "Rubáiyát · XXX, by Omar Khayyam, after Edward FitzGerald. Translated by Edward FitzGerald.",
+      "excerpt": "What, without asking, hither hurried whence?\n And, without asking, whither hurried hence!\n   Another and another Cup to drown\n The Memory of this Impertinence!",
+      "headline": "Rubáiyát · XXX",
+      "key": "culture:9a04e8987e946d2502745e89",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "What, without asking, hither hurried whence?",
+        " And, without asking, whither hurried hence!",
+        "   Another and another Cup to drown",
+        " The Memory of this Impertinence!"
+      ],
+      "provenance_id": "pg:246:poem:284874200bc0071ea5ad3def339c99224c23a3e18ef408e95455811e23da77b8",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 1131. Translator: Edward FitzGerald, died 1883. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/246"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "09f7f0aa58212f5622cbf914eff7e0ae4e14fbc12de174220b470e66dec6eb65",
+      "source_locator": "XXX",
+      "source_url": "https://www.gutenberg.org/ebooks/246",
+      "translator": "Edward FitzGerald",
+      "work_date": "1859 English adaptation",
+      "date": "2026-12-08",
+      "selected_on": "2026-12-08",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-9a04e8987e946d2502745e89",
+      "path": "culture/culture-9a04e8987e946d2502745e89/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Rubáiyát · XXX",
+          "url": "https://www.gutenberg.org/ebooks/246",
+          "date": "1859 English adaptation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "8 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-08",
+      "summary_basis": "Selected 8 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "What, without asking, hither hurried whence?\n And, without asking, whither hurried hence!\n   Another and another Cup to drown\n The Memory of this Impertinence!",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Our Lady of Good Counsel",
+      "art_type": "Painting",
+      "balance_origin": "Spain",
+      "creator": "Bartolomé Pérez (Spanish, 1634–1693)",
+      "creator_origin": "Spain",
+      "culture_type": "illustration",
+      "deck": "Our Lady of Good Counsel. oil on copper.",
+      "headline": "Our Lady of Good Counsel",
+      "image_path": "assets/culture/6af50c46387728c694da5e61.jpg",
+      "key": "culture:6af50c46387728c694da5e61",
+      "media_url": "https://openaccess-cdn.clevelandart.org/2012.5/2012.5_web.jpg",
+      "medium": "oil on copper",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/2012.5",
+      "provenance_id": "cma:170429",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Purchase from the J. H. Wade Fund",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/2012.5",
+      "work_date": "c. 1680",
+      "date": "2026-12-08",
+      "selected_on": "2026-12-08",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-6af50c46387728c694da5e61",
+      "path": "culture/culture-6af50c46387728c694da5e61/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Our Lady of Good Counsel",
+          "url": "https://clevelandart.org/art/2012.5",
+          "date": "c. 1680",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "8 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-08",
+      "summary_basis": "Selected 8 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "The Madman",
+      "content_fingerprint": "c3e326175a9ec186f74c73c443727a9e053f346ccd828da01db3662e8ddecfdd",
+      "creator": "Kahlil Gibran",
+      "creator_origin": "Lebanese–American",
+      "culture_type": "quote",
+      "deck": "From The Madman.",
+      "excerpt": "Who would have my life an echo of your own faded life!",
+      "headline": "Who would have my life an echo of your own faded life!",
+      "key": "culture:5695c2dbec77d0e5b366a4bb",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:5616:quote:c3e326175a9ec186f74c73c443727a9e053f346ccd828da01db3662e8ddecfdd",
+      "publisher": "Project Gutenberg",
+      "quote_context": "And the daughter spoke, and she said: \"O hateful woman, selfish and old! Who stand between my freer self and me! Who would have my life an echo of your own faded life! Would you were dead!\"",
+      "rights": {
+        "basis": "Author died 1931. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/5616"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "1323c30d086bdcffe136e37baecb86d15718c773239ad3a50ef05ef63bbafcbc",
+      "source_locator": "By Kahlil Gibran; paragraph 41 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/5616",
+      "translator": "",
+      "work_date": "1918",
+      "date": "2026-12-08",
+      "selected_on": "2026-12-08",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-5695c2dbec77d0e5b366a4bb",
+      "path": "culture/culture-5695c2dbec77d0e5b366a4bb/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Who would have my life an echo of your own faded life!",
+          "url": "https://www.gutenberg.org/ebooks/5616",
+          "date": "1918",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "8 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-08",
+      "summary_basis": "Selected 8 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Who would have my life an echo of your own faded life!",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "And the daughter spoke, and she said: \"O hateful woman, selfish and old! Who stand between my freer self and me! Who would have my life an echo of your own faded life! Would you were dead!\"",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/3/39/Smetana%2C_M%C3%A1_vlast_-_Vltava_-_The_Moldau.ogg",
+      "creator": "Bedřich Smetana",
+      "creator_origin": "Czech",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Bedřich Smetana. 12 minutes to listen.",
+      "duration_seconds": 771,
+      "headline": "Smetana, Má vlast - Vltava - The Moldau",
+      "key": "culture:3a49a6eb9ed34dc72a59dde1",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Smetana%2C_M%C3%A1_vlast_-_Vltava_-_The_Moldau.ogg",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Bed%C5%99ich_Smetana",
+      "original_recording_title": "Smetana, Má vlast - Vltava - The Moldau",
+      "provenance_id": "commons:22276679",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Musopen Symphony Orchestra",
+      "recording_description": "\"Vltava\" (The Moldau), the second from Bedřich Smetana 's set of six symphonic poems Má vlast",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Musopen Symphony Orchestra",
+        "label": "CC0 (source-declared)",
+        "source_credit": "This work comes from the non profit U.S. organization Musopen where it is available at the following link: http://www.musopen.org/music/piece/1603 The Musopen website requires all uploaders to \"represent and warrant that content uploaded to the site is in the public domain\" (see FAQ #4 ). Musopen's own works ( \"Musopen Materials\" and \"Musopen Service\", not user content or public domain content ), are fully copyrighted and may not be used freely as stated in their Terms and Conditions of Use .",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Smetana,_M%C3%A1_vlast_-_Vltava_-_The_Moldau.ogg",
+      "work_date": "Date not stated in source",
+      "date": "2026-12-08",
+      "selected_on": "2026-12-08",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-3a49a6eb9ed34dc72a59dde1",
+      "path": "culture/culture-3a49a6eb9ed34dc72a59dde1/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Smetana, Má vlast - Vltava - The Moldau",
+          "url": "https://commons.wikimedia.org/wiki/File:Smetana,_M%C3%A1_vlast_-_Vltava_-_The_Moldau.ogg",
+          "date": "Date not stated in source",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "8 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-08",
+      "summary_basis": "Selected 8 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "alt": "Grapevine",
       "art_type": "Painting",
       "balance_origin": "Korea",
