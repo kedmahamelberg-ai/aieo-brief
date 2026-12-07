@@ -7929,6 +7929,146 @@
       },
       "output_sha256": "b83b3e31afa193b7c92ca1b7cdd585d5b05b0462ab1cb312257c6f80b79ab8cf",
       "policy": "brief-english-display-v1"
+    },
+    "11522e9e588a9dbb6bb98f76f2f5a5a1cc89e0f4ef35f4bd4d51273d69d1e0cc": {
+      "english": {
+        "0": "Original reporting at China Economic Net. No checked Brief article is available yet.",
+        "1": "China Economic Net",
+        "2": "China Economic Net"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "2ac87f3174db23f01fb0c51b621c04a043f2fa2b6198b9f345dbe5d19e572a2c",
+      "policy": "brief-english-display-v1"
+    },
+    "4e383f5a845fda422d86df5ae2cecd48cef360436811517a55f38f9075d17ddf": {
+      "english": {
+        "0": "Original reporting at China Xiong'an Official Website. No checked brief article is available yet.",
+        "1": "China Xiong'an Official Website",
+        "2": "China Xiong'an Official Website"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "ef7840dd2d49748d856115293c434bde343004f363f09fb9dd2edda40fa2a4ee",
+      "policy": "brief-english-display-v1"
+    },
+    "cfad0b01e1de2421daa03752f2fb1e70a520b0e95a367fade47d7d3823527e68": {
+      "english": {
+        "0": "Compiègne: French Tech Picardie hosts a night dedicated to artificial intelligence",
+        "1": "Compiègne: French Tech Picardie hosts a night dedicated to artificial intelligence",
+        "2": "Compiègne: French Tech Picardie hosts a night dedicated to artificial intelligence"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "5adc1adec9a63b56229abec26758f03e96aa3f3550f695964fd716bb4bb8a690",
+      "policy": "brief-english-display-v1"
+    },
+    "22591a9c2e17a643dd8ec08b1de3e98c54aaaf4e5af315b5dd535149df1fcd0e": {
+      "english": {
+        "0": "Original reporting at Guangdong-Hong Kong-Macao Greater Bay Area Portal. No checked brief article is available yet.",
+        "1": "Guangdong-Hong-Kong-Macao Greater Bay Area Portal",
+        "2": "Guangdong-Hong-Kong-Macao Greater Bay Area Portal"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "8818718ee5f7686a457bcbe51c32f60aaef2def529603937c6bfa196e32af412",
+      "policy": "brief-english-display-v1"
+    },
+    "5e6243577fedbb291d24f51ea838c7d0b25722aa497a4b094a70aae9aff5ae90": {
+      "english": {
+        "0": "Original reporting at University of International Business and Economics News Network. No checked brief article is available yet.",
+        "1": "University of International Business and Economics News Network",
+        "2": "University of International Business and Economics News Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "6d87d57cc3d8dfdd04d5fba9dbac015b9add52b24ec7cc4ba1fa602e95fc99c9",
+      "policy": "brief-english-display-v1"
+    },
+    "d4178da3f0e66a02097cf638822a0d06f2a3f87e49d43277432287f96a90d698": {
+      "english": {
+        "0": "Original reporting at China Daily Online. No verified brief article is available yet.",
+        "1": "China Daily Online",
+        "2": "China Daily Online"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "8334be05f70cf4b9cc6c427a33c98ea560f01c7d6cd7bf9ee775c224d9519c74",
+      "policy": "brief-english-display-v1"
+    },
+    "fba11b19742b8ec8dfc48b99f3113b3b46221aedd1881da732ac1b0c62a018f0": {
+      "english": {
+        "0": "Google Unveils CellGemma AI Model",
+        "1": "Google Unveils CellGemma AI Model",
+        "2": "Google Unveils CellGemma AI Model"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-5-nano",
+        "revision": "gpt-5-nano:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "dd2b89af9a13e21e80b65b7b4afbf6c360a8efb07227aa2813f8a693449f5b06",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
@@ -7956,6 +8096,7 @@
     "785a0ccde09e274cbb3ac8b9758a42c315312fde82a20660b70313b88a537fad": "brief-english-failure-v1",
     "c682ffaf5af1be26fafdb78f7817083c75ebd0dc28cc567c27582f061d6d15b0": "brief-english-failure-v1",
     "a6404c49ca691af277b49173273942f63cf9678295e1963607a82936cdc466d6": "brief-english-failure-v1",
-    "b453a9314535ccb1b1015d15fe0264586e559bf01cb9f14f78377f61b1276473": "brief-english-failure-v1"
+    "b453a9314535ccb1b1015d15fe0264586e559bf01cb9f14f78377f61b1276473": "brief-english-failure-v1",
+    "db72ffb4a02254aa74afa99fd70dd5ae3a59aa0f7e29175aa1bad48e87835c7d": "brief-english-failure-v1"
   }
 }
