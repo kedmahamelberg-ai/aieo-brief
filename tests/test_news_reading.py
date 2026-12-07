@@ -18,6 +18,59 @@ from validate_public_site import validate_news_layout, validate_news_boxes
 
 
 class NewsReading(unittest.TestCase):
+    def test_source_full_width_percent_keeps_exact_value_and_unit(self):
+        draft, sources = fixture()
+        sources[0]['evidence'] += ' 服务零售额同比增长5％。'
+        draft['what_happened'] = 'Service retail sales grew by 5%.'
+        engine.validate_draft(draft, sources)
+        draft['what_happened'] = 'Service retail sales grew by 50%.'
+        with self.assertRaises(engine.EditorialError) as caught:
+            engine.validate_draft(draft, sources)
+        self.assertEqual(caught.exception.code, 'unsupported_number')
+
+    def test_chinese_suffix_count_needs_classifier_and_preserves_boundary(self):
+        draft, sources = fixture()
+        sources[0]['evidence'] += ' 开幕式代表千余人参加。'
+        draft['what_happened'] = 'More than 1,000 representatives attended the opening.'
+        engine.validate_draft(draft, sources)
+        draft['what_happened'] = 'More than 10,000 representatives attended the opening.'
+        with self.assertRaises(engine.EditorialError) as caught:
+            engine.validate_draft(draft, sources)
+        self.assertEqual(caught.exception.code, 'unsupported_number')
+        for text in ('千余', '千万不能', '数千余年', '三千余人'):
+            self.assertNotIn('1000', engine.source_numeric_aliases(text))
+
+    def test_model_label_does_not_authorize_parameter_expansion(self):
+        draft, sources = fixture()
+        sources[0]['evidence'] += ' The company uses its 70B model.'
+        for wording in ('70 billion parameters', '70-billion-parameter model'):
+            draft['what_happened'] = 'The company uses a model with ' + wording + '.'
+            with self.subTest(wording=wording), self.assertRaises(engine.EditorialError) as caught:
+                engine.validate_draft(draft, sources)
+            self.assertEqual(caught.exception.code, 'unsupported_number')
+        sources[0]['evidence'] += ' It explicitly has 70 billion parameters.'
+        engine.validate_draft(draft, sources)
+
+    def test_neutral_vocabulary_contract_reaches_writer_and_final_reviewer(self):
+        import claim_grounding
+        self.assertIn(news_reading.VOCABULARY_INSTRUCTIONS, news_reading.INSTRUCTIONS)
+        self.assertIn(news_reading.VOCABULARY_INSTRUCTIONS, claim_grounding.INSTRUCTIONS)
+        draft, sources = fixture()
+        with patch.object(engine, 'call_json', return_value=accepted_review()) as model:
+            engine.review_scope(draft, sources, news=True)
+        self.assertIn(news_reading.VOCABULARY_INSTRUCTIONS, model.call_args.args[0])
+        self.assertIn('Every such substantive clause still needs original-source support',
+                      model.call_args.args[0])
+
+    def test_vocabulary_convention_does_not_accept_added_system_capability(self):
+        draft, sources = fixture()
+        review = accepted_review()
+        review['no_unstated_effects'] = False
+        review['reason'] = 'Neutral vocabulary does not support a new capability or benefit.'
+        with patch.object(engine, 'call_json', return_value=review):
+            with self.assertRaises(engine.EditorialError):
+                engine.review_scope(draft, sources, news=True)
+
     def test_changed_publisher_source_does_not_inherit_old_article_lock(self):
         eid='00000000-0000-0000-0000-000000000001'
         release={'evidence':[{'event_id':eid,'event_date':'2026-11-20','sources':[{'url':'https://publisher.example/new'}]}],

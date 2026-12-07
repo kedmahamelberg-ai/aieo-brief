@@ -171,7 +171,7 @@ def numeric_values(text):
 
 MAGNITUDES={'thousand':1000,'million':1000000,'milliard':1000000000,
             'billion':1000000000,'trillion':1000000000000}
-MAGNITUDE_PATTERN=re.compile(r'(?<![\d.,])(\d+(?:[.,]\d+)*)\s+(thousand|million|milliard|billion|trillion)s?\b',re.I)
+MAGNITUDE_PATTERN=re.compile(r'(?<![\d.,])(\d+(?:[.,]\d+)*)(?:\s+|-)(thousand|million|milliard|billion|trillion)s?\b',re.I)
 
 def magnitude_value(match):
  token=match.group(1)
@@ -190,6 +190,11 @@ def source_numeric_aliases(text):
  # grouping, French grouping spaces, decimal commas, and spaced percent signs.
  # Only the evidence creates aliases; draft numbers never authorize themselves.
  aliases=set()
+ # Full-width percent is ordinary source typography, not a different unit.
+ # Do not strip the unit or allow its value to authorize a different percent.
+ for match in re.finditer(r'(?<![\d.,])(\d+(?:[.,]\d+)?)\s*％',text):
+  aliases.add(match.group(1)+'%')
+  aliases.add(match.group(1).replace(',','.')+'%')
  for match in MAGNITUDE_PATTERN.finditer(text):
   plain=magnitude_value(match);aliases.add(plain)
   if Decimal(plain)==Decimal(plain).to_integral_value():aliases.add(format(int(Decimal(plain)),','))
@@ -207,6 +212,12 @@ def source_numeric_aliases(text):
  # Qualified Chinese counts/amounts, e.g. 近百家 and 超千万元.
  # Require a quantity classifier: never reinterpret idioms such as 千万不能.
  for match in re.finditer(r'(?:超|逾|近|约)(千万|百万|十万|百|千|万|亿)(?=[个名人项家元])',text):
+  value={'百':100,'千':1000,'万':10000,'十万':100000,'百万':1000000,
+         '千万':10000000,'亿':100000000}[match.group(1)]
+  aliases.update({str(value),format(value,',')})
+ # The same qualifier can follow the count: 千余人 means over a thousand
+ # people. A classifier is still mandatory; 千余 alone grants no alias.
+ for match in re.finditer(r'(?<![\d一二三四五六七八九十百千万亿])(千万|百万|十万|百|千|万|亿)余(?=[个名人项家元])',text):
   value={'百':100,'千':1000,'万':10000,'十万':100000,'百万':1000000,
          '千万':10000000,'亿':100000000}[match.group(1)]
   aliases.update({str(value),format(value,',')})
