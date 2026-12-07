@@ -207,8 +207,9 @@ def cards(root=ROOT):
                        'edition': 'Governments · ' + row['date'][:7], 'publication_language': 'en',
                        'english_status': 'checked', 'government_photo': None})
     result.sort(key=lambda x: (x['date'], x['country'], x['key']), reverse=True)
-    used = set()
+    used_by_date = {}
     for item in result:
+        used = used_by_date.setdefault(item['date'], set())
         options = named_photos(item, registry)
         if item['id'] == '7c371c86683310ec946f':
             # This archived UK Armed Forces image supplies documentary context
@@ -220,8 +221,9 @@ def cards(root=ROOT):
         if country_photo:
             options = [*options, {**country_photo, 'caption': item['country'] + ' · Archive image for country context.'}]
         if options:
-            # Each photograph appears only once in the entire listing, including
-            # across date filters. Prefer a relevant person, then country context.
+            # A different day's use must not hide an approved image in this day
+            # filter. Keep each photo unique within its own publication day.
+            # Prefer a relevant person, then already-approved country context.
             photo = next((p for p in options if p['sha256'] not in used), None)
             item['government_photo'] = options[0]
             item['show_feed_photo'] = photo is not None
