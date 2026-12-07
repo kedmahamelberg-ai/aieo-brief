@@ -128,3 +128,7 @@ INSTRUCTIONS += (' Expand AI once as artificial intelligence (AI) in the opening
 INSTRUCTIONS += (' Preserve the named publisher of the supplied page. If an aggregator credits '
                  'another outlet, do not attribute the aggregator\'s summary to that outlet '
                  'or imply you read the credited outlet\'s full original article.')
+INSTRUCTIONS += (' Keep the publisher, the writer and the study organizers distinct. '
+                 'A guest article does not make its publisher a researcher or the writer an employee of that publisher. '
+                 'Name study participants only when the original identifies them; otherwise attribute the findings to the source report. '
+                 'Do not invent an affiliation from where an article was published.')

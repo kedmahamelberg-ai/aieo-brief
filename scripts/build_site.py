@@ -2,6 +2,7 @@
 """Build a source-linked Brief and stable historical story pages; private inputs never ship."""
 from __future__ import annotations
 from editorial_corrections import apply_corrections, corrections, reading_proof, reviewed_source_url_sets
+from source_copy_reviews import apply_source_copy_reviews
 from article_access_audit import audit as audit_article_access
 from news_reading import prepare_display as prepare_news_display, EFFECT_LABELS
 from claim_grounding import VERSION as GROUNDING_VERSION
@@ -454,6 +455,7 @@ def main():
     legacy_proofs=json.loads(proof_path.read_text()) if proof_path.exists() else {}
     news=cards(release,sym,registry,readiness,editorial,preview,legacy_proofs);research=papers();weekly_source_research=papers(sanitize=False);culture=culture_items()
     apply_current_source_corrections(news,release['release_id'],ROOT);apply_corrections(research,ROOT);apply_corrections(weekly_source_research,ROOT)
+    apply_source_copy_reviews(news,sym,ROOT,protected=corrections(ROOT))
     weekly_source_news=copy.deepcopy(news);weekly_source_research=copy.deepcopy(weekly_source_research)
     archivepath=ROOT/'data/archive/stories.json'
     old=json.loads(archivepath.read_text()).get('stories',[]) if archivepath.exists() else []
