@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-08T08:00:00+00:00",
-  "last_checked_at": "2026-12-08T08:23:29.329512+00:00",
+  "monitor_as_of": "2026-12-08T08:21:57+00:00",
+  "last_checked_at": "2026-12-08T08:38:22.499632+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5648,6 +5648,19 @@
       "ai_announcement_evidence_quote": "Implement an AI Assistant to Support Officers in Collections and Verification Service Delivery 12.",
       "body_paragraphs": [],
       "input_fingerprint": "bbca5d1fc12382b820310b15b9976a75dd54fab6266b928b9e912fc67305d158"
+    },
+    "ff97282e3932b067bbdf": {
+      "id": "ff97282e3932b067bbdf",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/07-obertin-haut-comite-transformation-numerique.html",
+      "date": "2026-12-07",
+      "headline": "Luxembourg Presents Responsible AI Charter and Public-Sector AI Register",
+      "page_headline": "Luxembourg Presents Responsible AI Charter and Public-Sector AI Register",
+      "summary": "Luxembourg’s Ministry of Digitalisation presented an AI charter setting responsible-use guidelines for central administration staff. The public-sector AI register is now online to promote transparency about government agencies’ AI use.",
+      "ai_announcement_evidence_quote": "Encadrer l'usage de l'intelligence artificielle dans l'administration centrale Le ministère de la Digitalisation a présenté la Charte IA dédiée aux agents de l'Administration centrale qui stipule les lignes directrices d'une utilisation responsable de l'intelligence artificielle dans l'Administration centrale.",
+      "body_paragraphs": [],
+      "input_fingerprint": "6ad2b48853e472790cbd807e9546027502fd87e65ce03442489d43f9974ac556"
     }
   },
   "checked": {
@@ -6082,7 +6095,8 @@
     "6682721c47b35f596130": "3e9bca98326e04f9c7b900eac09164926adde64fba2505742a27c86035173008",
     "d1d09ccdf0ad52ea7c34": "9f72e9234cf50bda4cf59544e7b13d018d965464a0076ec35cd8f15917bf1e2e",
     "7d6ffe9917e55379db00": "ffe74f5b0e3952cfcceeaa45df1e40d37d36ccca606629392753631f01a4c37c",
-    "4c17634e1576e1534a21": "bbca5d1fc12382b820310b15b9976a75dd54fab6266b928b9e912fc67305d158"
+    "4c17634e1576e1534a21": "bbca5d1fc12382b820310b15b9976a75dd54fab6266b928b9e912fc67305d158",
+    "ff97282e3932b067bbdf": "6ad2b48853e472790cbd807e9546027502fd87e65ce03442489d43f9974ac556"
   },
   "retry": {},
   "pending": 0,
