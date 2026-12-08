@@ -5862,10 +5862,10 @@
       "what_happened": "In a preprint, researchers tested BioGait, a way to add 13 walking measurements to existing AI models that predict clinicians’ ratings of walking difficulty. Gains across seven models and four datasets were most consistent when training on one dataset and testing on another.",
       "why_it_matters": "The approach could help models work across recording settings. Assessing people with greater walking difficulty remains challenging.",
       "body_paragraphs": [
-        "The datasets came from the United Kingdom, Brazil, Canada and France. Participants included people with Parkinson’s disease, people with other conditions, and healthy controls. BioGait uses reconstructed movements of the pelvis, feet, arms and posture to adjust existing motion features while keeping the main learned weights fixed.",
+        "The datasets came from the United Kingdom, Brazil, Canada and France. Participants included people with Parkinson’s disease, people with other conditions, and healthy controls. BioGait uses measurements of the pelvis, feet, arms and posture to guide how existing AI models score a walk.",
         "All seven models improved on both scoring measures when trained on one dataset and tested on another. Gains varied elsewhere, with some models or datasets performing worse. Some models still missed the highest observed impairment score, represented by just seven participants across two datasets."
       ],
-      "limitation": "This is a preprint. The study used earlier recordings, different clinical scoring scales and two training runs per setting. Clinical usefulness still requires broader severity coverage and tests on newly collected patient data.",
+      "limitation": "This is a preprint. The study used earlier recordings, different ways of rating walks and two training runs per setting. Use in care needs broader examples of walking difficulty and tests on newly collected patient data.",
       "summary_basis": "Summary of the paper",
       "reading_minutes": 1,
       "pmc_reader_version": 0,
