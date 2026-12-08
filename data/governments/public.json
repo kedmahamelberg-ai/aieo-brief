@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-08T12:44:40+00:00",
-  "last_checked_at": "2026-12-08T12:53:20.260354+00:00",
+  "monitor_as_of": "2026-12-08T14:00:00+00:00",
+  "last_checked_at": "2026-12-08T14:23:25.449978+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5531,6 +5531,45 @@
       "ai_announcement_evidence_quote": "Elle a également dénoncé les menaces hybrides, la désinformation et les risques liés au développement incontrôlé de l’intelligence artificielle, qui appellent des réponses collectives.",
       "body_paragraphs": [],
       "input_fingerprint": "5569df547f78c3233ab9073bd8a093740e0788d13a1e590c3afd409105037092"
+    },
+    "25e459a29c2fce91e376": {
+      "id": "25e459a29c2fce91e376",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "url": "https://www.gov.uk/government/news/pm-call-with-openai-ceo-sam-altman-8-december-2026",
+      "date": "2026-12-08",
+      "headline": "UK Prime Minister and OpenAI CEO discuss international AI guardrails",
+      "page_headline": "UK Prime Minister and OpenAI CEO discuss international AI guardrails",
+      "summary": "The Prime Minister and OpenAI CEO Sam Altman discussed the need for international agreement on AI guardrails. The Prime Minister reiterated the importance of safe, responsible AI development, and they agreed on close alignment to manage AI risks while enabling growth and better public services.",
+      "ai_announcement_evidence_quote": "The two discussed the need for international agreement on AI guardrails, with Mr Altman welcoming the UK’s leadership.",
+      "body_paragraphs": [],
+      "input_fingerprint": "8cb398fc85e8cf768a488a202f6a2fa875fabe9fedbf242434fd2444daf96bd5"
+    },
+    "733ef790b9923e8d27a4": {
+      "id": "733ef790b9923e8d27a4",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/gidrologiyalyk-bolzhau-uakyty-birneshe-kunnen-birneshe-sagatka-deyin-kyskardy-32202",
+      "date": "2026-12-08",
+      "headline": "Kazakhstan’s Tamshy AI Assistant Supports Water-Resource Decisions",
+      "page_headline": "Kazakhstan’s Tamshy AI Assistant Supports Water-Resource Decisions",
+      "summary": "At a government meeting, First Vice Minister Rostislav Konyashkin reported that Kazakhstan’s water-sector information system includes the Tamshy assistant, which uses AI to analyze data and support decision-making.",
+      "ai_announcement_evidence_quote": "The “Tamshy” assistant uses artificial intelligence to analyze data and help with decision-making.",
+      "body_paragraphs": [],
+      "input_fingerprint": "3ef67469a6c23ed976e8ebd7570eb298a63729712c0ae732800229f8406608c9"
+    },
+    "c616c586f76b139f19b7": {
+      "id": "c616c586f76b139f19b7",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/08/content_WS6b180c1ac6d00ca5f9a0ecec.html",
+      "date": "2026-12-08",
+      "headline": "Xi calls for study of AI’s effects on literature and art",
+      "page_headline": "Xi calls for study of AI’s effects on literature and art",
+      "summary": "At a literary and writers’ congress on Dec. 8, Xi called for studying issues arising from AI development so literature and art can benefit from scientific and technological advances.",
+      "ai_announcement_evidence_quote": "Xi stressed the need to study new issues arising from the development of artificial intelligence to ensure that literature and art benefit from advances in science and technology.",
+      "body_paragraphs": [],
+      "input_fingerprint": "1d634926061b083eca40dc7192af1d39b9953532f286645428f6b9484f6417ff"
     }
   },
   "checked": {
@@ -5956,7 +5995,10 @@
     "7d6ffe9917e55379db00": "c5ad8b9d644f6d8c4c4f16f1dab0e7554c4b1e0cb7ffd15411a09a2638e571c6",
     "4c17634e1576e1534a21": "36b0794083cc769c22431def71dcb944dd3d9bf7c7a70eaa9f9f303c4bd8abda",
     "ff97282e3932b067bbdf": "6ad2b48853e472790cbd807e9546027502fd87e65ce03442489d43f9974ac556",
-    "ea4aa82e99a4190b1718": "5569df547f78c3233ab9073bd8a093740e0788d13a1e590c3afd409105037092"
+    "ea4aa82e99a4190b1718": "5569df547f78c3233ab9073bd8a093740e0788d13a1e590c3afd409105037092",
+    "25e459a29c2fce91e376": "8cb398fc85e8cf768a488a202f6a2fa875fabe9fedbf242434fd2444daf96bd5",
+    "733ef790b9923e8d27a4": "3ef67469a6c23ed976e8ebd7570eb298a63729712c0ae732800229f8406608c9",
+    "c616c586f76b139f19b7": "1d634926061b083eca40dc7192af1d39b9953532f286645428f6b9484f6417ff"
   },
   "retry": {},
   "pending": 0,
