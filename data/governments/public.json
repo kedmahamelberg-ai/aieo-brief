@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-08T08:21:57+00:00",
-  "last_checked_at": "2026-12-08T08:38:22.499632+00:00",
+  "monitor_as_of": "2026-12-08T09:05:42+00:00",
+  "last_checked_at": "2026-12-08T09:08:18.385162+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5661,6 +5661,19 @@
       "ai_announcement_evidence_quote": "Encadrer l'usage de l'intelligence artificielle dans l'administration centrale Le ministère de la Digitalisation a présenté la Charte IA dédiée aux agents de l'Administration centrale qui stipule les lignes directrices d'une utilisation responsable de l'intelligence artificielle dans l'Administration centrale.",
       "body_paragraphs": [],
       "input_fingerprint": "6ad2b48853e472790cbd807e9546027502fd87e65ce03442489d43f9974ac556"
+    },
+    "ea4aa82e99a4190b1718": {
+      "id": "ea4aa82e99a4190b1718",
+      "country": "Monaco",
+      "country_code": "MC",
+      "url": "https://www.gouv.mc/actualites/monaco-participe-a-la-33e-reunion-du-conseil-ministeriel-de-l-osce",
+      "date": "2026-12-07",
+      "headline": "Monaco warns OSCE meeting of risks from uncontrolled artificial intelligence development",
+      "page_headline": "Monaco warns OSCE meeting of risks from uncontrolled artificial intelligence development",
+      "summary": "At the OSCE ministerial meeting in Lugano on 3–4 December 2026, Monaco’s Isabelle Rosabrunetto warned that risks from uncontrolled AI development, alongside hybrid threats and disinformation, call for collective responses.",
+      "ai_announcement_evidence_quote": "Elle a également dénoncé les menaces hybrides, la désinformation et les risques liés au développement incontrôlé de l’intelligence artificielle, qui appellent des réponses collectives.",
+      "body_paragraphs": [],
+      "input_fingerprint": "5569df547f78c3233ab9073bd8a093740e0788d13a1e590c3afd409105037092"
     }
   },
   "checked": {
@@ -6096,7 +6109,8 @@
     "d1d09ccdf0ad52ea7c34": "9f72e9234cf50bda4cf59544e7b13d018d965464a0076ec35cd8f15917bf1e2e",
     "7d6ffe9917e55379db00": "ffe74f5b0e3952cfcceeaa45df1e40d37d36ccca606629392753631f01a4c37c",
     "4c17634e1576e1534a21": "bbca5d1fc12382b820310b15b9976a75dd54fab6266b928b9e912fc67305d158",
-    "ff97282e3932b067bbdf": "6ad2b48853e472790cbd807e9546027502fd87e65ce03442489d43f9974ac556"
+    "ff97282e3932b067bbdf": "6ad2b48853e472790cbd807e9546027502fd87e65ce03442489d43f9974ac556",
+    "ea4aa82e99a4190b1718": "5569df547f78c3233ab9073bd8a093740e0788d13a1e590c3afd409105037092"
   },
   "retry": {},
   "pending": 0,
