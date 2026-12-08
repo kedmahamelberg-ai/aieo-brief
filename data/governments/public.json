@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-08T06:56:35+00:00",
-  "last_checked_at": "2026-12-08T07:08:36.494823+00:00",
+  "monitor_as_of": "2026-12-08T08:00:00+00:00",
+  "last_checked_at": "2026-12-08T08:23:29.329512+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5609,6 +5609,45 @@
       "ai_announcement_evidence_quote": "Speaking about priorities for Croatia and its economy in the coming years, the prime minister announced the presentation of the National Artificial Intelligence Development Plan to 2032, which provides for investments of one billion euros.",
       "body_paragraphs": [],
       "input_fingerprint": "3e9bca98326e04f9c7b900eac09164926adde64fba2505742a27c86035173008"
+    },
+    "d1d09ccdf0ad52ea7c34": {
+      "id": "d1d09ccdf0ad52ea7c34",
+      "country": "Portugal",
+      "country_code": "PT",
+      "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/futuro-da-educacao-na-era-da-inteligencia-artificial-em-discussao-em-lisboa-no-9-forum-global-da-ocde",
+      "date": "2026-12-07",
+      "headline": "Portugal’s education forum examines AI’s implications for curriculum, assessment and teaching",
+      "page_headline": "Portugal’s education forum examines AI’s implications for curriculum, assessment and teaching",
+      "summary": "Portugal’s Ministry of Education, Science and Innovation is organizing an OECD-partnered education forum that will discuss how AI is changing curriculum, assessment and teachers’ roles. The program includes a panel on teachers’ work in the face of AI and discussions of education policy responses toAI-relatedchallenges.",
+      "ai_announcement_evidence_quote": "No mesmo sentido, os resultados do PISA 2025 evidenciam a necessidade de reduzir as desigualdades de oportunidades e de preparar as crianças e jovens para uma sociedade em constante transformação, com a inteligência artificial, cada vez mais, a colocar novas exigências ao currículo, à avaliação e ao papel dos professores.",
+      "body_paragraphs": [],
+      "input_fingerprint": "9f72e9234cf50bda4cf59544e7b13d018d965464a0076ec35cd8f15917bf1e2e"
+    },
+    "7d6ffe9917e55379db00": {
+      "id": "7d6ffe9917e55379db00",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/07/kabinet-en-onderwijspartijen-maken-afspraken-over-ai-en-technologie-op-school",
+      "date": "2026-12-07",
+      "headline": "Education governance plan sets principles for responsible AI use in schools",
+      "page_headline": "Education governance plan sets principles for responsible AI use in schools",
+      "summary": "State Secretary Judith Tielen presented a governance plan with education-sector partners. It calls for pupils to use AI only when it benefits learning, for responsible school use, and for a public AI service for schools; further nationwide agreements are planned for early 2027.",
+      "ai_announcement_evidence_quote": "The parties have also agreed that AI must never take over the thinking and learning that pupils themselves need to be able to do.",
+      "body_paragraphs": [],
+      "input_fingerprint": "ffe74f5b0e3952cfcceeaa45df1e40d37d36ccca606629392753631f01a4c37c"
+    },
+    "4c17634e1576e1534a21": {
+      "id": "4c17634e1576e1534a21",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/revenue-agency/news/2026/12/cra-announces-one-agency-perspective-to-improve-service-including-a-suite-of-initiatives-to-make-life-easier-for-small-businesses.html",
+      "date": "2026-12-04",
+      "headline": "CRA strategy includes planned AI assistant for collections and verification officers",
+      "page_headline": "CRA strategy includes planned AI assistant for collections and verification officers",
+      "summary": "Canada’s CRA lists implementing an AI assistant to support officers in collections and verification service delivery among 14 small-business tax simplification initiatives. Its multi-year strategy also says the agency will responsibly adopt advanced technologies, including AI, to deliver services.",
+      "ai_announcement_evidence_quote": "Implement an AI Assistant to Support Officers in Collections and Verification Service Delivery 12.",
+      "body_paragraphs": [],
+      "input_fingerprint": "bbca5d1fc12382b820310b15b9976a75dd54fab6266b928b9e912fc67305d158"
     }
   },
   "checked": {
@@ -6040,7 +6079,10 @@
     "33523e11f9723918c0c2": "11cbf288d90b085ae1436b4414a2c2e762e66019381c27778387f9d3739b3681",
     "3d9326a010ef5593044e": "eb5fdc8b9c1c73baf99b3fa525a05faf0ca417ae550214f47581fa2fe56ae288",
     "7f935463e5ac2278620e": "744f134639994041898fbc732ef59455879e261e174807b733702389a85f7109",
-    "6682721c47b35f596130": "3e9bca98326e04f9c7b900eac09164926adde64fba2505742a27c86035173008"
+    "6682721c47b35f596130": "3e9bca98326e04f9c7b900eac09164926adde64fba2505742a27c86035173008",
+    "d1d09ccdf0ad52ea7c34": "9f72e9234cf50bda4cf59544e7b13d018d965464a0076ec35cd8f15917bf1e2e",
+    "7d6ffe9917e55379db00": "ffe74f5b0e3952cfcceeaa45df1e40d37d36ccca606629392753631f01a4c37c",
+    "4c17634e1576e1534a21": "bbca5d1fc12382b820310b15b9976a75dd54fab6266b928b9e912fc67305d158"
   },
   "retry": {},
   "pending": 0,
