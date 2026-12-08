@@ -291,5 +291,48 @@
         }
       ]
     }
+  },
+  "paper:1940260f11f8a83619d2b860": {
+    "metadata_sha256": "0c36e6de1c08996c09c710d99b8cf6075c4c7ad6880e950f209207bcabbae974",
+    "paper_text_sha256": "b71608d1add2fae2bd7c55e2d698313a99283c8b58b8f1c223e69075b271e5bf",
+    "support_catalog_sha256": "0192a943ae4f77d2ec3e0fc68fc8489dea58535f0e5130b551d894e72d054592",
+    "draft": {
+      "editorial_headline": "Walking measurements help AI models score movement across study datasets",
+      "editorial_deck": "Tests on earlier walking recordings found the clearest gains when AI models learned from one study dataset and were tested on another.",
+      "what_happened": "In a preprint, researchers tested BioGait, a way to add 13 walking measurements to existing AI models that predict clinicians’ ratings of walking difficulty. Gains across seven models and four datasets were most consistent when training on one dataset and testing on another.",
+      "why_it_matters": "The approach could help models work across recording settings. Assessing people with greater walking difficulty remains challenging.",
+      "for_humans": "The study suggests a way to improve automated walking assessment, while reliable prediction for people who need walking assistance remains unproven.",
+      "for_ai": "Adding measured walking features helped existing motion models transfer between the tested datasets.",
+      "body_paragraphs": [
+        "The datasets came from the United Kingdom, Brazil, Canada and France. Participants included people with Parkinson’s disease, people with other conditions, and healthy controls. BioGait uses reconstructed movements of the pelvis, feet, arms and posture to adjust existing motion features while keeping the main learned weights fixed.",
+        "All seven models improved on both scoring measures when trained on one dataset and tested on another. Gains varied elsewhere, with some models or datasets performing worse. Some models still missed the highest observed impairment score, represented by just seven participants across two datasets."
+      ],
+      "limitation": "The study used earlier recordings, different clinical scoring scales and two training runs per setting. Clinical usefulness still requires broader severity coverage and tests on newly collected patient data.",
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "all seven encoders improve"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "seven encoders"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "seven participants"
+        }
+      ]
+    },
+    "review_origin": "source_reviewed_agent",
+    "reviewed_at": "2026-12-08T02:32:20.534823+00:00",
+    "source_url": "https://arxiv.org/pdf/2612.07929v1",
+    "source_pdf_sha256": "48c86fd5528f3ab5f43506f222e6c72f200c0566e1286923f5a3b1874b337062",
+    "source_pages": 10,
+    "supersedes_rejected_fingerprint": "6dc58746ce03e85a0d4a6aa36e9a9b50ba792d18cd2ccf6eca6f3a6aa260e594",
+    "source_review_note": "All 10 pages of the exact arXiv v1 manuscript were read; result tables and transfer-gain figure on pages 6–7 were visually checked. Replace the title-only record with a source-bound plain-English draft that retains the mixed cohort population, conditional cross-dataset gains, rare severe-score coverage, retrospective design and limited clinical evidence. The failed generated draft and detailed reviewer feedback were not retained, so its precise offending wording cannot be reconstructed. This is a new source-reviewed draft, not replay of the missing rejected copy or a policy/hash reset. The original seed was empty; its failure fingerprint and rejection remain in Git history and are linked here. Independent source and grounding gates must still pass; no human-review flag or clinical effectiveness claim is added."
   }
 }

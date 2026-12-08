@@ -58,6 +58,36 @@ def rejection_fingerprint(p, seed):
                    'research_writing':RESEARCH_WRITING_VERSION,
                    'model':ai_runtime.identity()['revision'] if ai_runtime.uses_openai() else 'local'})
 
+
+def retain_rejection(client, paper, reading, seed, error, stage):
+    """Keep failed research evidence in the existing private provenance table.
+
+    Public retry status stays diagnostic-only. Never put source text, model
+    feedback or rejected prose in Git, public artifacts or console output.
+    """
+    if not isinstance(error, EditorialError):
+        return False
+    reading = reading or {}
+    client.table('brief_editorial_provenance').upsert({
+        'input_sha256': rejection_fingerprint(paper, seed),
+        'proof': {
+            'rejected': True, 'paper_key': paper['key'],
+            'run_id': os.environ.get('GITHUB_RUN_ID'),
+            'engine_version': ENGINE_VERSION,
+            'metadata_sha256': paper['metadata_sha256'],
+            'source_identity': {key: paper.get(key) for key in (
+                'arxiv_id', 'doi', 'original_headline', 'url', 'pdf_url')},
+            'paper_reading': {key: value for key, value in reading.items() if key != 'text'},
+            'evidence': reading.get('text', ''),
+            'draft_seed': seed,
+            'diagnostic': failure_diagnostic(error, stage),
+            'private_retry_feedback': error.feedback[:3000],
+            'private_attempt_feedback': [str(message)[:600] for message in getattr(error, 'retry_feedback', [])[:5]],
+            'private_rejected_draft': getattr(error, 'rejected_draft', None),
+        },
+    }, on_conflict='input_sha256').execute()
+    return True
+
 def actionable(papers, retry, seeds):
     if os.environ.get('BRIEF_RETRY_REJECTED_RESEARCH')=='true':return papers
     return [p for p in papers if not (retry.get(p['key'],{}).get('rejected_fingerprint')
@@ -156,6 +186,7 @@ def main():
         if time.monotonic()>deadline-90:counts['deferred']+=1;selected.append({**fallback,'summary_status':'pending'});checkpoint();continue
         retry[p['key']]={'attempts':retry.get(p['key'],{}).get('attempts',0)+1,'last_attempt':datetime.now(timezone.utc).isoformat()}
         stage='generation'
+        reading=None
         print(f'[{n+1}/{len(work)}] Preparing research '+p['key'],flush=True)
         try:
             reading=read_paper(p)
@@ -217,6 +248,16 @@ def main():
             failures.append({'key':p['key'],**diagnostic})
             if isinstance(e,EditorialError) and diagnostic['code'] in SOURCE_REJECTIONS:
                 retry[p['key']]['rejected_fingerprint']=rejection_fingerprint(p,seeds.get(p['key'],{}))
+            if isinstance(e, EditorialError):
+                try:
+                    retain_rejection(client,p,reading,seeds.get(p['key'],{}),e,stage)
+                    retry[p['key']]['private_provenance_retained']=True
+                except Exception:
+                    # Preserve the original failure and input hold even when
+                    # the provenance service is unavailable. No secret-bearing
+                    # database error or rejected copy belongs in public logs.
+                    retry[p['key']]['private_provenance_retained']=False
+                    print('::warning::Private research rejection provenance could not be saved; original rejection remains held.',flush=True)
             print('Summary withheld for '+p['key']+': '+json.dumps(diagnostic,sort_keys=True),flush=True)
             if isinstance(e,ai_runtime.AIError):
                 fingerprint=(diagnostic['stage'],diagnostic['code'])
