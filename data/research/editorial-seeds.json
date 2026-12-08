@@ -343,5 +343,42 @@
       "reviewed_saved_commit": "68f3dd8e235653c78b79ffa76f15287f153ca06d",
       "source_text_sha256": "b71608d1add2fae2bd7c55e2d698313a99283c8b58b8f1c223e69075b271e5bf"
     }
+  },
+  "paper:3ba3353a90eb18e6f7a730fd": {
+    "metadata_sha256": "aaf8c021d078beb01bc4668baa136e715c8856305e49dbfc0f6df655ff145110",
+    "evidence_scope": "paper_text",
+    "paper_text_sha256": "748559ff7b7b904596afcf18c41778348e56a4f75e988f17d5feef9d9770404a",
+    "support_catalog_sha256": "69b587282c3468291eea7be76734e5197588302d4fb727face7af531badfbbc8",
+    "draft": {
+      "editorial_headline": "Copying AI reasoning can transfer mistakes a student model never made",
+      "editorial_deck": "A preprint compares copying another model’s reasoning with training that selects from a student model’s own answers.",
+      "what_happened": "Researchers used recurring wrong answers to trace what student models learned on math and code tasks. Copying a teacher model’s reasoning could introduce mistakes the student had not made before. Training that selected from the student’s own answers instead reinforced mistakes it already sometimes made.",
+      "why_it_matters": "Overall accuracy can hide persistent specific mistakes. In the tested setup, checking answers a student partly agreed with caught more retained errors than checking answers it rejected.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "The researchers compared training files carrying a teacher’s wrong answer with files carrying the correct answer. They then checked new versions of the training problems to see whether students repeated that specific mistake.",
+        "Across the tested math and code tasks, copying external reasoning could bring in a wrong procedure the student had not produced. Methods that selected from student-generated answers kept shared mistakes even as overall accuracy held or rose."
+      ],
+      "claim_status": "study",
+      "limitation": "This preprint studies recurring procedural mistakes on specified math and code tasks. Its results do not extend to isolated wrong answers on unrelated closed-book questions.",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote_id": 7
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 9
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote_id": 10
+        }
+      ]
+    }
   }
 }
