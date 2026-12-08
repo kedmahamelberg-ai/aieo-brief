@@ -21,44 +21,44 @@
   ],
   "affiliation_enrichment": [
     {
-      "key": "paper:6aa5a1b6dec49b7c283a9cbb",
-      "status": "primary_paper",
+      "key": "paper:e91cff135401b760258eaa20",
+      "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 3
     },
     {
-      "key": "paper:706ba77aebbebe1be1f4cd5a",
-      "status": "primary_paper",
+      "key": "paper:88ff8770ce0ee2f7b4b2dd43",
+      "status": "not_matched",
+      "source_verified": true,
+      "institutions": 0
+    },
+    {
+      "key": "paper:d2dceca54b771c4425b809ec",
+      "status": "not_matched",
+      "source_verified": true,
+      "institutions": 0
+    },
+    {
+      "key": "paper:f8e09a6a5f06e0906bc81b00",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 1
+    },
+    {
+      "key": "paper:a50c9ffa5de7e4cceb04d777",
+      "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 2
     },
     {
-      "key": "paper:d14b67923955172eb82d3246",
-      "status": "primary_paper",
+      "key": "paper:3ba3353a90eb18e6f7a730fd",
+      "status": "arxiv_authors",
       "source_verified": true,
-      "institutions": 2
-    },
-    {
-      "key": "paper:22dfbb9188ec1bf0007031c6",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 4
-    },
-    {
-      "key": "paper:c9d6e8804053d329e401765b",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 2
-    },
-    {
-      "key": "paper:1940260f11f8a83619d2b860",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 5
+      "institutions": 1
     },
     {
       "key": "paper:7b04b0cfe00e0315f044cf2e",
-      "status": "not_matched",
+      "status": "matched",
       "source_verified": false,
       "institutions": 0
     },
