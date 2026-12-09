@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-08T14:00:00+00:00",
-  "last_checked_at": "2026-12-08T15:08:27.717035+00:00",
+  "monitor_as_of": "2026-12-09T08:00:00+00:00",
+  "last_checked_at": "2026-12-09T08:23:23.785075+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5570,6 +5570,19 @@
       "ai_announcement_evidence_quote": "Xi stressed the need to study new issues arising from the development of artificial intelligence to ensure that literature and art benefit from advances in science and technology.",
       "body_paragraphs": [],
       "input_fingerprint": "1d634926061b083eca40dc7192af1d39b9953532f286645428f6b9484f6417ff"
+    },
+    "7b3968ce58189ccd6d0d": {
+      "id": "7b3968ce58189ccd6d0d",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/olzhas-bektenov-vetnam-ulttyk-zhinalysynyn-toragasy-chan-than-manmen-kezdesti-32210",
+      "date": "2026-12-09",
+      "headline": "Kazakhstan and Vietnam Note Potential for Cooperation on Artificial Intelligence",
+      "page_headline": "Kazakhstan and Vietnam Note Potential for Cooperation on Artificial Intelligence",
+      "summary": "At a meeting in Astana, Kazakhstan and Vietnam noted the potential to exchange experience in artificial intelligence and digital technologies. The sides also discussed broader economic and bilateral cooperation.",
+      "ai_announcement_evidence_quote": "The sides noted the potential for exchanging experience in digital technologies and artificial intelligence, as well as for cooperation between the two countries’ international financial centers.",
+      "body_paragraphs": [],
+      "input_fingerprint": "15e31680d34ca2d98190525270eca0063cd4067b9c48a93e136d30a1d8f1a3dc"
     }
   },
   "checked": {
@@ -5998,7 +6011,8 @@
     "ea4aa82e99a4190b1718": "5569df547f78c3233ab9073bd8a093740e0788d13a1e590c3afd409105037092",
     "25e459a29c2fce91e376": "8cb398fc85e8cf768a488a202f6a2fa875fabe9fedbf242434fd2444daf96bd5",
     "733ef790b9923e8d27a4": "3ef67469a6c23ed976e8ebd7570eb298a63729712c0ae732800229f8406608c9",
-    "c616c586f76b139f19b7": "1d634926061b083eca40dc7192af1d39b9953532f286645428f6b9484f6417ff"
+    "c616c586f76b139f19b7": "1d634926061b083eca40dc7192af1d39b9953532f286645428f6b9484f6417ff",
+    "7b3968ce58189ccd6d0d": "15e31680d34ca2d98190525270eca0063cd4067b9c48a93e136d30a1d8f1a3dc"
   },
   "retry": {},
   "pending": 0,
