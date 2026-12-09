@@ -22,15 +22,15 @@
   "affiliation_enrichment": [
     {
       "key": "paper:e91cff135401b760258eaa20",
-      "status": "arxiv_authors",
+      "status": "primary_paper",
       "source_verified": true,
       "institutions": 3
     },
     {
       "key": "paper:88ff8770ce0ee2f7b4b2dd43",
-      "status": "not_matched",
+      "status": "primary_paper",
       "source_verified": true,
-      "institutions": 0
+      "institutions": 2
     },
     {
       "key": "paper:d2dceca54b771c4425b809ec",
@@ -40,19 +40,19 @@
     },
     {
       "key": "paper:f8e09a6a5f06e0906bc81b00",
-      "status": "arxiv_authors",
+      "status": "primary_paper",
       "source_verified": true,
-      "institutions": 1
+      "institutions": 2
     },
     {
       "key": "paper:a50c9ffa5de7e4cceb04d777",
-      "status": "arxiv_authors",
+      "status": "primary_paper",
       "source_verified": true,
       "institutions": 2
     },
     {
       "key": "paper:3ba3353a90eb18e6f7a730fd",
-      "status": "arxiv_authors",
+      "status": "primary_paper",
       "source_verified": true,
       "institutions": 1
     },
