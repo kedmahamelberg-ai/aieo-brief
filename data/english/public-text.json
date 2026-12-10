@@ -8374,6 +8374,26 @@
       },
       "output_sha256": "6428b64856459cda59982012d3a839b57457050a7582422c6041771881b64f9a",
       "policy": "brief-english-display-v1"
+    },
+    "20d8542ce131b92149900f99b071d0d773a4a176b37e7a93680d60c261e828a8": {
+      "english": {
+        "0": "220. Song—The Winter it is Past",
+        "1": "A poem by Robert Burns.",
+        "2": "THE WINTER it is past, and the summer comes at last\n  And the small birds, they sing on ev’ry tree;\nNow ev’ry thing is glad, while I am very sad,\n  Since my true love is parted from me.\n\n\nThe rose upon the breer, by the waters running clear,\n  May have charms for the linnet or the bee;\nTheir little loves are blest, and their little hearts at rest,\n  But my true love is parted from me."
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "5eafd522279313503357bca6d721681f0567d7d29d2175797906842f02414491",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {

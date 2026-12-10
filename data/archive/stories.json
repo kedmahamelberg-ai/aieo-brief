@@ -2,6 +2,368 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "book_title": "In Love With the Czarina",
+      "content_fingerprint": "5c1474e5272e672946927552b0dfb9a7d02673b080258c1939ab192513bf5aa7",
+      "creator": "Mór Jókai",
+      "creator_origin": "Hungarian",
+      "culture_type": "text",
+      "deck": "A passage from In Love With the Czarina. Translated by Louis Felbermann.",
+      "excerpt": "It was quite natural that the young men from round and about should be helplessly in love with her and willing to hazard life itself in the hope of winning such a prize. But many as were the rival suitors, they all at last had to give way to one upon whom Etelka bestowed her preference, and that preference could not be divided either in two or more parts. As a matter of fact no objection could have been made against her choice, for it fell upon such a man as is generally regarded as the ideal of a woman's dreams. He was of fine stature, tall, well-proportioned, no longer young, it is true, but far from his decline. He was a retired major, and bore himself with a faultless military carriage. His manners were polished, his education extensive, and his wit by no means inferior. He was good-hearted, patriotic, and keen in business matters; he did not gamble, neither did he run into debt--in fact, from top to toe, you could not find a fault in him.",
+      "headline": "In Love With the Czarina · a short reading",
+      "key": "culture:cd684744a6c823192e110977",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:34574:passage:5c1474e5272e672946927552b0dfb9a7d02673b080258c1939ab192513bf5aa7",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 1904. Translator: Louis Felbermann, died 1937. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/34574"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "2dce2a32dc7503291c66c84c4c4c30f2274b5d713fee023419da2d15ea47403c",
+      "source_locator": "IN LOVE WITH THE CZARINA; paragraph 420 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/34574",
+      "translator": "Louis Felbermann",
+      "work_date": "1894 translation",
+      "date": "2026-12-11",
+      "selected_on": "2026-12-11",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-cd684744a6c823192e110977",
+      "path": "culture/culture-cd684744a6c823192e110977/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "In Love With the Czarina · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/34574",
+          "date": "1894 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "11 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-11",
+      "summary_basis": "Selected 11 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "It was quite natural that the young men from round and about should be helplessly in love with her and willing to hazard life itself in the hope of winning such a prize. But many as were the rival suitors, they all at last had to give way to one upon whom Etelka bestowed her preference, and that preference could not be divided either in two or more parts. As a matter of fact no objection could have been made against her choice, for it fell upon such a man as is generally regarded as the ideal of a woman's dreams. He was of fine stature, tall, well-proportioned, no longer young, it is true, but far from his decline. He was a retired major, and bore himself with a faultless military carriage. His manners were polished, his education extensive, and his wit by no means inferior. He was good-hearted, patriotic, and keen in business matters; he did not gamble, neither did he run into debt--in fact, from top to toe, you could not find a fault in him.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Beethoven_-_Diabelli_Variations_-_32.ogg",
+      "creator": "Ludwig van Beethoven",
+      "creator_origin": "German",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Ludwig van Beethoven. 2 minutes to listen.",
+      "duration_seconds": 151,
+      "headline": "Beethoven - Diabelli Variations - 32",
+      "key": "culture:bec0bcab11f0fbb0d45f1682",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Beethoven_-_Diabelli_Variations_-_32.ogg",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+      "original_recording_title": "Beethoven - Diabelli Variations - 32",
+      "provenance_id": "commons:3530524",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Ludwig van Beethoven",
+      "recording_description": "Beethoven's Diabelli Variations performed by Neal O'Doan.",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Ludwig van Beethoven",
+        "label": "CC BY-SA 2.0 (source-declared)",
+        "source_credit": "The Al Goldstein collection in the Pandora Music repository at ibiblio.org.",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Diabelli_Variations_-_32.ogg",
+      "work_date": "Date not stated in source",
+      "date": "2026-12-11",
+      "selected_on": "2026-12-11",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-bec0bcab11f0fbb0d45f1682",
+      "path": "culture/culture-bec0bcab11f0fbb0d45f1682/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Beethoven - Diabelli Variations - 32",
+          "url": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Diabelli_Variations_-_32.ogg",
+          "date": "Date not stated in source",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "11 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-11",
+      "summary_basis": "Selected 11 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Bullocks of Elephant Battery, Jhansi",
+      "art_type": "Photograph",
+      "balance_origin": "India",
+      "creator": "Raja Deen Dayal (Indian, 1844–1905)",
+      "creator_origin": "India",
+      "culture_type": "illustration",
+      "deck": "Bullocks of Elephant Battery, Jhansi. albumen print.",
+      "headline": "Bullocks of Elephant Battery, Jhansi",
+      "image_path": "assets/culture/55a1664385674dbec6c8f18d.jpg",
+      "key": "culture:55a1664385674dbec6c8f18d",
+      "media_url": "https://openaccess-cdn.clevelandart.org/2023.121.7/2023.121.7_web.jpg",
+      "medium": "albumen print",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/2023.121.7",
+      "provenance_id": "cma:543775",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "John L. Severance Fund",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/2023.121.7",
+      "work_date": "c. 1882–87",
+      "date": "2026-12-11",
+      "selected_on": "2026-12-11",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-55a1664385674dbec6c8f18d",
+      "path": "culture/culture-55a1664385674dbec6c8f18d/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Bullocks of Elephant Battery, Jhansi",
+          "url": "https://clevelandart.org/art/2023.121.7",
+          "date": "c. 1882–87",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "11 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-11",
+      "summary_basis": "Selected 11 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Dhammapada",
+      "content_fingerprint": "2f5b65bb8ef22d181dd067468c6d7f2039d8863eea58f8840cddb319baec515b",
+      "creator": "Traditional Buddhist verse",
+      "creator_origin": "South Asian · early Buddhist tradition",
+      "culture_type": "quote",
+      "deck": "From Dhammapada. Translation by F. Max Müller.",
+      "excerpt": "The best of ways is the eightfold; the best of truths the four words; the best of virtues passionlessness; the best of men he who has eyes to see.",
+      "headline": "The best of ways is the eightfold; the best of truths the four words; the best of virtues passionlessness; the best of men he who has eyes to see.",
+      "key": "culture:2d016c93125ca9e62720581a",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:2017:quote:2f5b65bb8ef22d181dd067468c6d7f2039d8863eea58f8840cddb319baec515b",
+      "publisher": "Project Gutenberg",
+      "quote_context": "The best of ways is the eightfold; the best of truths the four words; the best of virtues passionlessness; the best of men he who has eyes to see.",
+      "rights": {
+        "basis": "Author died ancient. Translator: F. Max Müller, died 1900. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/2017"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "f69de0fef89409005a7cfce2557319cc78c91dbcdfee2c110ef7cb7285ef320a",
+      "source_locator": "Chapter I. The Twin-Verses; paragraph 283 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/2017",
+      "translator": "F. Max Müller",
+      "work_date": "1881 translation",
+      "date": "2026-12-11",
+      "selected_on": "2026-12-11",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-2d016c93125ca9e62720581a",
+      "path": "culture/culture-2d016c93125ca9e62720581a/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "The best of ways is the eightfold; the best of truths the four words; the best of virtues passionlessness; the best of men he who has eyes to see.",
+          "url": "https://www.gutenberg.org/ebooks/2017",
+          "date": "1881 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "11 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-11",
+      "summary_basis": "Selected 11 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "The best of ways is the eightfold; the best of truths the four words; the best of virtues passionlessness; the best of men he who has eyes to see.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "The best of ways is the eightfold; the best of truths the four words; the best of virtues passionlessness; the best of men he who has eyes to see.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "a4e2c422ce9de735255e61f08372c401b94400b0d8d39441acf2e0f9a92b2ac2",
+      "creator": "Robert Burns",
+      "creator_origin": "Scottish",
+      "culture_type": "poetry",
+      "deck": "A poem by Robert Burns.",
+      "excerpt": "THE WINTER it is past, and the summer comes at last\n  And the small birds, they sing on ev’ry tree;\nNow ev’ry thing is glad, while I am very sad,\n  Since my true love is parted from me.\n\n\nThe rose upon the breer, by the waters running clear,\n  May have charms for the linnet or the bee;\nTheir little loves are blest, and their little hearts at rest,\n  But my true love is parted from me.",
+      "headline": "220. Song—The Winter it is Past",
+      "key": "culture:02016359e5c7a2970944c753",
+      "language": "Scots",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "THE WINTER it is past, and the summer comes at last",
+        "  And the small birds, they sing on ev’ry tree;",
+        "Now ev’ry thing is glad, while I am very sad,",
+        "  Since my true love is parted from me.",
+        "",
+        "",
+        "The rose upon the breer, by the waters running clear,",
+        "  May have charms for the linnet or the bee;",
+        "Their little loves are blest, and their little hearts at rest,",
+        "  But my true love is parted from me."
+      ],
+      "provenance_id": "poetrydb:Robert Burns:220. Song—The Winter it is Past",
+      "publisher": "PoetryDB",
+      "rights": {
+        "basis": "Original poem; author died 1796.",
+        "changes": "Verse and line breaks retained.",
+        "label": "Historical public-domain poem",
+        "url": "https://poetrydb.org/index.html"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "0341d7550f4e167792c3edf764e0e41d8242b086957ee868e9ea87c2fcddc500",
+      "source_locator": "220. Song—The Winter it is Past",
+      "source_url": "https://poetrydb.org/title/220.%20Song%E2%80%94The%20Winter%20it%20is%20Past:abs/lines.text",
+      "translator": "",
+      "work_date": "Before 1796",
+      "date": "2026-12-11",
+      "selected_on": "2026-12-11",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-02016359e5c7a2970944c753",
+      "path": "culture/culture-02016359e5c7a2970944c753/index.html",
+      "sources": [
+        {
+          "publisher": "PoetryDB",
+          "headline": "220. Song—The Winter it is Past",
+          "url": "https://poetrydb.org/title/220.%20Song%E2%80%94The%20Winter%20it%20is%20Past:abs/lines.text",
+          "date": "Before 1796",
+          "language": "Scots"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "11 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-11",
+      "summary_basis": "Selected 11 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "THE WINTER it is past, and the summer comes at last\n  And the small birds, they sing on ev’ry tree;\nNow ev’ry thing is glad, while I am very sad,\n  Since my true love is parted from me.\n\n\nThe rose upon the breer, by the waters running clear,\n  May have charms for the linnet or the bee;\nTheir little loves are blest, and their little hearts at rest,\n  But my true love is parted from me.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "key": "event:cbc8b9e9-fe70-4848-8b17-b063449d9aac",
       "event_id": "cbc8b9e9-fe70-4848-8b17-b063449d9aac",
       "kind": "news",
