@@ -504,6 +504,7 @@ Aim for 8-14 words in the headline, allowing more if attribution or scope requir
  last=None;draft=None;corrections=[]
  for attempt in range(5 if kind in ('preprint','abstract','paper') else 3):
   try:
+   focused_readability_edit=False
    feedback=('\nCorrect ALL previously identified problems:\n'+'\n'.join(corrections) if corrections else '')
    if last and isinstance(draft,dict):feedback+='\nPREVIOUS REJECTED DRAFT (correct the problem; do not repeat it): '+json.dumps(draft,ensure_ascii=False)
    if (kind in ('news','preprint','abstract','paper') and isinstance(last,EditorialError)
@@ -532,6 +533,7 @@ Aim for 8-14 words in the headline, allowing more if attribution or scope requir
                      stage='reading_level',paper=kind=='paper')
     if any(k not in edited for k in readable_schema['required']):raise ValueError('The draft has an empty required field.')
     draft.update({k:edited[k] for k in readable_schema['required']})
+    focused_readability_edit=True
    else:
     draft=copy.deepcopy(event['draft_seed']) if attempt==0 and isinstance(event.get('draft_seed'),dict) else call_json(prompt+feedback,schema,deadline=deadline,attempt=attempt,stage='draft',paper=kind=='paper')
    draft=resolve_support(draft,catalog)
@@ -548,7 +550,9 @@ Aim for 8-14 words in the headline, allowing more if attribution or scope requir
     edited=call_json(editing_prompt,readable_schema,deadline=deadline,attempt=attempt,stage='reading_level')
     if any(k not in edited for k in readable_schema['required']):raise ValueError('The draft has an empty required field.')
     draft.update({k:edited[k] for k in readable_schema['required']})
-   if (kind=='paper' and not (attempt==0 and isinstance(event.get('draft_seed'),dict))) or (kind in ('preprint','abstract','paper') and style_problem(draft)):
+   # A focused correction already is a readability pass. Send its finished
+   # wording to full source review without a second generic edit overwriting it.
+   if (kind=='paper' and not focused_readability_edit and not (attempt==0 and isinstance(event.get('draft_seed'),dict))) or (kind in ('preprint','abstract','paper') and style_problem(draft)):
     readable_schema=copy.deepcopy(SCHEMA)
     readable_schema['properties'].pop('support')
     readable_schema['required'].remove('support')
