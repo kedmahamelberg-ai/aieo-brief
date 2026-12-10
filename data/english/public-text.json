@@ -8355,6 +8355,25 @@
       },
       "output_sha256": "7fc866201004f4e711f23222433bff1f80078cec502588a27792e6fb806b3c22",
       "policy": "brief-english-display-v1"
+    },
+    "6700787702bf020c832b70a244f3c6486ed57dd429b7c4d317db9d08cdcef494": {
+      "english": {
+        "0": "Posterior concentration for Poisson BCART models",
+        "1": "Posterior concentration for Poisson BCART models"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "6428b64856459cda59982012d3a839b57457050a7582422c6041771881b64f9a",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
