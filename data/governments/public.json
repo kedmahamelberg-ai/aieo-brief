@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-10T08:00:00+00:00",
-  "last_checked_at": "2026-12-10T08:53:16.082197+00:00",
+  "monitor_as_of": "2026-12-10T08:51:34+00:00",
+  "last_checked_at": "2026-12-10T09:08:22.567457+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5596,6 +5596,58 @@
       "ai_announcement_evidence_quote": "The Forum is helping each of our Offices navigate more efficiently through issues related to digital markets, particularly with respect to artificial intelligence.",
       "body_paragraphs": [],
       "input_fingerprint": "9fd3b0d2257053aa78e3f01db92d765062c0d86f458da5e13a6dbc088c506f7b"
+    },
+    "3008fb8fae11ffded0fe": {
+      "id": "3008fb8fae11ffded0fe",
+      "country": "Estonia",
+      "country_code": "EE",
+      "url": "https://valitsus.ee/uudised/valitsuse-kabinetinoupidamise-paevakord-10-detsember-2026",
+      "date": "2026-12-10",
+      "headline": "Estonian Cabinet to receive briefing on AI development risks",
+      "page_headline": "Estonian Cabinet to receive briefing on AI development risks",
+      "summary": "Estonia’s Minister of Justice and Digital Affairs will brief the Cabinet on the situation and risks relating to artificial intelligence development and existing cryptography.",
+      "ai_announcement_evidence_quote": "The Minister of Justice and Digital Affairs will brief the Cabinet on the situation and risks relating to the development of artificial intelligence and existing cryptography.",
+      "body_paragraphs": [],
+      "input_fingerprint": "5ff6b3a8962b41c8671e0a634cd7c4bcea2764b6d33ed457a27166d0f2388469"
+    },
+    "f5f7de9ac719b1f72652": {
+      "id": "f5f7de9ac719b1f72652",
+      "country": "Andorra",
+      "country_code": "AD",
+      "url": "https://www.govern.ad/ca/w/impuls-del-govern-a-l-acces-de-les-empreses-andorranes-a-la-supercomputacio-i-la-intel-ligencia-artificial-per-reforcar-ne-la-competitivitat",
+      "date": "2026-12-09",
+      "headline": "Andorra promotes access to AI and supercomputing for businesses",
+      "page_headline": "Andorra promotes access to AI and supercomputing for businesses",
+      "summary": "The Government is committed to bringing AI and supercomputing to Andorra’s business community to support innovation, competitiveness and economic diversification. At an event organized by AR+I and partners, officials presented practical applications and the Andorra Deep Tech programme, which provides access to training, support and**pilot**projects.",
+      "ai_announcement_evidence_quote": "The Government is committed to bringing supercomputing and artificial intelligence (AI) closer to Andorra’s business community as tools to foster innovation, improve competitiveness and encourage economic diversification.",
+      "body_paragraphs": [],
+      "input_fingerprint": "ce4844c8a2c7f3223ada3fca36c359d979f57c37fe514a108cf5834450737b44"
+    },
+    "56adffeeee5985da7524": {
+      "id": "56adffeeee5985da7524",
+      "country": "Malta",
+      "country_code": "MT",
+      "url": "https://departmentofinformation.gov.mt/press-release/2026/pr262130",
+      "date": "2026-12-09",
+      "headline": "Grech backs AI investment and stronger protections for creative professionals",
+      "page_headline": "Grech backs AI investment and stronger protections for creative professionals",
+      "summary": "At the COSAC meeting in Dublin, Maltese MP John Grech supported continued AI investment in healthcare, science and mathematics and called for stronger protection for creative professionals whose work is used without permission to train AI systems. He also welcomed the prospect of an EU-sectoral-strategy.",
+      "ai_announcement_evidence_quote": "In the session on the Digital Single Market, Grech supported continued investment in artificial intelligence, particularly in healthcare, science and mathematics, where advances can improve people’s quality of life.",
+      "body_paragraphs": [],
+      "input_fingerprint": "d0572679c6fd156a75d5b6d94b22fab763afe9ef893a3f8d1b1d4d48d4eaf6d3"
+    },
+    "a4462afa4193730b0fc6": {
+      "id": "a4462afa4193730b0fc6",
+      "country": "Monaco",
+      "country_code": "MC",
+      "url": "https://www.gouv.mc/actualites/cinquieme-reunion-de-la-commission-consultative-des-archives-d-interet-public",
+      "date": "2026-12-09",
+      "headline": "Monaco archives commission discusses directory redesign with AI features",
+      "page_headline": "Monaco archives commission discusses directory redesign with AI features",
+      "summary": "At its 7 December meeting, Monaco’s Advisory Commission on Archives of Public Interest discussed a project to redesign the former official directories’ website with artificial intelligence features. The source describes it as a project, not a completed redesign.",
+      "ai_announcement_evidence_quote": "These included, more specifically, a project to redesign the website of Monaco’s former official directories, incorporating artificial intelligence features, and a project to implement an electronic archiving system for the National Archives, being carried out in close collaboration with the Interministerial Delegation for Digital Affairs.",
+      "body_paragraphs": [],
+      "input_fingerprint": "35e487caa93bcbf73050eb17f714da28e0244cfa34e128ffe5135855a271ba65"
     }
   },
   "checked": {
@@ -6026,7 +6078,11 @@
     "733ef790b9923e8d27a4": "3ef67469a6c23ed976e8ebd7570eb298a63729712c0ae732800229f8406608c9",
     "c616c586f76b139f19b7": "1d634926061b083eca40dc7192af1d39b9953532f286645428f6b9484f6417ff",
     "7b3968ce58189ccd6d0d": "15e31680d34ca2d98190525270eca0063cd4067b9c48a93e136d30a1d8f1a3dc",
-    "33c40d381b8a2c2af5f1": "9fd3b0d2257053aa78e3f01db92d765062c0d86f458da5e13a6dbc088c506f7b"
+    "33c40d381b8a2c2af5f1": "9fd3b0d2257053aa78e3f01db92d765062c0d86f458da5e13a6dbc088c506f7b",
+    "3008fb8fae11ffded0fe": "5ff6b3a8962b41c8671e0a634cd7c4bcea2764b6d33ed457a27166d0f2388469",
+    "f5f7de9ac719b1f72652": "ce4844c8a2c7f3223ada3fca36c359d979f57c37fe514a108cf5834450737b44",
+    "56adffeeee5985da7524": "d0572679c6fd156a75d5b6d94b22fab763afe9ef893a3f8d1b1d4d48d4eaf6d3",
+    "a4462afa4193730b0fc6": "35e487caa93bcbf73050eb17f714da28e0244cfa34e128ffe5135855a271ba65"
   },
   "retry": {},
   "pending": 0,
