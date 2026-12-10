@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-10T13:11:00+00:00",
-  "last_checked_at": "2026-12-10T13:23:20.669299+00:00",
+  "monitor_as_of": "2026-12-10T14:00:00+00:00",
+  "last_checked_at": "2026-12-10T14:38:19.837926+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5648,6 +5648,45 @@
       "ai_announcement_evidence_quote": "These included, more specifically, a project to redesign the website of Monaco’s former official directories, incorporating artificial intelligence features, and a project to implement an electronic archiving system for the National Archives, being carried out in close collaboration with the Interministerial Delegation for Digital Affairs.",
       "body_paragraphs": [],
       "input_fingerprint": "35e487caa93bcbf73050eb17f714da28e0244cfa34e128ffe5135855a271ba65"
+    },
+    "66000ab60277fd0b66c2": {
+      "id": "66000ab60277fd0b66c2",
+      "country": "Estonia",
+      "country_code": "EE",
+      "url": "https://valitsus.ee/uudised/noukoda-tutvustab-valitsusele-soovitusi-kuidas-vahendada-sotsiaalmeedia-kahjulikku-moju",
+      "date": "2026-12-10",
+      "headline": "Estonian Council Recommends School Agreements on Artificial Intelligence Use",
+      "page_headline": "Estonian Council Recommends School Agreements on Artificial Intelligence Use",
+      "summary": "Estonia’s Advisory Council on the Effects of Social Media on Young People and Mental Health recommends that schools agree with students when and why artificial intelligence may be used during the school day, and consistently follow those agreements.",
+      "ai_announcement_evidence_quote": "The Council recommends that schools agree with students on when and for what purposes smart devices and artificial intelligence may be used during the school day, and consistently follow those agreements.",
+      "body_paragraphs": [],
+      "input_fingerprint": "61aa58cef43cd4a58424a475ee89d1b54f0dea60dbbc1e2baf0ac9929848ced4"
+    },
+    "c05878fcdcbc36f192cd": {
+      "id": "c05878fcdcbc36f192cd",
+      "country": "Sweden",
+      "country_code": "SE",
+      "url": "https://www.regeringen.se/pressmeddelanden/2026/12/sju-svenska-foretag-ingar-natos-innovationsprogram-diana/",
+      "date": "2026-12-10",
+      "headline": "Swedish firms selected for NATO’s DIANA 2027 include AI developers",
+      "page_headline": "Swedish firms selected for NATO’s DIANA 2027 include AI developers",
+      "summary": "Sweden announced seven companies selected for NATO’s DIANA 2027. Recohere uses AI to automate creation of digital twins and virtual environments; Monava develops acoustic machine learning to detect and locate drones passively, and Swiftstrike AI uses edge-based machine learning in counter-drone systems.",
+      "ai_announcement_evidence_quote": "De svenska företag som valts ut för 2027 är: Recohere AB Utvecklar teknik för att automatisera skapandet av digitala tvillingar och virtuella miljöer med hjälp av artificiell intelligens.",
+      "body_paragraphs": [],
+      "input_fingerprint": "fdd019e9b0b7c83aec866ddadafe0f6b5f791b3eaf8d4608035b13a391f762a5"
+    },
+    "befc9112c19f48b8a712": {
+      "id": "befc9112c19f48b8a712",
+      "country": "Austria",
+      "country_code": "AT",
+      "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/12/ki-in-der-arbeitswelt-bundeskanzleramt-und-sozialministerium-erweitern-den-ki-monitor.html",
+      "date": "2026-12-10",
+      "headline": "Austria’s Federal Chancellery and Social Ministry Expand AI Monitor on Work",
+      "page_headline": "Austria’s Federal Chancellery and Social Ministry Expand AI Monitor on Work",
+      "summary": "Austria’s Federal Chancellery and Social Ministry are expanding the AI Monitor, with the expansion proposed and enabled by the Social Ministry. Its new data visualisations and expert posts examine AI’s effects on work, including opportunities, risks and worker training.",
+      "ai_announcement_evidence_quote": "At the heart of the cooperation between the BKA and the Social Ministry is the expansion of the AI Monitor, proposed and enabled by the BMASGPK.",
+      "body_paragraphs": [],
+      "input_fingerprint": "adce16f2cd682baccf6b014a05d79c2a938daa71470e873de64a200876b78cb7"
     }
   },
   "checked": {
@@ -6082,7 +6121,10 @@
     "3008fb8fae11ffded0fe": "9098a0853327f6ec6f0925f903af034b5babdcd58a994127792eec2091ec57d9",
     "f5f7de9ac719b1f72652": "ce4844c8a2c7f3223ada3fca36c359d979f57c37fe514a108cf5834450737b44",
     "56adffeeee5985da7524": "b5d36d578a5ab9c87250e40391173c988d665e42da96b6ca94879beb10d7ca1a",
-    "a4462afa4193730b0fc6": "35e487caa93bcbf73050eb17f714da28e0244cfa34e128ffe5135855a271ba65"
+    "a4462afa4193730b0fc6": "35e487caa93bcbf73050eb17f714da28e0244cfa34e128ffe5135855a271ba65",
+    "66000ab60277fd0b66c2": "61aa58cef43cd4a58424a475ee89d1b54f0dea60dbbc1e2baf0ac9929848ced4",
+    "c05878fcdcbc36f192cd": "fdd019e9b0b7c83aec866ddadafe0f6b5f791b3eaf8d4608035b13a391f762a5",
+    "befc9112c19f48b8a712": "adce16f2cd682baccf6b014a05d79c2a938daa71470e873de64a200876b78cb7"
   },
   "retry": {},
   "pending": 0,
