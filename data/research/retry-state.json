@@ -1,46 +1,42 @@
 {
   "paper:3ffa2d84b6e20da2db465da1": {
-    "attempts": 58,
-    "last_attempt": "2026-12-10T08:27:24.079760+00:00"
+    "attempts": 59,
+    "last_attempt": "2026-12-10T08:31:28.875716+00:00"
   },
   "paper:beaf7b4a534a2a4135c21b97": {
-    "attempts": 61,
-    "last_attempt": "2026-12-10T08:27:26.198739+00:00"
+    "attempts": 62,
+    "last_attempt": "2026-12-10T08:31:31.461744+00:00"
   },
   "paper:be49d96abd2a3f5b615d1f08": {
     "attempts": 2,
     "last_attempt": "2026-11-03T19:50:31.264602+00:00"
   },
   "paper:7cba509615081b2bc0d1faf2": {
-    "attempts": 49,
-    "last_attempt": "2026-12-10T08:27:21.992727+00:00"
+    "attempts": 50,
+    "last_attempt": "2026-12-10T08:30:06.207075+00:00"
   },
   "paper:7de8e086b715a97caa852c62": {
-    "attempts": 49,
-    "last_attempt": "2026-12-10T08:27:22.759167+00:00"
+    "attempts": 50,
+    "last_attempt": "2026-12-10T08:30:21.863755+00:00"
   },
   "paper:565eb5d350d80d2a2f647f6b": {
-    "attempts": 49,
-    "last_attempt": "2026-12-10T08:27:23.498117+00:00"
+    "attempts": 50,
+    "last_attempt": "2026-12-10T08:30:44.191870+00:00"
   },
   "paper:7b04b0cfe00e0315f044cf2e": {
-    "attempts": 6,
-    "last_attempt": "2026-12-10T08:15:18.705364+00:00"
+    "attempts": 7,
+    "last_attempt": "2026-12-10T08:30:04.784301+00:00"
   },
   "paper:513d6c8f368b9e224f7f74e0": {
-    "attempts": 2,
-    "last_attempt": "2026-12-10T08:15:00.857967+00:00",
+    "attempts": 3,
+    "last_attempt": "2026-12-10T08:29:44.944052+00:00",
     "last_diagnostic": {
       "error_type": "EditorialError",
       "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "claim_status_preserved",
-        "no_unstated_effects"
-      ]
+      "code": "claim_grounding_failed",
+      "engine_version": "aieo-editorial-runtime-v14-source-specific-news"
     },
-    "rejected_fingerprint": "cd03f8ef72f3b3008e20dcd8722f812d7674023c5bb7dc3e5222fd2ef9fa43e3",
+    "rejected_fingerprint": "a99e10126f11834f3c9924faa4751229f359c0a1b2741a54ef2c6102892fb821",
     "private_provenance_retained": true
   },
   "paper:e7367d56e6fdbb77c8b7867f": {
