@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-09T14:56:25+00:00",
-  "last_checked_at": "2026-12-09T15:08:23.462263+00:00",
+  "monitor_as_of": "2026-12-10T08:00:00+00:00",
+  "last_checked_at": "2026-12-10T08:53:16.082197+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5583,6 +5583,19 @@
       "ai_announcement_evidence_quote": "The sides noted the potential for exchanging experience in digital technologies and artificial intelligence, as well as for cooperation between the two countries’ international financial centers.",
       "body_paragraphs": [],
       "input_fingerprint": "15e31680d34ca2d98190525270eca0063cd4067b9c48a93e136d30a1d8f1a3dc"
+    },
+    "33c40d381b8a2c2af5f1": {
+      "id": "33c40d381b8a2c2af5f1",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/radio-television-telecommunications/news/2026/12/canadian-digital-regulators-forum-advances-shared-priorities-to-better-serve-canadians.html",
+      "date": "2026-12-09",
+      "headline": "Canadian Digital Regulators Forum highlights collaboration on artificial intelligence",
+      "page_headline": "Canadian Digital Regulators Forum highlights collaboration on artificial intelligence",
+      "summary": "The Canadian Digital Regulators Forum reported that its collaboration helps member agencies navigate digital-market issues, particularly artificial intelligence. Incoming chair Drew Olsen said its 2026–2027 priority is stronger day-to-day collaboration; the release also described the Forum’s past-year activities.",
+      "ai_announcement_evidence_quote": "The Forum is helping each of our Offices navigate more efficiently through issues related to digital markets, particularly with respect to artificial intelligence.",
+      "body_paragraphs": [],
+      "input_fingerprint": "9fd3b0d2257053aa78e3f01db92d765062c0d86f458da5e13a6dbc088c506f7b"
     }
   },
   "checked": {
@@ -6012,7 +6025,8 @@
     "25e459a29c2fce91e376": "8cb398fc85e8cf768a488a202f6a2fa875fabe9fedbf242434fd2444daf96bd5",
     "733ef790b9923e8d27a4": "3ef67469a6c23ed976e8ebd7570eb298a63729712c0ae732800229f8406608c9",
     "c616c586f76b139f19b7": "1d634926061b083eca40dc7192af1d39b9953532f286645428f6b9484f6417ff",
-    "7b3968ce58189ccd6d0d": "15e31680d34ca2d98190525270eca0063cd4067b9c48a93e136d30a1d8f1a3dc"
+    "7b3968ce58189ccd6d0d": "15e31680d34ca2d98190525270eca0063cd4067b9c48a93e136d30a1d8f1a3dc",
+    "33c40d381b8a2c2af5f1": "9fd3b0d2257053aa78e3f01db92d765062c0d86f458da5e13a6dbc088c506f7b"
   },
   "retry": {},
   "pending": 0,
