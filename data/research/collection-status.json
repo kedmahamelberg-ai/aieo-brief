@@ -21,37 +21,37 @@
   ],
   "affiliation_enrichment": [
     {
-      "key": "paper:22037f93125c67dfa74159b2",
+      "key": "paper:5b2e4f6a1e1776c14e66c8fb",
       "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 1
     },
     {
-      "key": "paper:d93c1b47e4885d55bf6eff5a",
+      "key": "paper:18603e79e683b8ff34b5b7e3",
       "status": "arxiv_authors",
       "source_verified": true,
-      "institutions": 3
+      "institutions": 2
     },
     {
-      "key": "paper:0882df699728b049e96321ba",
+      "key": "paper:c878f7f7ba4c137bed5f1b59",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 1
+    },
+    {
+      "key": "paper:e7367d56e6fdbb77c8b7867f",
       "status": "not_matched",
       "source_verified": true,
       "institutions": 0
     },
     {
-      "key": "paper:1efb3a625007d379fe3d6ee8",
-      "status": "arxiv_authors",
+      "key": "paper:245b832a850dc724e2e843d8",
+      "status": "not_matched",
       "source_verified": true,
-      "institutions": 1
+      "institutions": 0
     },
     {
-      "key": "paper:777459d63834942f94ac0c5d",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 6
-    },
-    {
-      "key": "paper:513d6c8f368b9e224f7f74e0",
+      "key": "paper:d06526e5a6e8fdae9378f580",
       "status": "not_matched",
       "source_verified": true,
       "institutions": 0
@@ -60,6 +60,12 @@
       "key": "paper:7b04b0cfe00e0315f044cf2e",
       "status": "matched",
       "source_verified": false,
+      "institutions": 0
+    },
+    {
+      "key": "paper:513d6c8f368b9e224f7f74e0",
+      "status": "cached",
+      "source_verified": true,
       "institutions": 0
     },
     {
@@ -106,7 +112,7 @@
     }
   ],
   "recovery": {
-    "recovered": 7,
+    "recovered": 8,
     "unavailable": 1
   }
 }
