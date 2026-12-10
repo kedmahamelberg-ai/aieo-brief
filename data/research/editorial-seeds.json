@@ -386,17 +386,17 @@
     "paper_text_sha256": "a17ab7a8ed1af88b975225ad10a9ecb1f747c8ea4891a39b777ae4f2cb7fdd9f",
     "support_catalog_sha256": "b68b2e0947720218d6c7518887e7b0fba16600832eefa0c70ed766cfd54ada47",
     "draft": {
-      "editorial_headline": "Keeping an action log prevented repeat software changes in controlled tests",
-      "editorial_deck": "Researchers tested software controls for AI assistants that may retry actions or lose track of open documents.",
-      "what_happened": "A preprint tested a shared action log and permission checks across office and business software. In controlled failures, the log prevented duplicate changes, while uncertain outcomes stayed flagged. Full checks also lowered average task scores compared with a simpler interface.",
-      "why_it_matters": "The work shows a trade-off: checking what an assistant changed can prevent repeats, but blocking actions can also stop legitimate tasks.",
+      "editorial_headline": "Tests found no duplicate changes with a software action log",
+      "editorial_deck": "This preprint tests controls for AI assistants in business services and office programs.",
+      "what_happened": "Researchers report no duplicate changes in one set of controlled software-failure trials. Their proposed system records attempted actions and stops uncertain retries. Other tests found that permission checks blocked needed actions and lowered average task scores.",
+      "why_it_matters": "The comparison highlights a trade-off between stopping repeat actions and completing tasks. The study also shows that the checks can be bypassed.",
       "for_humans": "",
       "for_ai": "",
       "body_paragraphs": [
-        "The system checks the software’s own records before repeating a change. It also limits which actions an assistant can attempt and connects to open documents so it can see unsaved work.",
-        "Across 58 workplace tasks, lower scores were concentrated in seven tasks blocked by the permission rules. Scores on the other tasks were broadly similar when results from two runs were combined."
+        "The authors tested their action log on three business services under deliberately induced faults. Changes that could not be confirmed remained unresolved; the system did not automatically repeat them.",
+        "In a separate test of 58 workplace tasks, adding the full controls lowered average scores compared with the basic version. Losses were concentrated in seven tasks affected by permission checks."
       ],
-      "limitation": "This preprint covers specific programs, models and test conditions. Ordinary command-line access could bypass protections, and simultaneous editing and wider adoption remain unresolved.",
+      "limitation": "This is a preprint. The experiments cover specific programs and models. Direct commands and unrecognized names for the same target could bypass checks; simultaneous editing also remained problematic.",
       "claim_status": "study",
       "support": [
         {
