@@ -393,7 +393,7 @@
       "for_humans": "",
       "for_ai": "",
       "body_paragraphs": [
-        "The authors tested their action log on three business services under deliberately induced faults. Changes that could not be confirmed remained unresolved; the system did not automatically repeat them.",
+        "In one fault-test set, 315 expected changes were completed and 150 permanently dropped requests remained unresolved. The system recorded no duplicate changes across those 465 trials.",
         "In a separate test of 58 workplace tasks, adding the full controls lowered average scores compared with the basic version. Losses were concentrated in seven tasks affected by permission checks."
       ],
       "limitation": "This is a preprint. The experiments cover specific programs and models. Direct commands and unrecognized names for the same target could bypass checks; simultaneous editing also remained problematic.",
