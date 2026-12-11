@@ -34,10 +34,10 @@ class TargetedReadability(unittest.TestCase):
         self.assertEqual(review.call_count,3)
         self.assertEqual(caught.exception.rejected_draft['body_paragraphs'],draft['body_paragraphs'])
 
-    def test_source_reviewed_seed_remains_locked_on_rejection(self):
+    def test_source_reviewed_seed_factual_rejection_remains_locked(self):
         draft,sources=fixture()
-        rejected=engine.EditorialError('source_scope_review_failed','Still unclear',
-            stage='scope_review',failed_checks=['plain_english'])
+        rejected=engine.EditorialError('claim_grounding_failed','Unsupported claim',
+            stage='scope_review',feedback='The source does not support this claim.')
         with patch.object(engine,'call_json') as model, patch.object(engine,'review_scope',side_effect=rejected):
             with self.assertRaises(engine.EditorialError): engine.write_story({'draft_seed':draft}, {}, sources)
         model.assert_not_called()

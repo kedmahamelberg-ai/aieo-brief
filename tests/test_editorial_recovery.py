@@ -299,6 +299,41 @@ class EditorialRecovery(unittest.TestCase):
         self.assertEqual(caught.exception.code, 'unsupported_number')
         model.assert_not_called()
 
+    def test_news_seed_plain_english_feedback_gets_one_focused_edit_and_full_review(self):
+        draft, sources = fixture()
+        edited = {key: copy.deepcopy(value) for key, value in draft.items() if key != 'support'}
+        edited['editorial_deck'] = 'The source-supported finding in ordinary words.'
+        rejected = engine.EditorialError('source_scope_review_failed',
+                                         'Source-scope review did not pass.',
+                                         stage='scope_review',
+                                         failed_checks=['plain_english'],
+                                         feedback='Explain the specialist term.')
+        with patch.object(engine, 'call_json', return_value=edited) as model, \
+             patch.object(engine, 'review_scope', side_effect=[rejected, {'grounding': {}}]) as review:
+            result, proof = engine.write_story({'draft_seed': copy.deepcopy(draft)}, {}, sources, kind='news')
+        self.assertEqual(result['editorial_deck'], edited['editorial_deck'])
+        self.assertEqual(result['support'], draft['support'])
+        self.assertEqual(proof['draft_origin'], 'reviewed_editorial_seed_readability_edit')
+        self.assertEqual(model.call_count, 1)
+        self.assertEqual(model.call_args.kwargs['stage'], 'reading_level')
+        self.assertIn(sources[0]['evidence'], model.call_args.args[0])
+        self.assertEqual(review.call_count, 2)
+
+    def test_news_seed_readability_edit_failing_review_does_not_loop(self):
+        draft, sources = fixture()
+        edited = {key: copy.deepcopy(value) for key, value in draft.items() if key != 'support'}
+        rejection = engine.EditorialError('source_scope_review_failed',
+                                          'Source-scope review did not pass.',
+                                          stage='scope_review',
+                                          failed_checks=['plain_english'],
+                                          feedback='Explain the specialist term.')
+        with patch.object(engine, 'call_json', return_value=edited) as model, \
+             patch.object(engine, 'review_scope', side_effect=[rejection, rejection]) as review:
+            with self.assertRaises(engine.EditorialError):
+                engine.write_story({'draft_seed': copy.deepcopy(draft)}, {}, sources, kind='news')
+        self.assertEqual(model.call_count, 1)
+        self.assertEqual(review.call_count, 2)
+
     def test_news_removes_only_named_unsupported_paragraph_then_rechecks_all_fields(self):
         draft, sources = fixture()
         draft['body_paragraphs'].append('A future payoff is guaranteed.')

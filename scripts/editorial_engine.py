@@ -648,17 +648,19 @@ Aim for 8-14 words in the headline, allowing more if attribution or scope requir
     draft=validate_draft(draft,sources,kind)
     scope=review_scope(draft,review_sources,deadline,paper=False,news=True,
                        long_source=long_news_review or isinstance(event.get('draft_seed'),dict))
-   return draft,{'draft_origin':'reviewed_editorial_seed' if attempt==0 and event.get('draft_seed') else 'model','engine_version':ENGINE_VERSION,'model_runtime':ai_runtime.identity() if ai_runtime.uses_openai() else {'provider':'local_llama_cpp'},'scope_review':scope,'segment_readings':trace,'source_sha256':[hashlib.sha256(s['evidence'].encode()).hexdigest() for s in sources],'support':draft.get('support',[])}
+   origin=('reviewed_editorial_seed' if attempt==0 else 'reviewed_editorial_seed_readability_edit') if event.get('draft_seed') else 'model'
+   return draft,{'draft_origin':origin,'engine_version':ENGINE_VERSION,'model_runtime':ai_runtime.identity() if ai_runtime.uses_openai() else {'provider':'local_llama_cpp'},'scope_review':scope,'segment_readings':trace,'source_sha256':[hashlib.sha256(s['evidence'].encode()).hexdigest() for s in sources],'support':draft.get('support',[])}
   except (ValueError,requests.RequestException) as e:
    last=e
    # Retained only in the private provenance table, never public logs or Git.
    if isinstance(e,EditorialError):e.rejected_draft=copy.deepcopy(draft)
    correction=getattr(e,'feedback',str(e))
    if correction not in corrections:corrections.append(correction)
-   if attempt==0 and isinstance(event.get('draft_seed'),dict):
-    # A hand-corrected seed is already the source-bound revision. If it fails,
-    # retain the exact feedback for a human correction instead of paying for
-    # two speculative model rewrites of the same rejected claims.
+   if isinstance(event.get('draft_seed'),dict) and not (
+       kind=='news' and attempt==0 and isinstance(e,EditorialError)
+       and e.code=='source_scope_review_failed' and set(e.failed_checks)=={'plain_english'}):
+    # One wording-only edit may clarify a reviewed news seed. Every other
+    # rejection remains held, and a failed edit cannot trigger another rewrite.
     e.retry_feedback=[message[:600] for message in corrections]
     raise
  if last is not None:last.retry_feedback=[message[:600] for message in corrections]

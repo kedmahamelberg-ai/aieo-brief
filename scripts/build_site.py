@@ -16,7 +16,7 @@ import requests
 from PIL import Image, ImageOps
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from brief_contract import validate_complete_export, validate_pair, load_config, safe_url, digest, editorial_source_fingerprint, editorial_content_fingerprint, relationship_fingerprint, MARKETS, PROMPT_VERSION
-from brief_database import dbmaps
+from brief_database import dbmaps, recovered_public_source_links
 from news_notifications import public_settings
 from daily_selection import rotation_plan, reading_day, reading_time_slot
 from culture_library import publication as culture_publication, discoveries as culture_discoveries, summary as culture_summary
@@ -213,7 +213,21 @@ def retain_withheld_news(old, current_keys, release_id):
         retained[item['key']] = item
     return retained
 
-def cards(release,sym,registry,readiness,editorial,preview=False,legacy_proofs=None):
+def reviewed_source_link(source, reading, recovered):
+    """Cite the full public page only when the reviewed body is the current one."""
+    original=safe_url(source.get('url'),allow_http=True)
+    candidate=(recovered or {}).get(str(source.get('article_id'))) or {}
+    final=safe_url(candidate.get('url'))
+    fingerprints=(reading.get('evidence_basis_summary') or {}).get('source_fingerprints') or {}
+    if (original and final and candidate.get('discovery_url')==original
+            and candidate.get('body_sha256')==fingerprints.get(str(source.get('article_id')))
+            and urlparse(original).hostname==urlparse(final).hostname
+            and '/wp-json/' not in urlparse(final).path):
+        return final
+    return original
+
+
+def cards(release,sym,registry,readiness,editorial,preview=False,legacy_proofs=None,recovered_links=None):
     axesmap={r['event_id']:r for r in sym['evidence']}
     supplement_path=ROOT/'data/editorial/source-supplements.json'
     supplements=json.loads(supplement_path.read_text()).get('sources',{}) if supplement_path.exists() else {}
@@ -235,7 +249,7 @@ def cards(release,sym,registry,readiness,editorial,preview=False,legacy_proofs=N
             if axes[key]['direction'] not in DIRECTION_LABELS:raise ValueError('Invalid direction')
         sources=[]
         for src in event.get('sources') or []:
-            url=safe_url(src.get('url'),allow_http=True)
+            url=reviewed_source_link(src,row,recovered_links)
             if url:sources.append({'publisher':text(src.get('publisher') or src.get('name') or urlparse(url).hostname),'headline':text(src.get('headline')),'url':url,'date':str(src.get('published_date') or '')[:10],'language':src.get('source_language','')})
         supplement=supplements.get(eid,{})
         if supplement:
@@ -474,7 +488,8 @@ def main():
                 if row and version_valid(version,row,release) and not version_valid(editorial.get(eid),row,release):editorial[eid]=version
     proof_path=ROOT/'data/editorial/release-source-fingerprints.json'
     legacy_proofs=json.loads(proof_path.read_text()) if proof_path.exists() else {}
-    news=cards(release,sym,registry,readiness,editorial,preview,legacy_proofs);research=papers();weekly_source_research=papers(sanitize=False);culture=culture_items()
+    news=cards(release,sym,registry,readiness,editorial,preview,legacy_proofs,
+               recovered_public_source_links() if not preview else {});research=papers();weekly_source_research=papers(sanitize=False);culture=culture_items()
     apply_current_source_corrections(news,release['release_id'],ROOT);apply_corrections(research,ROOT);apply_corrections(weekly_source_research,ROOT)
     apply_source_copy_reviews(news,sym,ROOT,protected=corrections(ROOT))
     weekly_source_news=copy.deepcopy(news);weekly_source_research=copy.deepcopy(weekly_source_research)
