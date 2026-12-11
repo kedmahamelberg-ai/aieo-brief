@@ -8394,6 +8394,26 @@
       },
       "output_sha256": "5eafd522279313503357bca6d721681f0567d7d29d2175797906842f02414491",
       "policy": "brief-english-display-v1"
+    },
+    "0d7b6baaf1581706b7ad56e9da1fa0b2aa10a130390795d6ee7e63970dc8c957": {
+      "english": {
+        "0": "French Tech Picardie plans Compiègne event and AI working group",
+        "1": "Compiègne: French Tech Picardie hosts a night dedicated to artificial intelligence",
+        "2": "Compiègne: French Tech Picardie hosts a night dedicated to artificial intelligence"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "164227d720849728c7f4e9203a613a352c371c466a1d7c292fa5b6c346fd4f5a",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
