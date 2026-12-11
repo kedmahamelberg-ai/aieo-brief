@@ -147,6 +147,24 @@ class WeeklyHandoff(unittest.TestCase):
         self.published['release_id'] = '2026-W00'
         self.assertEqual(missing_news_summaries(self.release, self.published), 0)
 
+    def test_new_same_week_source_gets_first_editorial_pass(self):
+        event = self.release['evidence'][0]
+        self.published['stories'] = [{'event_id': event['event_id'],
+                                      'evidence_complete': True, 'has_editorial': False}]
+        now = datetime(2026, 12, 11, 14, tzinfo=ZoneInfo('Europe/Amsterdam'))
+        assessed = len(self.release['evidence']) - 1
+        status = {'release_id': self.release['release_id'],
+                  'updated_at': '2026-12-11T12:50:00Z',
+                  'counts': {'unchanged': 0, 'source_not_ready': 0,
+                             'source_date_mismatch': 0, 'needs_model': assessed,
+                             'needs_rebind': 0, 'selected': assessed,
+                             'deferred': 0, 'blocked_rejections': 0}}
+        self.assertTrue(needs_editorial_retry(self.release, self.published, status, now))
+        status['counts']['needs_model'] += 1
+        status['counts']['selected'] += 1
+        status['counts']['blocked_rejections'] = 1
+        self.assertFalse(needs_editorial_retry(self.release, self.published, status, now))
+
     def test_same_week_correction_is_picked_up(self):
         self.sym['evidence'][0]['axes']['human']['direction'] = 'loss' if self.sym['evidence'][0]['axes']['human']['direction']!='loss' else 'gain'
         self.assertTrue(needs_update(self.release, self.sym, self.published))
