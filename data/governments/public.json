@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-11T09:44:23+00:00",
-  "last_checked_at": "2026-12-11T10:08:29.739364+00:00",
+  "monitor_as_of": "2026-12-11T14:00:00+00:00",
+  "last_checked_at": "2026-12-11T14:23:17.691001+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5778,6 +5778,45 @@
       "ai_announcement_evidence_quote": "We are consistently developing digital infrastructure and expanding opportunities for the application of modern technologies, including artificial intelligence.",
       "body_paragraphs": [],
       "input_fingerprint": "b28faeca3b81be0fa03a4a54d089751500cfb1347f20aa0b63d0200a1644a463"
+    },
+    "b538a8ce3b9598f98a30": {
+      "id": "b538a8ce3b9598f98a30",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/olzhas-bektenov-maskeudegi-tmd-ukimetteri-basshylary-kenesinin-otyrysyna-katysty-32218",
+      "date": "2026-12-11",
+      "headline": "Kazakhstan Urges Faster Coordination on CIS Transport Road Map Including AI",
+      "page_headline": "Kazakhstan Urges Faster Coordination on CIS Transport Road Map Including AI",
+      "summary": "At the CIS government heads’ meeting, Kazakhstan urged faster coordination to implement a transport road map that includes provisions for introducing artificial intelligence technologies.",
+      "ai_announcement_evidence_quote": "The Kazakh side stressed the importance of expediting the coordination process for implementing the road map, including its provisions for introducing artificial intelligence technologies.",
+      "body_paragraphs": [],
+      "input_fingerprint": "b381a1755fa7f6d2800dbd06d7f16e005965b292f631e5de63491f855b459727"
+    },
+    "54138ed586b17bf4b473": {
+      "id": "54138ed586b17bf4b473",
+      "country": "Iceland",
+      "country_code": "IS",
+      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-11-stutt-vid-hagnytingu-gervigreindar-i-ferdathjonustu",
+      "date": "2026-12-11",
+      "headline": "Iceland Contracts Tourism Cluster for Two AI Projects",
+      "page_headline": "Iceland Contracts Tourism Cluster for Two AI Projects",
+      "summary": "The Ministry of Industries and Innovation contracted the Iceland Tourism Cluster to deliver two projects promoting practical AI use in Icelandic tourism. The projects include business training and workshops on introducing AI, and an accelerator pairing technology entrepreneurs with tourism businesses to test solutions.",
+      "ai_announcement_evidence_quote": "The Ministry of Industries and Innovation has contracted the Iceland Tourism Cluster to carry out two projects that strengthen knowledge and the practical use of artificial intelligence in Icelandic tourism.",
+      "body_paragraphs": [],
+      "input_fingerprint": "25d1601306532ea50823d7fb7e4005c7df03bf32e98e742bd509d94016805da6"
+    },
+    "bf904c165ae66d5622f6": {
+      "id": "bf904c165ae66d5622f6",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/11/content_WS6b1bd69dc6d00ca5f9a0ed73.html",
+      "date": "2026-12-11",
+      "headline": "Xi proposes AI training and application-cooperation centres to help developing countries bridge digital divides.",
+      "page_headline": "Xi proposes AI training and application-cooperation centres to help developing countries bridge digital divides.",
+      "summary": "Ahead of the Miami G20 summit, a report recalls Xi Jinping’s push for development and openness in global economic cooperation. Xi called for international AI cooperation and announced 5,000 AI training opportunities for developing countries over five years, plus international AI application cooperation centers.",
+      "ai_announcement_evidence_quote": "",
+      "body_paragraphs": [],
+      "input_fingerprint": "cc13ee3bdad8d4bf1b19cbdf5bbbcf03b26600ba08e86e8a296a8e4db61b81bc"
     }
   },
   "checked": {
@@ -6222,7 +6261,10 @@
     "5305466bc43bb13b1121": "e85d9d8202fc9fae042cafa6de5cf47bdc4ab08c266c368f6dc06d1ab3267877",
     "146fe2ecf6bcb2110a5c": "137d28e2052b834a320db05107014b8140fa3a17513594aa813799d54ade6dae",
     "6179c59c14128465f793": "c1321d5c38a31a970cc78562bb482526a6a64892f83d61adab24cde261229544",
-    "30fb1cbd070375ff051c": "b28faeca3b81be0fa03a4a54d089751500cfb1347f20aa0b63d0200a1644a463"
+    "30fb1cbd070375ff051c": "b28faeca3b81be0fa03a4a54d089751500cfb1347f20aa0b63d0200a1644a463",
+    "b538a8ce3b9598f98a30": "b381a1755fa7f6d2800dbd06d7f16e005965b292f631e5de63491f855b459727",
+    "54138ed586b17bf4b473": "25d1601306532ea50823d7fb7e4005c7df03bf32e98e742bd509d94016805da6",
+    "bf904c165ae66d5622f6": "cc13ee3bdad8d4bf1b19cbdf5bbbcf03b26600ba08e86e8a296a8e4db61b81bc"
   },
   "retry": {},
   "pending": 0,
