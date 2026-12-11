@@ -7,6 +7,7 @@ from article_access_audit import audit as audit_article_access
 from news_reading import prepare_display as prepare_news_display, EFFECT_LABELS
 from claim_grounding import VERSION as GROUNDING_VERSION
 import argparse, collections, copy, json, os, re, shutil, time
+from functools import lru_cache
 from datetime import datetime, timezone, date
 from pathlib import Path
 from urllib.parse import urlparse
@@ -14,7 +15,7 @@ from xml.sax.saxutils import escape as xml_escape
 import requests
 from PIL import Image, ImageOps
 from jinja2 import Environment, FileSystemLoader, select_autoescape
-from brief_contract import validate_complete_export, validate_pair, load_config, safe_url, digest, editorial_source_fingerprint, relationship_fingerprint, MARKETS, PROMPT_VERSION
+from brief_contract import validate_complete_export, validate_pair, load_config, safe_url, digest, editorial_source_fingerprint, editorial_content_fingerprint, relationship_fingerprint, MARKETS, PROMPT_VERSION
 from brief_database import dbmaps
 from news_notifications import public_settings
 from daily_selection import rotation_plan, reading_day, reading_time_slot
@@ -131,10 +132,30 @@ def detect_topic(event):
     for key,terms in [('policy','regulat|polic|law|copyright|govern|rights'),('work','work|job|skill|employ|educat|student|teach|legal'),('creativity','music|creativ|art |film|fiction|culture'),('research','scient|research|study|discovery'),('business','business|invest|profit|stocks|fund|market|valuation|bank')]:
         if re.search(terms,value):return key
     return 'technology' if re.search('model|chip|robot|compute|agent',value) else 'everyday'
+@lru_cache(maxsize=1)
+def legacy_content_proofs():
+    path=ROOT/'data/editorial/legacy-content-proofs.json'
+    return json.loads(path.read_text()) if path.exists() else {}
+
 def version_valid(version, row, release, event=None, legacy_proofs=None):
     if not version or version.get('publication_status') not in ('published','preview'):return False
     basis=version.get('evidence_basis_summary') or {}
     if basis.get('prompt_version')!=PROMPT_VERSION:return False
+    # Independent Observatory rereadings may change axes and summary wording
+    # while the original reporting stays byte-for-byte identical. Reuse an
+    # accepted article only with proof of the same event and complete sources.
+    # Its reviewed boxes remain in the version; a model rereading cannot
+    # silently replace them or turn the article into a headline-only stub.
+    if event and basis.get('release_id')==release.get('release_id'):
+        current_content=editorial_content_fingerprint(event,row)
+        content_proof=basis.get('editorial_content_fingerprint')
+        if not content_proof:
+            old=(legacy_content_proofs().get(basis.get('source_release_sha256')) or {}).get(str(row.get('event_id')))
+            accepted=([old.get('editorial_source_fingerprint')]+old.get('accepted_version_fingerprints',[])) if old else []
+            if old and basis.get('editorial_source_fingerprint') in accepted:
+                content_proof=old.get('editorial_content_fingerprint')
+        if content_proof and content_proof==current_content:
+            return True
     if basis.get('axes_sha256')!=digest(row.get('axes',{})):
         # A corrected reading changes the relationship/export hash, but the
         # original full source and independently reviewed story prose remain.
