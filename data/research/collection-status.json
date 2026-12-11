@@ -34,7 +34,7 @@
     },
     {
       "key": "paper:920e9f7ff8ddcb6325d67fd7",
-      "status": "not_matched",
+      "status": "unavailable",
       "source_verified": true,
       "institutions": 0
     },
@@ -66,18 +66,6 @@
       "key": "paper:7b04b0cfe00e0315f044cf2e",
       "status": "matched",
       "source_verified": false,
-      "institutions": 0
-    },
-    {
-      "key": "paper:e7367d56e6fdbb77c8b7867f",
-      "status": "cached",
-      "source_verified": true,
-      "institutions": 0
-    },
-    {
-      "key": "paper:513d6c8f368b9e224f7f74e0",
-      "status": "cached",
-      "source_verified": true,
       "institutions": 0
     },
     {
@@ -124,7 +112,7 @@
     }
   ],
   "recovery": {
-    "recovered": 9,
+    "recovered": 7,
     "unavailable": 1
   }
 }
