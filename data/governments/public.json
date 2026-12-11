@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-10T14:00:00+00:00",
-  "last_checked_at": "2026-12-10T15:08:32.856481+00:00",
+  "monitor_as_of": "2026-12-11T08:00:00+00:00",
+  "last_checked_at": "2026-12-11T08:17:55.437727+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5687,6 +5687,32 @@
       "ai_announcement_evidence_quote": "At the heart of the cooperation between the BKA and the Social Ministry is the expansion of the AI Monitor, proposed and enabled by the BMASGPK.",
       "body_paragraphs": [],
       "input_fingerprint": "adce16f2cd682baccf6b014a05d79c2a938daa71470e873de64a200876b78cb7"
+    },
+    "e47217ea18fd291e329a": {
+      "id": "e47217ea18fd291e329a",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-advances-canadas-trade-investment-and-sustainability-priorities-in-the-united-arab-emirates.html",
+      "date": "2026-12-10",
+      "headline": "Minister Sidhu Welcomes Cohere-Etisalat Agreement Supporting the UAE’s AI Transformation",
+      "page_headline": "Minister Sidhu Welcomes Cohere-Etisalat Agreement Supporting the UAE’s AI Transformation",
+      "summary": "During his UAE visit, Minister Maninder Sidhu welcomed a new agreement between Canadian AI company Cohere and Etisalat to support the UAE’s AI transformation.",
+      "ai_announcement_evidence_quote": "During his visit, he also welcomed the new agreement between Canadian AI company Cohere and Etisalat to support the UAE's AI transformation.",
+      "body_paragraphs": [],
+      "input_fingerprint": "e78d3a2430070a9fee934ffe88f42c06f8b0410fbec22825f480cf860cc30da2"
+    },
+    "90c624e2a40c67e10776": {
+      "id": "90c624e2a40c67e10776",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/women-gender-equality/news/2026/12/minister-valdez-announces-call-for-proposals-to-prevent-and-address-gender-based-violence.html",
+      "date": "2026-12-10",
+      "headline": "Canada Opens Proposal Call for Community Projects Addressing Gender-Based Violence, Including AI-Related Harms",
+      "page_headline": "Canada Opens Proposal Call for Community Projects Addressing Gender-Based Violence, Including AI-Related Harms",
+      "summary": "Women and Gender Equality Canada announced a call for proposals offering up to $70 million for community-driven projects to prevent and address gender-based violence. Eligible initiatives could include solutions to technology-facilitated violence, including AI-related harms; the funding is not described as awarded.",
+      "ai_announcement_evidence_quote": "These could include initiatives that promote healthy relationships and challenge harmful attitudes and behaviours, find solutions to technology-facilitated gender-based violence, including AI-related harms, and improve responses to intimate partner violence, coercive control and femicide.",
+      "body_paragraphs": [],
+      "input_fingerprint": "faf59e27c4a57c6d69475df49d3c8a0770889cd4511867d25f0048ea368e3b7a"
     }
   },
   "checked": {
@@ -6124,7 +6150,9 @@
     "a4462afa4193730b0fc6": "35e487caa93bcbf73050eb17f714da28e0244cfa34e128ffe5135855a271ba65",
     "66000ab60277fd0b66c2": "61aa58cef43cd4a58424a475ee89d1b54f0dea60dbbc1e2baf0ac9929848ced4",
     "c05878fcdcbc36f192cd": "fdd019e9b0b7c83aec866ddadafe0f6b5f791b3eaf8d4608035b13a391f762a5",
-    "befc9112c19f48b8a712": "adce16f2cd682baccf6b014a05d79c2a938daa71470e873de64a200876b78cb7"
+    "befc9112c19f48b8a712": "adce16f2cd682baccf6b014a05d79c2a938daa71470e873de64a200876b78cb7",
+    "e47217ea18fd291e329a": "e78d3a2430070a9fee934ffe88f42c06f8b0410fbec22825f480cf860cc30da2",
+    "90c624e2a40c67e10776": "faf59e27c4a57c6d69475df49d3c8a0770889cd4511867d25f0048ea368e3b7a"
   },
   "retry": {},
   "pending": 0,
