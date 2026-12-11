@@ -115,6 +115,17 @@ def needs_editorial_retry(release, published, status, now=None, *, reviewed_writ
     if status.get('engine_version') and status['engine_version'] != ENGINE_VERSION:
         return True
     counts = status.get('counts') or {}
+    # A same-week source recovery can add a newly eligible development after
+    # the last editorial pass. A public build may import its headline before
+    # the writer sees it, so edition hashes already match while one article
+    # has never been attempted. Count the last pass's assessed inventory;
+    # unchanged rejected drafts remain paced by their saved fingerprints.
+    if 'needs_model' in counts:
+        assessed = sum(int(counts.get(key) or 0) for key in (
+            'unchanged', 'source_not_ready', 'source_date_mismatch',
+            'needs_model', 'needs_rebind'))
+        if len(release['evidence']) > assessed:
+            return True
     # A source-only page is not a reason to call the model again when every
     # source-ready draft was already rejected for the same unchanged evidence.
     if counts.get('selected') == 0 and counts.get('deferred', 0) == 0:
