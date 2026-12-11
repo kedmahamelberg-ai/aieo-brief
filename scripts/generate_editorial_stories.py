@@ -11,7 +11,7 @@ from collections import Counter
 from datetime import datetime,timezone
 from pathlib import Path
 from supabase import create_client
-from brief_contract import PROMPT_VERSION,digest,editorial_source_fingerprint,fixed_relationship,validate_pair,safe_url
+from brief_contract import PROMPT_VERSION,digest,editorial_source_fingerprint,editorial_content_fingerprint,fixed_relationship,validate_pair,safe_url
 from brief_database import current_maps
 from build_site import inputs,version_valid
 from editorial_engine import write_story,failure_diagnostic,EditorialError,ENGINE_VERSION,VALIDATION_CODES
@@ -212,7 +212,7 @@ def persist(client,item,release,draft,proof):
         rows=client.table('brief_stories').insert(story).execute().data or []
         if not rows:raise RuntimeError('Story registry did not return the saved row.')
         story=rows[0]
-    basis={'prompt_version':PROMPT_VERSION,'source_release_sha256':release['content_sha256'],'release_id':release['release_id'],'axes_sha256':digest(relation['axes']),'axes':relation['axes'],'input_fingerprint':item['fp'],'editorial_source_fingerprint':editorial_source_fingerprint(item['event'],item['source_relationship']),'full_source_count':len(item['sources']),'model':MODEL,'claim_status':draft.get('claim_status','reporting'),'limitation':draft.get('limitation',''),'validation':'source_support_and_original_wording'}
+    basis={'prompt_version':PROMPT_VERSION,'source_release_sha256':release['content_sha256'],'release_id':release['release_id'],'axes_sha256':digest(relation['axes']),'axes':relation['axes'],'input_fingerprint':item['fp'],'editorial_source_fingerprint':editorial_source_fingerprint(item['event'],item['source_relationship']),'editorial_content_fingerprint':editorial_content_fingerprint(item['event'],item['source_relationship']),'full_source_count':len(item['sources']),'model':MODEL,'claim_status':draft.get('claim_status','reporting'),'limitation':draft.get('limitation',''),'validation':'source_support_and_original_wording'}
     if not item['reuse']:
         basis['grounding_version']=claim_grounding.VERSION
         basis['access_recovery_validated']=bool(item['sources']) and all(
