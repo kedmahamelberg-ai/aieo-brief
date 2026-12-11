@@ -63,6 +63,52 @@ class Publication(unittest.TestCase):
   version['evidence_basis_summary']['editorial_source_fingerprint']=proof[old]['one']
   self.assertTrue(version_valid(version,row,release,event))
   self.assertFalse(version_valid(version,row,{**release,'release_id':'other-week'},event))
+ def test_checked_article_survives_new_axis_reading_only_with_same_full_sources(self):
+  from brief_contract import editorial_content_fingerprint
+  event={'event_id':'one','event_title':'An unchanged development',
+         'sources':[{'article_id':'a','url':'https://example.org/full'}]}
+  row={'event_id':'one','axes':{'human':{'direction':'gain','evidence':'Earlier reading'},
+                                 'ai':{'direction':'none','evidence':'Earlier reading'}},
+       'sources':[{'article_id':'a','url':'https://example.org/full'}],
+       'evidence_basis_summary':{'source_fingerprints':{'a':'body-hash'},
+                                 'source_quality':{'a':{'usable_complete_body':True,'body_sha256':'body-hash'}}}}
+  release={'release_id':'2026-W49','content_sha256':'new-global-release'}
+  version={'publication_status':'preview','evidence_basis_summary':{
+      'prompt_version':PROMPT_VERSION,'release_id':'2026-W49',
+      'source_release_sha256':'old-global-release',
+      'axes_sha256':digest(row['axes']),
+      'editorial_content_fingerprint':editorial_content_fingerprint(event,row)}}
+  reread=copy.deepcopy(row)
+  reread['axes']['human']['evidence']='A revised independent reading'
+  reread['axes']['human']['direction']='mixed'
+  self.assertTrue(version_valid(version,reread,release,event))
+  changed=copy.deepcopy(reread)
+  changed['evidence_basis_summary']['source_fingerprints']['a']='new-body-hash'
+  self.assertFalse(version_valid(version,changed,release,event))
+  self.assertFalse(version_valid(version,reread,release,{**event,'event_title':'A different development'}))
+  self.assertFalse(version_valid(version,reread,{**release,'release_id':'2026-W50'},event))
+ def test_legacy_recovery_requires_original_accepted_version_proof(self):
+  from brief_contract import editorial_content_fingerprint
+  event={'event_id':'one','sources':[{'article_id':'a','url':'https://example.org/full'}]}
+  row={'event_id':'one','axes':{'human':{'direction':'mixed'},'ai':{'direction':'gain'}},
+       'sources':[{'article_id':'a','url':'https://example.org/full'}],
+       'evidence_basis_summary':{'source_fingerprints':{'a':'body-hash'}}}
+  release={'release_id':'2026-W49','content_sha256':'new-release'}
+  version={'publication_status':'preview','evidence_basis_summary':{
+      'prompt_version':PROMPT_VERSION,'release_id':'2026-W49',
+      'source_release_sha256':'old-release','axes_sha256':'old-axes',
+      'editorial_source_fingerprint':'accepted-original-version'}}
+  proof={'old-release':{'one':{
+      'editorial_source_fingerprint':'accepted-original-version',
+      'editorial_content_fingerprint':editorial_content_fingerprint(event,row)}}}
+  with patch('build_site.legacy_content_proofs',return_value=proof):
+   self.assertTrue(version_valid(version,row,release,event))
+   changed=copy.deepcopy(row)
+   changed['evidence_basis_summary']['source_fingerprints']['a']='changed-body'
+   self.assertFalse(version_valid(version,changed,release,event))
+   forged=copy.deepcopy(version)
+   forged['evidence_basis_summary']['editorial_source_fingerprint']='other-version'
+   self.assertFalse(version_valid(forged,row,release,event))
  @classmethod
  def setUpClass(cls):
   cls.release=json.loads((ROOT/'data/preview/release.json').read_text());cls.sym=json.loads((ROOT/'data/preview/symbiosis.json').read_text());cls.seed=json.loads((ROOT/'data/preview/editorial.json').read_text())
