@@ -78,6 +78,39 @@ def dbmaps(mock):
     return stories, readiness, editorial
 
 
+def recovered_public_source_links():
+    """Use a verified alternate HTML page as a citation only with its current body."""
+    from supabase import create_client
+    client = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SECRET_KEY"])
+    attempts = (client.table("brief_article_fetch_attempts")
+                .select("article_id,source_url,attempted_at,metadata")
+                .eq("outcome", "stored")
+                .contains("metadata", {"recovered_from_alternate": True})
+                .order("attempted_at", desc=True).limit(500).execute().data or [])
+    accepted = {}
+    for row in attempts:
+        metadata = row.get("metadata") or {}
+        if metadata.get("candidate_kind") not in {
+                "publisher_linked_canonical", "publisher_linked_full_story",
+                "publisher_linked_full_story_redirect"}:
+            continue
+        accepted.setdefault(str(row["article_id"]), {
+            "discovery_url": row.get("source_url"),
+            "url": metadata.get("final_url"),
+        })
+    if not accepted:
+        return {}
+    snapshots = (client.table("brief_article_content_snapshots")
+                 .select("article_id,source_url,text_sha256")
+                 .eq("is_current", True)
+                 .in_("article_id", list(accepted)).execute().data or [])
+    for snapshot in snapshots:
+        aid = str(snapshot["article_id"])
+        if aid in accepted and accepted[aid]["url"] == snapshot.get("source_url"):
+            accepted[aid]["body_sha256"] = snapshot.get("text_sha256")
+    return {aid: row for aid, row in accepted.items() if row.get("body_sha256")}
+
+
 def current_maps(client, event_ids):
     stories = {
         str(row["event_id"]): row
