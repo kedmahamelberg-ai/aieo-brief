@@ -488,7 +488,8 @@ def main():
                 if row and version_valid(version,row,release) and not version_valid(editorial.get(eid),row,release):editorial[eid]=version
     proof_path=ROOT/'data/editorial/release-source-fingerprints.json'
     legacy_proofs=json.loads(proof_path.read_text()) if proof_path.exists() else {}
-    news=cards(release,sym,registry,readiness,editorial,preview,legacy_proofs,\n               recovered_public_source_links() if not preview else {});research=papers();weekly_source_research=papers(sanitize=False);culture=culture_items()
+    news=cards(release,sym,registry,readiness,editorial,preview,legacy_proofs,
+               recovered_public_source_links() if not preview else {});research=papers();weekly_source_research=papers(sanitize=False);culture=culture_items()
     apply_current_source_corrections(news,release['release_id'],ROOT);apply_corrections(research,ROOT);apply_corrections(weekly_source_research,ROOT)
     apply_source_copy_reviews(news,sym,ROOT,protected=corrections(ROOT))
     weekly_source_news=copy.deepcopy(news);weekly_source_research=copy.deepcopy(weekly_source_research)
