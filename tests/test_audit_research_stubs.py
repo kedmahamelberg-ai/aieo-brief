@@ -16,10 +16,22 @@ class ResearchStubAuditTests(unittest.TestCase):
         self.assertEqual(len(manifest['research']), 10)
         for item in manifest['research']:
             with self.subTest(key=item['key']):
-                row = records[item['key']]
-                self.assertTrue(row['has_editorial'])
-                self.assertEqual(row['paper_source_url'], item['source_urls'][0])
-                self.assertTrue(verified_paper_reading(row))
+                reviewed = item['after']
+                self.assertTrue(reviewed['has_editorial'])
+                self.assertEqual(reviewed['paper_source_url'], item['source_urls'][0])
+                self.assertEqual(reviewed['summary_basis'], 'Summary of the paper')
+                self.assertEqual(reviewed['full_text_status'], 'read')
+                self.assertRegex(reviewed['paper_text_sha256'], r'^[0-9a-f]{64}$')
+                self.assertTrue(reviewed.get('paper_pages', 0) >= 1
+                                or reviewed.get('paper_sections', 0) >= 2)
+
+                # The public research file is a rolling weekly selection.
+                # Historical reviewed papers may no longer be selected.
+                row = records.get(item['key'])
+                if row is not None:
+                    self.assertTrue(row['has_editorial'])
+                    self.assertEqual(row['paper_source_url'], item['source_urls'][0])
+                    self.assertTrue(verified_paper_reading(row))
 
     def test_accessible_full_paper_is_a_failure_without_retrying_a_model(self):
         papers = [{'key': 'paper:one', 'arxiv_id': '2611.23221v1', 'has_editorial': False},
