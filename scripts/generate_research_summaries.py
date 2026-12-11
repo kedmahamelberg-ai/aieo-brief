@@ -14,7 +14,7 @@ from brief_contract import PROMPT_VERSION,digest,safe_url
 from editorial_engine import write_story,failure_diagnostic,EditorialError,ENGINE_VERSION,RESEARCH_WRITING_VERSION,research_quotes
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE_REJECTIONS={'source_scope_review_failed','claim_grounding_failed','draft_quote_unsupported',
-                   'unsupported_number','source_wording_copied'}
+                   'unsupported_number','source_wording_copied','research_unexplained_shorthand'}
 from research_affiliations import apply_reviewed_affiliations, numbered_pdf_affiliations, prefer_primary_affiliations
 
 PUBLIC_FIELDS=('key','doi','arxiv_id','original_headline','url','date','authors','institutions','affiliation_source_url','affiliation_checked_at','affiliation_fallback_checked_at','affiliation_fallback_version','source_verified_at','publisher','source','research_label','evidence_scope','access','journal_reference','license_urls','metadata_sha256','pdf_url','abstract_source_url','abstract_format')

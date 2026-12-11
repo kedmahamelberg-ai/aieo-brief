@@ -388,13 +388,13 @@
     "draft": {
       "editorial_headline": "Tests found no duplicate changes with a software action log",
       "editorial_deck": "This preprint tests controls for AI assistants in business services and office programs.",
-      "what_happened": "Researchers report no duplicate changes in one set of controlled software-failure trials. Their proposed system records attempted actions and stops uncertain retries. Other tests found that permission checks blocked needed actions and lowered average task scores.",
+      "what_happened": "Researchers report no duplicate changes in one set of controlled software-failure trials. Their proposed system records attempted actions and stops uncertain retries. In separate task tests, full controls had a lower average score than a basic interface, but that overall difference was uncertain.",
       "why_it_matters": "The comparison highlights a trade-off between stopping repeat actions and completing tasks. The study also shows that the checks can be bypassed.",
       "for_humans": "",
       "for_ai": "",
       "body_paragraphs": [
         "In one fault-test set, 315 expected changes were completed and 150 permanently dropped requests remained unresolved. The system recorded no duplicate changes across those 465 trials.",
-        "In a separate test of 58 workplace tasks, adding the full controls lowered average scores compared with the basic version. Losses were concentrated in seven tasks affected by permission checks."
+        "The separate evaluation covered 58 workplace tasks. Lower average scores were concentrated in seven tasks affected by permission checks; the remaining tasks showed little average difference when results from two runs were combined."
       ],
       "limitation": "This is a preprint. The experiments cover specific programs and models. Direct commands and unrecognized names for the same target could bypass checks; simultaneous editing also remained problematic.",
       "claim_status": "study",
@@ -416,5 +416,42 @@
         }
       ]
     }
+  },
+  "paper:e7367d56e6fdbb77c8b7867f": {
+    "metadata_sha256": "1771da61c6af1c090fef57708d7b790c910c71a579c294fe878c4ec1ca16cbba",
+    "paper_text_sha256": "63bba98325a6adf3ee28f57d5a3fad580f0d22a1502c658180ea877923214959",
+    "support_catalog_sha256": "fc57445c418b8661190d42fce5162727a762729864870d5b7052d1920b1cddc4",
+    "draft": {
+      "editorial_headline": "Public AI models help estimate private models’ energy use",
+      "editorial_deck": "The preprint produces ranges for model processing, rather than directly measuring providers’ private systems.",
+      "what_happened": "A preprint proposes estimating closed AI models’ energy use from measurements of publicly available alternatives. Researchers tested different computing setups, matched models with similar characteristics and combined the estimates into ranges. Results depend on hardware and how requests are handled.",
+      "why_it_matters": "The authors propose comparing these energy estimates alongside answer quality, financial cost and speed. Their suggested comparison accounts for the amount of text a model generates.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "The tests varied chips, model sizes and the number of requests handled together. For models using only some components at a time, reduced versions approximated the amount of computation.",
+        "Matching is checked by hiding known public models and treating them as closed. That test evaluates the estimation process; it does not directly measure the providers’ undisclosed systems."
+      ],
+      "limitation": "This is a preprint. Unknown model designs and computing setups limit the estimates; the tests also incompletely reproduce providers’ systems for reusing earlier input.",
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote_id": 2
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 10
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote_id": 59
+        }
+      ]
+    },
+    "supersedes_rejected_fingerprint": "bf2570597ce5f8dbf094e2d520217cc962d0e18eb8330c96c3b4f333b74db7f6"
   }
 }

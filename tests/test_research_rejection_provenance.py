@@ -67,6 +67,14 @@ class ResearchRejectionProvenance(unittest.TestCase):
         client.table.assert_not_called()
 
     def test_writer_keeps_the_rejected_input_held_even_if_private_storage_fails(self):
+        self.check_writer_hold()
+
+    def test_unexplained_shorthand_is_held_without_unchanged_paid_retries(self):
+        self.error.code='research_unexplained_shorthand'
+        self.error.stage='draft_validation'
+        self.check_writer_hold()
+
+    def check_writer_hold(self):
         paper={**self.paper,'date':'2026-12-04','publisher':'arXiv','source':'arxiv'}
         for storage_fails in [False,True]:
             with self.subTest(storage_fails=storage_fails), tempfile.TemporaryDirectory() as folder:
@@ -94,6 +102,10 @@ class ResearchRejectionProvenance(unittest.TestCase):
                 self.assertEqual(retry['private_provenance_retained'],not storage_fails)
                 with patch.object(research.ai_runtime,'uses_openai',return_value=False):
                     self.assertEqual(retry['rejected_fingerprint'],research.rejection_fingerprint(paper,{}))
+                    state={paper['key']:retry}
+                    self.assertEqual(research.actionable([paper],state,{}),[])
+                    changed={**paper,'metadata_sha256':'new-source-version'}
+                    self.assertEqual(research.actionable([changed],state,{}),[changed])
                 public=(root/'data/research/public.json').read_text()+output.getvalue()
                 for private in [self.error.feedback,self.reading['text'],'Private rejected headline','PRIVATE DATABASE ERROR']:
                     self.assertNotIn(private,public)
