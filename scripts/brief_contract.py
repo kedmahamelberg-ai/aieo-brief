@@ -94,6 +94,20 @@ def editorial_source_fingerprint(event, relationship):
     public_event = {key: value for key, value in event.items() if key != 'draft_seed'}
     return digest({'event': public_event, 'relationship': relationship})
 
+def editorial_content_fingerprint(event, relationship):
+    """Bind article prose to its event and complete sources, not mutable axis copy.
+
+    A fresh independent reading may revise impact directions without changing
+    what the article reported. The Brief can retain its already checked prose
+    only while the exact event, source links and full-body provenance match.
+    """
+    public_event = {key: value for key, value in event.items() if key != 'draft_seed'}
+    basis = relationship.get('evidence_basis_summary') or {}
+    return digest({'event': public_event,
+                   'sources': relationship.get('sources') or [],
+                   'source_fingerprints': basis.get('source_fingerprints') or {},
+                   'source_quality': basis.get('source_quality') or {}})
+
 def safe_url(value, allow_mail=False, allow_http=False):
     value=str(value or '').strip()
     p=urlparse(value)
