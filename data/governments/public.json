@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-11T16:06:48.957781+00:00",
-  "last_checked_at": "2026-12-11T16:08:21.349810+00:00",
+  "monitor_as_of": "2026-12-12T08:00:00+00:00",
+  "last_checked_at": "2026-12-12T08:23:18.515376+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5804,6 +5804,45 @@
       "ai_announcement_evidence_quote": "",
       "body_paragraphs": [],
       "input_fingerprint": "cc13ee3bdad8d4bf1b19cbdf5bbbcf03b26600ba08e86e8a296a8e4db61b81bc"
+    },
+    "a15efdc9b09b5459ddf1": {
+      "id": "a15efdc9b09b5459ddf1",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-and-india-bring-together-students-to-build-ai-prototypes-in-health-care.html",
+      "date": "2026-12-11",
+      "headline": "Canada–India Hackathon Team Develops AI Prototype for Diabetes Management",
+      "page_headline": "Canada–India Hackathon Team Develops AI Prototype for Diabetes Management",
+      "summary": "At the Canada–India AI Hackathon, Team 6 developed Suraksha, an AI prototype using patient histories, laboratory results and medication data to automate prescribing and support blood sugar control. The prototypes have not been clinically validated and are not intended for patient care.",
+      "ai_announcement_evidence_quote": "The team developed an AI system called Suraksha, that used patient medical history, laboratory results and medication data to automate medication prescribing and optimized blood sugar control.",
+      "body_paragraphs": [],
+      "input_fingerprint": "3d5b74f8f620ee25296ec26ac07f0d8cf3bdd54667000f0bda2133afa7125b65"
+    },
+    "8e13621aa943ba4113c5": {
+      "id": "8e13621aa943ba4113c5",
+      "country": "Malta",
+      "country_code": "MT",
+      "url": "https://departmentofinformation.gov.mt/press-release/2026/pr262144",
+      "date": "2026-12-11",
+      "headline": "Malta PM Links Education Investment to Future Advances in AI",
+      "page_headline": "Malta PM Links Education Investment to Future Advances in AI",
+      "summary": "At the Kerċem Primary School inauguration, Prime Minister Robert Abela cited future advances in technology and AI among realities that decisions under Malta Vision 2050 must address. The release reports no specific AI policy or project.",
+      "ai_announcement_evidence_quote": "These include the reality of advances in technology and artificial intelligence (AI).",
+      "body_paragraphs": [],
+      "input_fingerprint": "541f45d9f91c0f6446a11050e93dbeda2311d6f1b88b692a8e87fc36c685e663"
+    },
+    "2bec86d4f3849964dfd0": {
+      "id": "2bec86d4f3849964dfd0",
+      "country": "Monaco",
+      "country_code": "MC",
+      "url": "https://www.gouv.mc/actualites/invest-monaco-forum-de-monaco-a-davos-eclairer-les-choix-ouvrir-des-perspectives",
+      "date": "2026-12-11",
+      "headline": "Monaco Forum Discusses Human Judgment and Delegation as AI Advances",
+      "page_headline": "Monaco Forum Discusses Human Judgment and Delegation as AI Advances",
+      "summary": "At the Invest Monaco Forum on December 10, 2026, speakers discussed what to delegate to artificial intelligence, the role of human creativity and judgment, and how to build trust amid manipulated images, voices and information.",
+      "ai_announcement_evidence_quote": "Décider , ensuite, face à l’intelligence artificielle et à l’accélération technologique.",
+      "body_paragraphs": [],
+      "input_fingerprint": "95a9fb220f5906c72eed79d0c019017d592476541e81de4e457fd291d1bd0b31"
     }
   },
   "checked": {
@@ -6250,7 +6289,10 @@
     "30fb1cbd070375ff051c": "b28faeca3b81be0fa03a4a54d089751500cfb1347f20aa0b63d0200a1644a463",
     "b538a8ce3b9598f98a30": "b381a1755fa7f6d2800dbd06d7f16e005965b292f631e5de63491f855b459727",
     "54138ed586b17bf4b473": "25d1601306532ea50823d7fb7e4005c7df03bf32e98e742bd509d94016805da6",
-    "bf904c165ae66d5622f6": "cc13ee3bdad8d4bf1b19cbdf5bbbcf03b26600ba08e86e8a296a8e4db61b81bc"
+    "bf904c165ae66d5622f6": "cc13ee3bdad8d4bf1b19cbdf5bbbcf03b26600ba08e86e8a296a8e4db61b81bc",
+    "a15efdc9b09b5459ddf1": "3d5b74f8f620ee25296ec26ac07f0d8cf3bdd54667000f0bda2133afa7125b65",
+    "8e13621aa943ba4113c5": "541f45d9f91c0f6446a11050e93dbeda2311d6f1b88b692a8e87fc36c685e663",
+    "2bec86d4f3849964dfd0": "95a9fb220f5906c72eed79d0c019017d592476541e81de4e457fd291d1bd0b31"
   },
   "retry": {},
   "pending": 0,
