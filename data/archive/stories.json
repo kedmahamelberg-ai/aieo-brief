@@ -2,6 +2,383 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Muriel-Nguyen-Xuan-Chopin-fantaisie-impromptu-opus66.flac.oga",
+      "creator": "Frédéric Chopin",
+      "creator_origin": "Polish–French",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Frédéric Chopin. 4 minutes to listen.",
+      "duration_seconds": 295,
+      "headline": "Muriel-Nguyen-Xuan-Chopin-fantaisie-impromptu-opus66.flac",
+      "key": "culture:c503e1beee83b387b91e20ef",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Muriel-Nguyen-Xuan-Chopin-fantaisie-impromptu-opus66.flac.oga",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin",
+      "original_recording_title": "Muriel-Nguyen-Xuan-Chopin-fantaisie-impromptu-opus66.flac",
+      "provenance_id": "commons:17919717",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Frédéric Chopin",
+      "recording_description": "Fantaisie-Impromptu in C-sharp minor, Opus posthumous 66",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Frédéric Chopin",
+        "label": "CC BY-SA 4.0 (source-declared)",
+        "source_credit": "Own work",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Muriel-Nguyen-Xuan-Chopin-fantaisie-impromptu-opus66.flac.oga",
+      "work_date": "2007-07-16",
+      "date": "2026-12-13",
+      "selected_on": "2026-12-13",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-c503e1beee83b387b91e20ef",
+      "path": "culture/culture-c503e1beee83b387b91e20ef/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Muriel-Nguyen-Xuan-Chopin-fantaisie-impromptu-opus66.flac",
+          "url": "https://commons.wikimedia.org/wiki/File:Muriel-Nguyen-Xuan-Chopin-fantaisie-impromptu-opus66.flac.oga",
+          "date": "2007-07-16",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "13 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-13",
+      "summary_basis": "Selected 13 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Running Animals Belt",
+      "art_type": "Metalwork",
+      "balance_origin": "Caucasus",
+      "creator": "Artist unknown",
+      "creator_origin": "Caucasus, Russia or Turkey, Koban culture",
+      "culture_type": "illustration",
+      "deck": "Running Animals Belt. bronze, hammered and incised.",
+      "headline": "Running Animals Belt",
+      "image_path": "assets/culture/9de7abef769a731cc3f8ca48.jpg",
+      "key": "culture:9de7abef769a731cc3f8ca48",
+      "media_url": "https://openaccess-cdn.clevelandart.org/1988.71/1988.71_web.jpg",
+      "medium": "bronze, hammered and incised",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/1988.71",
+      "provenance_id": "cma:154261",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "In honor of Kathleen B. Sherwin",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/1988.71",
+      "work_date": "c. 1000 BCE",
+      "date": "2026-12-13",
+      "selected_on": "2026-12-13",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-9de7abef769a731cc3f8ca48",
+      "path": "culture/culture-9de7abef769a731cc3f8ca48/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Running Animals Belt",
+          "url": "https://clevelandart.org/art/1988.71",
+          "date": "c. 1000 BCE",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "13 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-13",
+      "summary_basis": "Selected 13 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "ea3149d71761f64b889da8e0f40c46df0fbe94c704aa2823ee38a4d4ab8bd4c6",
+      "creator": "Walt Whitman",
+      "creator_origin": "American",
+      "culture_type": "poetry",
+      "deck": "A poem by Walt Whitman.",
+      "excerpt": "AN old man’s thought of School;\nAn old man, gathering youthful memories and blooms, that youth itself cannot.\n\nNow only do I know you!\nO fair auroral skies! O morning dew upon the grass!\n\nAnd these I see—these sparkling eyes,\nThese stores of mystic meaning—these young lives,\nBuilding, equipping, like a fleet of ships—immortal ships!\nSoon to sail out over the measureless seas,\nOn the Soul’s voyage.\n\nOnly a lot of boys and girls?\nOnly the tiresome spelling, writing, ciphering classes?\nOnly a Public School?\n\nAh more—infinitely more;\n(As George Fox rais’d his warning cry, “Is it this pile of brick and\n  mortar—these dead floors, windows, rails—you call the church?\nWhy this is not the church at all—the Church is living, ever living Souls.”)\n\nAnd you, America,\nCast you the real reckoning for your present?\nThe lights and shadows of your future—good or evil?\nTo girlhood, boyhood look—the Teacher and the School.",
+      "headline": "An Old Man’s Thought of School.",
+      "key": "culture:8c0455e568ff99a5434bfc10",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "AN old man’s thought of School;",
+        "An old man, gathering youthful memories and blooms, that youth itself cannot.",
+        "",
+        "Now only do I know you!",
+        "O fair auroral skies! O morning dew upon the grass!",
+        "",
+        "And these I see—these sparkling eyes,",
+        "These stores of mystic meaning—these young lives,",
+        "Building, equipping, like a fleet of ships—immortal ships!",
+        "Soon to sail out over the measureless seas,",
+        "On the Soul’s voyage.",
+        "",
+        "Only a lot of boys and girls?",
+        "Only the tiresome spelling, writing, ciphering classes?",
+        "Only a Public School?",
+        "",
+        "Ah more—infinitely more;",
+        "(As George Fox rais’d his warning cry, “Is it this pile of brick and",
+        "  mortar—these dead floors, windows, rails—you call the church?",
+        "Why this is not the church at all—the Church is living, ever living Souls.”)",
+        "",
+        "And you, America,",
+        "Cast you the real reckoning for your present?",
+        "The lights and shadows of your future—good or evil?",
+        "To girlhood, boyhood look—the Teacher and the School."
+      ],
+      "provenance_id": "poetrydb:Walt Whitman:An Old Man’s Thought of School.",
+      "publisher": "PoetryDB",
+      "rights": {
+        "basis": "Original poem; author died 1892.",
+        "changes": "Verse and line breaks retained.",
+        "label": "Historical public-domain poem",
+        "url": "https://poetrydb.org/index.html"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "8427fa342bea64f4de7ff7a2623ba56fda78e9cff31f5bf22bcb02bb4c0f5a13",
+      "source_locator": "An Old Man’s Thought of School.",
+      "source_url": "https://poetrydb.org/title/An%20Old%20Man%E2%80%99s%20Thought%20of%20School.:abs/lines.text",
+      "translator": "",
+      "work_date": "Before 1892",
+      "date": "2026-12-13",
+      "selected_on": "2026-12-13",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-8c0455e568ff99a5434bfc10",
+      "path": "culture/culture-8c0455e568ff99a5434bfc10/index.html",
+      "sources": [
+        {
+          "publisher": "PoetryDB",
+          "headline": "An Old Man’s Thought of School.",
+          "url": "https://poetrydb.org/title/An%20Old%20Man%E2%80%99s%20Thought%20of%20School.:abs/lines.text",
+          "date": "Before 1892",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "13 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-13",
+      "summary_basis": "Selected 13 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "AN old man’s thought of School;\nAn old man, gathering youthful memories and blooms, that youth itself cannot.\n\nNow only do I know you!\nO fair auroral skies! O morning dew upon the grass!\n\nAnd these I see—these sparkling eyes,\nThese stores of mystic meaning—these young lives,\nBuilding, equipping, like a fleet of ships—immortal ships!\nSoon to sail out over the measureless seas,\nOn the Soul’s voyage.\n\nOnly a lot of boys and girls?\nOnly the tiresome spelling, writing, ciphering classes?\nOnly a Public School?\n\nAh more—infinitely more;\n(As George Fox rais’d his warning cry, “Is it this pile of brick and\n  mortar—these dead floors, windows, rails—you call the church?\nWhy this is not the church at all—the Church is living, ever living Souls.”)\n\nAnd you, America,\nCast you the real reckoning for your present?\nThe lights and shadows of your future—good or evil?\nTo girlhood, boyhood look—the Teacher and the School.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "The Madman",
+      "content_fingerprint": "9d0f8ff75763467c1f0079a6b2b5f1e5b1f242722859bdbd2920e980e341f7a6",
+      "creator": "Kahlil Gibran",
+      "creator_origin": "Lebanese–American",
+      "culture_type": "text",
+      "deck": "A passage from The Madman.",
+      "excerpt": "All these things, O God, are conceived with forethought, born with determination, nursed with exactness, governed by rules, directed by reason, and then slain and buried after a prescribed method. And even their silent graves that lie within the human soul are marked and numbered.",
+      "headline": "The Madman · a short reading",
+      "key": "culture:7b7660c6723deaf3f730aa7c",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:5616:passage:9d0f8ff75763467c1f0079a6b2b5f1e5b1f242722859bdbd2920e980e341f7a6",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 1931. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/5616"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "1323c30d086bdcffe136e37baecb86d15718c773239ad3a50ef05ef63bbafcbc",
+      "source_locator": "By Kahlil Gibran; paragraph 285 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/5616",
+      "translator": "",
+      "work_date": "1918",
+      "date": "2026-12-13",
+      "selected_on": "2026-12-13",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-7b7660c6723deaf3f730aa7c",
+      "path": "culture/culture-7b7660c6723deaf3f730aa7c/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "The Madman · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/5616",
+          "date": "1918",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "13 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-13",
+      "summary_basis": "Selected 13 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "All these things, O God, are conceived with forethought, born with determination, nursed with exactness, governed by rules, directed by reason, and then slain and buried after a prescribed method. And even their silent graves that lie within the human soul are marked and numbered.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Stray Birds",
+      "content_fingerprint": "9debcdb37e4a57933b61bb1452633019470a2e5db1e944cf94925c4318ccdf09",
+      "creator": "Rabindranath Tagore",
+      "creator_origin": "Indian · Bengali",
+      "culture_type": "quote",
+      "deck": "From Stray Birds. Translation by Rabindranath Tagore.",
+      "excerpt": "My heart, with its lapping waves of song, longs to caress this green world of the sunny day.",
+      "headline": "My heart, with its lapping waves of song, longs to caress this green world of the sunny day.",
+      "key": "culture:2519634f3cf563b3431bac16",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:6524:quote:9debcdb37e4a57933b61bb1452633019470a2e5db1e944cf94925c4318ccdf09",
+      "publisher": "Project Gutenberg",
+      "quote_context": "My heart, with its lapping waves of song, longs to caress this green world of the sunny day.",
+      "rights": {
+        "basis": "Author died 1941. Translator: Rabindranath Tagore, died 1941. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/6524"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "d4824bf4fc12bbe9b854f8d53d6d004a465e20e89fdf0c3cee22a1fd10c60074",
+      "source_locator": "1; paragraph 273 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/6524",
+      "translator": "Rabindranath Tagore",
+      "work_date": "1916",
+      "date": "2026-12-13",
+      "selected_on": "2026-12-13",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-2519634f3cf563b3431bac16",
+      "path": "culture/culture-2519634f3cf563b3431bac16/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "My heart, with its lapping waves of song, longs to caress this green world of the sunny day.",
+          "url": "https://www.gutenberg.org/ebooks/6524",
+          "date": "1916",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "13 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-13",
+      "summary_basis": "Selected 13 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "My heart, with its lapping waves of song, longs to caress this green world of the sunny day.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "My heart, with its lapping waves of song, longs to caress this green world of the sunny day.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "book_title": "Tao Te Ching",
       "content_fingerprint": "f75e17c41f45328e835f4e49d729266db116fd7ac86d0a888832ff02c46c3bbb",
       "creator": "Laozi (traditional attribution)",
