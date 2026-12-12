@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-12T08:19:23+00:00",
-  "last_checked_at": "2026-12-12T08:38:14.596489+00:00",
+  "monitor_as_of": "2026-12-12T10:19:02.509806+00:00",
+  "last_checked_at": "2026-12-12T10:23:17.472516+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5818,19 +5818,6 @@
       "body_paragraphs": [],
       "input_fingerprint": "3d5b74f8f620ee25296ec26ac07f0d8cf3bdd54667000f0bda2133afa7125b65"
     },
-    "8e13621aa943ba4113c5": {
-      "id": "8e13621aa943ba4113c5",
-      "country": "Malta",
-      "country_code": "MT",
-      "url": "https://departmentofinformation.gov.mt/press-release/2026/pr262144",
-      "date": "2026-12-11",
-      "headline": "Malta PM Links Education Investment to Future Advances in AI",
-      "page_headline": "Malta PM Links Education Investment to Future Advances in AI",
-      "summary": "At the Kerċem Primary School inauguration, Prime Minister Robert Abela cited future advances in technology and AI among realities that decisions under Malta Vision 2050 must address. The release reports no specific AI policy or project.",
-      "ai_announcement_evidence_quote": "These include the reality of advances in technology and artificial intelligence (AI).",
-      "body_paragraphs": [],
-      "input_fingerprint": "541f45d9f91c0f6446a11050e93dbeda2311d6f1b88b692a8e87fc36c685e663"
-    },
     "2bec86d4f3849964dfd0": {
       "id": "2bec86d4f3849964dfd0",
       "country": "Monaco",
@@ -5853,9 +5840,9 @@
       "headline": "Portugal’s proposed defense strategy calls for integrating AI into military capabilities planning",
       "page_headline": "Portugal’s proposed defense strategy calls for integrating AI into military capabilities planning",
       "summary": "Portugal’s proposed CEDN defense priorities call for integrating autonomous weapons systems and AI into military capabilities planning. The proposal also highlights AI’s role in a changing battlefield; it was submitted to Parliament to begin revising the 2013 strategy.",
-      "ai_announcement_evidence_quote": "Para este fim, devemos integrar os sistemas de armas autónomos e a IA no planeamento das capacidades. 6.ª Procurar maximizar o retorno do investimento em defesa para a economia nacional.",
+      "ai_announcement_evidence_quote": "Para este fim, devemos integrar os sistemas de armas autónomos e a IA no planeamento das capacidades.",
       "body_paragraphs": [],
-      "input_fingerprint": "202d9fac210603e5abeb445764ec2ddba1801b6ffcb0142da157be8527a1e6d8"
+      "input_fingerprint": "9a7df06749b7c913cc06a98564934b3ed4d814978ef4dc78830bc604222799ff"
     },
     "409379ccf88e449ab004": {
       "id": "409379ccf88e449ab004",
@@ -5868,7 +5855,7 @@
       "summary": "Iceland’s Minister of Culture, Innovation and Higher Education awarded 2026 media fund grants following the allocation committee’s recommendation. Funded projects include an AI question interface for company and property data, AI-assisted investigative research, and AI models for subscription and content recommendations.",
       "ai_announcement_evidence_quote": "An AI-powered question interface will let users ask questions in Icelandic and receive answers with source references.",
       "body_paragraphs": [],
-      "input_fingerprint": "5e63e0a131d23213da779bd3e74499a64233cbe28abbcde5a14ddf247ce81fc5"
+      "input_fingerprint": "de17c0a0e113fec63cba3a9327c2bddf73c46aa91c0ce3e252a393435663668e"
     }
   },
   "checked": {
@@ -6317,10 +6304,9 @@
     "54138ed586b17bf4b473": "25d1601306532ea50823d7fb7e4005c7df03bf32e98e742bd509d94016805da6",
     "bf904c165ae66d5622f6": "cc13ee3bdad8d4bf1b19cbdf5bbbcf03b26600ba08e86e8a296a8e4db61b81bc",
     "a15efdc9b09b5459ddf1": "3d5b74f8f620ee25296ec26ac07f0d8cf3bdd54667000f0bda2133afa7125b65",
-    "8e13621aa943ba4113c5": "541f45d9f91c0f6446a11050e93dbeda2311d6f1b88b692a8e87fc36c685e663",
     "2bec86d4f3849964dfd0": "95a9fb220f5906c72eed79d0c019017d592476541e81de4e457fd291d1bd0b31",
-    "5e2a87c99cf214fcece5": "202d9fac210603e5abeb445764ec2ddba1801b6ffcb0142da157be8527a1e6d8",
-    "409379ccf88e449ab004": "5e63e0a131d23213da779bd3e74499a64233cbe28abbcde5a14ddf247ce81fc5"
+    "5e2a87c99cf214fcece5": "9a7df06749b7c913cc06a98564934b3ed4d814978ef4dc78830bc604222799ff",
+    "409379ccf88e449ab004": "de17c0a0e113fec63cba3a9327c2bddf73c46aa91c0ce3e252a393435663668e"
   },
   "retry": {},
   "pending": 0,
