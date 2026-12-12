@@ -1,8 +1,8 @@
 {
   "schema_version": "aieo_research_public_v1",
-  "period_start": "2026-12-05",
-  "period_end": "2026-12-11",
-  "generated_at": "2026-12-11T14:32:10.114085+00:00",
+  "period_start": "2026-12-06",
+  "period_end": "2026-12-12",
+  "generated_at": "2026-12-12T05:55:34.488169+00:00",
   "papers": [
     {
       "key": "paper:ec6dc31e1474fc7b560ac070",
@@ -19,8 +19,15 @@
         "Dong In Kim",
         "Merouane Debbah"
       ],
-      "institutions": [],
-      "affiliation_checked_at": "2026-12-11T14:31:49.806248+00:00",
+      "institutions": [
+        "Singapore University of Technology and Design",
+        "Queen's University Belfast",
+        "Princeton University",
+        "Sungkyunkwan University",
+        "Khalifa University of Science and Technology"
+      ],
+      "affiliation_source_url": "https://openalex.org/W7103998695",
+      "affiliation_checked_at": "2026-12-12T05:54:09.699999+00:00",
       "publisher": "PNAS",
       "source": "pnas",
       "research_label": "Journal article",
@@ -43,7 +50,7 @@
       "pmc_reader_version": 1,
       "summary_status": "full_text_required",
       "full_text_status": "pdf_unavailable",
-      "full_text_retry_after": "2026-12-18"
+      "full_text_retry_after": "2026-12-19"
     },
     {
       "key": "paper:920e9f7ff8ddcb6325d67fd7",
@@ -68,10 +75,10 @@
         "Christoph Gorgulla"
       ],
       "institutions": [],
-      "affiliation_checked_at": "2026-12-11T14:31:49.806248+00:00",
-      "affiliation_fallback_checked_at": "2026-12-11T14:31:49.806248+00:00",
+      "affiliation_checked_at": "2026-12-12T05:54:09.699999+00:00",
+      "affiliation_fallback_checked_at": "2026-12-12T05:54:09.699999+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-11T14:31:49.806248+00:00",
+      "source_verified_at": "2026-12-12T05:54:09.699999+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -128,7 +135,7 @@
       "affiliation_checked_at": "2026-12-11T05:54:08.007873+00:00",
       "affiliation_fallback_checked_at": "2026-12-11T05:54:08.007873+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-11T14:31:49.806248+00:00",
+      "source_verified_at": "2026-12-12T05:54:09.699999+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -188,7 +195,7 @@
       "affiliation_checked_at": "2026-12-11T05:54:08.007873+00:00",
       "affiliation_fallback_checked_at": "2026-12-11T05:54:08.007873+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-11T14:31:49.806248+00:00",
+      "source_verified_at": "2026-12-12T05:54:09.699999+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -250,7 +257,7 @@
       "affiliation_checked_at": "2026-12-11T05:54:08.007873+00:00",
       "affiliation_fallback_checked_at": "2026-12-11T05:54:08.007873+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-11T14:31:49.806248+00:00",
+      "source_verified_at": "2026-12-12T05:54:09.699999+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -305,7 +312,7 @@
       "affiliation_checked_at": "2026-12-11T05:54:08.007873+00:00",
       "affiliation_fallback_checked_at": "2026-12-11T05:54:08.007873+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-11T14:31:49.806248+00:00",
+      "source_verified_at": "2026-12-12T05:54:09.699999+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -386,7 +393,7 @@
       "affiliation_checked_at": "2026-12-11T05:54:08.007873+00:00",
       "affiliation_fallback_checked_at": "2026-12-11T05:54:08.007873+00:00",
       "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
-      "source_verified_at": "2026-12-11T14:31:49.806248+00:00",
+      "source_verified_at": "2026-12-12T05:54:09.699999+00:00",
       "publisher": "arXiv",
       "source": "arxiv",
       "research_label": "Preprint",
@@ -1415,7 +1422,7 @@
       "date": "2026-12-07",
       "authors": [],
       "institutions": [],
-      "affiliation_checked_at": "2026-12-11T14:31:49.806248+00:00",
+      "affiliation_checked_at": "2026-12-12T05:54:09.699999+00:00",
       "publisher": "PNAS",
       "source": "pnas",
       "research_label": "Journal article",
@@ -1438,7 +1445,7 @@
       "pmc_reader_version": 1,
       "summary_status": "full_text_required",
       "full_text_status": "pdf_unavailable",
-      "full_text_retry_after": "2026-12-18"
+      "full_text_retry_after": "2026-12-19"
     },
     {
       "key": "paper:3ba3353a90eb18e6f7a730fd",
