@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-12T10:19:02.509806+00:00",
-  "last_checked_at": "2026-12-12T10:23:17.472516+00:00",
+  "monitor_as_of": "2026-12-12T14:00:00+00:00",
+  "last_checked_at": "2026-12-12T14:23:30.716828+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5856,6 +5856,45 @@
       "ai_announcement_evidence_quote": "An AI-powered question interface will let users ask questions in Icelandic and receive answers with source references.",
       "body_paragraphs": [],
       "input_fingerprint": "de17c0a0e113fec63cba3a9327c2bddf73c46aa91c0ce3e252a393435663668e"
+    },
+    "9a28f517452ab1f72ceb": {
+      "id": "9a28f517452ab1f72ceb",
+      "country": "Malta",
+      "country_code": "MT",
+      "url": "https://departmentofinformation.gov.mt/press-release/2026/pr262148",
+      "date": "2026-12-12",
+      "headline": "Malta Government Plans Public-Service Reengineering, Including AI Use",
+      "page_headline": "Malta Government Plans Public-Service Reengineering, Including AI Use",
+      "summary": "The Head of the Secretariat announced that the Government plans a business process reengineering exercise across government to simplify and digitalise public services, including through the use of artificial intelligence.",
+      "ai_announcement_evidence_quote": "The Head of the Secretariat announced that the Government will undertake a business process reengineering exercise in various areas of government, which should lead to the simplification and digitalisation of a number of public services, including through the use of artificial intelligence.",
+      "body_paragraphs": [],
+      "input_fingerprint": "8e1030936e0b42d68a65087773b16d324daf61c7057ab97d40be1d7da606d69c"
+    },
+    "4d4c02f791ce562f3ccb": {
+      "id": "4d4c02f791ce562f3ccb",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/12/content_WS6b1d322bc6d00ca5f9a0edab.html",
+      "date": "2026-12-12",
+      "headline": "China’s NHSA to Explore AI Checks of Medical Test Results",
+      "page_headline": "China’s NHSA to Explore AI Checks of Medical Test Results",
+      "summary": "China’s National Healthcare Security Administration said it will explore using artificial intelligence to check the authenticity of medical imaging, pathology, genetic testing and other examination and test results.",
+      "ai_announcement_evidence_quote": "The NHSA will conduct nationwide inspections of designated medical institutions with exceptionally high out-of-pocket payment rates and explore the use of artificial intelligence to check the authenticity of medical imaging, pathology, genetic testing and other examination and test results.",
+      "body_paragraphs": [],
+      "input_fingerprint": "305150d1670843e4da77bcfb4eb917286fe7aa9ee51088ce68c956415eeb2cfd"
+    },
+    "770121764e56088ecc0e": {
+      "id": "770121764e56088ecc0e",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/12/content_WS6b1d31fec6d00ca5f9a0eda9.html",
+      "date": "2026-12-12",
+      "headline": "China plan proposes prudent AI use in family education",
+      "page_headline": "China plan proposes prudent AI use in family education",
+      "summary": "China’s 2026–2030 family education plan proposes diverse settings and encourages prudent use of artificial intelligence in the field; it does not report implementation.",
+      "ai_announcement_evidence_quote": "The plan proposes the creation of diverse settings for family education, and encourages the prudent use of artificial intelligence in the field.",
+      "body_paragraphs": [],
+      "input_fingerprint": "4941307cb310b666b5fca5c03d5f0a5c7ae6c011e9901d68901095e0c9783745"
     }
   },
   "checked": {
@@ -6306,7 +6345,10 @@
     "a15efdc9b09b5459ddf1": "3d5b74f8f620ee25296ec26ac07f0d8cf3bdd54667000f0bda2133afa7125b65",
     "2bec86d4f3849964dfd0": "95a9fb220f5906c72eed79d0c019017d592476541e81de4e457fd291d1bd0b31",
     "5e2a87c99cf214fcece5": "9a7df06749b7c913cc06a98564934b3ed4d814978ef4dc78830bc604222799ff",
-    "409379ccf88e449ab004": "de17c0a0e113fec63cba3a9327c2bddf73c46aa91c0ce3e252a393435663668e"
+    "409379ccf88e449ab004": "de17c0a0e113fec63cba3a9327c2bddf73c46aa91c0ce3e252a393435663668e",
+    "9a28f517452ab1f72ceb": "8e1030936e0b42d68a65087773b16d324daf61c7057ab97d40be1d7da606d69c",
+    "4d4c02f791ce562f3ccb": "305150d1670843e4da77bcfb4eb917286fe7aa9ee51088ce68c956415eeb2cfd",
+    "770121764e56088ecc0e": "4941307cb310b666b5fca5c03d5f0a5c7ae6c011e9901d68901095e0c9783745"
   },
   "retry": {},
   "pending": 0,
