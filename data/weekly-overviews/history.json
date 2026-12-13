@@ -3,6 +3,133 @@
   "overviews": [
     {
       "schema_version": "aieo_weekly_overview_v1",
+      "release_id": "2026-W50",
+      "period_start": "2026-12-07",
+      "period_end": "2026-12-13",
+      "display_date": "2026-12-13",
+      "path": "week-from-above/2026-w50/index.html",
+      "markets": {
+        "kind": "markets",
+        "eyebrow": "THE WEEK FROM ABOVE",
+        "title": "The weekly news review is being prepared",
+        "deck": "The review will appear when its sources and editorial checks are complete.",
+        "summary": "",
+        "scope_note": "",
+        "word_count": 0,
+        "reading_minutes": 1,
+        "image_path": "assets/weekly-overviews/east-fork-toklat.jpg",
+        "image_alt": "The East Fork of the Toklat River flowing through a wide mountain valley in Denali National Park and Preserve",
+        "image_caption": "East Fork of the Toklat River, Denali National Park and Preserve",
+        "image_credit": "NPS Photo / Tim Rains",
+        "image_source_url": "https://npgallery.nps.gov/AssetDetail/e6ee57ae-3522-4861-8d29-db16ab53d0bb",
+        "image_rights": "Public domain · Full Granting Rights",
+        "entries": [
+          {
+            "code": "CN",
+            "name": "China",
+            "count": 25,
+            "topic": "Work And Skills",
+            "sentence": "China: the discovery stream centred most often on work and skills, including “China’s Economic Work Meeting Calls for Tracking AI’s Effects on Jobs.”",
+            "story": {
+              "headline": "China’s Economic Work Meeting Calls for Tracking AI’s Effects on Jobs",
+              "path": "story/development-fd43b0c2-655c-42d6-9ed6-792c91d5ecfb/index.html",
+              "publisher": "finance.eastmoney.com",
+              "source_url": "https://finance.eastmoney.com/a/202612113953847613.html"
+            }
+          },
+          {
+            "code": "US",
+            "name": "United States",
+            "count": 17,
+            "topic": "Rules And Rights",
+            "sentence": "United States: the discovery stream centred most often on rules and rights, including “Over 50 Education Groups Ask Google for Search Without AI.”",
+            "story": {
+              "headline": "Over 50 Education Groups Ask Google for Search Without AI",
+              "path": "story/over-50-education-groups-ask-google-without-ai/index.html",
+              "publisher": "Education Week",
+              "source_url": "https://www.edweek.org/technology/google-ai-policy-has-eroded-trust-with-k-12-schools-more-than-50-education-groups-argue/2026/12"
+            }
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "count": 13,
+            "topic": "Rules And Rights",
+            "sentence": "United Kingdom: rules and rights stood out in the selected coverage; one example was “EU Centre Rules Could Leave Washington Deciding Who Can Use Some….”",
+            "story": {
+              "headline": "EU Centre Rules Could Leave Washington Deciding Who Can Use Some Computers",
+              "path": "story/eu-centre-rules-could-leave-washington-some-computers/index.html",
+              "publisher": "Tomorrow's Affairs",
+              "source_url": "https://tomorrowsaffairs.com/europe-is-building-artificial-intelligence-centres-and-america-will-decide-who-may-use-them"
+            }
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "count": 10,
+            "topic": "Work And Skills",
+            "sentence": "France: work and skills stood out in the selected coverage; one example was “Éric Toussaint calls for democratic control of AI’s key resources.”",
+            "story": {
+              "headline": "Éric Toussaint calls for democratic control of AI’s key resources",
+              "path": "story/eric-toussaint-calls-democratic-control-ais-key-resources/index.html",
+              "publisher": "Le Club de Mediapart",
+              "source_url": "https://blogs.mediapart.fr/cadtm/blog/111226/pour-une-intelligence-artificielle-au-service-des-biens-communs"
+            }
+          },
+          {
+            "code": "CA",
+            "name": "Canada",
+            "count": 23,
+            "topic": "Rules And Rights",
+            "sentence": "Canada: the discovery stream centred most often on rules and rights, including “Aleteia essay says AI companions may ease loneliness but hold attention.”",
+            "story": {
+              "headline": "Aleteia essay says AI companions may ease loneliness but hold attention",
+              "path": "story/aleteia-essay-ai-companions-may-ease-hold-attention/index.html",
+              "publisher": "Aleteia",
+              "source_url": "https://fr.aleteia.org/2026/12/11/lintelligence-artificielle-ce-faux-ami-de-nos-solitudes"
+            }
+          }
+        ],
+        "active_market_count": 5,
+        "editorial_version": "kedma-weekly-v10",
+        "status": "pending",
+        "prose": [],
+        "papers": [],
+        "pending_reason": "generation_pending",
+        "input_hash": "1a365ff4094bc1c9bb151550f988b06bda8aeb92f7d9da38abb1f02f8b06cb46",
+        "attempts": 0
+      },
+      "research": {
+        "kind": "research",
+        "eyebrow": "THE RESEARCH COMPASS",
+        "title": "The weekly research review is being prepared",
+        "deck": "The review will appear when its sources and editorial checks are complete.",
+        "summary": "",
+        "scope_note": "",
+        "word_count": 0,
+        "reading_minutes": 1,
+        "image_path": "assets/weekly-overviews/milky-way-yellowstone.jpg",
+        "image_alt": "The Milky Way and stars reflected on a backcountry lake in Yellowstone National Park",
+        "image_caption": "Milky Way reflected over a backcountry lake, Yellowstone National Park",
+        "image_credit": "Neal Herbert / NPS",
+        "image_source_url": "https://npgallery.nps.gov/AssetDetail/2ef91b9f-ad6d-4c60-9a57-d2386724aeb7",
+        "image_rights": "Public domain · Full Granting Rights",
+        "papers": [],
+        "paper_count": 26,
+        "affiliation_verified_count": 20,
+        "editorial_version": "kedma-weekly-v10",
+        "status": "pending",
+        "prose": [],
+        "pending_reason": "generation_pending",
+        "input_hash": "2313d166b949dfa4f18469faa176e22e71b04002360fa2427debd033aa6be696",
+        "attempts": 0
+      },
+      "editorial_version": "kedma-weekly-v10",
+      "editorial_status": "pending",
+      "content_sha256": "e68a410e2a7dcd6b95ab2659a9939086aa6a694485834d4a27352503bad6f267"
+    },
+    {
+      "schema_version": "aieo_weekly_overview_v1",
       "release_id": "2026-W49",
       "period_start": "2026-11-30",
       "period_end": "2026-12-06",
