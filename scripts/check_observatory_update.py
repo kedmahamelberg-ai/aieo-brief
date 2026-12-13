@@ -16,8 +16,15 @@ from news_reading import prepare_display as prepare_news_display
 
 
 def expected_period(now=None):
-    today = (now or datetime.now(ZoneInfo('Europe/Amsterdam'))).date()
-    end = today - timedelta(days=today.weekday() + 1)
+    zone = ZoneInfo('Europe/Amsterdam')
+    current = now or datetime.now(zone)
+    if current.tzinfo is None:
+        current = current.replace(tzinfo=zone)
+    local = current.astimezone(zone)
+    today = local.date()
+    # Match the upstream Sunday 16:00 collection cutoff in both Dutch seasons.
+    days_back = 0 if today.weekday() == 6 and local.hour >= 16 else today.weekday() + 1
+    end = today - timedelta(days=days_back)
     return (end - timedelta(days=6)).isoformat(), end.isoformat()
 
 
@@ -200,7 +207,7 @@ def main():
                          f"{'Daily calendar refresh required.' if daily else 'Daily pages are current.'} "
                          f"**{missing} source-ready news summaries missing**; {'retry due' if retry else 'no retry due now'}.\n")
     if args.require_current and (changed or not current):
-        raise ValueError('The two live websites have not both published the latest complete week. Check the weekly pipeline and Follow Observatory Editions runs.')
+        raise ValueError('The two live websites have not both published the latest collection week. Check the weekly pipeline and Follow Observatory Editions runs.')
 
 
 if __name__ == '__main__':
