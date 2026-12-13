@@ -8653,6 +8653,45 @@
       },
       "output_sha256": "4b0f8f7d0ec30075442bd7f896428d76d4d8ea1cbff2040daeff802ec955b620",
       "policy": "brief-english-display-v1"
+    },
+    "4b3832b10effd53f5613e6bc3fc1509a02d8f6443d5145f3b05256f5f2780ddb": {
+      "english": {
+        "0": "China Daily",
+        "1": "Hangzhou.com.cn",
+        "2": "China Daily"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "0b3910e614dc03a93b8f24b56c33c85d4f1f0870509587d14795d90fddff2066",
+      "policy": "brief-english-display-v1"
+    },
+    "07b19e95c68e239506f964e096bfe2dd0c056d32fb8d262cccc58bac90b7d2f5": {
+      "english": {
+        "0": "Renmin University News Network",
+        "1": "Renmin University News Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "4fa7597476a9a768c02bcfa8325aee639853ad9e39c6534410f5e5a1550566bc",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
