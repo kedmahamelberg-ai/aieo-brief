@@ -8634,6 +8634,25 @@
       },
       "output_sha256": "042a8370acd2d8622dbe89a6325d7b8fb8e94e0711781f9c82852d43e1745b53",
       "policy": "brief-english-display-v1"
+    },
+    "ffc3a91fd9ef10141ccddc7de9306f25b58deccef08efaff18d1543214474010": {
+      "english": {
+        "0": "Cailian Press",
+        "1": "Cailian Press"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "4b0f8f7d0ec30075442bd7f896428d76d4d8ea1cbff2040daeff802ec955b620",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
