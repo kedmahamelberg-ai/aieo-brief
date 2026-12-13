@@ -1,7 +1,7 @@
 {
   "schema_version": "aieo_research_inputs_v1",
-  "period_start": "2026-12-06",
-  "period_end": "2026-12-12",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-13",
   "providers": [
     {
       "source": "arxiv",
@@ -34,7 +34,7 @@
     },
     {
       "key": "paper:920e9f7ff8ddcb6325d67fd7",
-      "status": "not_matched",
+      "status": "matched",
       "source_verified": true,
       "institutions": 0
     },
