@@ -6,7 +6,7 @@ from source_copy_reviews import apply_source_copy_reviews
 from article_access_audit import audit as audit_article_access
 from news_reading import prepare_display as prepare_news_display, EFFECT_LABELS
 from claim_grounding import VERSION as GROUNDING_VERSION
-import argparse, collections, copy, json, os, re, shutil, time
+import argparse, collections, copy, hashlib, json, os, re, shutil, time
 from functools import lru_cache
 from datetime import datetime, timezone, date
 from pathlib import Path
@@ -92,6 +92,34 @@ def prune_unreferenced_culture_photos(site: Path, cards: list[dict], overviews: 
             path.unlink()
             removed += 1
     print(f'Pages culture photos: kept {len(referenced)} referenced files; removed {removed} unused deployment copies')
+
+
+def pin_weekly_images(site: Path, overviews: list[dict]) -> dict[str, str]:
+    """Keep approved weekly art at verified, content-addressed deployment URLs.
+
+    Culture rotates independently of the weekly archive. A dedicated copy keeps
+    old overviews independent of that library and replaces cached failed URLs.
+    Approval records and the artwork bytes remain unchanged.
+    """
+    paths = {}
+    for overview in overviews:
+        for kind in ('markets', 'research'):
+            section = overview.get(kind, {})
+            path = section.get('image_path')
+            if not path or path in paths or section.get('status') != 'ready':
+                continue
+            source = (site / path).resolve()
+            if not source.is_relative_to((site / 'assets').resolve()) or not source.is_file():
+                raise ValueError('Weekly image missing from deployment: ' + path)
+            with Image.open(source) as image:
+                image.load()
+            fingerprint = hashlib.sha256(source.read_bytes()).hexdigest()[:16]
+            relative = f'assets/weekly-overviews/{source.stem}-{fingerprint}{source.suffix}'
+            target = site / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source, target)
+            paths[path] = relative
+    return paths
 
 
 def utc_now(): return datetime.now(timezone.utc).isoformat()
@@ -579,8 +607,10 @@ def main():
     SITE.mkdir();shutil.copytree(ROOT/'assets',SITE/'assets',ignore=shutil.ignore_patterns('placeholder.txt'))
     prune_unreferenced_culture_photos(SITE, allcards, [weekly_overview, *overview_archive])
     optimize_site_photos(SITE)
+    weekly_images = pin_weekly_images(SITE, [weekly_overview, *overview_archive])
     shutil.copyfile(ROOT/'assets/favicon.ico', SITE/'favicon.ico')
     env=Environment(loader=FileSystemLoader(str(ROOT/'templates')),autoescape=select_autoescape(['html']))
+    env.globals['weekly_image'] = lambda path: weekly_images.get(path, path)
     baseurl=config.get('site_url','').rstrip('/')
     if not baseurl and os.environ.get('GITHUB_REPOSITORY'):
         owner,repo=os.environ['GITHUB_REPOSITORY'].split('/',1);baseurl=f'https://{owner}.github.io/{repo}'

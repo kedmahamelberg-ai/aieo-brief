@@ -26,6 +26,7 @@ class WeeklyEngagementTests(unittest.TestCase):
         templates = {name: (ROOT / 'templates' / name).read_text() for name in names}
         templates['base.html'] = '{% block content %}{% endblock %}'
         self.env = Environment(loader=DictLoader(templates), autoescape=True)
+        self.env.globals['weekly_image'] = lambda path: path
 
     @staticmethod
     def section(kind, title):
