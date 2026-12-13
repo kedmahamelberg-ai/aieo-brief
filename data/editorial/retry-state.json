@@ -49,20 +49,28 @@
     "feedback_retry_attempted": true
   },
   "f5fe1ea4b062db9fa9ecf21bc1c7d875a4c4eed7903bfd2d9a19ddce62d522df": {
-    "attempts": 1,
-    "last_attempt": "2026-12-13T17:36:59.531082+00:00",
-    "last_code": "claim_grounding_failed",
-    "stage": "generation"
+    "attempts": 2,
+    "last_attempt": "2026-12-13T18:21:55.636495+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation",
+    "feedback_retry_attempted": true
   },
   "b68bed4f16a7f0a61eb557d60022819f379102956b2836dcf7b44b4717c126d9": {
+    "attempts": 2,
+    "last_attempt": "2026-12-13T18:22:57.964568+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation",
+    "feedback_retry_attempted": true
+  },
+  "ccb1edee76ad20a0c09615355d9239a9b270336b9def65909a3ea66ddc02ea74": {
     "attempts": 1,
-    "last_attempt": "2026-12-13T17:40:48.440436+00:00",
+    "last_attempt": "2026-12-13T18:19:18.666137+00:00",
     "last_code": "source_scope_review_failed",
     "stage": "generation"
   },
-  "1321f349580112fba913aa1d4ead6583d8408f6acb3277edfbdbc5497c2a2ca0": {
+  "12c56f773c1a37089e14888c1b59febee05bcbea3e25babc715b54e8250b5611": {
     "attempts": 1,
-    "last_attempt": "2026-12-13T17:41:53.714956+00:00",
+    "last_attempt": "2026-12-13T18:20:17.525473+00:00",
     "last_code": "source_scope_review_failed",
     "stage": "generation"
   }
