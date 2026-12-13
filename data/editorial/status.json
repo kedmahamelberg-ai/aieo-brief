@@ -8,7 +8,8 @@
     "new_registry": 1,
     "needs_model": 1,
     "needs_rebind": 0,
-    "blocked_rejections": 0,
+    "blocked_rejections": 1,
+    "reviewed_feedback_retries": 1,
     "selected": 1,
     "generated": 0,
     "rebound": 0,
@@ -30,5 +31,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-13T20:56:24.825717+00:00"
+  "updated_at": "2026-12-13T20:58:55.869499+00:00"
 }
