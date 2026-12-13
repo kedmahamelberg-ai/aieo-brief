@@ -110,6 +110,38 @@ class EnglishPublicationTests(unittest.TestCase):
             with patch.object(again,'translate',side_effect=self.translator) as call:
                 self.assertEqual(again.apply(self.row)['english_status'],'translated')
                 self.assertEqual(call.call_count,1)
+    def test_targeted_retry_preserves_other_holds_and_requires_normal_review(self):
+        from english_publication import FAILURE_POLICY
+        eng=EnglishPublication(self.temp.name,True,self.checker)
+        with patch.object(eng,'translate',side_effect=ValueError('Rejected translation')):
+            eng.apply(self.row)
+        target=next(iter(eng.failures))
+        other='b'*64
+        eng.failures[other]=FAILURE_POLICY
+        eng.save()
+        # A different requested key cannot reopen this source's held translation.
+        with patch.dict('os.environ',{'BRIEF_RETRY_FAILED_TRANSLATIONS':'false',
+                                    'BRIEF_RETRY_TRANSLATION_KEYS':other}):
+            with patch.object(eng,'translate',side_effect=AssertionError('No unrelated retry')) as call:
+                self.assertEqual(eng.apply(self.row)['english_status'],'pending')
+                call.assert_not_called()
+        with patch.dict('os.environ',{'BRIEF_RETRY_FAILED_TRANSLATIONS':'false',
+                                    'BRIEF_RETRY_TRANSLATION_KEYS':' '+target+' '}):
+            # Target selection does not turn a rejected review into publication.
+            with patch.object(eng,'translate',side_effect=ValueError('Review still rejects')) as call:
+                self.assertEqual(eng.apply(self.row)['english_status'],'pending')
+                call.assert_called_once()
+            self.assertIn(target,eng.failures)
+            with patch.object(eng,'translate',side_effect=self.translator) as call:
+                self.assertEqual(eng.apply(self.row)['english_status'],'translated')
+                call.assert_called_once()
+            self.assertNotIn(target,eng.failures)
+            self.assertEqual(eng.failures[other],FAILURE_POLICY)
+        # Later builds reuse the accepted reviewed result without another call.
+        again=EnglishPublication(self.temp.name,True,self.checker)
+        with patch.object(again,'translate',side_effect=AssertionError('Use accepted cache')):
+            self.assertEqual(again.apply(self.row)['english_status'],'translated')
+
     def test_nonlatin_detection(self):
         for text in ['人工智能','الذكاء الاصطناعي','исследование','研究']:self.assertTrue(non_latin(text))
         self.assertFalse(non_latin('Français, Portuguese and English'))
