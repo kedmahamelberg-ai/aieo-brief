@@ -216,13 +216,16 @@ class EnglishPublication:
                     entry = {**previous, 'english': translated, 'output_sha256': digest(translated)}
                     self.cache[key] = entry
                     self.save()
+        retry_requested = (os.environ.get('BRIEF_RETRY_FAILED_TRANSLATIONS') == 'true'
+                           or key in {value.strip() for value in
+                                      os.environ.get('BRIEF_RETRY_TRANSLATION_KEYS', '').split(',')})
         if entry:
             self.cached += 1
-        elif self.allow_model and self.failures.get(key) == FAILURE_POLICY and os.environ.get('BRIEF_RETRY_FAILED_TRANSLATIONS') != 'true':
+        elif self.allow_model and self.failures.get(key) == FAILURE_POLICY and not retry_requested:
             self.blocked_retries += 1
         elif (self.allow_model and not self.stopped
               and (self.failures.get(key) != FAILURE_POLICY
-                   or os.environ.get('BRIEF_RETRY_FAILED_TRANSLATIONS') == 'true')):
+                   or retry_requested)):
             try:
                 entry = self.translate(values)
                 self.cache[key] = entry
