@@ -16,6 +16,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 from social_completion import locked_week as completed_week, require_unfinished
+from social_policy import publication_week, four_daily, schedule_errors
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = 'kedmahamelberg-ai/aieo-brief'
@@ -33,7 +34,7 @@ def read(path, default=None):
 
 
 def delivery_plan(state, receipts, today):
-    week = today.strftime('%G-W%V')
+    week = publication_week(today)
     if completed_week(ROOT, week, state):
         return None
     candidates = [(edition, entry) for edition, entry in state.get('editions', {}).items()
@@ -68,7 +69,9 @@ def load_batch(folder, plan):
             or batch.get('editorial_review_required') is not True
             or ready.get('editorial_review_required') is not True
             or batch.get('approval_phrase') != 'APPROVE SOCIAL WEEK ' + plan['publication_week']
-            or len(batch.get('topics', [])) != 15 or len(batch.get('items', [])) != 60
+            or len(batch.get('topics', [])) != (28 if four_daily(batch.get('source_edition', '')) else 15)
+            or len(batch.get('items', [])) != (112 if four_daily(batch.get('source_edition', '')) else 60)
+            or schedule_errors(batch)
             or any(item.get('status') != STATUS for item in batch['items'])):
         raise ValueError('Only the complete, matching, unapproved batch can be emailed')
     return batch, hashlib.sha256(raw).hexdigest()
@@ -135,6 +138,12 @@ def review_html(batch, folder, artifact_url, *, image_mode='data', review_url=''
                       '<h2>' + esc(topic['headline']) + '</h2>',
                       '<a href="https://brief.hamelberg-ai.com/' + esc(topic['path'], quote=True) + '">Read the Brief article</a>'])
         parts.extend(post_preview(item, images) for item in rows)
+        linkedin = next(item for item in rows if item['platform'] == 'linkedin')
+        if linkedin.get('linkedin_mentions'):
+            parts.append('<h3>Verified LinkedIn mention targets</h3><p>After approval, select these exact identities in the native mention picker after the hashtags. Typed @text alone is not an active tag.</p><ul>')
+            for target in linkedin['linkedin_mentions']:
+                parts.append('<li><a href="' + esc(target['profile_url'], quote=True) + '">' + esc(target['name']) + '</a> · verified ' + esc(target['verified_on']) + ' · ' + esc(target['identity_evidence']) + '</li>')
+            parts.append('</ul>')
         parts.append('<h3>Instagram / Facebook Story frames</h3><div class="media">')
         for number, relative in enumerate(instagram['story']['frames'], 1):
             parts.append('<figure><img alt="Story frame ' + str(number) + '" src="' + images[relative] + '"><figcaption>Story frame ' + str(number) + '</figcaption></figure>')
@@ -155,7 +164,7 @@ def email_content(batch, folder, artifact_url, review_url=''):
     has_photos = any(item.get('photo_rights') for item in batch['items'])
     body = ['<h1>The Brief social approval batch ' + esc(batch['publishing_week']) + '</h1>',
             '<p><strong>DRAFT · NOT APPROVED · DO NOT PUBLISH</strong></p>',
-            '<p>14 News selections, 1 Research selection, 60 platform drafts, Story frames and the weekly Substack Post.</p>',
+            f'<p>{len(batch["topics"])} posting slots, {len(batch["items"])} platform drafts, Story frames and the weekly Substack Post.</p>',
             '<p>Coverage: ' + esc(batch['source_dates']) + '. All times Europe/Amsterdam.</p>',
             '<p>Open the attached BATCH_REVIEW.html for captions, carousel images, Story frames and evidence' + (', including photo credits' if has_photos else '') + '. The Markdown copy is also attached.</p>',
             '<p><a href="' + esc(artifact_url, quote=True) + '">Download the complete batch and full-resolution media</a></p><ul>']
@@ -261,7 +270,7 @@ def main():
         return
     state = read(ROOT / 'data/social-production/state.json', {})
     receipts = read(RECEIPTS, {'weeks': {}})
-    plan = delivery_plan(state, {} if args.action == 'preview' else receipts, datetime.now(ZONE).date())
+    plan = delivery_plan(state, {} if args.action == 'preview' else receipts, datetime.now(ZONE))
     if args.action == 'plan':
         if os.environ.get('GITHUB_OUTPUT'):
             with open(os.environ['GITHUB_OUTPUT'], 'a') as output:

@@ -17,6 +17,8 @@ from pathlib import Path
 from urllib.parse import urlencode, urlparse
 from zoneinfo import ZoneInfo
 from social_completion import locked_week as completed_week, require_unfinished
+from social_policy import four_daily, news_count, news_slots, publication_week, POLICY_VERSION, DAILY_TIMES
+from social_linkedin import mentions_for
 
 ROOT = Path(__file__).resolve().parents[1]
 ZONE = ZoneInfo('Europe/Amsterdam')
@@ -83,8 +85,12 @@ def edition(items):
 
 def due(items, state, today):
     release, start, end, monday, news = edition(items)
-    if end >= today:
+    now = today if isinstance(today, datetime) else None
+    today = now.astimezone(ZONE).date() if now else today
+    if end >= today and not (four_daily(release) and end == today and now and now.astimezone(ZONE).hour >= 16):
         raise ValueError('Coverage period has not ended')
+    if now and monday.strftime('%G-W%V') != publication_week(now):
+        return False, release
     # Never catch up an obsolete edition as if it were this week's content.
     if today >= monday + timedelta(days=7):
         return False, release
@@ -155,20 +161,23 @@ def topic_plan(items, monday, news):
         if row['path'] in excluded and excluded[row['path']] not in [source['url'] for source in row.get('sources', [])]:
             raise ValueError('Social exclusion source changed: ' + row['path'])
     selected_news = set(audit.get('selected_news', []))
-    if selected_news and len(selected_news) != 14:
-        raise ValueError('A frozen social News selection must contain fourteen distinct paths')
+    required_news = news_count(release)
+    if selected_news and len(selected_news) != required_news:
+        raise ValueError('A frozen social News selection must contain the required number of distinct paths')
     eligible = [row for row in news if row['path'] not in excluded and row.get('claim_status') != 'opinion'
                 and (not selected_news or row['path'] in selected_news)]
     if selected_news and selected_news != {row['path'] for row in eligible}:
         raise ValueError('A frozen social News selection is unavailable or was excluded by a source audit')
-    target = {k: 3 for k in COUNTRIES}
-    target[list(COUNTRIES)[monday.isocalendar().week % 5]] = 2
+    target = {k: required_news // 5 for k in COUNTRIES}
+    for offset in range(required_news % 5):
+        target[list(COUNTRIES)[(monday.isocalendar().week + offset) % 5]] += 1
     pools = {}
     for market in COUNTRIES:
         pools[market] = [i for i in eligible if market in verified_markets(i) and i.get('what_happened') and i.get('body_paragraphs') and i.get('sources') and not any('_localized_' in str(p) for p in i.get('body_paragraphs', []))]
         pools[market].sort(key=lambda i: (not i.get('has_editorial'), -date.fromisoformat(i['date']).toordinal(), i['path']))
     topics, used, counts, previous = [], set(), Counter(), None
-    for n in range(14):
+    slots = news_slots(monday, release)
+    for n in range(required_news):
         available = [m for m in COUNTRIES if counts[m] < target[m] and any(a['path'] not in used for a in pools[m])]
         if available:
             market = min(available, key=lambda m: (m == previous, counts[m], list(COUNTRIES).index(m)))
@@ -179,10 +188,10 @@ def topic_plan(items, monday, news):
                          and not any('_localized_' in str(p) for p in i['body_paragraphs'])]
             remaining.sort(key=lambda i: (-date.fromisoformat(i['date']).toordinal(), i['path']))
             if not remaining:
-                raise ValueError('Fewer than fourteen distinct source-backed news stories are ready')
+                raise ValueError('Too few distinct source-backed news stories are ready')
             market, a = 'GLOBAL', remaining[0]
         used.add(a['path']); counts[market] += 1; previous = market
-        day = monday + timedelta(days=n // 2); hour = '10:00' if n % 2 == 0 else '18:00'
+        day, hour = slots[n]
         ident = day.strftime('%a').upper() + hour[:2] + '_' + market + '_' + hashlib.sha256(a['path'].encode()).hexdigest()[:8].upper()
         subject_tag = {'acr-2026-ai-boosts-ultrasound-rheumatology-clinician-oversight': '#HealthAI',
                        'ai-already-factor-le-mans-according-teams-experts': '#MotorsportAI'}.get(a.get('slug'), SUBJECT_TAGS.get(a.get('topic'), '#AIApplications'))
@@ -193,12 +202,16 @@ def topic_plan(items, monday, news):
     if not research:
         raise ValueError('No current source-backed Research item')
     a = max(research, key=lambda i: (i['date'], i['path']))
-    topics.append({'id': 'WED06_RESEARCH', 'date': str(monday + timedelta(days=2)), 'time': '06:00', 'kind': 'Research', 'country': '', 'market': '', 'path': a['path'], 'headline': clean(a['headline']), 'hook': clean(a.get('deck') or a['headline']), 'fact': clean(a['what_happened']), 'tags': ['#TheBrief', '#AIResearch', '#ResearchCommunity'], 'second_subject_tag': '#MachineLearning', 'evidence': clean(a.get('research_label', 'Research')) + ', ' + clean(a.get('summary_basis', 'Evidence scope requires review')), 'source_urls': [s['url'] for s in a['sources']], 'source_limitation': a.get('limitation', ''), 'substack_lead': 'The research selection examines the evidence behind the result.'})
+    topics.append({'id': 'WED12_RESEARCH' if four_daily(release) else 'WED06_RESEARCH', 'date': str(monday + timedelta(days=2)), 'time': '12:00' if four_daily(release) else '06:00', 'kind': 'Research', 'country': '', 'market': '', 'path': a['path'], 'headline': clean(a['headline']), 'hook': clean(a.get('deck') or a['headline']), 'fact': clean(a['what_happened']), 'tags': ['#TheBrief', '#AIResearch', '#ResearchCommunity'], 'second_subject_tag': '#MachineLearning', 'evidence': clean(a.get('research_label', 'Research')) + ', ' + clean(a.get('summary_basis', 'Evidence scope requires review')), 'source_urls': [s['url'] for s in a['sources']], 'source_limitation': a.get('limitation', ''), 'substack_lead': 'The research selection examines the evidence behind the result.'})
     for override in audit.get('research_overrides', []):
         if override['path'] == a['path']:
             if override['source_url'] not in topics[-1]['source_urls']:
                 raise ValueError('Social research override source changed')
             topics[-1].update(override['after'])
+    if four_daily(release):
+        for topic in topics:
+            if not topic['hook'].rstrip().endswith('?'):
+                topic['hook'] = ('What is the evidence behind this AI research?' if topic['kind'] == 'Research' else 'How could this AI development affect people?')
     return sorted(topics, key=lambda t: (t['date'], t['time']))
 
 
@@ -255,6 +268,32 @@ def verified_camera_date(page, release):
     return str(taken) if taken <= datetime.now(ZONE).date() else None
 
 
+def visual_searches(topic):
+    material = (topic.get('headline', '') + ' ' + topic.get('fact', '')).lower()
+    if re.search(r'hospital|health|medical|doctor|colon', material):
+        return [('people', 'medical staff'), ('people', 'doctors training'), ('metaphor', 'helping hands')]
+    if re.search(r'university|school|education|training|course|teach', material):
+        return [('people', 'students classroom'), ('people', 'people workshop'), ('metaphor', 'open book')]
+    if re.search(r'book|author|copyright', material):
+        return [('people', 'people library'), ('people', 'people reading'), ('metaphor', 'books library')]
+    if re.search(r'research|science|model', material):
+        return [('people', 'scientists laboratory'), ('people', 'people computer'), ('metaphor', 'puzzle pieces')]
+    if re.search(r'work|business|company|budget', material):
+        return [('people', 'people office'), ('people', 'people meeting'), ('metaphor', 'bridge')]
+    return [('people', 'people discussion'), ('people', 'people meeting'), ('metaphor', 'crossroads'), ('metaphor', 'bridge')]
+
+
+def illustrative_candidate(page, visual_type):
+    """People may illustrate a topic, without being passed off as its subjects."""
+    meta = page.get('imageinfo', [{}])[0].get('extmetadata', {})
+    text = clean(page.get('title', '') + ' ' + str(meta.get('ImageDescription', {}).get('value', '')))
+    if re.search(r'\b(?:painting|drawing|engraving|illustration|portrait|headshot|selfie|wildfire|earthquake|war|funeral|memorial|protest|encampment|actress|actor|awards?)\b|sexual violence|gender.based violence', text, re.I):
+        return False
+    pattern = (r'people|persons?|men|women|students?|doctors?|staff|scientists?|researchers?|meeting|workshop|classroom|discussion|reading'
+               if visual_type == 'people' else r'bridge|crossroads|path|hands|books?|puzzle')
+    return bool(re.search(r'\b(?:' + pattern + r')\b', text, re.I))
+
+
 def new_photos(topics, history, output, release):
     """Use topic-scoped Commons photographs with permanent duplicate history."""
     old_urls = set(history.get('source_urls', [])); old_hashes = set(history.get('sha256', []))
@@ -275,14 +314,18 @@ def new_photos(topics, history, output, release):
     for topic in selected:
         market = topic['market']
         scope = scoped.get(topic['path'], {})
-        searches = scope.get('queries') or [query+' incategory:CC-Zero' for query in SCENE_SEARCHES[market]]
+        modern = four_daily(release)
+        visual_queries = visual_searches(topic) if modern and not scope else []
+        searches = scope.get('queries') or [query+' incategory:CC-Zero' for _, query in visual_queries] or [query+' incategory:CC-Zero' for query in SCENE_SEARCHES[market]]
+        visual_types = {query+' incategory:CC-Zero': kind for kind, query in visual_queries}
         # A New York or London filename need not spell out its country's name.
         # Keep the country/place check aligned with the scene metadata gate.
-        pattern = scope.get('title_pattern') or (r'skyline|cityscape|landscape' if market == 'GLOBAL' else r'\b(?:'+SCENE_PLACES[market]+r')\b')
+        pattern = scope.get('title_pattern') or (r'.' if modern else (r'skyline|cityscape|landscape' if market == 'GLOBAL' else r'\b(?:'+SCENE_PLACES[market]+r')\b'))
         lookups = [('file', name) for name in scope.get('preferred_files', [])]
         if not scope.get('only_preferred'):
             lookups += [('search', query) for query in searches]
         for lookup_kind, query in lookups:
+            visual_type = scope.get('visual_type') or visual_types.get(query)
             params = dict(action='query', prop='imageinfo', iiprop='url|size|mime|extmetadata', iiurlwidth=1400, format='json')
             if lookup_kind == 'file':
                 params['titles'] = query if query.startswith('File:') else 'File:' + query
@@ -311,7 +354,9 @@ def new_photos(topics, history, output, release):
                     continue
                 if scope.get('location_pattern') and not re.search(scope['location_pattern'], title, re.I):
                     continue
-                if not country_scene_candidate(page, market) and scope.get('kind') != 'subject':
+                if modern and not scope and not illustrative_candidate(page, visual_type):
+                    continue
+                if not modern and not country_scene_candidate(page, market) and scope.get('kind') != 'subject':
                     continue
                 if scope.get('kind') == 'subject' and re.search(r'\b(?:painting|drawing|engraving|illustration|portrait|headshot|selfie|wildfire|flood|earthquake|war|protest|funeral|memorial)\b', title, re.I):
                     continue
@@ -329,6 +374,8 @@ def new_photos(topics, history, output, release):
                     continue
                 topic['photo'] = topic['id']
                 photos[topic['photo']] = {'title': title, 'creator': clean(meta.get('Artist', {}).get('value')), 'archive': 'Wikimedia Commons', 'source_url': url, 'download_url': info.get('thumburl') or info['url'], 'rights_status': license, 'camera_capture_date': taken_on, 'image_origin': 'camera photograph', 'local_source': 'sources/'+path.name, 'sha256': digest, 'duplicate_check': 'PASS, URL and SHA-256 absent from permanent history', 'verified_on': str(datetime.now(ZONE).date())}
+                if modern:
+                    photos[topic['photo']].update(photo_role=scope.get('photo_role', 'illustrative'), visual_type=visual_type or 'subject', scope_note='Illustrative photograph; not a claim that the pictured people or place are the reported event.')
                 old_urls.add(url); old_hashes.add(digest); stems.add(stem)
                 save(output/'PHOTO_MANIFEST.json', photos)
                 print(json.dumps({'topic': topic['id'], 'photo': title, 'rights': license, 'source_url': url}, ensure_ascii=False))
@@ -365,6 +412,21 @@ def validate_curated_photo_policy(photos, release):
 
 def curated_photos(photos, history, output, archive):
     """Use the reviewed bytes, not a CDN thumbnail that can be re-encoded."""
+    if not archive.exists():
+        for photo in photos.values():
+            if photo['source_url'] in history['source_urls'] or photo['sha256'] in history['sha256']:
+                raise ValueError('Curated photo already used by another batch')
+            relative = Path(photo['local_source'])
+            if relative.is_absolute() or '..' in relative.parts or relative.parts[0] != 'sources':
+                raise ValueError('Invalid curated photo path')
+            path = output / relative
+            if not path.exists():
+                if urlparse(photo.get('download_url', '')).hostname not in ('upload.wikimedia.org', 'thumb.wikimedia.org'):
+                    raise ValueError('Pinned photo download must be on Wikimedia Commons')
+                fetch(photo['download_url'], path)
+            if hashlib.sha256(path.read_bytes()).hexdigest() != photo['sha256']:
+                raise ValueError('Pinned reviewed photograph bytes changed; source review required')
+        return
     with zipfile.ZipFile(archive) as bundle:
         for photo in photos.values():
             if photo['source_url'] in history['source_urls'] or photo['sha256'] in history['sha256']:
@@ -408,7 +470,10 @@ def render(topics, photos, output):
             im=Image.new('RGB',(1080,1350),paper);d=ImageDraw.Draw(im)
             if n==1 and t['kind']=='News' and t.get('photo'):
                 photo=Image.open(output/photos[t['photo']]['local_source']).convert('RGB')
-                im.paste(ImageOps.fit(photo,(1080,650)),(0,250));d.rectangle((0,900,1080,1350),fill=green)
+                im.paste(ImageOps.fit(photo,(1080,650),centering=tuple(photos[t['photo']].get('crop_center',(0.5,0.5)))),(0,250));d.rectangle((0,900,1080,1350),fill=green)
+                if photos[t['photo']].get('photo_role') == 'illustrative':
+                    d.rectangle((0,855,1080,900), fill=green)
+                    d.text((25,862), 'Illustrative photograph', font=ImageFont.truetype(fontpath,22), fill=paper)
                 block(d,text,(65,935,950,310),fill=paper)
             elif n==1 and t['kind']=='News':
                 raise ValueError('A reviewed photograph is required for every News cover')
@@ -443,8 +508,14 @@ def build(topics, photos, output, release, start, end, monday):
             if platform=='substack_note':pieces.insert(1,t['substack_lead'])
             if platform!='instagram':pieces.append(url)
             pieces.append(' '.join(tags))
+            mentions = mentions_for(t, ROOT, datetime.now(ZONE).date()) if platform == 'linkedin' and four_daily(release) else []
+            if mentions:
+                pieces.append('\n'.join(mention['caption_text'] for mention in mentions))
             i=dict(id=t['id']+'_'+platform,topic_id=t['id'],platform=platform,account=account,scheduled_at=dt,status=STATUS,caption='\n\n'.join(pieces),visible_link=url if platform!='instagram' else None,resolved_destination=url,feed_asset=slides[0],prepared_carousel_assets=slides if platform in ('facebook','instagram') else slides[:1],media_type='photo_carousel' if platform in ('facebook','instagram') else 'single_image',photo_rights=photos.get(t.get('photo')),evidence_status=t['evidence'],music_enabled=False)
-            if platform=='linkedin':i['single_image_asset']=slides[0]
+            if platform=='linkedin':
+                i['single_image_asset']=slides[0]
+                i['linkedin_mentions']=mentions
+                i['mention_publication_instruction']='After approval, select each verified profile/page in the native @mention picker after the hashtags. Reopen the saved post and verify every linked target; typed @text alone is not a tag.'
             if platform=='instagram':i['story']=dict(scheduled_at=dt,frames=[str((output/'assets'/f"{t['id']}_story_{n}.png").resolve()) for n in (1,2,3)],link_stickers_enabled=False,article_destination=url,music_enabled=False)
             items.append(i)
     roundup = topics[::3]
@@ -452,7 +523,7 @@ def build(topics, photos, output, release, start, end, monday):
     if research not in roundup:
         roundup.append(research)
     post={'status':STATUS,'proposed_at':datetime.combine(monday,datetime.min.time(),tzinfo=ZONE).replace(hour=12).isoformat(),'title':'This week in The Brief','body':'This edition follows source-linked reporting on AI and its effects on people and institutions. Start with these stories and the research selection.\n\n'+'\n\n'.join(t['hook']+'\n'+BASE+t['path'] for t in roundup),'destination':BASE+'?'+urlencode(dict(utm_source='substack_post',utm_medium='organic_social',utm_campaign=campaign))}
-    return dict(schema_version='aieo_social_batch_v4',source_edition=release,source_dates=f'{start} to {end}',publishing_week=week,timezone='Europe/Amsterdam',status=STATUS,approval_phrase='APPROVE SOCIAL WEEK '+week,topics=topics,items=items,substack_post=post,editorial_review_required=True)
+    return dict(cadence_policy=POLICY_VERSION if four_daily(release) else 'legacy', daily_times=list(DAILY_TIMES) if four_daily(release) else [], schema_version='aieo_social_batch_v4',source_edition=release,source_dates=f'{start} to {end}',publishing_week=week,timezone='Europe/Amsterdam',status=STATUS,approval_phrase='APPROVE SOCIAL WEEK '+week,topics=topics,items=items,substack_post=post,editorial_review_required=True)
 
 
 def verify_links(batch):
@@ -476,6 +547,10 @@ def review(batch, output):
         lines += [f"![Photo/headline](assets/{t['id']}_carousel_1.png)",f"![Explanation](assets/{t['id']}_carousel_2.png)",f"![CTA](assets/{t['id']}_carousel_3.png)",'']
         for i in [i for i in batch['items'] if i['topic_id']==t['id']]:
             lines+=['### '+i['platform'],'',i['account'],'',i['caption'],'']
+            if i['platform']=='linkedin' and i.get('linkedin_mentions'):
+                lines += ['Verified native mention targets, to select after the hashtags after approval:','']
+                lines += ['- ['+target['name']+']('+target['profile_url']+') · '+target['identity_evidence'] for target in i['linkedin_mentions']]
+                lines += ['',i['mention_publication_instruction'],'']
             if i['platform']=='instagram':
                 lines+=['Internal article reference '+i['resolved_destination'],'','Matching three-frame Story at the same Amsterdam time. No link stickers.','']
     lines += ['## Weekly Substack Post','',batch['substack_post']['title'],'',batch['substack_post']['body'],'','## Approval','',batch['approval_phrase'],'','Approval authorizes overdue slots to publish as soon as practical and future slots to be scheduled through the organization accounts. This package itself does not publish or schedule anything.']
@@ -498,7 +573,7 @@ def main():
         revision = REVIEW_REVISION if batch['source_edition'] == '2026-W45' else 1
         state['editions'][batch['source_edition']]={'publication_week':batch['publishing_week'],'status':STATUS,'artifact_url':artifact,'run_id':os.environ.get('GITHUB_RUN_ID'),'review_revision':revision,'created_at':datetime.now(ZONE).isoformat()}
         save(statepath,state);save(ROOT/'config/social-photo-history.json',history);return
-    week = datetime.now(ZONE).strftime('%G-W%V')
+    week = publication_week(datetime.now(ZONE))
     if completed_week(ROOT, week, state):
         if os.environ.get('GITHUB_OUTPUT'):
             with open(os.environ['GITHUB_OUTPUT'], 'a') as stream: stream.write('needed=false\n')
@@ -511,14 +586,14 @@ def main():
         if expected is None or edition(items)[0]==expected:break
         if attempt==5:raise ValueError('Live site has not reached the deployed news edition; do not produce stale drafts')
         time.sleep(10)
-    needed,release=due(items,state,datetime.now(ZONE).date())
+    needed,release=due(items,state,datetime.now(ZONE))
     ready_news=0;ready_research=False
     if needed:
         _,_,_,monday,news=edition(items)
         ready_news,ready_research=social_source_readiness(items,monday,news,release)
-        if ready_news < 14 or not ready_research:
+        if ready_news < news_count(release) or not ready_research:
             needed=False
-            print(f'::notice::Social package waiting for source-backed articles: {ready_news}/14 news; research ready={ready_research}.',flush=True)
+            print(f'::notice::Social package waiting for source-backed articles: {ready_news}/{news_count(release)} news; research ready={ready_research}.',flush=True)
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write('needed='+str(needed).lower()+'\n')
     print(json.dumps({'production_needed':needed,'release_id':release,'ready_news':ready_news,'ready_research':ready_research}))
@@ -541,7 +616,8 @@ def main():
         curated_photos(photos, history, output, ROOT/'config'/f'social-photos-{release}.zip')
     else:
         photos=new_photos(topics,history,output,release)
-    if len(photos)!=14 or len({p['sha256'] for p in photos.values()})!=14:raise ValueError('Fourteen distinct photographs required')
+    expected_photos = sum(t['kind'] == 'News' for t in topics)
+    if len(photos)!=expected_photos or len({p['sha256'] for p in photos.values()})!=expected_photos:raise ValueError('One distinct photograph required per News topic')
     save(output/'PHOTO_MANIFEST.json',photos);save(output/'topics.json',topics)
     render(topics,photos,output);batch=build(topics,photos,output,release,start,end,monday)
     if curated and curated.get('substack_post'):
@@ -553,7 +629,7 @@ def main():
     # Portable downloaded artifacts must not retain runner-specific absolute paths.
     prefix=str(output)+'/'
     portable=json.loads(json.dumps(batch).replace(prefix,''));save(output/'batch.json',portable)
-    save(output/'READY_FOR_REVIEW.json',{'status':STATUS,'publication_week':batch['publishing_week'],'editorial_review_required':True,'checks':['prepared media','copy fields','link responses','visual source scope'],'created_at':datetime.now(ZONE).isoformat()})
+    save(output/'READY_FOR_REVIEW.json',{'status':STATUS,'publication_week':batch['publishing_week'],'editorial_review_required':True,'checks':['prepared media','copy fields','link responses','photo provenance and declared visual role'],'created_at':datetime.now(ZONE).isoformat()})
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write('## Social review '+batch['publishing_week']+'\n\nDraft package produced after website deployment. Download the social-review artifact and review BATCH_REVIEW.md. **No posts published or scheduled.**\n\n'+batch['approval_phrase']+'\n')
 

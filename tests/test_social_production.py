@@ -122,7 +122,7 @@ class SocialProduction(unittest.TestCase):
   with tempfile.TemporaryDirectory() as d,patch.object(sys,'argv',['prepare_social_review.py','--record','--output',d]):
    Path(d,'batch.json').write_text('{}')
    with self.assertRaises(AssertionError):social.main()
- def test_social_production_is_not_triggered_by_site_deploy_or_timer(self):
+ def test_social_production_follows_verified_collection_without_a_timer(self):
   build=(ROOT/'.github/workflows/build-brief-preview.yml').read_text()
   trigger=(ROOT/'.github/workflows/prepare-social-review.yml').read_text()
   email=(ROOT/'.github/workflows/email-social-review.yml').read_text()
@@ -130,6 +130,8 @@ class SocialProduction(unittest.TestCase):
   self.assertNotIn('prepare-social-review.yml',build)
   self.assertIn('workflow_dispatch:',trigger)
   self.assertNotIn('cron:',trigger)
+  self.assertIn("workflows: ['Follow Observatory Editions', 'Build and Publish AIEO Brief', 'Publish Saved News Checkpoints']",trigger)
+  self.assertIn('python scripts/verify_live_news_coverage.py',trigger)
   self.assertNotIn('Build and Publish AIEO Brief',email)
   self.assertNotIn('schedule:',email)
   self.assertIn('Prepare Social Approval Batch',email)
