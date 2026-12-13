@@ -18,6 +18,43 @@ from validate_public_site import validate_news_layout, validate_news_boxes
 
 
 class NewsReading(unittest.TestCase):
+    def test_french_percent_range_keeps_both_endpoints_without_inventing_values(self):
+        draft,sources=fixture()
+        sources[0]['evidence'] += ' Entre 60 et 75 % des adultes; gains potentiels de +0,2 à 0,6 % par an.'
+        draft['what_happened']='Between 60% and 75% of adults used AI, with possible annual gains of 0.2% to 0.6%.'
+        engine.validate_draft(draft,sources)
+        for wording in ('74% of adults used AI.', 'Possible annual gains were 0.3%.'):
+            draft['what_happened']=wording
+            with self.subTest(wording=wording),self.assertRaises(engine.EditorialError) as caught:
+                engine.validate_draft(draft,sources)
+            self.assertEqual(caught.exception.code,'unsupported_number')
+
+    def test_french_dot_grouping_requires_an_explicit_person_count(self):
+        aliases=engine.source_numeric_aliases('Plus de 71.600 adultes ont répondu.')
+        self.assertIn('71,600',aliases)
+        self.assertIn('71600',aliases)
+        for text in ('71.600%', '71.600 metres', '71.600'):
+            self.assertNotIn('71,600',engine.source_numeric_aliases(text))
+
+    def test_half_hour_alias_is_exact_and_excludes_longer_durations(self):
+        draft,sources=fixture()
+        sources[0]['evidence'] += ' 响应时长从原来的半小时压缩至5分钟以内。'
+        draft['what_happened']='The reported response time fell from 30 minutes to under five.'
+        engine.validate_draft(draft,sources)
+        draft['what_happened']='The reported response time fell from 60 minutes to under five.'
+        with self.assertRaises(engine.EditorialError) as caught:engine.validate_draft(draft,sources)
+        self.assertEqual(caught.exception.code,'unsupported_number')
+        self.assertNotIn('30',engine.source_numeric_aliases('一个半小时'))
+        self.assertNotIn('30',engine.source_numeric_aliases('半天'))
+
+    def test_internal_country_abbreviation_is_not_a_second_box_sentence(self):
+        text='Some foreign models might become harder for U.S. developers to access, potentially increasing their use of proprietary products from a handful of domestic labs.'
+        self.assertLessEqual(len(text.split()),25)
+        self.assertEqual(news_reading.style_problem({'for_humans':text}),'')
+        self.assertTrue(news_reading.style_problem({'for_humans':'Access is limited in the U.S. Developers need alternatives.'}))
+        self.assertTrue(news_reading.style_problem({'for_humans':'Some developers face limits. They need alternatives.'}))
+        self.assertTrue(news_reading.style_problem({'for_humans':' '.join(['word']*26)+'.'}))
+
     def test_source_full_width_percent_keeps_exact_value_and_unit(self):
         draft, sources = fixture()
         sources[0]['evidence'] += ' 服务零售额同比增长5％。'

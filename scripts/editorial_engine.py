@@ -195,6 +195,18 @@ def source_numeric_aliases(text):
  for match in re.finditer(r'(?<![\d.,])(\d+(?:[.,]\d+)?)\s*％',text):
   aliases.add(match.group(1)+'%')
   aliases.add(match.group(1).replace(',','.')+'%')
+ # A percentage range shares its unit across both explicit endpoints.
+ # Preserve endpoints only; an interior value is not source-supported.
+ for match in re.finditer(r'(?<![\d.,])(\d+(?:[.,]\d+)?)\s*(?:à|et|to|and|[–—-])\s*(\d+(?:[.,]\d+)?)\s*[%％]',text,re.I):
+  for endpoint in match.groups():
+   aliases.add(endpoint.replace(',','.')+'%')
+ # French dot grouping is unambiguous here only with a person-count noun.
+ for match in re.finditer(r'(?<![\d.,])(\d{1,3}(?:\.\d{3})+)(?=\s+(?:adultes|personnes|répondants|participants)\b)',text,re.I):
+  digits=match.group(1).replace('.','')
+  aliases.update({digits,format(int(digits),',')})
+ # Half an hour is exactly 30 minutes. Exclude one-and-a-half-hour phrases.
+ if re.search(r'(?<![\d零〇一二两三四五六七八九十百千万亿个])半小时',text):
+  aliases.add('30')
  for match in MAGNITUDE_PATTERN.finditer(text):
   plain=magnitude_value(match);aliases.add(plain)
   if Decimal(plain)==Decimal(plain).to_integral_value():aliases.add(format(int(Decimal(plain)),','))
