@@ -1,0 +1,90 @@
+{
+  "schema_version": "brief_split_event_archive_restorations_v1",
+  "restorations": [
+    {
+      "corrected_release_id": "2026-W50",
+      "separate_event_id": "2a3a7268-f6a3-57b1-b018-98097ec2e5a0",
+      "original_source_urls": [
+        "https://paper.people.com.cn/rmrbhwb/pc/content/202612/04/content_30194645.html"
+      ],
+      "reason": "Restore the accepted W49 Dec 2 university-forum article after the distinct Dec 10 UNDP/WAIC source was split into its own event. The archived prose is the exact earlier public article, with its original source and canonical URL.",
+      "article": {
+        "key": "event:13455ed0-efde-4f5a-a00f-cb09d22dc8ea",
+        "event_id": "13455ed0-efde-4f5a-a00f-cb09d22dc8ea",
+        "kind": "news",
+        "slug": "three-universities-hold-global-ai-rules-hong-kong",
+        "path": "story/three-universities-hold-global-ai-rules-hong-kong/index.html",
+        "headline": "Three universities hold global AI rules forum in Hong Kong",
+        "original_headline": "“2026 International Forum on Artificial Intelligence Cooperation and Governance” was held in Hong Kong",
+        "deck": "Sessions covered what people need to know about AI, learning and thinking.",
+        "what_happened": "Tsinghua University, the Hong Kong University of Science and Technology, and the National University of Singapore held an international forum on artificial intelligence (AI) in Hong Kong on Dec. 2. People's Daily reported that government, academic, business and international organization representatives discussed AI’s effects on global rules, education and children’s well-being.",
+        "why_it_matters": "The forum put global AI rules and AI’s role in learning and thinking on the agenda. Tsinghua official Yang Bin said the university had helped colleges across China build more than 70,000 courses supported by AI.",
+        "body_paragraphs": [
+          "The program included two main discussions and four topic sessions. Experts from mainland China, Singapore, the United Kingdom and international organizations discussed global AI rules, what people need to know about AI, and how people think."
+        ],
+        "for_humans": "National University of Singapore official Chen Xiwen said universities should teach students to use AI while helping them develop independent thinking.",
+        "for_ai": "Hong Kong’s justice chief said the city could help promote responsible AI development and use through global cooperation.",
+        "human_direction": "gain",
+        "ai_direction": "gain",
+        "human_label": "Benefits",
+        "ai_label": "Benefits",
+        "evidence_complete": true,
+        "display_scope": "",
+        "sources": [
+          {
+            "publisher": "People's Daily",
+            "headline": "“2026 International Forum on Artificial Intelligence Cooperation and Governance” was held in Hong Kong",
+            "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202612/04/content_30194645.html",
+            "date": "2026-12-04",
+            "language": "zh"
+          }
+        ],
+        "source_count": 1,
+        "publisher": "People's Daily",
+        "date": "2026-12-04",
+        "display_date": "4 Dec 2026",
+        "markets": [
+          "CN"
+        ],
+        "market_label": "China",
+        "topic": "policy",
+        "topic_label": "Rules & rights",
+        "reading_minutes": 1,
+        "summary_basis": "AIEO summary",
+        "claim_status": "reporting",
+        "limitation": "",
+        "has_editorial": true,
+        "access_recovery_validated": true,
+        "edition": "2026-W49",
+        "period_start": "2026-11-30",
+        "period_end": "2026-12-06",
+        "box_effects": {
+          "ai": "gain",
+          "human": "gain"
+        },
+        "english_status": "translated",
+        "translation_fingerprint": "194c7a055f2468577387506a93d71f1b1da81303662a7c420ae2bdb256fccd7e",
+        "brief_translation_note": "English translation prepared automatically for the Brief. Original sources and creator credits remain the reference.",
+        "publication_language": "en",
+        "excerpt_parts": [
+          {
+            "text": "",
+            "emphasis": false
+          }
+        ],
+        "quote_context_parts": [
+          {
+            "text": "",
+            "emphasis": false
+          }
+        ],
+        "url_slug_version": 1,
+        "legacy_paths": [
+          "story/development-13455ed0-efde-4f5a-a00f-cb09d22dc8ea/index.html"
+        ],
+        "content_hash": "3d5b8520ac26ba9df72cb7f17b4816c7c3ac3a9315ca6a3e390d29ff8b7c818f",
+        "daily_rank": 6
+      }
+    }
+  ]
+}
