@@ -89,7 +89,7 @@ class SocialCompletion(unittest.TestCase):
         self.assertEqual(state.read_bytes(), original)
 
     def test_check_only_stops_before_live_fetch_or_rendering(self):
-        week = production.datetime.now(production.ZONE).strftime('%G-W%V')
+        week = production.publication_week(production.datetime.now(production.ZONE))
         self.save('approved/' + week + '.json', dict(status='APPROVED'))
         output = self.root / 'github-output'
         with patch.dict(os.environ, {'GITHUB_OUTPUT': str(output)}), \

@@ -6,6 +6,7 @@ import re
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from social_policy import publication_week
 
 ROOT = Path(__file__).resolve().parents[1]
 TERMINAL = {'APPROVED', 'PUBLISHED', 'SCHEDULED', 'PUBLISHED_AND_SCHEDULED'}
@@ -58,7 +59,7 @@ def main():
     parser.add_argument('--plan', type=Path, help='Use the repair plan publication week')
     args = parser.parse_args()
     week = (read(args.plan)['publication_week'] if args.plan else
-            datetime.now(ZoneInfo('Europe/Amsterdam')).strftime('%G-W%V'))
+            publication_week(datetime.now(ZoneInfo('Europe/Amsterdam'))))
     needed = not locked_week(ROOT, week)
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a') as stream:

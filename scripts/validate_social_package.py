@@ -10,11 +10,13 @@ from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 from datetime import datetime
 from zoneinfo import ZoneInfo
+from social_policy import schedule_errors
+from social_linkedin import mention_errors
 
 
 def validate(batch, audit=None, since=None, platform=None):
     topics = {x['id']: x for x in batch['topics']}
-    errors = []
+    errors = schedule_errors(batch)
     seen = set()
     audit_items = (audit or {}).get('items', [])
     records = audit_items if isinstance(audit_items, dict) else {x['id']: x for x in audit_items}
@@ -35,6 +37,7 @@ def validate(batch, audit=None, since=None, platform=None):
         dt = datetime.fromisoformat(item['scheduled_at'])
         require(dt.utcoffset() == dt.astimezone(ZoneInfo('Europe/Amsterdam')).utcoffset(), 'wrong Amsterdam offset')
         caption = item.get('caption', '')
+        errors.extend(ident + ': ' + error for error in mention_errors(item, records.get(ident, {}) if audit is not None else None))
         header = 'The brief AI research' if t['kind'] == 'Research' else (f"The brief AI news from {t['country']}" if t['country'] else 'The brief AI news')
         cta = 'Read the research briefing on The Brief.' if t['kind'] == 'Research' else 'Read the full story on The Brief.'
         require(caption.startswith(header), 'missing exact series header')

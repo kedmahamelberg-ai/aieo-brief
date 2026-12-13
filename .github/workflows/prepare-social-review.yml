@@ -7,6 +7,12 @@ on:
         required: false
         default: ''
   workflow_dispatch:
+  # Start at the publication handoff; the job verifies all live bodies before preparing.
+  # This keeps owner review inside GitHub's three workflow_run levels.
+  workflow_run:
+    workflows: ['Follow Observatory Editions', 'Build and Publish AIEO Brief', 'Publish Saved News Checkpoints']
+    types: [completed]
+    branches: [main]
 permissions:
   contents: write
 concurrency:
@@ -14,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   prepare:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -30,7 +36,7 @@ jobs:
           python-version: '3.12'
       - name: Install image renderer
         if: steps.completion.outputs.needed == 'true'
-        run: python -m pip install 'Pillow>=11,<13'
+        run: python -m pip install 'Pillow>=11,<13' 'requests>=2.32,<3' 'beautifulsoup4==4.15.0'
       - name: Read the exact website build that was deployed
         if: steps.completion.outputs.needed == 'true' && (inputs.website_artifact != '')
         uses: actions/download-artifact@v4
@@ -43,6 +49,9 @@ jobs:
         env:
           EXPECTED_ITEMS: ${{ inputs.website_artifact != '' && 'deployed-site/data/public-items.json' || '' }}
         run: python scripts/prepare_social_review.py --check-only
+      - name: Require the complete collection and live article bodies
+        if: steps.completion.outputs.needed == 'true' && steps.readiness.outputs.needed == 'true'
+        run: python scripts/verify_live_news_coverage.py
       - name: Produce the complete review-only social package
         if: steps.completion.outputs.needed == 'true' && (steps.readiness.outputs.needed == 'true')
         env:
