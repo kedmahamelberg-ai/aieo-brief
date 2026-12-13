@@ -109,6 +109,32 @@ class Publication(unittest.TestCase):
    forged=copy.deepcopy(version)
    forged['evidence_basis_summary']['editorial_source_fingerprint']='other-version'
    self.assertFalse(version_valid(forged,row,release,event))
+ def test_private_retry_feedback_is_not_source_identity(self):
+  from brief_contract import editorial_content_fingerprint,editorial_source_fingerprint
+  event={'event_id':'one','event_title':'Same reporting'}
+  retry={**event,'prior_review_feedback':'Private correction advice','draft_seed':{'hint':'private'}}
+  for fingerprint in (editorial_content_fingerprint,editorial_source_fingerprint):
+   self.assertEqual(fingerprint(event,{}),fingerprint(retry,{}))
+ def test_contaminated_legacy_content_requires_both_exact_proofs(self):
+  from brief_contract import editorial_content_fingerprint
+  event={'event_id':'one','event_title':'Same reporting'}
+  row={'event_id':'one','axes':{'human':{'direction':'gain'},'ai':{'direction':'none'}},
+       'sources':[{'article_id':'a'}],'evidence_basis_summary':{'source_fingerprints':{'a':'body'}}}
+  release={'release_id':'2026-W50','content_sha256':'new'}
+  version={'publication_status':'preview','evidence_basis_summary':{
+      'prompt_version':PROMPT_VERSION,'release_id':'2026-W50','source_release_sha256':'old',
+      'axes_sha256':'old','editorial_source_fingerprint':'accepted-source',
+      'editorial_content_fingerprint':'contaminated-content'}}
+  proof={'old':{'one':{'editorial_source_fingerprint':'accepted-source',
+      'accepted_content_fingerprints':['contaminated-content'],
+      'editorial_content_fingerprint':editorial_content_fingerprint(event,row)}}}
+  with patch('build_site.legacy_content_proofs',return_value=proof):
+   self.assertTrue(version_valid(version,row,release,event))
+   for field in ('editorial_source_fingerprint','editorial_content_fingerprint'):
+    forged=copy.deepcopy(version);forged['evidence_basis_summary'][field]='another-version'
+    self.assertFalse(version_valid(forged,row,release,event))
+   changed=copy.deepcopy(row);changed['evidence_basis_summary']['source_fingerprints']['a']='other-body'
+   self.assertFalse(version_valid(version,changed,release,event))
  @classmethod
  def setUpClass(cls):
   cls.release=json.loads((ROOT/'data/preview/release.json').read_text());cls.sym=json.loads((ROOT/'data/preview/symbiosis.json').read_text());cls.seed=json.loads((ROOT/'data/preview/editorial.json').read_text())

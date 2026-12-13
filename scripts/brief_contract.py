@@ -91,7 +91,8 @@ def editorial_source_fingerprint(event, relationship):
     """Bind reuse to the full public event and its source/axis provenance."""
     # A private drafting hint is not part of the public source identity.
     # Including it makes an accepted seeded article disappear on the next edition.
-    public_event = {key: value for key, value in event.items() if key != 'draft_seed'}
+    public_event = {key: value for key, value in event.items()
+                    if key not in ('draft_seed', 'prior_review_feedback')}
     return digest({'event': public_event, 'relationship': relationship})
 
 def editorial_content_fingerprint(event, relationship):
@@ -101,7 +102,8 @@ def editorial_content_fingerprint(event, relationship):
     what the article reported. The Brief can retain its already checked prose
     only while the exact event, source links and full-body provenance match.
     """
-    public_event = {key: value for key, value in event.items() if key != 'draft_seed'}
+    public_event = {key: value for key, value in event.items()
+                    if key not in ('draft_seed', 'prior_review_feedback')}
     basis = relationship.get('evidence_basis_summary') or {}
     return digest({'event': public_event,
                    'sources': relationship.get('sources') or [],
