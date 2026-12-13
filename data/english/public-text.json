@@ -8711,6 +8711,27 @@
       },
       "output_sha256": "5a2dcc9cf718cacd40e590c495e3f0068b108014e567fead0098c0b6dce60ea8",
       "policy": "brief-english-display-v1"
+    },
+    "ca2877f099493d0d9af2e6b6c52b92aed43a017a6e78e9658c1dd6cac4fd6444": {
+      "english": {
+        "0": "Relics of the Old House · a short reading",
+        "1": "A passage from Relics of the Old House.",
+        "2": "Relics of the Old House",
+        "3": "He did not fall asleep before two o’clock in the morning, and it was not to rest that he went, but to greater and renewed agitation. He dreamed he was crossing an old, long bridge between two mountains, and halfway across he saw a figure rise from below and plant its feet in front of him. It was Gonçalves. “Wretch,” he said, his eyes blazing, “why have you come to take the bride of my heart from me, the woman I love and who is mine? Take, take my heart at once; it is more complete.” And with a swift gesture he opened his chest, tore out his heart, and put it in Quintanilha’s mouth. Quintanilha tried to take the friendly organ and put it back in Gonçalves’s chest; it was impossible. His jaws finally closed over it. He tried to spit it out, and that was worse; his teeth sank into the heart. He tried to speak, but let someone try speaking with his mouth full like that. At last his friend raised his arms and stretched out his hands toward him with the gesture of a curse he had seen in melodramas in his boyhood; right afterward, two immense tears welled in his eyes, filling the valley with water. He hurled himself down and disappeared. Quintanilha woke up choking."
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "f9115312eb35be8bad1ed1a2226182fd40f1078b494a3c371f74446253221643",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {

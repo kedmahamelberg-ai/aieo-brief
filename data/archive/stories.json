@@ -2,6 +2,377 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "content_fingerprint": "d617db469df51bf4dd4c05064b52e4a240d47eebdfb8236237790d8c41ddf23d",
+      "creator": "William Blake",
+      "creator_origin": "English",
+      "culture_type": "poetry",
+      "deck": "A poem by William Blake.",
+      "excerpt": "I wandered through each chartered street,\n  Near where the chartered Thames does flow,\nA mark in every face I meet,\n  Marks of weakness, marks of woe.\n\nIn every cry of every man,\n  In every infant's cry of fear,\nIn every voice, in every ban,\n  The mind-forged manacles I hear:\n\nHow the chimney-sweeper's cry\n  Every blackening church appalls,\nAnd the hapless soldier's sigh\n  Runs in blood down palace-walls.\n\nBut most, through midnight streets I hear\n  How the youthful harlot's curse\nBlasts the new-born infant's tear,\n  And blights with plagues the marriage-hearse.",
+      "headline": "London",
+      "key": "culture:f513303eb5ed781f69687322",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "I wandered through each chartered street,",
+        "  Near where the chartered Thames does flow,",
+        "A mark in every face I meet,",
+        "  Marks of weakness, marks of woe.",
+        "",
+        "In every cry of every man,",
+        "  In every infant's cry of fear,",
+        "In every voice, in every ban,",
+        "  The mind-forged manacles I hear:",
+        "",
+        "How the chimney-sweeper's cry",
+        "  Every blackening church appalls,",
+        "And the hapless soldier's sigh",
+        "  Runs in blood down palace-walls.",
+        "",
+        "But most, through midnight streets I hear",
+        "  How the youthful harlot's curse",
+        "Blasts the new-born infant's tear,",
+        "  And blights with plagues the marriage-hearse."
+      ],
+      "provenance_id": "poetrydb:William Blake:London",
+      "publisher": "PoetryDB",
+      "rights": {
+        "basis": "Original poem; author died 1827.",
+        "changes": "Verse and line breaks retained.",
+        "label": "Historical public-domain poem",
+        "url": "https://poetrydb.org/index.html"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "ce9d2a2e98a57368ec874f10e6d76c859d9cb7a3252cda47f8030e39720b6460",
+      "source_locator": "London",
+      "source_url": "https://poetrydb.org/title/London:abs/lines.text",
+      "translator": "",
+      "work_date": "Before 1827",
+      "date": "2026-12-14",
+      "selected_on": "2026-12-14",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-f513303eb5ed781f69687322",
+      "path": "culture/culture-f513303eb5ed781f69687322/index.html",
+      "sources": [
+        {
+          "publisher": "PoetryDB",
+          "headline": "London",
+          "url": "https://poetrydb.org/title/London:abs/lines.text",
+          "date": "Before 1827",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "14 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-14",
+      "summary_basis": "Selected 14 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "I wandered through each chartered street,\n  Near where the chartered Thames does flow,\nA mark in every face I meet,\n  Marks of weakness, marks of woe.\n\nIn every cry of every man,\n  In every infant's cry of fear,\nIn every voice, in every ban,\n  The mind-forged manacles I hear:\n\nHow the chimney-sweeper's cry\n  Every blackening church appalls,\nAnd the hapless soldier's sigh\n  Runs in blood down palace-walls.\n\nBut most, through midnight streets I hear\n  How the youthful harlot's curse\nBlasts the new-born infant's tear,\n  And blights with plagues the marriage-hearse.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Dhammapada",
+      "content_fingerprint": "fe6df2d9ccf710491e74efb566362a1b5cbab220616a1f7b06dd354e62cff125",
+      "creator": "Traditional Buddhist verse",
+      "creator_origin": "South Asian · early Buddhist tradition",
+      "culture_type": "quote",
+      "deck": "From Dhammapada. Translation by F. Max Müller.",
+      "excerpt": "Sandal-wood or Tagara, a lotus-flower, or a Vassiki, among these sorts of perfumes, the perfume of virtue is unsurpassed.",
+      "headline": "Sandal-wood or Tagara, a lotus-flower, or a Vassiki, among these sorts of perfumes, the perfume of virtue is unsurpassed.",
+      "key": "culture:d6e776c779004b7768eef57c",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:2017:quote:fe6df2d9ccf710491e74efb566362a1b5cbab220616a1f7b06dd354e62cff125",
+      "publisher": "Project Gutenberg",
+      "quote_context": "Sandal-wood or Tagara, a lotus-flower, or a Vassiki, among these sorts of perfumes, the perfume of virtue is unsurpassed.",
+      "rights": {
+        "basis": "Author died ancient. Translator: F. Max Müller, died 1900. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/2017"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "f69de0fef89409005a7cfce2557319cc78c91dbcdfee2c110ef7cb7285ef320a",
+      "source_locator": "Chapter I. The Twin-Verses; paragraph 58 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/2017",
+      "translator": "F. Max Müller",
+      "work_date": "1881 translation",
+      "date": "2026-12-14",
+      "selected_on": "2026-12-14",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-d6e776c779004b7768eef57c",
+      "path": "culture/culture-d6e776c779004b7768eef57c/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Sandal-wood or Tagara, a lotus-flower, or a Vassiki, among these sorts of perfumes, the perfume of virtue is unsurpassed.",
+          "url": "https://www.gutenberg.org/ebooks/2017",
+          "date": "1881 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "14 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-14",
+      "summary_basis": "Selected 14 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Sandal-wood or Tagara, a lotus-flower, or a Vassiki, among these sorts of perfumes, the perfume of virtue is unsurpassed.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "Sandal-wood or Tagara, a lotus-flower, or a Vassiki, among these sorts of perfumes, the perfume of virtue is unsurpassed.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Relíquias de Casa Velha",
+      "content_fingerprint": "0bde1181b93b0ee0a04a93e82c25904014ff0936fa8517fdad490a494c82606f",
+      "creator": "Machado de Assis",
+      "creator_origin": "Brazilian",
+      "culture_type": "text",
+      "deck": "A passage from Relíquias de Casa Velha.",
+      "excerpt": "Não dormiu antes das duas horas da manhã, e não foi para repouso, senão para agitação maior e nova. Sonhou que ia a atravessar uma ponte velha e longa, entre duas montanhas, e a meio caminho viu surdir debaixo um vulto e fincar os pés defronte d'elle. Era Gonçalves. «Infame, disse este com os olhos accesos, porque me vens tirar a noiva de meu coração, a mulher que eu amo e é minha? Toma, toma logo o meu coração, é mais completo.» E com um gesto rapido abriu o peito, arrancou o coração e metteu-lh'o na bocca. Quintanilha tentou pegar da viscera amiga e repol-a no peito de Gonçalves; foi impossivel. Os queixos acabaram por fechal-a. Quiz cuspil-a, e foi peior; os dentes cravaram-se no coração. Quiz falar, mas vá alguem falar com a bocca cheia d'aquella maneira. Afinal o amigo ergueu os braços e estendeu-lhe as mãos com o gesto de maldição que elle vira nos melodramas, em dias de rapaz; logo depois, brotaram-lhe dos olhos duas immensas lagrimas, que encheram o valle de agua, atirou-se abaixo e desappareceu. Quintanilha accordou suffocado.",
+      "headline": "Relíquias de Casa Velha · a short reading",
+      "key": "culture:cff95a8a069f8ec1fdae74ba",
+      "language": "Portuguese",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:67935:passage:0bde1181b93b0ee0a04a93e82c25904014ff0936fa8517fdad490a494c82606f",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 1908. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/67935"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "2781969a94ae7687dbeea26d6809ce8ff500b1c5997789b3d2d908997b348516",
+      "source_locator": "MARIA CORA; paragraph 458 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/67935",
+      "translator": "",
+      "work_date": "1906",
+      "date": "2026-12-14",
+      "selected_on": "2026-12-14",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-cff95a8a069f8ec1fdae74ba",
+      "path": "culture/culture-cff95a8a069f8ec1fdae74ba/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Relíquias de Casa Velha · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/67935",
+          "date": "1906",
+          "language": "Portuguese"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "14 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-14",
+      "summary_basis": "Selected 14 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Não dormiu antes das duas horas da manhã, e não foi para repouso, senão para agitação maior e nova. Sonhou que ia a atravessar uma ponte velha e longa, entre duas montanhas, e a meio caminho viu surdir debaixo um vulto e fincar os pés defronte d'elle. Era Gonçalves. «Infame, disse este com os olhos accesos, porque me vens tirar a noiva de meu coração, a mulher que eu amo e é minha? Toma, toma logo o meu coração, é mais completo.» E com um gesto rapido abriu o peito, arrancou o coração e metteu-lh'o na bocca. Quintanilha tentou pegar da viscera amiga e repol-a no peito de Gonçalves; foi impossivel. Os queixos acabaram por fechal-a. Quiz cuspil-a, e foi peior; os dentes cravaram-se no coração. Quiz falar, mas vá alguem falar com a bocca cheia d'aquella maneira. Afinal o amigo ergueu os braços e estendeu-lhe as mãos com o gesto de maldição que elle vira nos melodramas, em dias de rapaz; logo depois, brotaram-lhe dos olhos duas immensas lagrimas, que encheram o valle de agua, atirou-se abaixo e desappareceu. Quintanilha accordou suffocado.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Temple of Athene Nike. Venus Victrix—Wingless Victory",
+      "art_type": "Photograph",
+      "balance_origin": "Greece",
+      "creator": "Dimitrios Constantin (Greek, 1820–1900)",
+      "creator_origin": "Greece, 19th century",
+      "culture_type": "illustration",
+      "deck": "Temple of Athene Nike. Venus Victrix—Wingless Victory. albumen print from collodion negative.",
+      "headline": "Temple of Athene Nike. Venus Victrix—Wingless Victory",
+      "image_path": "assets/culture/9f01623523b9d9b64963911b.jpg",
+      "key": "culture:9f01623523b9d9b64963911b",
+      "media_url": "https://openaccess-cdn.clevelandart.org/2022.17/2022.17_web.jpg",
+      "medium": "albumen print from collodion negative",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/2022.17",
+      "provenance_id": "cma:452652",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Severance and Greta Millikin Purchase Fund",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/2022.17",
+      "work_date": "c. 1850s–60s",
+      "date": "2026-12-14",
+      "selected_on": "2026-12-14",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-9f01623523b9d9b64963911b",
+      "path": "culture/culture-9f01623523b9d9b64963911b/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Temple of Athene Nike. Venus Victrix—Wingless Victory",
+          "url": "https://clevelandart.org/art/2022.17",
+          "date": "c. 1850s–60s",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "14 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-14",
+      "summary_basis": "Selected 14 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Franz_Schubert_-_Octet_-_3._Scherzo.ogg",
+      "creator": "Franz Schubert",
+      "creator_origin": "Austrian",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Franz Schubert. 6 minutes to listen.",
+      "duration_seconds": 360,
+      "headline": "Franz Schubert - Octet - 3. Scherzo",
+      "key": "culture:6fb8b0cf9f404490065ef6f4",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Franz_Schubert_-_Octet_-_3._Scherzo.ogg",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Franz_Schubert",
+      "original_recording_title": "Franz Schubert - Octet - 3. Scherzo",
+      "provenance_id": "commons:4737088",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Franz Schubert",
+      "recording_description": "Octet in F major for 2vl, vla, cello, bass, clarinet, horn, and bassoon. D803 Pitch A=430. All strings are \"classical\" instruments. The clarinets are German, ca. 1820. The natural horn and crooks are ca. 1820. The bassoon is a reproduction of a ca. 1800 original.) Performed at Reed College, Portland, Oregon, Kaul Auditorium, April 8, 2001.",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Franz Schubert",
+        "label": "CC BY-SA 2.0 (source-declared)",
+        "source_credit": "The Al Goldstein collection in the Pandora Music repository at ibiblio.org.",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Franz_Schubert_-_Octet_-_3._Scherzo.ogg",
+      "work_date": "2001-04-08",
+      "date": "2026-12-14",
+      "selected_on": "2026-12-14",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-6fb8b0cf9f404490065ef6f4",
+      "path": "culture/culture-6fb8b0cf9f404490065ef6f4/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Franz Schubert - Octet - 3. Scherzo",
+          "url": "https://commons.wikimedia.org/wiki/File:Franz_Schubert_-_Octet_-_3._Scherzo.ogg",
+          "date": "2001-04-08",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "14 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-14",
+      "summary_basis": "Selected 14 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Muriel-Nguyen-Xuan-Chopin-fantaisie-impromptu-opus66.flac.oga",
       "creator": "Frédéric Chopin",
       "creator_origin": "Polish–French",
