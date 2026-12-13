@@ -77,6 +77,20 @@ class WeeklyHandoff(unittest.TestCase):
         self.assertEqual(expected_period(datetime(2026,9,7,2,17,tzinfo=zone)), ('2026-08-31','2026-09-06'))
         self.assertEqual(expected_period(datetime(2026,9,6,12,tzinfo=zone)), ('2026-08-24','2026-08-30'))
 
+    def test_sunday_collection_cutoff_matches_upstream_in_both_seasons(self):
+        for stamp, expected in (
+            ('2026-12-13T14:59:59+00:00', ('2026-11-30', '2026-12-06')),
+            ('2026-12-13T15:00:00+00:00', ('2026-12-07', '2026-12-13')),
+            ('2026-07-12T13:59:59+00:00', ('2026-06-29', '2026-07-05')),
+            ('2026-07-12T14:00:00+00:00', ('2026-07-06', '2026-07-12')),
+            ('2026-03-29T14:00:00+00:00', ('2026-03-23', '2026-03-29')),
+            ('2026-10-25T15:00:00+00:00', ('2026-10-19', '2026-10-25')),
+            ('2027-01-03T15:00:00+00:00', ('2026-12-28', '2027-01-03')),
+            ('2026-12-14T00:00:00+01:00', ('2026-12-07', '2026-12-13')),
+        ):
+            with self.subTest(stamp=stamp):
+                self.assertEqual(expected_period(datetime.fromisoformat(stamp)), expected)
+
     def test_same_release_does_not_repeat_heavy_work(self):
         self.assertFalse(needs_update(self.release, self.sym, self.published))
         self.sym['generated_at'] = '2099-01-01T12:00:00Z'
