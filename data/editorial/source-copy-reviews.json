@@ -19,6 +19,24 @@
       "after": {
         "what_happened": "Backstage Communication and Belgian financial technology firm Finvictum examined 1,332 artificial intelligence (AI) responses to 444 questions about 37 listed Belgian companies. An automated check flagged 200 factual inconsistencies and recommended extra human review for 33.6% of the questions."
       }
+    },
+    {
+      "key": "event:4f9d052c-b822-4f92-95f8-514557cd42c3",
+      "review_origin": "source_reviewed_agent",
+      "source_reading_complete": true,
+      "source_urls": [
+        "https://m.21jingji.com/article/20261210/herald/8565d3ee369b186411143a945c410476.html"
+      ],
+      "source_fingerprints": {
+        "f7822ba3f6d4794d6f33267841819fee": "69c5b69a46e0adfabc2047eb48d8c6f03d0b0b86d4ef8f4d5c3da99d04aa8749"
+      },
+      "reason": "Retain the accepted English publisher identity, 21st Century Business Herald, while removing its redundant Chinese-script alias from otherwise English prose. The source and attribution are unchanged.",
+      "before": {
+        "what_happened": "China’s Central Economic Work Conference mentioned artificial intelligence (AI) in plans covering jobs, industry, development and security. The 21st Century Business Herald, published by 21财经, reports that the meeting called for monitoring AI’s effects on jobs, continuing the “AI+” initiative, and improving systems to manage AI risks and protect network and data security."
+      },
+      "after": {
+        "what_happened": "China’s Central Economic Work Conference mentioned artificial intelligence (AI) in plans covering jobs, industry, development and security. The 21st Century Business Herald, reports that the meeting called for monitoring AI’s effects on jobs, continuing the “AI+” initiative, and improving systems to manage AI risks and protect network and data security."
+      }
     }
   ]
 }
