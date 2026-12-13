@@ -178,10 +178,11 @@ def version_valid(version, row, release, event=None, legacy_proofs=None):
     if event and basis.get('release_id')==release.get('release_id'):
         current_content=editorial_content_fingerprint(event,row)
         content_proof=basis.get('editorial_content_fingerprint')
-        if not content_proof:
+        if not content_proof or content_proof != current_content:
             old=(legacy_content_proofs().get(basis.get('source_release_sha256')) or {}).get(str(row.get('event_id')))
             accepted=([old.get('editorial_source_fingerprint')]+old.get('accepted_version_fingerprints',[])) if old else []
-            if old and basis.get('editorial_source_fingerprint') in accepted:
+            if (old and basis.get('editorial_source_fingerprint') in accepted
+                    and (not content_proof or content_proof in old.get('accepted_content_fingerprints', []))):
                 content_proof=old.get('editorial_content_fingerprint')
         if content_proof and content_proof==current_content:
             return True
