@@ -4155,6 +4155,41 @@
         ],
         "editorial_headline": "SANA cites firms reporting more AI-linked cyberattacks"
       }
+    },
+    "2a3a7268-f6a3-57b1-b018-98097ec2e5a0": {
+      "evidence_sha256": [
+        "87ba2d1183c4b5284e15547f9b4389f2bcbada6e4ab0d68a11b4b9a98ec7a689"
+      ],
+      "draft": {
+        "editorial_headline": "UNDP and AI conference committee discuss development gaps in Hong Kong",
+        "editorial_deck": "The December 10 event at Hong Kong Science Park covered development gaps, open collaboration and rules for AI.",
+        "what_happened": "The United Nations Development Programme (UNDP) and the World Artificial Intelligence Conference organizing committee held a discussion at Hong Kong Science Park on December 10, Xinhua reports. Representatives of international organizations, Hong Kong’s government and industry discussed artificial intelligence (AI), development gaps, cooperation and how AI should be governed.",
+        "why_it_matters": "Speakers warned that AI could deepen inequality as well as help address global challenges. They called for investment in people’s ability to use AI, clearer responsibilities for providers and cooperation on global rules.",
+        "for_humans": "Hong Kong has begun a program to teach basic AI knowledge to residents of different ages and backgrounds.",
+        "for_ai": "Hong Kong’s generative AI research center has developed applications based on openly available models.",
+        "body_paragraphs": [
+          "A Hong Kong digital-policy official said training involves Cyberport, the Science Park and the Productivity Council. He also cited published guidance intended to help public departments and other groups use AI safely and within the rules."
+        ],
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "联合国开发计划署与世界人工智能大会组委会10日在香港科学园共同举办"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "来自国际组织、香港特区政府和业界的代表等围绕人工智能时代的发展差距、开源合作与治理实践展开交流。"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "人工智能有助于应对全球性挑战，但也可能加剧不平等。"
+          }
+        ]
+      }
     }
   }
 }
