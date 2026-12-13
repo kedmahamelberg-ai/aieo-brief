@@ -6704,12 +6704,12 @@
       "key": "event:4f9d052c-b822-4f92-95f8-514557cd42c3",
       "event_id": "4f9d052c-b822-4f92-95f8-514557cd42c3",
       "kind": "news",
-      "slug": "development-4f9d052c-b822-4f92-95f8-514557cd42c3",
-      "path": "story/development-4f9d052c-b822-4f92-95f8-514557cd42c3/index.html",
+      "slug": "chinas-2026-economic-meeting-adds-ai-2027-plans",
+      "path": "story/chinas-2026-economic-meeting-adds-ai-2027-plans/index.html",
       "headline": "China’s 2026 Economic Meeting Adds AI Job Monitoring to 2027 Plans",
       "original_headline": "The Central Economic Work Conference mentioned \"artificial intelligence\" three times: related to employment, industry, and security.",
       "deck": "The meeting also called for continued AI use in industry and stronger systems to manage risks and protect network and data security.",
-      "what_happened": "China’s Central Economic Work Conference mentioned artificial intelligence (AI) in plans covering jobs, industry, development and security. The 21st Century Business Herald, published by 21财经, reports that the meeting called for monitoring AI’s effects on jobs, continuing the “AI+” initiative, and improving systems to manage AI risks and protect network and data security.",
+      "what_happened": "China’s Central Economic Work Conference mentioned artificial intelligence (AI) in plans covering jobs, industry, development and security. The 21st Century Business Herald, reports that the meeting called for monitoring AI’s effects on jobs, continuing the “AI+” initiative, and improving systems to manage AI risks and protect network and data security.",
       "why_it_matters": "The employment call is new compared with the 2025 conference, which mentioned AI once, the report says. The plans put AI within job policy as well as industrial development and security.",
       "body_paragraphs": [
         "The conference called for assessing and responding to AI’s effects on employment. It also called for continuing “AI+”, the use of AI in industry, and for stronger systems to manage AI risks and protect network and data security.",
@@ -6754,7 +6754,11 @@
       "box_effects": {
         "ai": "gain",
         "human": "mixed"
-      }
+      },
+      "legacy_paths": [
+        "story/development-4f9d052c-b822-4f92-95f8-514557cd42c3/index.html"
+      ],
+      "url_slug_version": 1
     },
     {
       "key": "event:489a9b2c-2dea-4266-8d64-93f6e3a7a948",
