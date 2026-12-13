@@ -3,6 +3,7 @@
 from __future__ import annotations
 from editorial_corrections import apply_corrections, corrections, reading_proof, reviewed_source_url_sets
 from source_copy_reviews import apply_source_copy_reviews
+from split_event_archive import restore_split_archives
 from article_access_audit import audit as audit_article_access
 from news_reading import prepare_display as prepare_news_display, EFFECT_LABELS
 from claim_grounding import VERSION as GROUNDING_VERSION
@@ -535,6 +536,7 @@ def main():
         raise ValueError('Unknown held news route schema')
     old=merge_held_news_routes(old, held.get('stories',[]))
     current_keys={x['key'] for x in news}
+    old=restore_split_archives(old,current_keys,release['release_id'],ROOT)
     allitems=retain_withheld_news(old, current_keys, release['release_id'])
     governments=government_cards(ROOT)
     # Government publication is owned by its checked Monitor-derived cache.
