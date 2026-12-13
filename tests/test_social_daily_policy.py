@@ -60,6 +60,16 @@ class DailySocialPolicy(unittest.TestCase):
             target['profile_url']='https://example.net/fake';path.write_text(json.dumps({'identities':[target]}))
             with self.assertRaisesRegex(ValueError,'verification'):mentions_for({'fact':'Example University'},root,date(2026,12,13))
 
+    def test_statement_on_a_first_slide_is_rejected(self):
+        release,news,items=self.fixtures()
+        with tempfile.TemporaryDirectory() as d,patch.object(social,'ROOT',Path(d)):
+            topics=social.topic_plan(items,date(2026,12,14),news)
+            batch=social.build(topics,{},Path(d),release,date(2026,12,7),date(2026,12,13),date(2026,12,14))
+        self.assertTrue(all(topic['hook'].endswith('?') for topic in topics))
+        self.assertEqual(schedule_errors(batch),[])
+        batch['topics'][0]['hook']='A statement.'
+        self.assertIn('Every first slide must be a question.',schedule_errors(batch))
+
     def test_sunday_delivery_targets_the_completed_next_week(self):
         import social_review_delivery as delivery
         state={'editions':{'2026-W50':dict(publication_week='2026-W51',status=delivery.STATUS,artifact_url='https://github.com/'+delivery.REPO+'/actions/runs/123/artifacts/456',run_id='123')}}

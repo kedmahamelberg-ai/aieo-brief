@@ -34,6 +34,8 @@ def schedule_errors(batch):
         return []
     topics = batch.get('topics', [])
     try:
+        if any(not topic.get('hook', '').strip().endswith('?') for topic in topics):
+            return ['Every first slide must be a question.']
         slots = [(topic['date'], topic['time']) for topic in topics]
         start = datetime.fromisoformat(min(day for day, _ in slots)).date()
         expected = {(str(start + timedelta(days=day)), time) for day in range(7) for time in DAILY_TIMES}

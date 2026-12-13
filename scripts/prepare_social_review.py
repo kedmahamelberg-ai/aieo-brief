@@ -208,6 +208,10 @@ def topic_plan(items, monday, news):
             if override['source_url'] not in topics[-1]['source_urls']:
                 raise ValueError('Social research override source changed')
             topics[-1].update(override['after'])
+    if four_daily(release):
+        for topic in topics:
+            if not topic['hook'].rstrip().endswith('?'):
+                topic['hook'] = ('What is the evidence behind this AI research?' if topic['kind'] == 'Research' else 'How could this AI development affect people?')
     return sorted(topics, key=lambda t: (t['date'], t['time']))
 
 
@@ -417,7 +421,7 @@ def curated_photos(photos, history, output, archive):
                 raise ValueError('Invalid curated photo path')
             path = output / relative
             if not path.exists():
-                if not photo.get('download_url', '').startswith('https://upload.wikimedia.org/'):
+                if urlparse(photo.get('download_url', '')).hostname not in ('upload.wikimedia.org', 'thumb.wikimedia.org'):
                     raise ValueError('Pinned photo download must be on Wikimedia Commons')
                 fetch(photo['download_url'], path)
             if hashlib.sha256(path.read_bytes()).hexdigest() != photo['sha256']:
