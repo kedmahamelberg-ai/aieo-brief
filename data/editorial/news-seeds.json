@@ -3760,7 +3760,7 @@
           "Lin said that, for researchers who have used AI for a long time, it offers a chance to build collaborations and share academic knowledge more easily. He said AI still raises concerns and has limits, and that researchers, educators and people developing applications need to explore these issues together.",
           "When considering universities, Lin said he values research resources, academic freedom and support, including funding and equipment. He also values stable partnerships between universities and industry, which he said can help bring academic work into practical use. He said support for these partnerships varies among institutions in China and elsewhere, and that a good university should support both academic research and work with industry."
         ],
-        "editorial_headline": "Hong Kong Scholar Says AI Is Having a Deep Effect on Psychology Research"
+        "editorial_headline": "Lin Jiayu says artificial intelligence has deeply affected his research"
       }
     },
     "3e4a2097-7642-4686-b08c-941e035fcdec": {
@@ -3822,12 +3822,12 @@
             "source_number": 1
           }
         ],
-        "for_humans": "Users can retain prompts and documents on their own systems, without paying subscription costs or fees to connect software to the models.",
+        "for_humans": "People using the models on their own computers can keep their prompts and documents there.",
         "limitation": "",
         "claim_status": "reporting",
         "what_happened": "Hürriyet Daily News reported that Türkiye intended to release BİLGE, a collection of five open artificial intelligence (AI) models designed for Turkish, at noon on Dec. 11. Türkiye’s Scientific and Technological Research Council, TÜBİTAK, created the models, which users may download without supplying institutional information.",
         "editorial_deck": "The models are expected to be available for download and use on personal computers or servers.",
-        "why_it_matters": "Running BİLGE on a user’s computer or server means prompts and documents stay on that system rather than being sent to TÜBİTAK. According to the report, local operation also removes the need for subscriptions or API fees. An API lets one software program communicate with another service.",
+        "why_it_matters": "Running BİLGE on a user’s computer or server keeps prompts and documents on that system, the report says.",
         "body_paragraphs": [
           "Two models were trained from scratch. Two others handle instructions and translation between English and Turkish. The fifth represents text as numbers to help find passages that express similar ideas in different words.",
           "Organizations may tailor the models for education, health care, banking, defense and public services. Potential applications include condensing clinical notes, reviewing financial reports, automating responses to customer inquiries and evaluating AI systems in Turkish."
@@ -3866,7 +3866,7 @@
         "why_it_matters": "SIPRI researcher Nan Tian says new technology and strong weapons demand are drawing more companies from civilian industries into defense. The report says Palantir and Anduril greatly increased their involvement in military AI in 2025.",
         "body_paragraphs": [
           "Anduril’s arms-related revenue was $1.89 billion, and Palantir’s was $1.37 billion. SIPRI described both as having the fastest growth.",
-          "The report says some arms makers have developed weapons able to act without direct human control or partnered with AI companies; others have invested in those companies."
+          "Some arms makers have partnered with AI companies or invested in them, the report says."
         ],
         "editorial_headline": "Palantir and Anduril enter top 100 weapons makers as sales reach record"
       }
@@ -4037,14 +4037,14 @@
             "source_number": 1
           }
         ],
-        "for_humans": "A court found Suno broke copyright rules for songs GEMA represents and ordered the company to disclose relevant revenue.",
+        "for_humans": "Suno lost a German copyright case involving songs represented by GEMA.",
         "limitation": "AIMultiple says this field of law changes frequently and its article does not provide legal advice.",
         "claim_status": "analysis",
         "what_happened": "AIMultiple surveyed court rulings, government measures and licensing deals related to generative artificial intelligence (AI) and copyright, the legal safeguards for creative works. It found that approaches are not uniform: US courts have disagreed over AI training, while national rules differ on copyright for AI-created work.",
         "editorial_deck": "AIMultiple examines legal conflicts involving training data, AI-created works and ownership rights.",
-        "why_it_matters": "The differing rules shape when copyrighted works may be used in AI training and whether AI-created work can be copyright-protected. In Germany, a court ruled that Suno had broken copyright rules in songs represented by collecting society GEMA, which represents copyright holders, and required Suno to reveal relevant revenue.",
+        "why_it_matters": "The differing rules shape when copyrighted works may be used in AI training and whether AI-created work can be copyright-protected. A German court ruled against Suno in a case involving songs represented by GEMA and required the company to disclose relevant revenue.",
         "body_paragraphs": [
-          "The review also discusses a European Union court case, which remains pending, concerning AI training and copyrighted material. It says US district courts have reached different results, depending on why and how material was used and its effects on existing markets."
+          "The review also discusses a European Union court case, which remains pending, concerning AI training and copyrighted material. It says US district-court rulings differ. Factors include the reason for using the material, the way it was obtained and the effect on existing markets."
         ],
         "editorial_headline": "Countries Take Different Paths on Generative AI Copyright"
       }
@@ -4072,15 +4072,15 @@
             "source_number": 1
           }
         ],
-        "for_humans": "U.S. developers could rely more on models controlled by a few domestic labs if limits make foreign-developed models harder to access.",
+        "for_humans": "U.S. developers could rely more on a few domestic AI labs if the proposed distribution limits take effect.",
         "limitation": "",
         "claim_status": "opinion",
         "what_happened": "Two U.S. representatives introduced the TRACE Act, a bill that would require platforms such as Hugging Face and GitHub to register people uploading or downloading certain powerful artificial intelligence (AI) models, software that uses AI to carry out tasks, and hacking tools made by foreign adversaries. The lawmakers pointed to increased use of publicly accessible Chinese AI models in cyberattacks against U.S. infrastructure.",
         "editorial_deck": "The TRACE Act would cover uploads and downloads on platforms such as Hugging Face and GitHub.",
-        "why_it_matters": "Galaxy argues that registration could help investigations into AI misuse but would not stop people from sharing models through other channels. The company also says limits on sharing could lead U.S. developers to rely more on models controlled by a few U.S. labs.",
+        "why_it_matters": "Galaxy argues that registration could help investigations into AI misuse but would not stop people from sharing models through other channels. It says restrictions on sharing could increase U.S. developers’ reliance on a few domestic AI labs.",
         "body_paragraphs": [
           "Galaxy also describes a separate proposal to create a joint committee with members from both the House and Senate. The committee would draft AI legislation for Congress to consider more quickly. It would need further action from both chambers before it could be created.",
-          "Galaxy argues that publicly available models can run without the company that made or shared them. It says platform registration could help investigations but would not stop people from sharing those models elsewhere."
+          "Galaxy argues that platform registration could help investigations while leaving other ways to share models available."
         ],
         "editorial_headline": "U.S. lawmakers propose registration for people sharing certain AI tools made by foreign adversaries"
       }
@@ -4112,10 +4112,10 @@
         "limitation": "The report covers unpaid traffic from AI features in Google Search. Its data starts on May 18, 2026.",
         "claim_status": "company_claim",
         "what_happened": "Google says figures on how websites perform in generative artificial intelligence (AI) features in Google Search are now available in Google Analytics. The report covers AI Overviews and AI Mode, and shows impressions, clicks and click-through rate for website pages.",
-        "editorial_deck": "Linking a website’s Search Console record to Google Analytics unlocks figures by page, country and device.",
+        "editorial_deck": "Google announced new page, country and device figures, though the report may still be reaching users.",
         "why_it_matters": "Website managers can see which pages appear in AI search features and how often people click links to them. These figures are separate from Google Analytics measures such as sessions and active users.",
         "body_paragraphs": [
-          "To see the report, a website manager must link the site’s Google Search Console property, the record for that website to Google Analytics. The figures can be broken down by page, country or device. An impression means a link was shown; a click means someone selected it. Click-through rate is clicks divided by impressions, shown as a percentage."
+          "The report covers unpaid traffic from AI features in Google Search. Its figures begin on May 18, 2026, and remain separate from figures such as sessions and active users."
         ],
         "editorial_headline": "Google Adds Data on AI Search Results to Analytics"
       }
@@ -4148,7 +4148,7 @@
         "claim_status": "reporting",
         "what_happened": "SANA reports a rise in cyberattacks using artificial intelligence (AI), citing figures from cybersecurity firms. Cisco counted more than twice as many cases in October and November as in the same months a year earlier.",
         "editorial_deck": "Cisco counted more than twice as many cases in October and November as in the same months a year earlier.",
-        "why_it_matters": "Former US cybersecurity agency chief Chris Krebs warned that break-ins could overwhelm security teams. The Federal Bureau of Investigation (FBI) also warned that AI hacking tools able to act with little human direction can shorten the time between breaking into systems and stealing data or causing damage.",
+        "why_it_matters": "Former US cybersecurity agency chief Chris Krebs warned that break-ins could overwhelm security teams. The Federal Bureau of Investigation (FBI) also issued a warning about AI-powered hacking tools.",
         "body_paragraphs": [
           "SANA also reports that CrowdStrike counted about 600 AI-linked break-ins in October and November, while Palo Alto Networks’ Unit 42 identified more than 700 organizations targeted by hacking tools able to act with little human direction since September. Some suspected attacks targeted the European Commission, DoorDash and the College Board.",
           "Recorded Future security chief Levi Gundert estimated that thousands of organizations may have been affected, while noting that limited information makes a precise count difficult. Experts cited by SANA said the rising number of attacks does not necessarily mean they are more technically advanced; they warned the tools could act with less human direction in the coming months."
