@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-12T18:32:08.572603+00:00",
-  "last_checked_at": "2026-12-12T18:38:18.912365+00:00",
+  "monitor_as_of": "2026-12-13T01:36:01+00:00",
+  "last_checked_at": "2026-12-13T01:38:44.189558+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5817,6 +5817,19 @@
       "ai_announcement_evidence_quote": "The plan proposes the creation of diverse settings for family education, and encourages the prudent use of artificial intelligence in the field.",
       "body_paragraphs": [],
       "input_fingerprint": "4941307cb310b666b5fca5c03d5f0a5c7ae6c011e9901d68901095e0c9783745"
+    },
+    "a0be603252daeef4b7b1": {
+      "id": "a0be603252daeef4b7b1",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202611/04/content_WS6aea7957c6d00ca5f9a0e148.html",
+      "date": "2026-11-04",
+      "headline": "China calls for AI safeguards and Global South digital capacity",
+      "page_headline": "China calls for AI safeguards and Global South digital capacity",
+      "summary": "Premier Li Qiang called for stronger safeguards against cyberattacks, data poisoning and deepfakes, and said China will support Global South digital infrastructure and skills so countries can share in AI benefits.",
+      "ai_announcement_evidence_quote": "China will actively implement the Global Development Initiative, and support the Global South countries in building digital infrastructure, cultivating digital talents and enhancing digital capacity, so that digital and AI dividends could better benefit the world.",
+      "body_paragraphs": [],
+      "input_fingerprint": "4848cef47c979768b8ed8c1b2a7938698e80780b3729a738f4d92dd703e69f13"
     }
   },
   "checked": {
@@ -6264,7 +6277,8 @@
     "409379ccf88e449ab004": "de17c0a0e113fec63cba3a9327c2bddf73c46aa91c0ce3e252a393435663668e",
     "9a28f517452ab1f72ceb": "8e1030936e0b42d68a65087773b16d324daf61c7057ab97d40be1d7da606d69c",
     "4d4c02f791ce562f3ccb": "305150d1670843e4da77bcfb4eb917286fe7aa9ee51088ce68c956415eeb2cfd",
-    "770121764e56088ecc0e": "4941307cb310b666b5fca5c03d5f0a5c7ae6c011e9901d68901095e0c9783745"
+    "770121764e56088ecc0e": "4941307cb310b666b5fca5c03d5f0a5c7ae6c011e9901d68901095e0c9783745",
+    "a0be603252daeef4b7b1": "4848cef47c979768b8ed8c1b2a7938698e80780b3729a738f4d92dd703e69f13"
   },
   "retry": {},
   "pending": 0,
