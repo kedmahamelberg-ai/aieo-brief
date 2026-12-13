@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-13T01:36:01+00:00",
-  "last_checked_at": "2026-12-13T01:38:44.189558+00:00",
+  "monitor_as_of": "2026-12-13T14:00:00+00:00",
+  "last_checked_at": "2026-12-13T14:23:16.450502+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5830,6 +5830,19 @@
       "ai_announcement_evidence_quote": "China will actively implement the Global Development Initiative, and support the Global South countries in building digital infrastructure, cultivating digital talents and enhancing digital capacity, so that digital and AI dividends could better benefit the world.",
       "body_paragraphs": [],
       "input_fingerprint": "4848cef47c979768b8ed8c1b2a7938698e80780b3729a738f4d92dd703e69f13"
+    },
+    "127787ffaaf17cca4112": {
+      "id": "127787ffaaf17cca4112",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/13/content_WS6b1ea413c6d00ca5f9a0edc3.html",
+      "date": "2026-12-13",
+      "headline": "Xi Calls for International AI Governance and Cooperation at Rio G20 Summit",
+      "page_headline": "Xi Calls for International AI Governance and Cooperation at Rio G20 Summit",
+      "summary": "The article says Xi called at the 2024 Rio de Janeiro G20 Summit for stronger international governance and cooperation on AI, urging that its benefits be shared broadly. It also describes his calls for G20 members to address AI-related employment and digital-divide challenges.",
+      "ai_announcement_evidence_quote": "At the Rio de Janeiro Summit, he called for stepping up international governance and cooperation on AI, to make sure that AI is for good and for all, not a game of the rich countries and the wealthy.",
+      "body_paragraphs": [],
+      "input_fingerprint": "4b4b75a0a8cbe4c438c042216ef64093e090e9cc564117aff7176669dd2d31f6"
     }
   },
   "checked": {
@@ -6278,7 +6291,8 @@
     "9a28f517452ab1f72ceb": "8e1030936e0b42d68a65087773b16d324daf61c7057ab97d40be1d7da606d69c",
     "4d4c02f791ce562f3ccb": "305150d1670843e4da77bcfb4eb917286fe7aa9ee51088ce68c956415eeb2cfd",
     "770121764e56088ecc0e": "4941307cb310b666b5fca5c03d5f0a5c7ae6c011e9901d68901095e0c9783745",
-    "a0be603252daeef4b7b1": "4848cef47c979768b8ed8c1b2a7938698e80780b3729a738f4d92dd703e69f13"
+    "a0be603252daeef4b7b1": "4848cef47c979768b8ed8c1b2a7938698e80780b3729a738f4d92dd703e69f13",
+    "127787ffaaf17cca4112": "4b4b75a0a8cbe4c438c042216ef64093e090e9cc564117aff7176669dd2d31f6"
   },
   "retry": {},
   "pending": 0,
