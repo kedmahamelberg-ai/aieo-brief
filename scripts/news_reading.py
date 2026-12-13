@@ -68,7 +68,11 @@ def style_problem(draft):
             return f'News plain English: {field} must describe a source-supported effect, not the summary.'
         if ATTRIBUTION_PADDING.search(text):
             return f'News plain English: lead {field} with the effect instead of repeated attribution.'
-        sentences = [s for s in re.split(r'(?<=[.!?])\s+', text) if s]
+        # An internal country abbreviation is not a sentence boundary.
+        # A following capital still counts as a possible new sentence.
+        sentence_text = re.sub(r'\b(?:U\.S|U\.K)\.(?=\s+[a-z])',
+                               lambda match: match.group().replace('.', ''), text)
+        sentences = [s for s in re.split(r'(?<=[.!?])\s+', sentence_text) if s]
         if len(text.split()) > 25 or len(sentences) > 1:
             return f'News plain English: keep {field} within one sentence and 25 words.'
     return ''

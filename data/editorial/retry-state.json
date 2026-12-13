@@ -1,10 +1,4 @@
 {
-  "485e4798c9f0f8b5353fce6f698a5e54d4bf982729e40a2c500418e0422e2df8": {
-    "attempts": 1,
-    "last_attempt": "2026-12-13T16:39:41.647515+00:00",
-    "last_code": "unsupported_number",
-    "stage": "generation"
-  },
   "6aa16ea096aa6f7fea04fe745782b1507d35c7e699c80a55c66118d217698752": {
     "attempts": 2,
     "last_attempt": "2026-12-13T17:43:27.319633+00:00",
@@ -18,18 +12,6 @@
     "last_code": "source_scope_review_failed",
     "stage": "generation",
     "feedback_retry_attempted": true
-  },
-  "ccb1edee76ad20a0c09615355d9239a9b270336b9def65909a3ea66ddc02ea74": {
-    "attempts": 1,
-    "last_attempt": "2026-12-13T16:51:19.178617+00:00",
-    "last_code": "unsupported_number",
-    "stage": "generation"
-  },
-  "12c56f773c1a37089e14888c1b59febee05bcbea3e25babc715b54e8250b5611": {
-    "attempts": 1,
-    "last_attempt": "2026-12-13T16:54:13.953129+00:00",
-    "last_code": "news_reading_level",
-    "stage": "generation"
   },
   "3d78f2d4521c415cc782a29af04a4bdf0399563e5a959cc20fc12db4830ea1d3": {
     "attempts": 2,
