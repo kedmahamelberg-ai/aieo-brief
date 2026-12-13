@@ -65924,9 +65924,77 @@
         "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
         "caption": "China · Archive image for country context."
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-4bf618b3-b456-58c8-a9c7-1091b784398b/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "id": "a0be603252daeef4b7b1",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202611/04/content_WS6aea7957c6d00ca5f9a0e148.html",
+      "date": "2026-11-04",
+      "headline": "China calls for AI safeguards and Global South digital capacity",
+      "page_headline": "China calls for AI safeguards and Global South digital capacity",
+      "summary": "Premier Li Qiang called for stronger safeguards against cyberattacks, data poisoning and deepfakes, and said China will support Global South digital infrastructure and skills so countries can share in AI benefits.",
+      "ai_announcement_evidence_quote": "China will actively implement the Global Development Initiative, and support the Global South countries in building digital infrastructure, cultivating digital talents and enhancing digital capacity, so that digital and AI dividends could better benefit the world.",
+      "body_paragraphs": [],
+      "input_fingerprint": "4848cef47c979768b8ed8c1b2a7938698e80780b3729a738f4d92dd703e69f13",
+      "page_description": "Premier Li Qiang called for stronger safeguards against cyberattacks, data poisoning and deepfakes, and said China will support Global South digital infrastructure and skills so countries can share in AI benefits.",
+      "announcement_paragraphs": [
+        "Premier Li Qiang called for stronger safeguards against cyberattacks, data poisoning and deepfakes, and said China will support Global South digital infrastructure and skills so countries can share in AI benefits."
+      ],
+      "key": "event:4c68b2e2-7937-5474-9fd6-a283c040e534",
+      "kind": "news",
+      "section": "governments",
+      "slug": "china-calls-ai-safeguards-global-south-digital-capacity",
+      "path": "story/china-calls-ai-safeguards-global-south-digital-capacity/index.html",
+      "deck": "Premier Li Qiang called for stronger safeguards against cyberattacks, data poisoning and deepfakes, and said China will support Global South digital infrastructure and skills so countries can share in AI benefits.",
+      "publisher": "Government of China",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of China",
+          "headline": "Official government announcement",
+          "url": "https://english.www.gov.cn/news/202611/04/content_WS6aea7957c6d00ca5f9a0e148.html",
+          "date": "2026-11-04",
+          "language": ""
+        }
+      ],
+      "display_date": "4 Nov 2026",
+      "markets": [],
+      "market_label": "China",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · source-checked AI announcement",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-11",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
+      "legacy_paths": [
+        "story/government-4c68b2e2-7937-5474-9fd6-a283c040e534/index.html"
       ],
       "url_slug_version": 1
     },
