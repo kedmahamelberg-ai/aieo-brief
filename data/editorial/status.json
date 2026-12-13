@@ -2,18 +2,18 @@
   "release_id": "2026-W50",
   "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
   "counts": {
-    "unchanged": 61,
+    "unchanged": 73,
     "source_not_ready": 0,
     "source_date_mismatch": 0,
-    "new_registry": 2,
-    "needs_model": 13,
+    "new_registry": 1,
+    "needs_model": 1,
     "needs_rebind": 0,
     "blocked_rejections": 0,
-    "selected": 2,
-    "generated": 1,
+    "selected": 1,
+    "generated": 0,
     "rebound": 0,
     "failed": 1,
-    "deferred": 11
+    "deferred": 0
   },
   "failure_counts": {
     "source_scope_review_failed": 1
@@ -26,9 +26,9 @@
       "code": "source_scope_review_failed",
       "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
       "failed_checks": [
-        "no_unstated_effects"
+        "plain_english"
       ]
     }
   ],
-  "updated_at": "2026-12-13T20:48:45.205875+00:00"
+  "updated_at": "2026-12-13T20:56:24.825717+00:00"
 }
