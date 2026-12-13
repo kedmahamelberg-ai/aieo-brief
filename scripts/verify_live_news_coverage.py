@@ -109,17 +109,27 @@ def verify_article_routes(brief):
     return len(stories)
 
 
+def verified_live_report():
+    with requests.Session() as session:
+        observatory = get(session, urljoin(OBSERVATORY, 'data/brief/current.json')).json()
+        brief = get(session, urljoin(BRIEF, 'data/current.json')).json()
+        homepage = get(session, BRIEF).text
+    report = verify(observatory, brief, homepage)
+    report['live_article_routes_verified'] = verify_article_routes(brief)
+    report['checked_at'] = datetime.now(timezone.utc).isoformat()
+    return report
+
+
 def main():
     error = None
-    for attempt in range(3):
+    # GitHub Pages serves max-age=600 and can retain the prior deployment even
+    # for cache-busting query strings and Cache-Control: no-cache requests.
+    # Wait through that edge window; every retry still checks the full public
+    # edition and ordinary article URLs. A persistent gap must still fail.
+    deadline = time.monotonic() + 660
+    while True:
         try:
-            with requests.Session() as session:
-                observatory = get(session, urljoin(OBSERVATORY, 'data/brief/current.json')).json()
-                brief = get(session, urljoin(BRIEF, 'data/current.json')).json()
-                homepage = get(session, BRIEF).text
-            report = verify(observatory, brief, homepage)
-            report['live_article_routes_verified'] = verify_article_routes(brief)
-            report['checked_at'] = datetime.now(timezone.utc).isoformat()
+            report = verified_live_report()
             print(json.dumps(report, indent=2))
             if os.environ.get('GITHUB_STEP_SUMMARY'):
                 with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
@@ -132,8 +142,12 @@ def main():
             return
         except (ValueError, KeyError, requests.RequestException) as exc:
             error = exc
-            if attempt < 2:
-                time.sleep(10)
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                break
+            print('Waiting for live publication consistency; all coverage and '
+                  'article checks will run again.', flush=True)
+            time.sleep(min(45, remaining))
     print(f'::error::Live Observatory–Brief news coverage mismatch: {error}')
     raise SystemExit(1)
 
