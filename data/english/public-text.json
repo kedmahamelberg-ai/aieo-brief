@@ -8414,6 +8414,226 @@
       },
       "output_sha256": "164227d720849728c7f4e9203a613a352c371c466a1d7c292fa5b6c346fd4f5a",
       "policy": "brief-english-display-v1"
+    },
+    "dda5c216eec11884d73e510e462da26d9a45bb89f3a7a7720df32aa494afa211": {
+      "english": {
+        "0": "Wuhan University of Technology",
+        "1": "Wuhan University of Technology"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "b10e7c9ee2c5c604fb2b16ca15d245341bfc5ad0e1afa43e346ecf9fe6acc328",
+      "policy": "brief-english-display-v1"
+    },
+    "1478a03101e9adef65945966b4a91db52fc1ce582b9f6dac5ffccd9a7b335a86": {
+      "english": {
+        "0": "Peking University News",
+        "1": "Peking University News"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "8a664db6c80a1fa4099eff375c4c5be9f4662eff809e364bc7e29d7ab18fb4a3",
+      "policy": "brief-english-display-v1"
+    },
+    "ddcddbf120ae77a4e736415ff455d5c7c613c11a6935565342f90d928f87ac91": {
+      "english": {
+        "0": "Saudi Press Agency",
+        "1": "Saudi Press Agency"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "d4bb12a1ffae5e948ef0552730b22f609cb8eb8d480c3b949ee5fa1d89d1da9e",
+      "policy": "brief-english-display-v1"
+    },
+    "fb74f63d2bf6c4b4309a6a1e09910a84c3efc20bf8417b3e545b511d65ffab1c": {
+      "english": {
+        "0": "East Money Network",
+        "1": "East Money Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "0bbf07178262bd1d0e8bcc99687943dadcddcc74fb323dba7747704e2c62d651",
+      "policy": "brief-english-display-v1"
+    },
+    "d43b745d785883d9d26e4c4c1faf837f0506791e14475035b7d75744dc56d95f": {
+      "english": {
+        "0": "Original reporting at Xueshu Qiao. No checked Brief article is available yet.",
+        "1": "Xueshu Qiao",
+        "2": "Xueshu Qiao"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "d0a070fd72377725ae5a17143a0a8bc752680d015e2e89beaf51427aa7564dd6",
+      "policy": "brief-english-display-v1"
+    },
+    "2a91dc3feac1b5abc6dac2a08eb9948ab640a1909db69112a53fc3d7d6cafb7c": {
+      "english": {
+        "0": "Original reporting at China Daily Online. No checked Brief article is available yet.",
+        "1": "China Daily Online",
+        "2": "Hangzhou Net",
+        "3": "China Daily Online"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "df800e48bf5a83778984f67103b85462e5df53d3dbbcddcc796eee8f0facf334",
+      "policy": "brief-english-display-v1"
+    },
+    "08d2ae2bd4210cf5bb5c639070254c80f664178e4523d1f2f62937431ae7727e": {
+      "english": {
+        "0": "China and Indonesia Launch Jakarta Center for AI Cooperation",
+        "1": "Guangming Online",
+        "2": "Xinhua News Agency",
+        "3": "People's Daily",
+        "4": "Guangming Online"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "5f09ad1306e68e60372a8acfcede8f4eb57ed38f3f7e845504647470069d2775",
+      "policy": "brief-english-display-v1"
+    },
+    "3e08d6b2156fe0064dc20976fd7ae6d468d708863f726497af0442705218691d": {
+      "english": {
+        "0": "Original reporting at SANA. No checked Brief article is available yet.",
+        "1": "SANA",
+        "2": "SANA"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "04b118985b7dfbd53b33f153fbe26252596c14090be5a722e5cb426d2a60c92b",
+      "policy": "brief-english-display-v1"
+    },
+    "faf77cc125aff4e5ab7dc96126f4b534151319eaa54af99f9944be4683bbe55e": {
+      "english": {
+        "0": "[Shanghai Observer] 5,401 teams, 34,000 people participated in the competition; 31 \"champions\" were determined at Xuhui",
+        "1": "Tongji University News Network",
+        "2": "[Shanghai Observer] 5,401 teams, 34,000 people participated in the competition; 31 \"champions\" were determined at Xuhui",
+        "3": "Tongji University News Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "061f9bcbf2279ac17e00e83681fca2a2302a0a998eaa34aaa6d5a3131c9b02e6",
+      "policy": "brief-english-display-v1"
+    },
+    "9f885ea27103933474172cb60abf23d5712461e880bec11c2cae50df3d7c67a2": {
+      "english": {
+        "0": "Original reporting at Renmin University of China News Network. No checked Brief article is available yet.",
+        "1": "Renmin University of China News Network",
+        "2": "Renmin University of China News Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "2916c9430888c2d8099af8bbad4e81ce8cba1fff09c60df43eb5660c376d0237",
+      "policy": "brief-english-display-v1"
+    },
+    "cd9719fe05e2ecd67296a2c2120a49b0c7fcd518f119b9ba34ac32bf460d06a6": {
+      "english": {
+        "0": "Original reporting at Cailian Press. No checked Brief article is available yet.",
+        "1": "Cailian Press",
+        "2": "Cailian Press"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "042a8370acd2d8622dbe89a6325d7b8fb8e94e0711781f9c82852d43e1745b53",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
@@ -8435,6 +8655,7 @@
     "c682ffaf5af1be26fafdb78f7817083c75ebd0dc28cc567c27582f061d6d15b0": "brief-english-failure-v1",
     "a6404c49ca691af277b49173273942f63cf9678295e1963607a82936cdc466d6": "brief-english-failure-v1",
     "b453a9314535ccb1b1015d15fe0264586e559bf01cb9f14f78377f61b1276473": "brief-english-failure-v1",
-    "db72ffb4a02254aa74afa99fd70dd5ae3a59aa0f7e29175aa1bad48e87835c7d": "brief-english-failure-v1"
+    "db72ffb4a02254aa74afa99fd70dd5ae3a59aa0f7e29175aa1bad48e87835c7d": "brief-english-failure-v1",
+    "f3caa0e8ec6241f9b1a576698c7678c0507c71aa052d50041fa3e4f9e2b814ff": "brief-english-failure-v1"
   }
 }
