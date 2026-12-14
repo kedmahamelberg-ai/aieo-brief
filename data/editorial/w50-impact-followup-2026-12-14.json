@@ -151,6 +151,36 @@
           "ai": "mixed"
         }
       }
+    },
+    {
+      "key": "event:b01d3b17-93a2-4933-a5cc-d8ac9edb24ff",
+      "source_urls": [
+        "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/simp"
+      ],
+      "reason": "BBC describes useful task automation alongside privacy and transaction risks.",
+      "after": {
+        "for_humans": "Muse can help with bookings and other tasks, but experts warn of privacy risks and mistakes such as duplicate payments.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "gain"
+        }
+      }
+    },
+    {
+      "key": "event:cfd5f4f1-657f-4816-91e3-82a27c514e3b",
+      "source_urls": [
+        "https://www.edweek.org/technology/google-ai-policy-has-eroded-trust-with-k-12-schools-more-than-50-education-groups-argue/2026/12"
+      ],
+      "reason": "Education Week reports that school groups say Google’s policy eroded their trust and ask it to separate search and AI summaries.",
+      "after": {
+        "for_ai": "Education groups say Google’s policy has eroded their trust and ask it to let schools use search without AI summaries.",
+        "ai_direction": "loss",
+        "box_effects": {
+          "human": "loss",
+          "ai": "loss"
+        }
+      }
     }
   ]
 }
