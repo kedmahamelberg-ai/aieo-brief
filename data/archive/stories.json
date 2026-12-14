@@ -968,11 +968,11 @@
         "Professor Chen Kai of Huazhong University of Science and Technology gave a talk about AI and course reform. Attendees also shared teaching experiences and discussed ways to work together on courses and graduate education.",
         "The seven groups discussed topics including teaching in the context of AI and how to guide students’ learning. The meeting also included a summary of the groups’ discussions."
       ],
-      "for_humans": "",
-      "for_ai": "",
-      "human_direction": "none",
+      "for_humans": "The proposed teaching changes aim to help students develop their abilities and potential.",
+      "for_ai": "The school discussed integrating AI more deeply into courses and teaching.",
+      "human_direction": "gain",
       "ai_direction": "none",
-      "human_label": "Context",
+      "human_label": "Benefits",
       "ai_label": "Context",
       "evidence_complete": true,
       "display_scope": "",
@@ -1005,8 +1005,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "none"
+        "human": "gain",
+        "ai": "none"
       },
       "legacy_paths": [
         "story/development-1c128f8d-46d1-4ed2-af0c-fc3aa183b00e/index.html"
@@ -1775,7 +1775,7 @@
         "At the December 4 closing, five group representatives shared what they had learned and ideas for applying AI at work. The university’s account says the training strengthened participants’ AI knowledge and their awareness and ability to use AI in their work."
       ],
       "for_humans": "The 57 university leaders completed training intended to build their AI knowledge and ability to use it at work.",
-      "for_ai": "",
+      "for_ai": "The training covered language models and computer vision, and discussed AI uses in teaching, research and administration.",
       "human_direction": "gain",
       "ai_direction": "none",
       "human_label": "Benefits",
@@ -1811,8 +1811,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "gain"
+        "human": "gain",
+        "ai": "none"
       },
       "legacy_paths": [
         "story/development-7a7ddb17-90de-4687-8722-7d665afc24e8/index.html"
@@ -1834,12 +1834,12 @@
         "The conference brought together experts, researchers, academics, decision-makers and representatives of educational institutions, universities, international organizations and technology companies from Arab countries and other regions.",
         "Its recommendations also called for supporting inclusive and equitable education, promoting scientific research and innovation, and developing Arabic-language resources and models."
       ],
-      "for_humans": "",
-      "for_ai": "",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
+      "for_humans": "Learners could benefit from more inclusive and equitable education if the conference recommendations are adopted.",
+      "for_ai": "The recommendations call for more Arabic-language AI resources and models for education.",
+      "human_direction": "gain",
+      "ai_direction": "gain",
+      "human_label": "Benefits",
+      "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -1871,8 +1871,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "none"
+        "human": "gain",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-73a15abf-073a-4b1a-8998-dd187aa38963/index.html"
@@ -3282,8 +3282,8 @@
       "body_paragraphs": [
         "Speakers shared views drawn from their research and work. The forum was jointly hosted by Tsinghua’s Science Museum, student groups, Tencent News and Tencent Yuanbao."
       ],
-      "for_humans": "",
-      "for_ai": "",
+      "for_humans": "Participants discussed how children can develop creativity and curiosity as AI becomes more common.",
+      "for_ai": "Speakers discussed how to distinguish original work from AI output and prevent model deterioration.",
       "human_direction": "none",
       "ai_direction": "none",
       "human_label": "Context",
@@ -3319,8 +3319,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "none"
+        "human": "none",
+        "ai": "none"
       },
       "legacy_paths": [
         "story/development-e2cead2d-efe7-4cd6-8057-e229494da720/index.html"
@@ -4493,7 +4493,7 @@
         "The article lists possible AI tasks such as preparing documents, supporting recruitment and analyzing data. Studio Solution operations director Quentin Machtelinckx said AI saves time at his company on production tracking, inventory management and internal processes."
       ],
       "for_humans": "The 12 participants tried AI tools and are due to receive individual coaching to help apply what they learned.",
-      "for_ai": "",
+      "for_ai": "Participants tested generative AI tools and developed an initial assistant prototype for their businesses.",
       "human_direction": "gain",
       "ai_direction": "none",
       "human_label": "Benefits",
@@ -4529,8 +4529,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "gain"
+        "human": "gain",
+        "ai": "none"
       },
       "legacy_paths": [
         "story/development-2c56d390-d222-404b-87a3-6f0809a2b824/index.html"
@@ -4612,7 +4612,7 @@
         "UNSA also points to guidance for glasses users, including informing nearby people when the glasses are in use and turning off recording when it is no longer needed."
       ],
       "for_humans": "Workers may feel stress about being filmed without their knowledge, especially in public-facing jobs.",
-      "for_ai": "",
+      "for_ai": "Connected glasses can include AI, while workplace rules may limit when their cameras and microphones are used.",
       "human_direction": "loss",
       "ai_direction": "none",
       "human_label": "Risks",
@@ -4648,8 +4648,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "loss"
+        "human": "loss",
+        "ai": "none"
       },
       "legacy_paths": [
         "story/development-1d5954f9-1b26-4417-b7e9-7d587f6a8a32/index.html"
@@ -4731,7 +4731,7 @@
         "The workshop is planned as the third webinar or training in the Public Library Association’s Building AI Skills and Agency Through Libraries initiative, which receives funding from Microsoft."
       ],
       "for_humans": "Library staff are meant to leave ready to lead a 60-minute introductory workshop for patrons.",
-      "for_ai": "",
+      "for_ai": "The planned library workshops cover what generative AI can do, its limitations and responsible use.",
       "human_direction": "gain",
       "ai_direction": "none",
       "human_label": "Benefits",
@@ -4767,8 +4767,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "gain"
+        "human": "gain",
+        "ai": "none"
       },
       "legacy_paths": [
         "story/development-0d42a7b7-0c81-48d6-8284-4325c0296db2/index.html"
@@ -7810,7 +7810,7 @@
         "Professor David Bergman is working with four students to shape the course. It will also be required for UConn’s new AI+X graduate certificates, including approved certificates in Business Applications and Advanced Systems Engineering."
       ],
       "for_humans": "Enrolled students can study AI and present selected proposals about state spending to Connecticut officials and business leaders.",
-      "for_ai": "",
+      "for_ai": "Students will propose how a hypothetical $50 million state investment in AI could be used.",
       "human_direction": "gain",
       "ai_direction": "none",
       "human_label": "Benefits",
@@ -7846,8 +7846,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "gain"
+        "human": "gain",
+        "ai": "none"
       },
       "legacy_paths": [
         "story/development-82bd9a6a-9c00-4041-b3ab-4d09df329166/index.html"
@@ -7929,11 +7929,11 @@
         "The programs were developed jointly by Florida Atlantic’s College of Engineering and Computer Science and partner colleges. Students will cover subjects such as programming and data analysis along with their chosen discipline."
       ],
       "for_humans": "The university says the degrees could give students a wider range of career options.",
-      "for_ai": "",
+      "for_ai": "The university aims to prepare graduates to develop and assess AI solutions across fields from education to cybersecurity.",
       "human_direction": "gain",
-      "ai_direction": "none",
+      "ai_direction": "gain",
       "human_label": "Benefits",
-      "ai_label": "Context",
+      "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -7965,8 +7965,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "gain"
+        "human": "gain",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-489a9b2c-2dea-4266-8d64-93f6e3a7a948/index.html"
@@ -11047,11 +11047,11 @@
         "Suleyman supports OpenAI’s proposal to set a ceiling on models’ computing power, using a shared measure to decide when development should slow. Smith also says private companies should face clear limits on releasing models designed to break encryption."
       ],
       "for_humans": "Smith warns that less human control and weaker encryption could put people’s data and communications at risk.",
-      "for_ai": "Anthropic said models helping create more advanced versions of themselves supported 26% of its new-model development work in August.",
+      "for_ai": "Smith proposes barring AI companies from letting models design their successors without human oversight.",
       "human_direction": "loss",
-      "ai_direction": "gain",
+      "ai_direction": "loss",
       "human_label": "Risks",
-      "ai_label": "Benefits",
+      "ai_label": "Risks",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -11083,8 +11083,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "loss"
+        "human": "loss",
+        "ai": "loss"
       },
       "legacy_paths": [
         "story/development-ce247484-db2b-49f5-92b2-370a9e06c6f2/index.html"
@@ -11165,11 +11165,11 @@
       "body_paragraphs": [
         "The review also discusses a European Union court case, which remains pending, concerning AI training and copyrighted material. It says US district-court rulings differ. Factors include the reason for using the material, the way it was obtained and the effect on existing markets."
       ],
-      "for_humans": "Suno lost a German copyright case involving songs represented by GEMA.",
+      "for_humans": "Creators’ rights to AI-assisted work depend on the country and, in some places, the extent of human authorship.",
       "for_ai": "California requires developers to make information public about the data used to train generative AI systems.",
-      "human_direction": "gain",
+      "human_direction": "none",
       "ai_direction": "loss",
-      "human_label": "Benefits",
+      "human_label": "Context",
       "ai_label": "Risks",
       "evidence_complete": true,
       "display_scope": "",
@@ -11203,8 +11203,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "loss",
-        "human": "gain"
+        "human": "none",
+        "ai": "loss"
       },
       "legacy_paths": [
         "story/development-955189a1-048f-4d86-8935-f8c25776061d/index.html"
@@ -11226,11 +11226,11 @@
         "Players can trigger the message by turning on spoken menu reading and entering a sequence of buttons. It plays in English through the game’s accessibility voice.",
         "Next.ink reports that Ubisoft wants AI to speed up making prototypes and developing games. The source does not identify who left the hidden message."
       ],
-      "for_humans": "The message argues that game developers’ work and remote-work arrangements deserve consideration.",
+      "for_humans": "The hidden message warns that developers can be treated as disposable and objects to ending remote work.",
       "for_ai": "Ubisoft plans to use generative AI in game-making and to develop new game experiences with it.",
-      "human_direction": "gain",
+      "human_direction": "loss",
       "ai_direction": "gain",
-      "human_label": "Benefits",
+      "human_label": "Risks",
       "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
@@ -11263,8 +11263,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "gain"
+        "human": "loss",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-8d00e085-7eaf-443e-a36b-66860f678bae/index.html"
@@ -11285,11 +11285,11 @@
       "body_paragraphs": [
         "The bill targets leading AI developers, including OpenAI, Anthropic, and Google. State Senator Josh Becker said AI capabilities are growing faster than people’s ability to control them."
       ],
-      "for_humans": "",
+      "for_humans": "The proposed safeguards aim to reduce AI risks for people, including children.",
       "for_ai": "Major AI companies could face new reviews and limits on using AI systems to build more powerful versions of themselves.",
-      "human_direction": "none",
+      "human_direction": "gain",
       "ai_direction": "loss",
-      "human_label": "Context",
+      "human_label": "Benefits",
       "ai_label": "Risks",
       "evidence_complete": true,
       "display_scope": "",
@@ -11322,8 +11322,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "loss",
-        "human": "none"
+        "human": "gain",
+        "ai": "loss"
       },
       "legacy_paths": [
         "story/development-460c4199-de8a-4db9-9cb3-7200c24c9b2a/index.html"
@@ -12983,11 +12983,11 @@
         "Some arms makers have partnered with AI companies or invested in them, the report says."
       ],
       "for_humans": "",
-      "for_ai": "Palantir and Anduril increased their involvement in military AI in 2025, according to SIPRI.",
+      "for_ai": "Anduril and Palantir entered the top 100 arms makers, with 2025 arms revenues of $1.89 billion and $1.37 billion respectively.",
       "human_direction": "none",
-      "ai_direction": "none",
+      "ai_direction": "gain",
       "human_label": "Context",
-      "ai_label": "Context",
+      "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -13020,8 +13020,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "none"
+        "human": "none",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-73a66624-d54c-4e9d-9d58-0e5a21b5b0fe/index.html"
