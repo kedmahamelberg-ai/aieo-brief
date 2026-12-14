@@ -1,6 +1,8 @@
+import json
+from pathlib import Path
 import unittest
 from build_site import apply_current_source_corrections
-from news_reading import prepare_display
+from news_reading import prepare_display, style_problem
 
 
 class W50ImpactCorrectionsTests(unittest.TestCase):
@@ -48,6 +50,15 @@ class W50ImpactCorrectionsTests(unittest.TestCase):
         self.assertIn('fell after prolonged use', item['for_humans'])
         self.assertEqual(item['box_effects'], {'human': 'mixed', 'ai': 'mixed'})
         self.assertEqual(item['human_label'], 'Benefits and risks')
+
+    def test_all_w50_impact_corrections_pass_public_box_style(self):
+        root = Path(__file__).resolve().parents[1]
+        for name in ('w50-impact-corrections-2026-12-14.json',
+                     'w50-impact-followup-2026-12-14.json'):
+            entries = json.loads((root / 'data/editorial' / name).read_text())['news']
+            for entry in entries:
+                with self.subTest(key=entry['key']):
+                    self.assertEqual(style_problem(entry['after']), '')
 
     def test_proposed_outcome_instruction_keeps_qualification(self):
         from news_reading import INSTRUCTIONS
