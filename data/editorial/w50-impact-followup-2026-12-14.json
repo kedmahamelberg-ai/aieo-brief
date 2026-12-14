@@ -244,6 +244,21 @@
           "ai": "loss"
         }
       }
+    },
+    {
+      "key": "event:41f505fc-701e-4ef1-ace7-15b00cde8b2d",
+      "source_urls": [
+        "https://www.secrss.com/articles/96460"
+      ],
+      "reason": "The full risk-governance essay recommends controlling risky AI actions and shared testing tools to lower smaller firms’ evaluation costs.",
+      "after": {
+        "for_ai": "The authors recommend controls on risky AI actions and shared testing tools that could lower evaluation costs for smaller firms.",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "gain",
+          "ai": "mixed"
+        }
+      }
     }
   ]
 }
