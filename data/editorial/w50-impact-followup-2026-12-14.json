@@ -78,6 +78,20 @@
           "ai": "gain"
         }
       }
+    },
+    {
+      "key": "event:b1c22c91-c37a-4c16-9351-c52c73a07a1d",
+      "source_urls": [
+        "https://fr.aleteia.org/2026/12/11/lintelligence-artificielle-ce-faux-ami-de-nos-solitudes"
+      ],
+      "reason": "The complete Aleteia essay argues that companies earning from attention have an incentive to retain users; this describes a business incentive rather than a loss to AI companies. The people box already describes both possible relief and reported risks.",
+      "after": {
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "none"
+        }
+      }
     }
   ]
 }
