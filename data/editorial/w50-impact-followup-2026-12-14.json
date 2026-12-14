@@ -274,6 +274,21 @@
           "ai": "gain"
         }
       }
+    },
+    {
+      "key": "event:dae22439-f5c8-41a1-860e-47e01e118e2f",
+      "source_urls": [
+        "https://www.lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy"
+      ],
+      "reason": "Lawfare reports local concerns about water and energy burdens alongside state protections for consumers and children.",
+      "after": {
+        "for_humans": "Communities face concerns over data centers’ water and energy use, while some state laws aim to protect consumers and children.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "loss"
+        }
+      }
     }
   ]
 }
