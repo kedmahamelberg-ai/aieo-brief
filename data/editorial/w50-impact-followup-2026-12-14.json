@@ -306,6 +306,21 @@
           "ai": "loss"
         }
       }
+    },
+    {
+      "key": "event:3536e1c0-eb59-40cc-8b49-5ae2fe0dfa74",
+      "source_urls": [
+        "https://www.scworld.com/brief/market-volatility-and-regulatory-scrutiny-impact-artificial-intelligence-sector"
+      ],
+      "reason": "SC Media and its linked SiliconANGLE report describe pressure on AI stocks and continued large startup funding rounds.",
+      "after": {
+        "for_ai": "AI companies face investor pressure, but startups continued to attract large funding rounds, the reports say.",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "loss",
+          "ai": "mixed"
+        }
+      }
     }
   ]
 }
