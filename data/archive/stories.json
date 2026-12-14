@@ -909,11 +909,11 @@
         "UN General Assembly resolution 80/23, adopted in 2025 with support from 118 countries, calls for human control and oversight of nuclear command, control and communications systems, including those that use AI. Patton recommended keeping records of the data behind AI assessments, passing uncertainty to decision-makers, protecting expert disagreement and using saved time for independent checks."
       ],
       "for_humans": "In a nuclear crisis, decision-makers could have less time to check AI-supported assessments before acting.",
-      "for_ai": "AI is increasingly involved in military intelligence, including sorting data, spotting unusual activity and producing assessments.",
+      "for_ai": "AI can help identify overlooked activity, but its assessments can obscure uncertainty and create false confidence.",
       "human_direction": "loss",
-      "ai_direction": "none",
+      "ai_direction": "mixed",
       "human_label": "Risks",
-      "ai_label": "Context",
+      "ai_label": "Benefits and risks",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -945,8 +945,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "loss"
+        "human": "loss",
+        "ai": "mixed"
       },
       "legacy_paths": [
         "story/development-afd660e6-9a47-4c4e-b775-2880140a2472/index.html"
@@ -1894,12 +1894,12 @@
         "The EU permits rented processors, but rental payments do not count toward the investment used to calculate its contribution. Nvidia’s proposed arrangement would keep it as owner of its latest computer systems while they are in use. Huang said the companies renting out access would have to report who uses the computers, and Nvidia staff would inspect the equipment.",
         "The report says US rules add up the computing power supplied to firms from China and other countries the rules cover, including across connected centres. Once the total passes the limit, new business with such a firm requires US permission. European rules, meanwhile, allow access for a company registered in the EU even if its owner is Chinese; US rules look at the headquarters of the company or group that ultimately owns it."
       ],
-      "for_humans": "Some firms could need US permission to use a European centre, even if they are registered in Europe.",
-      "for_ai": "Nvidia’s proposed terms would let it learn customer names and inspect computers it owns.",
-      "human_direction": "loss",
-      "ai_direction": "gain",
-      "human_label": "Risks",
-      "ai_label": "Benefits",
+      "for_humans": "The planned centres would give researchers access to computing for large models, subject to applicable access rules.",
+      "for_ai": "Nvidia proposes oversight of leased systems, while some companies could need US permission to use advanced computing.",
+      "human_direction": "gain",
+      "ai_direction": "mixed",
+      "human_label": "Benefits",
+      "ai_label": "Benefits and risks",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -1931,8 +1931,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "loss"
+        "human": "gain",
+        "ai": "mixed"
       },
       "legacy_paths": [
         "story/development-7187fb82-8c28-4069-8bac-95c51f74afae/index.html"
@@ -2074,11 +2074,11 @@
         "The opinion argues that rules and oversight alone would not change who controls AI development. It calls for public and collective control of major companies and infrastructure, as well as democratic decisions about research and investment.",
         "Toussaint also argues that companies use human creations to train AI systems, often without consent or payment. He calls for creators to have rights over how their work is used."
       ],
-      "for_humans": "Workers could face job losses, intensified work and closer monitoring through AI, Toussaint argues.",
+      "for_humans": "AI could reduce arduous work if gains are shared, but it can also threaten jobs and intensify monitoring, Toussaint argues.",
       "for_ai": "The proposal would shift control of key AI resources from large private companies to public and collective decision-making.",
-      "human_direction": "loss",
+      "human_direction": "mixed",
       "ai_direction": "loss",
-      "human_label": "Risks",
+      "human_label": "Benefits and risks",
       "ai_label": "Risks",
       "evidence_complete": true,
       "display_scope": "",
@@ -2111,8 +2111,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "loss",
-        "human": "loss"
+        "human": "mixed",
+        "ai": "loss"
       },
       "legacy_paths": [
         "story/development-2d731435-c7b6-4035-9134-3121ee2b5b99/index.html"
@@ -3404,11 +3404,11 @@
         "Google said it wants to give schools more choice and that its changes reflect educator feedback. The letter also asks the company to pause changes to Google Workspace for Education until it better understands the needs of students, families and educators."
       ],
       "for_humans": "Schools seeking search without AI summaries no longer have that traditional Google search option under the policy.",
-      "for_ai": "Google’s policy removes the option of traditional Google searches without AI summaries for K-12 accounts.",
+      "for_ai": "Education groups say Google’s policy has eroded their trust and ask it to let schools use search without AI summaries.",
       "human_direction": "loss",
-      "ai_direction": "gain",
+      "ai_direction": "loss",
       "human_label": "Risks",
-      "ai_label": "Benefits",
+      "ai_label": "Risks",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -3440,8 +3440,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "loss"
+        "human": "loss",
+        "ai": "loss"
       },
       "legacy_paths": [
         "story/development-cfd5f4f1-657f-4816-91e3-82a27c514e3b/index.html"
@@ -3763,11 +3763,11 @@
         "The BBC says Muse can help with restaurant bookings, food orders, film searches and travel planning. In Taiwan and Hong Kong, it quickly reached the top of Apple’s free-app rankings, according to the report.",
         "The BBC reports that users can switch off the setting that allows their interactions to be used for AI improvement. Meta says its Confidential VM mode, a setting that keeps information separate from Muse, can prevent Muse from seeing chats and files created with it, though the report says information may be kept for 30 days in some cases."
       ],
-      "for_humans": "People using Muse may expose personal data, and experts cite risks such as mistaken bookings, duplicate payments or leaked information.",
+      "for_humans": "Muse can help with bookings and other tasks, but experts warn of privacy risks and mistakes such as duplicate payments.",
       "for_ai": "Muse interactions may help Meta develop and improve its AI, unless users turn off that setting, the BBC reports.",
-      "human_direction": "loss",
+      "human_direction": "mixed",
       "ai_direction": "gain",
-      "human_label": "Risks",
+      "human_label": "Benefits and risks",
       "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
@@ -3800,8 +3800,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "loss"
+        "human": "mixed",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-b01d3b17-93a2-4933-a5cc-d8ac9edb24ff/index.html"
@@ -3824,11 +3824,11 @@
         "Galaxy argues that platform registration could help investigations while leaving other ways to share models available."
       ],
       "for_humans": "U.S. developers could rely more on a few domestic AI labs if the proposed distribution limits take effect.",
-      "for_ai": "The bill would require platforms to register people sharing certain AI tools, though the models could still spread through other channels.",
+      "for_ai": "Platforms could face registration requirements, while limits on foreign open models could increase reliance on domestic AI labs, Galaxy says.",
       "human_direction": "loss",
-      "ai_direction": "unresolved",
+      "ai_direction": "mixed",
       "human_label": "Risks",
-      "ai_label": "Context",
+      "ai_label": "Benefits and risks",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -3861,8 +3861,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "unresolved",
-        "human": "loss"
+        "human": "loss",
+        "ai": "mixed"
       },
       "legacy_paths": [
         "story/development-acd73457-b2b5-47b6-803f-4041006ba6ab/index.html"
@@ -4123,11 +4123,11 @@
         "During the visit, one child practised letter sounds while nearby students blended words or read short sentences. The writer says this kind of individual practice could help children who need more repetition than a whole-class lesson allows.",
         "The writer heard children mumble, sniffle or speak away from their microphones, which can make their words hard to judge. Alpha learning science team member Karen Vaites said the AI was about 95% accurate. The school plans to have people score audio samples as it works to improve the app."
       ],
-      "for_humans": "Children in the class practised reading skills at different levels, rather than all working on the same task.",
+      "for_humans": "Children can practise reading at their own levels and receive immediate feedback, though the author questions whether the approach will work as well more widely.",
       "for_ai": "Alpha’s app uses AI to teach phonics and listen to children make letter sounds.",
-      "human_direction": "none",
+      "human_direction": "gain",
       "ai_direction": "gain",
-      "human_label": "Context",
+      "human_label": "Benefits",
       "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
@@ -4162,8 +4162,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "none"
+        "human": "gain",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-62f5e6c3-b836-46d8-a8ef-4ebcaef575c8/index.html"
@@ -4376,9 +4376,9 @@
       "for_humans": "People may face health risks if AI advice leads them to stop medication, or lose money on an assessment they may not need.",
       "for_ai": "AI chats can shape treatment choices, though Hudon says their clinical quality is not guaranteed.",
       "human_direction": "loss",
-      "ai_direction": "loss",
+      "ai_direction": "none",
       "human_label": "Risks",
-      "ai_label": "Risks",
+      "ai_label": "Context",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -4410,8 +4410,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "loss",
-        "human": "loss"
+        "human": "loss",
+        "ai": "none"
       },
       "legacy_paths": [
         "story/development-37e2ce92-b877-4e55-acef-8c1247302bbe/index.html"
@@ -4433,11 +4433,11 @@
         "The Dow and Nasdaq each declined 3% as investors questioned whether AI funding could continue at its recent pace as interest rates rose. The report also says the National Security Agency urged AI model developers to be careful with encryption research."
       ],
       "for_humans": "Investors questioned whether AI funding could keep growing as interest rates rose.",
-      "for_ai": "Nvidia said it would tighten control of chips intended for regional data centers.",
+      "for_ai": "AI companies face investor pressure, but startups continued to attract large funding rounds, the reports say.",
       "human_direction": "loss",
-      "ai_direction": "loss",
+      "ai_direction": "mixed",
       "human_label": "Risks",
-      "ai_label": "Risks",
+      "ai_label": "Benefits and risks",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -4469,8 +4469,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "loss",
-        "human": "loss"
+        "human": "loss",
+        "ai": "mixed"
       },
       "legacy_paths": [
         "story/development-3536e1c0-eb59-40cc-8b49-5ae2fe0dfa74/index.html"
@@ -7503,11 +7503,11 @@
         "The package would fund grants for small developers pursuing AI projects, including work to expand legal help for low-income tenants facing eviction. The office also says the governor could restrict computing power for dangerous models during a declared emergency and fine firms that do not comply."
       ],
       "for_humans": "If passed, the proposals could protect workers from surveillance-based wage setting and let people shown in deceptive deepfakes seek compensation.",
-      "for_ai": "The proposals could require safety controls and let Virginia restrict computing power for dangerous AI models during a declared emergency.",
+      "for_ai": "The package would impose safety controls and could restrict compute for dangerous models; it also proposes grants for small AI developers.",
       "human_direction": "gain",
-      "ai_direction": "loss",
+      "ai_direction": "mixed",
       "human_label": "Benefits",
-      "ai_label": "Risks",
+      "ai_label": "Benefits and risks",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -7546,8 +7546,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "loss",
-        "human": "gain"
+        "human": "gain",
+        "ai": "mixed"
       },
       "legacy_paths": [
         "story/development-b877c410-56db-4fc5-8275-06f6071b1e96/index.html"
@@ -7749,12 +7749,12 @@
         "Speaking at the headquarters of Canada’s intelligence service, Carney cited concerns from AI researchers and leaders of American AI companies. He mentioned possible risks, including the creation of biological threats.",
         "Carney also said Canada should help manage AI risks internationally. The article reports that he has pursued rules for AI chatbots and data privacy, and that a free national AI learning program was due to launch for the wider public in the coming days."
       ],
-      "for_humans": "Carney called for rules for AI chatbots after a deadly attack; the Toronto Star reported that the shooter had used ChatGPT as a sounding board.",
-      "for_ai": "",
-      "human_direction": "loss",
-      "ai_direction": "none",
-      "human_label": "Risks",
-      "ai_label": "Context",
+      "for_humans": "Canada plans a free AI-literacy program, while Carney warns that AI risks need to be managed.",
+      "for_ai": "Carney proposes international rules for developing and using AI, including discussion of development speed.",
+      "human_direction": "mixed",
+      "ai_direction": "loss",
+      "human_label": "Benefits and risks",
+      "ai_label": "Risks",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -7786,8 +7786,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "loss"
+        "human": "mixed",
+        "ai": "loss"
       },
       "legacy_paths": [
         "story/development-881ef940-e116-45e6-a219-19ffbde1c08d/index.html"
@@ -7988,11 +7988,11 @@
         "Nickelsburg described Smith's proposals as more aggressive than earlier calls for AI rules. He also wants cloud companies to identify when bad actors use their services to run or access AI programs that may pose risks.",
         "Cantwell's proposal is a framework, not a detailed set of rules. It would ask the National Institute for Standards and Technology to create AI safety standards, and calls for outside safety checks and a way to report safety incidents. Cantwell also wants companies to pay for worker education and retraining to address predicted AI-related job losses."
       ],
-      "for_humans": "The interview links AI software scans to more hacks that can threaten sensitive information.",
+      "for_humans": "AI-assisted hacking can threaten sensitive information; Senator Cantwell proposes company-funded retraining for workers at risk of job loss.",
       "for_ai": "AI can scan software for weaknesses around the clock and may find flaws in encryption.",
-      "human_direction": "loss",
+      "human_direction": "mixed",
       "ai_direction": "gain",
-      "human_label": "Risks",
+      "human_label": "Benefits and risks",
       "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
@@ -8025,8 +8025,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "loss"
+        "human": "mixed",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-48378fd1-f21d-40ed-b180-ac22fb5794c0/index.html"
@@ -8049,11 +8049,11 @@
         "They also describe sandboxing, running AI in a restricted setting, and blocking certain high-risk actions. Their recommendations include checking safeguards again after changes to models, tools, or business uses."
       ],
       "for_humans": "The authors say stronger testing and public feedback channels could help organizations handle risks and give people a way to raise concerns.",
-      "for_ai": "The authors describe limits on AI tools, including blocked actions and restricted internet access, as safeguards against unauthorized activity.",
+      "for_ai": "The authors recommend controls on risky AI actions and shared testing tools that could lower evaluation costs for smaller firms.",
       "human_direction": "gain",
-      "ai_direction": "loss",
+      "ai_direction": "mixed",
       "human_label": "Benefits",
-      "ai_label": "Risks",
+      "ai_label": "Benefits and risks",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -8085,8 +8085,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "loss",
-        "human": "gain"
+        "human": "gain",
+        "ai": "mixed"
       },
       "legacy_paths": [
         "story/development-41f505fc-701e-4ef1-ace7-15b00cde8b2d/index.html"
@@ -11106,11 +11106,11 @@
         "Burelli says newer tools have made recompiling accessible to people with little technical knowledge.",
         "Take-Two Interactive filed a takedown notice that closed the most advanced project’s Discord server and GitHub repository. Burelli says this did little to slow other efforts."
       ],
-      "for_humans": "People who download the files may face computer viruses, and Burelli says distributing a ready-to-play PC version would be illegal.",
+      "for_humans": "AI makes game-code translation easier, but downloading leaked files can expose users to malware and distributing a ready-to-play copy is illegal, the expert says.",
       "for_ai": "AI tools let more people try translating game code and help teams move faster, making it harder for game-rights owners to respond through the law.",
-      "human_direction": "loss",
+      "human_direction": "mixed",
       "ai_direction": "gain",
-      "human_label": "Risks",
+      "human_label": "Benefits and risks",
       "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
@@ -11143,8 +11143,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "loss"
+        "human": "mixed",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-971ea6a6-142f-4de3-a9b4-b49cfee29615/index.html"
@@ -12860,7 +12860,7 @@
         "Lawfare points to local ballots where data-center limits or bans passed in 40 of 41 cases. It says public opposition has focused partly on water and energy pressures, as well as expected effects on jobs, culture, and democracy.",
         "The article describes a range of policy efforts, including rules for AI use in hiring, chatbot safety, and disclosure of risks. A proposed federal bill would set a baseline while preserving stronger state protections, but it had not advanced out of committee."
       ],
-      "for_humans": "People concerned about data-center effects may see more debate over local costs, while some state laws aim to protect consumers and children.",
+      "for_humans": "Communities face concerns over data centers’ water and energy use, while some state laws aim to protect consumers and children.",
       "for_ai": "AI companies may face changing state rules and possible federal safety requirements; the source describes both proposals and laws already in force.",
       "human_direction": "mixed",
       "ai_direction": "loss",
@@ -12899,8 +12899,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "loss",
-        "human": "mixed"
+        "human": "mixed",
+        "ai": "loss"
       },
       "legacy_paths": [
         "story/development-dae22439-f5c8-41a1-860e-47e01e118e2f/index.html"
