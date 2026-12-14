@@ -140,9 +140,10 @@
     {
       "key": "event:b877c410-56db-4fc5-8275-06f6071b1e96",
       "source_urls": [
-        "https://www.wdbj7.com/2026/12/10/gov-spanberger-reveals-ai-regulation-legislation-package"
+        "https://www.wdbj7.com/2026/12/10/gov-spanberger-reveals-ai-regulation-legislation-package",
+        "https://www.wsls.com/news/local/2026/12/10/gov-spanberger-announces-sweeping-ai-regulation"
       ],
-      "reason": "WDBJ reports proposed safety controls and compute restrictions alongside grants for small developers building beneficial AI applications.",
+      "reason": "WDBJ reports proposed safety controls and compute restrictions alongside grants for small developers building beneficial AI applications. The second citation is retained as source identity; its full text was inaccessible during this review.",
       "after": {
         "for_ai": "The package would impose safety controls and could restrict compute for dangerous models; it also proposes grants for small AI developers.",
         "ai_direction": "mixed",
