@@ -65,6 +65,128 @@
           "ai": "gain"
         }
       }
+    },
+    {
+      "key": "event:e2cead2d-efe7-4cd6-8057-e229494da720",
+      "source_urls": [
+        "https://www.tsinghua.edu.cn/info/1660/129851.htm"
+      ],
+      "reason": "Tsinghua’s complete report records discussion of children’s creativity, distinguishing original from AI-generated work and model degradation; the forum reports questions rather than measured effects.",
+      "after": {
+        "for_humans": "Participants discussed how children can develop creativity and curiosity as AI becomes more common.",
+        "for_ai": "Speakers discussed how to distinguish original work from AI output and prevent model deterioration.",
+        "human_direction": "none",
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "none",
+          "ai": "none"
+        }
+      }
+    },
+    {
+      "key": "event:60a7f4bc-a9d5-4a8c-8bb3-ca9dab149e5a",
+      "source_urls": [
+        "https://cn.chinadaily.com.cn/a/202612/11/WS6b1b9f2fe4b0e14252fd0db2.html"
+      ],
+      "reason": "The full China Daily conference account quotes the vice-minister proposing open sharing of foundational models and datasets to benefit developing countries and small companies; this remains a proposal.",
+      "after": {
+        "for_ai": "The vice-minister proposed sharing foundational AI models and datasets so more organizations could use them.",
+        "ai_direction": "gain",
+        "box_effects": {
+          "human": "gain",
+          "ai": "gain"
+        }
+      }
+    },
+    {
+      "key": "event:2c56d390-d222-404b-87a3-6f0809a2b824",
+      "source_urls": [
+        "https://journaldesvoisins.com/formation-pme-mtl-ia-dans-les-petites-entreprises"
+      ],
+      "reason": "The full sponsored report says participants tried generative AI tools and developed a first assistant prototype suited to their business needs; future use is not established.",
+      "after": {
+        "for_ai": "Participants tested generative AI tools and developed an initial assistant prototype for their businesses.",
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "gain",
+          "ai": "none"
+        }
+      }
+    },
+    {
+      "key": "event:7a7ddb17-90de-4687-8722-7d665afc24e8",
+      "source_urls": [
+        "https://news.pku.edu.cn/info/7921/3347341.htm"
+      ],
+      "reason": "The full Peking University report describes training on language models and computer vision and discussions of applying AI in teaching, research and administration.",
+      "after": {
+        "for_ai": "The training covered language models and computer vision, and discussed AI uses in teaching, research and administration.",
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "gain",
+          "ai": "none"
+        }
+      }
+    },
+    {
+      "key": "event:82bd9a6a-9c00-4041-b3ab-4d09df329166",
+      "source_urls": [
+        "https://today.uconn.edu/2026/12/new-graduate-class-on-artificial-intelligence-to-culminate-in-students-offering-policy-recommendations-to-state-legislators"
+      ],
+      "reason": "The full UConn report says students will design proposals for a hypothetical $50 million AI investment; three projects will be presented to officials. No real investment is announced.",
+      "after": {
+        "for_ai": "Students will propose how a hypothetical $50 million state investment in AI could be used.",
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "gain",
+          "ai": "none"
+        }
+      }
+    },
+    {
+      "key": "event:489a9b2c-2dea-4266-8d64-93f6e3a7a948",
+      "source_urls": [
+        "https://www.fau.edu/news/2026/aixdegrees/index.php"
+      ],
+      "reason": "Florida Atlantic’s full announcement says the degrees aim to prepare graduates to develop AI-based approaches across disciplines; future results are not yet established.",
+      "after": {
+        "for_ai": "The university aims to prepare graduates to develop and assess AI solutions across fields from education to cybersecurity.",
+        "ai_direction": "gain",
+        "box_effects": {
+          "human": "gain",
+          "ai": "gain"
+        }
+      }
+    },
+    {
+      "key": "event:0d42a7b7-0c81-48d6-8284-4325c0296db2",
+      "source_urls": [
+        "https://www.ala.org/pla/education/onlinelearning/webinars/buildingAItrainer"
+      ],
+      "reason": "The full Public Library Association event description says the workshop will teach staff to explain generative AI strengths, limitations and responsible use.",
+      "after": {
+        "for_ai": "The planned library workshops cover what generative AI can do, its limitations and responsible use.",
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "gain",
+          "ai": "none"
+        }
+      }
+    },
+    {
+      "key": "event:1d5954f9-1b26-4417-b7e9-7d587f6a8a32",
+      "source_urls": [
+        "https://www.unsa.org/intelligence-artificielle-i-a-actualite-des-lunettes-connectees-au-travail"
+      ],
+      "reason": "The full UNSA article says connected glasses can be enhanced with AI and discusses rules for their image and sound recording features; the court case does not establish an AI-related sanction.",
+      "after": {
+        "for_ai": "Connected glasses can include AI, while workplace rules may limit when their cameras and microphones are used.",
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "loss",
+          "ai": "none"
+        }
+      }
     }
   ]
 }
