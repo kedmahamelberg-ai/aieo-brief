@@ -181,6 +181,21 @@
           "ai": "loss"
         }
       }
+    },
+    {
+      "key": "event:971ea6a6-142f-4de3-a9b4-b49cfee29615",
+      "source_urls": [
+        "https://www.ledevoir.com/culture/ecrans/1030748/comment-ia-accelere-elle-portage-illegal-gta-vi-ordinateurs"
+      ],
+      "reason": "Le Devoir explains AI lowers barriers to game-code translation while warning about malware and illegal distribution of the leaked game.",
+      "after": {
+        "for_humans": "AI makes game-code translation easier, but downloading leaked files can expose users to malware and distributing a ready-to-play copy is illegal, the expert says.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "gain"
+        }
+      }
     }
   ]
 }
