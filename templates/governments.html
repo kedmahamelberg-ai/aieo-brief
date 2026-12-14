@@ -14,7 +14,7 @@
 <div id="government-feed">
 {% for day,group in items|groupby('date')|reverse %}<section class="government-group"><h2 class="government-group-title">{{ group[0].display_date }}</h2>
 {% for item in group %}
-<article class="feed-story government-card" data-story-card data-key="{{ item.key }}" data-kind="news" data-markets="" data-topic="policy" data-direction="none" data-search="{{ (item.headline ~ ' ' ~ item.deck ~ ' ' ~ item.publisher)|lower }}" data-country="{{ item.country_code }}" data-country-name="{{ item.country }}" data-date="{{ item.date }}" data-display-date="{{ item.display_date }}">
+<article class="feed-story government-card" data-story-card data-key="{{ item.key }}" data-kind="news" data-markets="" data-topic="policy" data-direction="none" data-search="{{ (item.headline ~ ' ' ~ item.deck ~ ' ' ~ item.publisher)|lower }}" data-country="{{ item.country_code }}" data-country-name="{{ item.country }}" data-date="{{ item.date }}" data-display-date="{{ item.display_date }}"{% if item.show_feed_photo and item.government_photo %} data-photo-sha="{{ item.government_photo.sha256 }}"{% endif %}>
 <div class="story-kicker"><span class="government-country">{{ item.country }}</span><span>GOVERNMENT STATEMENT</span></div>
 <h3><a href="{{ local(item.path) }}">{{ item.headline }}</a></h3>
 {% if item.show_feed_photo and item.government_photo %}{{ document_photo(item.government_photo) }}{% endif %}
@@ -30,5 +30,5 @@
 <section class="rail-section most-read-rail" aria-labelledby="governments-popular-title"><span class="eyebrow">READERS ARE OPENING</span><h2 id="governments-popular-title">Most viewed</h2><p class="small-copy">Government announcements · last 30 days</p><ol id="governments-popular-list"></ol><p class="small-copy" id="governments-popular-empty">Readership data isn’t available yet.</p></section>
 </aside>
 </div></main>
-<script src="{{ local('assets/government-order.js') }}" defer></script><script src="{{ local('assets/governments.js') }}?v=20261203-compact" defer></script>
+<script src="{{ local('assets/government-order.js') }}" defer></script><script src="{{ local('assets/governments.js') }}?v=20261214-visible-photos" defer></script>
 {% endblock %}
