@@ -259,6 +259,21 @@
           "ai": "mixed"
         }
       }
+    },
+    {
+      "key": "event:62f5e6c3-b836-46d8-a8ef-4ebcaef575c8",
+      "source_urls": [
+        "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes"
+      ],
+      "reason": "The author observed students practicing at different levels and says immediate feedback could support individualized reading practice, while questioning access and wider applicability.",
+      "after": {
+        "for_humans": "Children can practise reading at their own levels and receive immediate feedback, though the author questions whether the approach will work as well more widely.",
+        "human_direction": "gain",
+        "box_effects": {
+          "human": "gain",
+          "ai": "gain"
+        }
+      }
     }
   ]
 }
