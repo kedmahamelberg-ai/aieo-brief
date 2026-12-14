@@ -34,7 +34,14 @@ function overview(rows, search = '?view=day', now = '2026-11-16T12:00:00Z') {
     addEventListener(name,handler) {this.events[name]=handler;}});
   const cards = rows.map(row => {
     const card = makeNode(); card.dataset = {...row,displayDate:row.date};
-    const heading = makeNode(); card.querySelector = () => heading; return card;
+    const heading = makeNode();
+    card.photo = row.photoSha || row.photoSrc ? makeNode() : null;
+    if (card.photo) card.photo.querySelector = selector => selector === 'img' ? {
+      getAttribute: name => name === 'src' ? row.photoSrc || `/assets/${row.photoSha}.jpg` : null,
+    } : null;
+    card.querySelector = selector => selector === 'h3' ? heading :
+      selector === '.government-photo' ? card.photo : null;
+    return card;
   });
   const feed = makeNode();
   feed.querySelectorAll = () => cards;
@@ -121,4 +128,46 @@ test('Quiet periods keep older announcements available with an explicit archive 
 test('government Monitor links stay inline within sentences', () => {
   const css = fs.readFileSync(require('node:path').join(__dirname, '../assets/site.css'), 'utf8');
   assert.match(css, /\.government-page p \.text-link\{display:inline;margin:0;/);
+});
+
+test('Seven-day cards show a photograph once across dates and prefer the newest announcement', () => {
+  const page = overview([
+    {key:'ca-older',date:'2026-11-15',photoSha:'quebec'},
+    {key:'cn-older',date:'2026-11-14',photoSha:'xi'},
+    {key:'ca-new',date:'2026-11-16',photoSha:'quebec'},
+    {key:'cn-new',date:'2026-11-16',photoSha:'xi'},
+    {key:'cn-skyline',date:'2026-11-13',photoSha:'beijing'},
+    {key:'text-only',date:'2026-11-16'},
+  ]);
+  const shown = page.visible().filter(card => card.photo && !card.photo.hidden);
+  assert.deepEqual(shown.map(card=>card.dataset.key).sort(),['ca-new','cn-new','cn-skyline']);
+  assert.equal(page.visible().length,6);
+});
+
+test('Photo reuse resets for Older and back without hiding an archive image or article', () => {
+  const page = overview([
+    {key:'old-ca',date:'2026-10-23',photoSha:'quebec'},
+    {key:'old-cn',date:'2026-10-23',photoSha:'xi'},
+    {key:'older-ca',date:'2026-10-22',photoSha:'quebec'},
+    {key:'new-ca',date:'2026-11-16',photoSha:'quebec'},
+    {key:'new-cn',date:'2026-11-16',photoSha:'xi'},
+  ]);
+  const shown = () => page.visible().filter(card=>card.photo && !card.photo.hidden).map(card=>card.dataset.key).sort();
+  assert.deepEqual(shown(),['new-ca','new-cn']);
+  page.buttons[1].events.click();
+  assert.deepEqual(shown(),['old-ca','old-cn']);
+  assert.equal(page.visible().length,3);
+  page.buttons[0].events.click();
+  assert.deepEqual(shown(),['new-ca','new-cn']);
+  assert.equal(new Set(page.feed.children.flatMap(group=>group.children.slice(1))).size,5);
+});
+
+test('Photo hashes identify duplicate files and legacy cached markup still deduplicates URLs', () => {
+  const page = overview([
+    {key:'original',date:'2026-11-16',photoSha:'same-image-bytes',photoSrc:'/assets/original.jpg'},
+    {key:'copy',date:'2026-11-15',photoSha:'same-image-bytes',photoSrc:'/assets/copy.jpg'},
+    {key:'legacy-a',date:'2026-11-16',photoSrc:'/assets/legacy.jpg'},
+    {key:'legacy-b',date:'2026-11-15',photoSrc:'/assets/legacy.jpg'},
+  ]);
+  assert.deepEqual(page.visible().filter(card=>card.photo && !card.photo.hidden).map(card=>card.dataset.key).sort(),['legacy-a','original']);
 });

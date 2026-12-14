@@ -34,6 +34,20 @@
     for (const card of cards) {
       card.hidden = !selected.includes(card);
       card.querySelector('h3').setAttribute('aria-level', '3');
+      const photo = card.querySelector('.government-photo');
+      if (photo) photo.hidden = false;
+    }
+    // The view contains several publication days. Deduplicate what readers
+    // actually see, rather than resetting the photo budget for each day.
+    // Recompute on every filter change so another view cannot consume a photo.
+    const seenPhotos = new Set();
+    for (const card of [...selected].sort((a,b) => b.dataset.date.localeCompare(a.dataset.date))) {
+      const photo = card.querySelector('.government-photo');
+      if (!photo) continue;
+      const key = card.dataset.photoSha || photo.querySelector('img')?.getAttribute('src');
+      if (!key) continue;
+      photo.hidden = seenPhotos.has(key);
+      seenPhotos.add(key);
     }
     const fragment = document.createDocumentFragment();
     const groups = new Map();
