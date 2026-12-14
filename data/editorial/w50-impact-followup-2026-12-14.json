@@ -196,6 +196,23 @@
           "ai": "gain"
         }
       }
+    },
+    {
+      "key": "event:7187fb82-8c28-4069-8bac-95c51f74afae",
+      "source_urls": [
+        "https://tomorrowsaffairs.com/europe-is-building-artificial-intelligence-centres-and-america-will-decide-who-may-use-them"
+      ],
+      "reason": "Tomorrow’s Affairs describes planned research access and Nvidia’s proposed oversight, while explaining that some firms would need US approval for access.",
+      "after": {
+        "for_humans": "The planned centres would give researchers access to computing for large models, subject to applicable access rules.",
+        "for_ai": "Nvidia proposes oversight of leased systems, while some companies could need US permission to use advanced computing.",
+        "human_direction": "gain",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "gain",
+          "ai": "mixed"
+        }
+      }
     }
   ]
 }
