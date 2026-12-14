@@ -1,0 +1,68 @@
+{
+  "schema_version": "brief_source_audit_corrections_v1",
+  "reviewed_at": "2026-12-14",
+  "news": [
+    {
+      "key": "event:6eec1de3-da96-4ee3-ace3-dfa5af51a52e",
+      "source_urls": [
+        "https://www.carenews.com/vyv-3/news/l-intelligence-artificielle-et-la-sante-sont-elles-compatibles"
+      ],
+      "reason": "VYV 3’s complete article describes potential independence from assistive devices as well as health-data protection and bias concerns.",
+      "after": {
+        "for_humans": "AI-assisted devices may support independence, but VYV 3 says health-data protection and bias need attention.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "gain"
+        }
+      }
+    },
+    {
+      "key": "event:1bd3a4e2-390a-4761-ac02-0d1aaa652656",
+      "source_urls": [
+        "https://bidmc.org/news-stories/all-news-stories/news/2026/12/doctors-ai-endoscopy-lessons-from-autopilot"
+      ],
+      "reason": "The complete hospital report says AI-assisted colonoscopies find more precancerous polyps, while a study reported lower detection without AI after prolonged use and the authors warn about alert fatigue.",
+      "after": {
+        "for_humans": "AI can help doctors find more precancerous polyps, but a study found detection without AI fell after prolonged use.",
+        "for_ai": "AI can help detect polyps, but excessive alerts may lead clinicians to ignore warnings.",
+        "human_direction": "mixed",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "mixed"
+        }
+      }
+    },
+    {
+      "key": "event:402521cb-131c-40bf-8bb9-cfdcccc8c7aa",
+      "source_urls": [
+        "http://paper.people.com.cn/rmrbhwb/pc/content/202612/12/content_30196071.html"
+      ],
+      "reason": "The complete People’s Daily report quotes an Egyptian researcher saying open-source AI can lower access costs for developing countries and support local research and applications.",
+      "after": {
+        "for_humans": "Open-source AI could lower access costs for developing countries and support local research, an Egyptian expert says.",
+        "human_direction": "gain",
+        "box_effects": {
+          "human": "gain",
+          "ai": "gain"
+        }
+      }
+    },
+    {
+      "key": "event:f211147a-7898-4893-b155-d3a2f9158419",
+      "source_urls": [
+        "https://www.stdaily.com/web/gdxw/2026-12/11/content_628608.html"
+      ],
+      "reason": "The complete Science and Technology Daily report says the new academy plans provincial coordination of AI curricula, competitions and teacher training.",
+      "after": {
+        "for_ai": "The academy plans to coordinate AI courses, competitions and teacher training across Sichuan.",
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "gain",
+          "ai": "none"
+        }
+      }
+    }
+  ]
+}
