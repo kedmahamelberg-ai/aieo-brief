@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-13T14:46:37.879286+00:00",
-  "last_checked_at": "2026-12-13T15:08:15.221245+00:00",
+  "monitor_as_of": "2026-12-14T08:00:00+00:00",
+  "last_checked_at": "2026-12-14T08:23:22.630740+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5843,6 +5843,32 @@
       "ai_announcement_evidence_quote": "At the Rio de Janeiro Summit, he called for stepping up international governance and cooperation on AI, to make sure that AI is for good and for all, not a game of the rich countries and the wealthy.",
       "body_paragraphs": [],
       "input_fingerprint": "4b4b75a0a8cbe4c438c042216ef64093e090e9cc564117aff7176669dd2d31f6"
+    },
+    "1bf3089ef62955124d10": {
+      "id": "1bf3089ef62955124d10",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/14/content_WS6b1f5c5cc6d00ca5f9a0ee01.html",
+      "date": "2026-12-14",
+      "headline": "Xi Says China Is Ready to Cooperate with EU on Artificial Intelligence",
+      "page_headline": "Xi Says China Is Ready to Cooperate with EU on Artificial Intelligence",
+      "summary": "At a meeting in Miami on Dec. 13, 2026, Chinese President Xi Jinping said China is ready to engage with the EU in dialogue and cooperation on artificial intelligence, among other areas. EU leaders also cited AI security governance as a shared global challenge.",
+      "ai_announcement_evidence_quote": "He noted that China stands ready to engage in bilateral and multilateral dialogue and cooperation with the EU in areas such as development assistance, transport corridors and artificial intelligence, and work to build a more just and equitable global governance system, thereby playing a constructive role in promoting world peace, stability and prosperity.",
+      "body_paragraphs": [],
+      "input_fingerprint": "0f8b9868b209e5bcd115c7f589e45c8e8f93185da6729dc109acc246339a41af"
+    },
+    "34b71d882c1ebf4a8000": {
+      "id": "34b71d882c1ebf4a8000",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-advances-ai-literacy-for-canadians.html",
+      "date": "2026-12-13",
+      "headline": "Canada to Launch AI Literacy Resource for Canadians",
+      "page_headline": "Canada to Launch AI Literacy Resource for Canadians",
+      "summary": "Innovation, Science and Economic Development Canada says Minister Evan Solomon will announce the launch of AI for All: Essentials for Canadians, part of Canada’s National AI Literacy Initiative.",
+      "ai_announcement_evidence_quote": "Canadians, part of Canada’s National AI Literacy Initiative and a key deliverable under Canada’s National Artificial Intelligence Strategy: AI for All.",
+      "body_paragraphs": [],
+      "input_fingerprint": "abbc9eed8e9367729c6a93192d9afeab69c22047126910bc4ceb2542efba7ce8"
     }
   },
   "checked": {
@@ -6292,7 +6318,9 @@
     "4d4c02f791ce562f3ccb": "305150d1670843e4da77bcfb4eb917286fe7aa9ee51088ce68c956415eeb2cfd",
     "770121764e56088ecc0e": "4941307cb310b666b5fca5c03d5f0a5c7ae6c011e9901d68901095e0c9783745",
     "a0be603252daeef4b7b1": "4848cef47c979768b8ed8c1b2a7938698e80780b3729a738f4d92dd703e69f13",
-    "127787ffaaf17cca4112": "4b4b75a0a8cbe4c438c042216ef64093e090e9cc564117aff7176669dd2d31f6"
+    "127787ffaaf17cca4112": "4b4b75a0a8cbe4c438c042216ef64093e090e9cc564117aff7176669dd2d31f6",
+    "1bf3089ef62955124d10": "0f8b9868b209e5bcd115c7f589e45c8e8f93185da6729dc109acc246339a41af",
+    "34b71d882c1ebf4a8000": "abbc9eed8e9367729c6a93192d9afeab69c22047126910bc4ceb2542efba7ce8"
   },
   "retry": {},
   "pending": 0,
