@@ -214,6 +214,36 @@
           "ai": "mixed"
         }
       }
+    },
+    {
+      "key": "event:acd73457-b2b5-47b6-803f-4041006ba6ab",
+      "source_urls": [
+        "https://www.galaxy.com/insights/research/trace-act-us-ai-regulation"
+      ],
+      "reason": "Galaxy describes proposed registration obligations for platforms and argues foreign-model restrictions could increase reliance on domestic labs.",
+      "after": {
+        "for_ai": "Platforms could face registration requirements, while limits on foreign open models could increase reliance on domestic AI labs, Galaxy says.",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "loss",
+          "ai": "mixed"
+        }
+      }
+    },
+    {
+      "key": "event:2d731435-c7b6-4035-9134-3121ee2b5b99",
+      "source_urls": [
+        "https://blogs.mediapart.fr/cadtm/blog/111226/pour-une-intelligence-artificielle-au-service-des-biens-communs"
+      ],
+      "reason": "Toussaint argues AI could reduce arduous work if gains are shared as well as threaten jobs and intensify surveillance.",
+      "after": {
+        "for_humans": "AI could reduce arduous work if gains are shared, but it can also threaten jobs and intensify monitoring, Toussaint argues.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "loss"
+        }
+      }
     }
   ]
 }
