@@ -92,6 +92,235 @@
           "ai": "none"
         }
       }
+    },
+    {
+      "key": "event:afd660e6-9a47-4c4e-b775-2880140a2472",
+      "source_urls": [
+        "https://news.un.org/zh/story/2026/12/1143351"
+      ],
+      "reason": "The full UN News report says AI can identify overlooked activity, but its assessments can hide uncertainty and create false confidence.",
+      "after": {
+        "for_ai": "AI can help identify overlooked activity, but its assessments can obscure uncertainty and create false confidence.",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "loss",
+          "ai": "mixed"
+        }
+      }
+    },
+    {
+      "key": "event:48378fd1-f21d-40ed-b180-ac22fb5794c0",
+      "source_urls": [
+        "https://www.kuow.org/technology/2026-12-10/washington-state-leaders-call-for-ai-regulation-amid-encryption-scare"
+      ],
+      "reason": "KUOW reports both risks from AI-assisted hacking and Senator Cantwell's proposal for company-funded worker retraining.",
+      "after": {
+        "for_humans": "AI-assisted hacking can threaten sensitive information; Senator Cantwell proposes company-funded retraining for workers at risk of job loss.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "gain"
+        }
+      }
+    },
+    {
+      "key": "event:37e2ce92-b877-4e55-acef-8c1247302bbe",
+      "source_urls": [
+        "https://www.ledevoir.com/actualites/sante/1031945/pieges-aide-sante-mentale-intelligence-artificielle"
+      ],
+      "reason": "The psychiatrist describes risks to patients from unreliable advice; the article does not identify a loss to AI companies or the tools.",
+      "after": {
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "loss",
+          "ai": "none"
+        }
+      }
+    },
+    {
+      "key": "event:b877c410-56db-4fc5-8275-06f6071b1e96",
+      "source_urls": [
+        "https://www.wdbj7.com/2026/12/10/gov-spanberger-reveals-ai-regulation-legislation-package",
+        "https://www.wsls.com/news/local/2026/12/10/gov-spanberger-announces-sweeping-ai-regulation"
+      ],
+      "reason": "WDBJ reports proposed safety controls and compute restrictions alongside grants for small developers building beneficial AI applications. The second citation is retained as source identity; its full text was inaccessible during this review.",
+      "after": {
+        "for_ai": "The package would impose safety controls and could restrict compute for dangerous models; it also proposes grants for small AI developers.",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "gain",
+          "ai": "mixed"
+        }
+      }
+    },
+    {
+      "key": "event:b01d3b17-93a2-4933-a5cc-d8ac9edb24ff",
+      "source_urls": [
+        "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/simp"
+      ],
+      "reason": "BBC describes useful task automation alongside privacy and transaction risks.",
+      "after": {
+        "for_humans": "Muse can help with bookings and other tasks, but experts warn of privacy risks and mistakes such as duplicate payments.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "gain"
+        }
+      }
+    },
+    {
+      "key": "event:cfd5f4f1-657f-4816-91e3-82a27c514e3b",
+      "source_urls": [
+        "https://www.edweek.org/technology/google-ai-policy-has-eroded-trust-with-k-12-schools-more-than-50-education-groups-argue/2026/12"
+      ],
+      "reason": "Education Week reports that school groups say Google’s policy eroded their trust and ask it to separate search and AI summaries.",
+      "after": {
+        "for_ai": "Education groups say Google’s policy has eroded their trust and ask it to let schools use search without AI summaries.",
+        "ai_direction": "loss",
+        "box_effects": {
+          "human": "loss",
+          "ai": "loss"
+        }
+      }
+    },
+    {
+      "key": "event:971ea6a6-142f-4de3-a9b4-b49cfee29615",
+      "source_urls": [
+        "https://www.ledevoir.com/culture/ecrans/1030748/comment-ia-accelere-elle-portage-illegal-gta-vi-ordinateurs"
+      ],
+      "reason": "Le Devoir explains AI lowers barriers to game-code translation while warning about malware and illegal distribution of the leaked game.",
+      "after": {
+        "for_humans": "AI makes game-code translation easier, but downloading leaked files can expose users to malware and distributing a ready-to-play copy is illegal, the expert says.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "gain"
+        }
+      }
+    },
+    {
+      "key": "event:7187fb82-8c28-4069-8bac-95c51f74afae",
+      "source_urls": [
+        "https://tomorrowsaffairs.com/europe-is-building-artificial-intelligence-centres-and-america-will-decide-who-may-use-them"
+      ],
+      "reason": "Tomorrow’s Affairs describes planned research access and Nvidia’s proposed oversight, while explaining that some firms would need US approval for access.",
+      "after": {
+        "for_humans": "The planned centres would give researchers access to computing for large models, subject to applicable access rules.",
+        "for_ai": "Nvidia proposes oversight of leased systems, while some companies could need US permission to use advanced computing.",
+        "human_direction": "gain",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "gain",
+          "ai": "mixed"
+        }
+      }
+    },
+    {
+      "key": "event:acd73457-b2b5-47b6-803f-4041006ba6ab",
+      "source_urls": [
+        "https://www.galaxy.com/insights/research/trace-act-us-ai-regulation"
+      ],
+      "reason": "Galaxy describes proposed registration obligations for platforms and argues foreign-model restrictions could increase reliance on domestic labs.",
+      "after": {
+        "for_ai": "Platforms could face registration requirements, while limits on foreign open models could increase reliance on domestic AI labs, Galaxy says.",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "loss",
+          "ai": "mixed"
+        }
+      }
+    },
+    {
+      "key": "event:2d731435-c7b6-4035-9134-3121ee2b5b99",
+      "source_urls": [
+        "https://blogs.mediapart.fr/cadtm/blog/111226/pour-une-intelligence-artificielle-au-service-des-biens-communs"
+      ],
+      "reason": "Toussaint argues AI could reduce arduous work if gains are shared as well as threaten jobs and intensify surveillance.",
+      "after": {
+        "for_humans": "AI could reduce arduous work if gains are shared, but it can also threaten jobs and intensify monitoring, Toussaint argues.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "loss"
+        }
+      }
+    },
+    {
+      "key": "event:41f505fc-701e-4ef1-ace7-15b00cde8b2d",
+      "source_urls": [
+        "https://www.secrss.com/articles/96460"
+      ],
+      "reason": "The full risk-governance essay recommends controlling risky AI actions and shared testing tools to lower smaller firms’ evaluation costs.",
+      "after": {
+        "for_ai": "The authors recommend controls on risky AI actions and shared testing tools that could lower evaluation costs for smaller firms.",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "gain",
+          "ai": "mixed"
+        }
+      }
+    },
+    {
+      "key": "event:62f5e6c3-b836-46d8-a8ef-4ebcaef575c8",
+      "source_urls": [
+        "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes"
+      ],
+      "reason": "The author observed students practicing at different levels and says immediate feedback could support individualized reading practice, while questioning access and wider applicability.",
+      "after": {
+        "for_humans": "Children can practise reading at their own levels and receive immediate feedback, though the author questions whether the approach will work as well more widely.",
+        "human_direction": "gain",
+        "box_effects": {
+          "human": "gain",
+          "ai": "gain"
+        }
+      }
+    },
+    {
+      "key": "event:dae22439-f5c8-41a1-860e-47e01e118e2f",
+      "source_urls": [
+        "https://www.lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy"
+      ],
+      "reason": "Lawfare reports local concerns about water and energy burdens alongside state protections for consumers and children.",
+      "after": {
+        "for_humans": "Communities face concerns over data centers’ water and energy use, while some state laws aim to protect consumers and children.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "loss"
+        }
+      }
+    },
+    {
+      "key": "event:881ef940-e116-45e6-a219-19ffbde1c08d",
+      "source_urls": [
+        "https://www.thestar.com/politics/federal/artificial-intelligence-poses-an-existential-risk-to-humanity-mark-carney-says/article_98439cd2-3cdc-4919-8f5f-88ff4badab1e.html"
+      ],
+      "reason": "The Toronto Star reports Canada’s forthcoming free AI-literacy program alongside Carney’s warning and proposed international guardrails on AI development.",
+      "after": {
+        "for_humans": "Canada plans a free AI-literacy program, while Carney warns that AI risks need to be managed.",
+        "for_ai": "Carney proposes international guardrails on AI development and deployment, including discussion of development speed.",
+        "human_direction": "mixed",
+        "ai_direction": "loss",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "loss"
+        }
+      }
+    },
+    {
+      "key": "event:3536e1c0-eb59-40cc-8b49-5ae2fe0dfa74",
+      "source_urls": [
+        "https://www.scworld.com/brief/market-volatility-and-regulatory-scrutiny-impact-artificial-intelligence-sector"
+      ],
+      "reason": "SC Media and its linked SiliconANGLE report describe pressure on AI stocks and continued large startup funding rounds.",
+      "after": {
+        "for_ai": "AI companies face investor pressure, but startups continued to attract large funding rounds, the reports say.",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "loss",
+          "ai": "mixed"
+        }
+      }
     }
   ]
 }
