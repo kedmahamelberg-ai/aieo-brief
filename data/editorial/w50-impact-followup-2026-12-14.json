@@ -289,6 +289,23 @@
           "ai": "loss"
         }
       }
+    },
+    {
+      "key": "event:881ef940-e116-45e6-a219-19ffbde1c08d",
+      "source_urls": [
+        "https://www.thestar.com/politics/federal/artificial-intelligence-poses-an-existential-risk-to-humanity-mark-carney-says/article_98439cd2-3cdc-4919-8f5f-88ff4badab1e.html"
+      ],
+      "reason": "The Toronto Star reports Canada’s forthcoming free AI-literacy program alongside Carney’s warning and proposed international guardrails on AI development.",
+      "after": {
+        "for_humans": "Canada plans a free AI-literacy program, while Carney warns that AI risks need to be managed.",
+        "for_ai": "Carney proposes international guardrails on AI development and deployment, including discussion of development speed.",
+        "human_direction": "mixed",
+        "ai_direction": "loss",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "loss"
+        }
+      }
     }
   ]
 }
