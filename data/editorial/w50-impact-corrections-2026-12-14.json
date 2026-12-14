@@ -86,9 +86,10 @@
     {
       "key": "event:60a7f4bc-a9d5-4a8c-8bb3-ca9dab149e5a",
       "source_urls": [
-        "https://cn.chinadaily.com.cn/a/202612/11/WS6b1b9f2fe4b0e14252fd0db2.html"
+        "https://cn.chinadaily.com.cn/a/202612/11/WS6b1b9f2fe4b0e14252fd0db2.html",
+        "https://ori.hangzhou.com.cn/ornews/content/2026-12/11/content_9413464.htm"
       ],
-      "reason": "The full China Daily conference account quotes the vice-minister proposing open sharing of foundational models and datasets to benefit developing countries and small companies; this remains a proposal.",
+      "reason": "The full China Daily and Hangzhou reports cover the same conference. China Daily quotes the vice-minister proposing open sharing of foundational models and datasets to benefit developing countries and small companies; this remains a proposal.",
       "after": {
         "for_ai": "The vice-minister proposed sharing foundational AI models and datasets so more organizations could use them.",
         "ai_direction": "gain",
