@@ -23,6 +23,19 @@ class W50ImpactCorrectionsTests(unittest.TestCase):
         self.assertEqual(other['for_humans'], '')
         self.assertEqual(other['for_ai'], '')
 
+    def test_hangzhou_correction_requires_both_reviewed_sources(self):
+        item = {'key': 'event:60a7f4bc-a9d5-4a8c-8bb3-ca9dab149e5a',
+                'kind': 'news', 'edition': '2026-W50', 'has_editorial': True,
+                'sources': [{'url':'https://cn.chinadaily.com.cn/a/202612/11/WS6b1b9f2fe4b0e14252fd0db2.html'},
+                            {'url':'https://ori.hangzhou.com.cn/ornews/content/2026-12/11/content_9413464.htm'}],
+                'for_humans':'Sharing could help smaller firms.', 'for_ai':'',
+                'human_direction':'gain', 'ai_direction':'none',
+                'box_effects':{'human':'gain','ai':'none'}}
+        apply_current_source_corrections([item], '2026-W50')
+        prepare_display([item])
+        self.assertIn('sharing foundational AI models and datasets', item['for_ai'])
+        self.assertEqual(item['ai_direction'], 'gain')
+
     def test_colonoscopy_box_shows_benefit_and_risk(self):
         item = {'key': 'event:1bd3a4e2-390a-4761-ac02-0d1aaa652656',
                 'kind': 'news', 'edition': '2026-W50', 'has_editorial': True,
