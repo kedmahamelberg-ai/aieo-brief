@@ -1954,11 +1954,11 @@
         "People’s Daily describes a factory in Brazil that uses automated welding lines, painting robots and a vision system. At a Haier site in Egypt, robotic arms work alongside local staff on production lines for appliances and televisions.",
         "Rania Abu Al-Hail, secretary-general of Egypt’s Global Future Research Forum, said openly shared AI technology could lower access costs for developing countries and reduce reliance on expensive systems that are not shared openly. China’s proposed cooperation efforts also include developing and using large language models, AI models designed to work with language; building smart factories; setting standards; and training people."
       ],
-      "for_humans": "At an Egyptian factory, local workers share appliance and television production lines with robotic arms, according to People’s Daily.",
+      "for_humans": "Open-source AI could lower access costs for developing countries and support local research, an Egyptian expert says.",
       "for_ai": "China has proposed cooperation on developing and using large language models, AI models designed to work with language.",
-      "human_direction": "none",
+      "human_direction": "gain",
       "ai_direction": "gain",
-      "human_label": "Context",
+      "human_label": "Benefits",
       "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
@@ -1991,8 +1991,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "none"
+        "human": "gain",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-402521cb-131c-40bf-8bb9-cfdcccc8c7aa/index.html"
@@ -3164,7 +3164,7 @@
         "The college says it will work with universities, schools and industry groups to develop courses, hold competitions, train teachers and create ways to display work."
       ],
       "for_humans": "Young people in Sichuan could gain better access to AI education resources as the college carries out its plans.",
-      "for_ai": "",
+      "for_ai": "The academy plans to coordinate AI courses, competitions and teacher training across Sichuan.",
       "human_direction": "gain",
       "ai_direction": "none",
       "human_label": "Benefits",
@@ -3200,8 +3200,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "gain"
+        "human": "gain",
+        "ai": "none"
       },
       "legacy_paths": [
         "story/development-f211147a-7898-4893-b155-d3a2f9158419/index.html"
@@ -3705,9 +3705,9 @@
       "for_humans": "Companions may offer brief comfort, but heavier use was linked with more loneliness and dependence among the users studied.",
       "for_ai": "The essay argues that apps earning from time spent have an incentive to keep users engaged.",
       "human_direction": "mixed",
-      "ai_direction": "loss",
+      "ai_direction": "none",
       "human_label": "Benefits and risks",
-      "ai_label": "Risks",
+      "ai_label": "Context",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -3740,8 +3740,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "loss",
-        "human": "mixed"
+        "human": "mixed",
+        "ai": "none"
       },
       "legacy_paths": [
         "story/development-b1c22c91-c37a-4c16-9351-c52c73a07a1d/index.html"
@@ -4002,11 +4002,11 @@
       "body_paragraphs": [
         "A route planner in the Lorient area considers different disabilities when suggesting accessible journeys. The article also describes AI tools for hospital planning and paperwork, and says Hospi Grand Ouest is working to map its AI applications and document how they are overseen."
       ],
-      "for_humans": "Some people with disabilities may use AI-assisted devices to walk or manage everyday tasks more independently.",
+      "for_humans": "AI-assisted devices may support independence, but VYV 3 says health-data protection and bias need attention.",
       "for_ai": "AI is being used in health settings to assist medical analysis, procedures, planning and paperwork.",
-      "human_direction": "gain",
+      "human_direction": "mixed",
       "ai_direction": "gain",
-      "human_label": "Benefits",
+      "human_label": "Benefits and risks",
       "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
@@ -4039,8 +4039,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "gain"
+        "human": "mixed",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-6eec1de3-da96-4ee3-ace3-dfa5af51a52e/index.html"
@@ -4186,11 +4186,11 @@
         "Speakers discussed common rules for countries as a way to help AI move from technical ideas into use. They said the rules should be tested in real settings and give developing countries an equal role. These were proposals and discussion points at the conference."
       ],
       "for_humans": "Sharing basic AI models and collections of information could help developing countries and small businesses, as China’s industry vice-minister proposed.",
-      "for_ai": "",
+      "for_ai": "The vice-minister proposed sharing foundational AI models and datasets so more organizations could use them.",
       "human_direction": "gain",
-      "ai_direction": "none",
+      "ai_direction": "gain",
       "human_label": "Benefits",
-      "ai_label": "Context",
+      "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -4229,8 +4229,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "gain"
+        "human": "gain",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-60a7f4bc-a9d5-4a8c-8bb3-ca9dab149e5a/index.html"
@@ -4671,12 +4671,12 @@
         "The researchers suggest using fewer, better alerts and having doctors and trainees reach their own conclusions before checking them against AI. They also propose regular periods of working without AI to help doctors keep or build their skills.",
         "The framework addresses six possible points where doctors and AI could fail to work well together during procedures. The researchers say its design ideas may also apply to other procedures and surgery."
       ],
-      "for_humans": "After prolonged AI exposure, doctors in a 2025 study detected fewer colon growths in procedures they performed without AI.",
-      "for_ai": "In colon exams, AI helps doctors find more polyps that can become cancer than doctors working without AI tools.",
-      "human_direction": "loss",
-      "ai_direction": "gain",
-      "human_label": "Risks",
-      "ai_label": "Benefits",
+      "for_humans": "AI can help doctors find more precancerous polyps, but a study found detection without AI fell after prolonged use.",
+      "for_ai": "AI can help detect polyps, but excessive alerts may lead clinicians to ignore warnings.",
+      "human_direction": "mixed",
+      "ai_direction": "mixed",
+      "human_label": "Benefits and risks",
+      "ai_label": "Benefits and risks",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -4708,8 +4708,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "loss"
+        "human": "mixed",
+        "ai": "mixed"
       },
       "legacy_paths": [
         "story/development-1bd3a4e2-390a-4761-ac02-0d1aaa652656/index.html"
@@ -8287,11 +8287,11 @@
       "body_paragraphs": [
         "A Hong Kong digital-policy official said training involves Cyberport, the Science Park and the Productivity Council. The official also cited published guidance intended to help public departments and other groups use AI safely and within the rules."
       ],
-      "for_humans": "Hong Kong has begun a program to teach basic AI knowledge to residents of different ages and backgrounds.",
+      "for_humans": "Hong Kong is training residents in AI, while UNDP warns the technology could deepen inequality between countries.",
       "for_ai": "A Hong Kong research center has developed a series of AI applications.",
-      "human_direction": "gain",
+      "human_direction": "mixed",
       "ai_direction": "gain",
-      "human_label": "Benefits",
+      "human_label": "Benefits and risks",
       "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
@@ -8324,8 +8324,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "gain"
+        "human": "mixed",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-2a3a7268-f6a3-57b1-b018-98097ec2e5a0/index.html"
