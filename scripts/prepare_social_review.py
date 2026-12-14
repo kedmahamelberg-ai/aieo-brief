@@ -315,6 +315,10 @@ def new_photos(topics, history, output, release):
         market = topic['market']
         scope = scoped.get(topic['path'], {})
         modern = four_daily(release)
+        if modern and not scope:
+            raise ValueError(
+                'Photo scope manifest lacks source-checked News story: ' + topic['path']
+            )
         visual_queries = visual_searches(topic) if modern and not scope else []
         searches = scope.get('queries') or [query+' incategory:CC-Zero' for _, query in visual_queries] or [query+' incategory:CC-Zero' for query in SCENE_SEARCHES[market]]
         visual_types = {query+' incategory:CC-Zero': kind for kind, query in visual_queries}
@@ -375,7 +379,7 @@ def new_photos(topics, history, output, release):
                 topic['photo'] = topic['id']
                 photos[topic['photo']] = {'title': title, 'creator': clean(meta.get('Artist', {}).get('value')), 'archive': 'Wikimedia Commons', 'source_url': url, 'download_url': info.get('thumburl') or info['url'], 'rights_status': license, 'camera_capture_date': taken_on, 'image_origin': 'camera photograph', 'local_source': 'sources/'+path.name, 'sha256': digest, 'duplicate_check': 'PASS, URL and SHA-256 absent from permanent history', 'verified_on': str(datetime.now(ZONE).date())}
                 if modern:
-                    photos[topic['photo']].update(photo_role=scope.get('photo_role', 'illustrative'), visual_type=visual_type or 'subject', scope_note='Illustrative photograph; not a claim that the pictured people or place are the reported event.')
+                    photos[topic['photo']].update(photo_role=scope.get('photo_role', 'subject'), visual_type=visual_type or 'subject')
                 old_urls.add(url); old_hashes.add(digest); stems.add(stem)
                 save(output/'PHOTO_MANIFEST.json', photos)
                 print(json.dumps({'topic': topic['id'], 'photo': title, 'rights': license, 'source_url': url}, ensure_ascii=False))
@@ -471,9 +475,6 @@ def render(topics, photos, output):
             if n==1 and t['kind']=='News' and t.get('photo'):
                 photo=Image.open(output/photos[t['photo']]['local_source']).convert('RGB')
                 im.paste(ImageOps.fit(photo,(1080,650),centering=tuple(photos[t['photo']].get('crop_center',(0.5,0.5)))),(0,250));d.rectangle((0,900,1080,1350),fill=green)
-                if photos[t['photo']].get('photo_role') == 'illustrative':
-                    d.rectangle((0,855,1080,900), fill=green)
-                    d.text((25,862), 'Illustrative photograph', font=ImageFont.truetype(fontpath,22), fill=paper)
                 block(d,text,(65,935,950,310),fill=paper)
             elif n==1 and t['kind']=='News':
                 raise ValueError('A reviewed photograph is required for every News cover')
