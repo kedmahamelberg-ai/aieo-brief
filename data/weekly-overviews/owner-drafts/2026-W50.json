@@ -1,0 +1,82 @@
+{
+  "release_id": "2026-W50",
+  "market_keys": {
+    "US": "event:cfd5f4f1-657f-4816-91e3-82a27c514e3b",
+    "CA": "event:881ef940-e116-45e6-a219-19ffbde1c08d",
+    "CN": "event:fd43b0c2-655c-42d6-9ed6-792c91d5ecfb",
+    "FR": "event:f65d001f-ab4b-4980-9e96-59fefd19cfac",
+    "GB": "event:d09f0cce-6ffc-45bf-8ccc-91691eb366f3"
+  },
+  "paper_keys": [
+    "paper:3ba3353a90eb18e6f7a730fd",
+    "paper:d2dceca54b771c4425b809ec"
+  ],
+  "markets": {
+    "title": "Who gets a say as AI spreads",
+    "paragraphs": [
+      [
+        {
+          "text": "A search box can become a question about who gets to choose.",
+          "source_key": ""
+        },
+        {
+          "text": "More than 50 education groups asked Google to let schools keep search without AI tools.",
+          "source_key": "event:cfd5f4f1-657f-4816-91e3-82a27c514e3b"
+        },
+        {
+          "text": "Dutch authors’ rights group Lira sued Meta over alleged use of books without permission or payment to train AI.",
+          "source_key": "event:f65d001f-ab4b-4980-9e96-59fefd19cfac"
+        }
+      ],
+      [
+        {
+          "text": "The International Trade Union Confederation called for human review of automated workplace decisions and a ban on automated dismissals.",
+          "source_key": "event:d09f0cce-6ffc-45bf-8ccc-91691eb366f3"
+        },
+        {
+          "text": "China’s economic work meeting called for monitoring and responding to AI’s effects on jobs.",
+          "source_key": "event:fd43b0c2-655c-42d6-9ed6-792c91d5ecfb"
+        },
+        {
+          "text": "Canada’s Mark Carney proposed an international board to set rules for AI’s development and use.",
+          "source_key": "event:881ef940-e116-45e6-a219-19ffbde1c08d"
+        }
+      ],
+      [
+        {
+          "text": "Schools, authors and workers are pressing for influence as governments debate AI’s rules. What these efforts change will depend on the decisions that follow.",
+          "source_key": ""
+        }
+      ]
+    ],
+    "image_key": "culture:330da05f24f5ff94f2366ecc",
+    "image_reason": "A scene of conversation offers a metaphor for making room for people to discuss decisions that affect them."
+  },
+  "research": {
+    "title": "What one AI learns from another",
+    "paragraphs": [
+      [
+        {
+          "text": "Teaching AI involves more than passing on correct answers.",
+          "source_key": ""
+        },
+        {
+          "text": "In one preprint, copying a teacher model’s reasoning introduced mistakes that a student model had not made before. Training on the student’s own answers instead reinforced errors it already sometimes made, even when overall accuracy held or rose.",
+          "source_key": "paper:3ba3353a90eb18e6f7a730fd"
+        }
+      ],
+      [
+        {
+          "text": "Another preprint trains a student to compare computer actions after a teacher examines what follows each choice. Selecting actions this way improved an agent’s average success across three web tests.",
+          "source_key": "paper:d2dceca54b771c4425b809ec"
+        },
+        {
+          "text": "Together, these studies show why the training signal deserves attention: guidance can improve decisions, while agreement can preserve mistakes. They examine different systems and tasks; neither establishes how all AI learners will behave in everyday use.",
+          "source_key": ""
+        }
+      ]
+    ],
+    "image_key": "culture:f1b34451095142a9ab80beeb",
+    "image_reason": "Writing books offers a metaphor for passing knowledge onward and examining what a learner receives."
+  }
+}
