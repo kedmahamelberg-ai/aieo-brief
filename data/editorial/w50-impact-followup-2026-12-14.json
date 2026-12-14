@@ -107,6 +107,21 @@
           "ai": "mixed"
         }
       }
+    },
+    {
+      "key": "event:48378fd1-f21d-40ed-b180-ac22fb5794c0",
+      "source_urls": [
+        "https://www.kuow.org/technology/2026-12-10/washington-state-leaders-call-for-ai-regulation-amid-encryption-scare"
+      ],
+      "reason": "KUOW reports both risks from AI-assisted hacking and Senator Cantwell's proposal for company-funded worker retraining.",
+      "after": {
+        "for_humans": "AI-assisted hacking can threaten sensitive information; Senator Cantwell proposes company-funded retraining for workers at risk of job loss.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "gain"
+        }
+      }
     }
   ]
 }
