@@ -63,6 +63,21 @@
           "ai": "none"
         }
       }
+    },
+    {
+      "key": "event:2a3a7268-f6a3-57b1-b018-98097ec2e5a0",
+      "source_urls": [
+        "http://www.news.cn/20261210/eb096da5d7e04dfd80be9784c5305960/c.html"
+      ],
+      "reason": "The complete Xinhua report describes Hong Kong AI training for residents and quotes UNDP warning that AI may deepen inequalities between countries.",
+      "after": {
+        "for_humans": "Hong Kong is training residents in AI, while UNDP warns the technology could deepen inequality between countries.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "gain"
+        }
+      }
     }
   ]
 }
