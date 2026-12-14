@@ -2,6 +2,369 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "content_fingerprint": "102c4bb35dfb435f016b6ed6ca591273792d82915b83f5035d57914d52af2723",
+      "creator": "Rabindranath Tagore",
+      "creator_origin": "Indian · Bengali",
+      "culture_type": "poetry",
+      "deck": "Fruit-Gathering · LVIII, by Rabindranath Tagore. Translated by Rabindranath Tagore.",
+      "excerpt": "Yours is the light that breaks forth from the dark, and the good\nthat sprouts from the cleft heart of strife.\n\nYours is the house that opens upon the world, and the love that\ncalls to the battlefield.\n\nYours is the gift that still is a gain when everything is a loss,\nand the life that flows through the caverns of death.\n\nYours is the heaven that lies in the common dust, and you are\nthere for me, you are there for all.",
+      "headline": "Fruit-Gathering · LVIII",
+      "key": "culture:f7087c0289bb3e51f4ed02cd",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "Yours is the light that breaks forth from the dark, and the good",
+        "that sprouts from the cleft heart of strife.",
+        "",
+        "Yours is the house that opens upon the world, and the love that",
+        "calls to the battlefield.",
+        "",
+        "Yours is the gift that still is a gain when everything is a loss,",
+        "and the life that flows through the caverns of death.",
+        "",
+        "Yours is the heaven that lies in the common dust, and you are",
+        "there for me, you are there for all."
+      ],
+      "provenance_id": "pg:6522:poem:e9579a81262e3ca8aec6371859679859527cb422add0daa905080dd9d7faa7f3",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 1941. Translator: Rabindranath Tagore, died 1941. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/6522"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "83daf01d9cca863b5e06ea42341b0f1452080fc5891d387bdeb2ed9b048ffb6d",
+      "source_locator": "LVIII",
+      "source_url": "https://www.gutenberg.org/ebooks/6522",
+      "translator": "Rabindranath Tagore",
+      "work_date": "1916",
+      "date": "2026-12-15",
+      "selected_on": "2026-12-15",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-f7087c0289bb3e51f4ed02cd",
+      "path": "culture/culture-f7087c0289bb3e51f4ed02cd/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Fruit-Gathering · LVIII",
+          "url": "https://www.gutenberg.org/ebooks/6522",
+          "date": "1916",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "15 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-15",
+      "summary_basis": "Selected 15 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Yours is the light that breaks forth from the dark, and the good\nthat sprouts from the cleft heart of strife.\n\nYours is the house that opens upon the world, and the love that\ncalls to the battlefield.\n\nYours is the gift that still is a gain when everything is a loss,\nand the life that flows through the caverns of death.\n\nYours is the heaven that lies in the common dust, and you are\nthere for me, you are there for all.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Modest_Mussorgsky_-_night_on_bald_mountain.ogg",
+      "creator": "Modest Mussorgsky",
+      "creator_origin": "Russian",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Modest Mussorgsky. 12 minutes to listen.",
+      "duration_seconds": 733,
+      "headline": "Modest Mussorgsky - night on bald mountain",
+      "key": "culture:937768331c152291f9e0aa52",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Modest_Mussorgsky_-_night_on_bald_mountain.ogg",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Modest_Mussorgsky",
+      "original_recording_title": "Modest Mussorgsky - night on bald mountain",
+      "provenance_id": "commons:3434175",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Modest Petrovich Mussorgsky",
+      "recording_description": "A Night on the Bare Mountain , commonly referred to as Night on Bald Mountain .",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Modest Petrovich Mussorgsky",
+        "label": "Public domain (source-declared)",
+        "source_credit": "http://www.musopen.com Source might be http://musopen.org/music/piece/178",
+        "url": "https://commons.wikimedia.org/wiki/File:Modest_Mussorgsky_-_night_on_bald_mountain.ogg"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Modest_Mussorgsky_-_night_on_bald_mountain.ogg",
+      "work_date": "Composition: 1886",
+      "date": "2026-12-15",
+      "selected_on": "2026-12-15",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-937768331c152291f9e0aa52",
+      "path": "culture/culture-937768331c152291f9e0aa52/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Modest Mussorgsky - night on bald mountain",
+          "url": "https://commons.wikimedia.org/wiki/File:Modest_Mussorgsky_-_night_on_bald_mountain.ogg",
+          "date": "Composition: 1886",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "15 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-15",
+      "summary_basis": "Selected 15 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Essays",
+      "content_fingerprint": "2dbe511809553ad8ed20945d31519dbf3475d1f615bfaced912df54ae327c20c",
+      "creator": "Michel de Montaigne",
+      "creator_origin": "French",
+      "culture_type": "quote",
+      "deck": "From Essays. Translation by Charles Cotton.",
+      "excerpt": "Run but a little over the examples of this kind; thy life is full of them.",
+      "headline": "Run but a little over the examples of this kind; thy life is full of them.",
+      "key": "culture:72cab6047f6d04d43d44b5c3",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:3600:quote:2dbe511809553ad8ed20945d31519dbf3475d1f615bfaced912df54ae327c20c",
+      "publisher": "Project Gutenberg",
+      "quote_context": "Alas, poor man! thou hast enough inconveniences that are inevitable, without increasing them by throe own invention; and art miserable enough by nature, without being so by art; thou hast real and essential deformities enough, without forging those that are imaginary. Dost thou think thou art too much at ease unless half thy ease is uneasy? dost thou find that thou hast not performed all the necessary offices that nature has enjoined thee, and that she is idle in thee, if thou dost not oblige thyself to other and new offices? Thou dost not stick to infringe her universal and undoubted laws; but stickest to thy own special and fantastic rules, and by how much more particular, uncertain, and contradictory they are, by so much thou employest thy whole endeavour in them: the laws of thy parish occupy and bind thee: those of God and the world concern thee not. Run but a little over the examples of this kind; thy life is full of them.",
+      "rights": {
+        "basis": "Author died 1592. Translator: Charles Cotton, died 1687. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/3600"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "3bf0e2438123e1e2750d35ef37d3a13211bfd4e434315b1c78afc8cbd3d75931",
+      "source_locator": "CHAPTER I; paragraph 4055 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/3600",
+      "translator": "Charles Cotton",
+      "work_date": "1685–1686 translation",
+      "date": "2026-12-15",
+      "selected_on": "2026-12-15",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-72cab6047f6d04d43d44b5c3",
+      "path": "culture/culture-72cab6047f6d04d43d44b5c3/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Run but a little over the examples of this kind; thy life is full of them.",
+          "url": "https://www.gutenberg.org/ebooks/3600",
+          "date": "1685–1686 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "15 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-15",
+      "summary_basis": "Selected 15 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Run but a little over the examples of this kind; thy life is full of them.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "Alas, poor man! thou hast enough inconveniences that are inevitable, without increasing them by throe own invention; and art miserable enough by nature, without being so by art; thou hast real and essential deformities enough, without forging those that are imaginary. Dost thou think thou art too much at ease unless half thy ease is uneasy? dost thou find that thou hast not performed all the necessary offices that nature has enjoined thee, and that she is idle in thee, if thou dost not oblige thyself to other and new offices? Thou dost not stick to infringe her universal and undoubted laws; but stickest to thy own special and fantastic rules, and by how much more particular, uncertain, and contradictory they are, by so much thou employest thy whole endeavour in them: the laws of thy parish occupy and bind thee: those of God and the world concern thee not. Run but a little over the examples of this kind; thy life is full of them.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "The Book of Tea",
+      "content_fingerprint": "eda7e9037731dc3f60bcfb96e3ae1662e45ff59a419e29ad4b78ded63992d73b",
+      "creator": "Kakuzō Okakura",
+      "creator_origin": "Japanese",
+      "culture_type": "text",
+      "deck": "A passage from The Book of Tea.",
+      "excerpt": "The connection of Zennism with tea is proverbial. We have already remarked that the tea-ceremony was a development of the Zen ritual. The name of Laotse, the founder of Taoism, is also intimately associated with the history of tea. It is written in the Chinese school manual concerning the origin of habits and customs that the ceremony of offering tea to a guest began with Kwanyin, a well-known disciple of Laotse, who first at the gate of the Han Pass presented to the \"Old Philosopher\" a cup of the golden elixir. We shall not stop to discuss the authenticity of such tales, which are valuable, however, as confirming the early use of the beverage by the Taoists. Our interest in Taoism and Zennism here lies mainly in those ideas regarding life and art which are so embodied in what we call Teaism.",
+      "headline": "The Book of Tea · a short reading",
+      "key": "culture:6f814ac8e9e1d5745df9f1c2",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:769:passage:eda7e9037731dc3f60bcfb96e3ae1662e45ff59a419e29ad4b78ded63992d73b",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 1913. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/769"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "5a2758728da8a4aa7927cd77a98894f192fe8b2beaf1499a71700efd1312ee37",
+      "source_locator": "I. The Cup of Humanity; paragraph 37 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/769",
+      "translator": "",
+      "work_date": "1906",
+      "date": "2026-12-15",
+      "selected_on": "2026-12-15",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-6f814ac8e9e1d5745df9f1c2",
+      "path": "culture/culture-6f814ac8e9e1d5745df9f1c2/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "The Book of Tea · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/769",
+          "date": "1906",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "15 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-15",
+      "summary_basis": "Selected 15 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "The connection of Zennism with tea is proverbial. We have already remarked that the tea-ceremony was a development of the Zen ritual. The name of Laotse, the founder of Taoism, is also intimately associated with the history of tea. It is written in the Chinese school manual concerning the origin of habits and customs that the ceremony of offering tea to a guest began with Kwanyin, a well-known disciple of Laotse, who first at the gate of the Han Pass presented to the \"Old Philosopher\" a cup of the golden elixir. We shall not stop to discuss the authenticity of such tales, which are valuable, however, as confirming the early use of the beverage by the Taoists. Our interest in Taoism and Zennism here lies mainly in those ideas regarding life and art which are so embodied in what we call Teaism.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Electrotype Replica of Tetradrachm: Head of Athena Parthenos (obverse)",
+      "art_type": "Coins",
+      "balance_origin": "Greece (?)",
+      "creator": "Artist unknown",
+      "creator_origin": "Greece (?)",
+      "culture_type": "illustration",
+      "deck": "Electrotype Replica of Tetradrachm: Head of Athena Parthenos (obverse). Silver-plated copper alloy (?).",
+      "headline": "Electrotype Replica of Tetradrachm: Head of Athena Parthenos (obverse)",
+      "image_path": "assets/culture/544d98789f9f431f3ddcb3bc.jpg",
+      "key": "culture:544d98789f9f431f3ddcb3bc",
+      "media_url": "https://openaccess-cdn.clevelandart.org/1916.977.a/1916.977.a_web.jpg",
+      "medium": "Silver-plated copper alloy (?)",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/1916.977.a",
+      "provenance_id": "cma:97359",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Gift of J. H. Wade",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/1916.977.a",
+      "work_date": "1838–1916",
+      "date": "2026-12-15",
+      "selected_on": "2026-12-15",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-544d98789f9f431f3ddcb3bc",
+      "path": "culture/culture-544d98789f9f431f3ddcb3bc/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Electrotype Replica of Tetradrachm: Head of Athena Parthenos (obverse)",
+          "url": "https://clevelandart.org/art/1916.977.a",
+          "date": "1838–1916",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "15 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-15",
+      "summary_basis": "Selected 15 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "content_fingerprint": "d617db469df51bf4dd4c05064b52e4a240d47eebdfb8236237790d8c41ddf23d",
       "creator": "William Blake",
       "creator_origin": "English",
