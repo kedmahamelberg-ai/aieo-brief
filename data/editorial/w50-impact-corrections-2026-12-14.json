@@ -187,6 +187,51 @@
           "ai": "none"
         }
       }
+    },
+    {
+      "key": "event:955189a1-048f-4d86-8935-f8c25776061d",
+      "source_urls": [
+        "https://aimultiple.com/generative-ai-copyright"
+      ],
+      "reason": "The complete AIMultiple review explains that protection and ownership of AI-assisted work depend on jurisdiction and human authorship; a Suno decision belongs in the AI/company dimension, not the people box.",
+      "after": {
+        "for_humans": "Creators’ rights to AI-assisted work depend on the country and, in some places, the extent of human authorship.",
+        "human_direction": "none",
+        "box_effects": {
+          "human": "none",
+          "ai": "loss"
+        }
+      }
+    },
+    {
+      "key": "event:ce247484-db2b-49f5-92b2-370a9e06c6f2",
+      "source_urls": [
+        "https://www.ledevoir.com/economie/techno/1031087/microsoft-automatisation-developpement-ia-doit-etre-interdite"
+      ],
+      "reason": "The full Le Devoir/AFP report says Microsoft’s president proposes banning AI models from designing their successors without human oversight; the proposal is not an enacted ban.",
+      "after": {
+        "for_ai": "Smith proposes barring AI companies from letting models design their successors without human oversight.",
+        "ai_direction": "loss",
+        "box_effects": {
+          "human": "loss",
+          "ai": "loss"
+        }
+      }
+    },
+    {
+      "key": "event:8d00e085-7eaf-443e-a36b-66860f678bae",
+      "source_urls": [
+        "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft"
+      ],
+      "reason": "The complete Next report quotes the hidden message criticizing treating developers as disposable and withdrawing remote work; this expresses a concern, not an observed benefit.",
+      "after": {
+        "for_humans": "The hidden message warns that developers can be treated as disposable and objects to ending remote work.",
+        "human_direction": "loss",
+        "box_effects": {
+          "human": "loss",
+          "ai": "gain"
+        }
+      }
     }
   ]
 }
