@@ -1,7 +1,7 @@
 {
   "schema_version": "aieo_research_inputs_v1",
-  "period_start": "2026-12-07",
-  "period_end": "2026-12-13",
+  "period_start": "2026-12-08",
+  "period_end": "2026-12-14",
   "providers": [
     {
       "source": "arxiv",
@@ -11,7 +11,7 @@
     {
       "source": "pnas",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "source": "ssrn",
@@ -21,40 +21,40 @@
   ],
   "affiliation_enrichment": [
     {
-      "key": "paper:6230dc8d7a19d881ea8fbba8",
-      "status": "primary_paper",
-      "source_verified": true,
+      "key": "paper:308765de497947d807eb21f0",
+      "status": "matched",
+      "source_verified": false,
       "institutions": 2
     },
     {
-      "key": "paper:7df8de5babe8673e750897c5",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 2
-    },
-    {
-      "key": "paper:920e9f7ff8ddcb6325d67fd7",
+      "key": "paper:c7e4d33df52cad013dbc862d",
       "status": "matched",
       "source_verified": true,
-      "institutions": 0
+      "institutions": 5
     },
     {
-      "key": "paper:5947bfe6e972639ab8ac8c38",
-      "status": "primary_paper",
+      "key": "paper:10c3e9640f46a931c9dcc103",
+      "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 4
     },
     {
-      "key": "paper:2617a59707109a3a581aa6fc",
-      "status": "primary_paper",
+      "key": "paper:48ef2dcf3e6aef84246a18c5",
+      "status": "not_matched",
       "source_verified": true,
-      "institutions": 6
+      "institutions": 0
     },
     {
-      "key": "paper:50a51bea24ba2e5d4f2dd144",
-      "status": "primary_paper",
+      "key": "paper:b5ca056bbb6dcd077c8e8ab2",
+      "status": "arxiv_authors",
       "source_verified": true,
-      "institutions": 1
+      "institutions": 38
+    },
+    {
+      "key": "paper:15f8f36111a240357a8550d9",
+      "status": "not_matched",
+      "source_verified": true,
+      "institutions": 0
     },
     {
       "key": "paper:ec6dc31e1474fc7b560ac070",
@@ -64,7 +64,7 @@
     },
     {
       "key": "paper:7b04b0cfe00e0315f044cf2e",
-      "status": "matched",
+      "status": "cached",
       "source_verified": false,
       "institutions": 0
     },
