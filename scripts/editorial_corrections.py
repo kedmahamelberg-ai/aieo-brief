@@ -26,6 +26,7 @@ SOURCE_AUDITS = ('data/editorial/source-audit-corrections-2026-11-02.json',
                  'data/editorial/research-source-corrections-2026-11-26.json')
 SOURCE_AUDITS += ('data/editorial/w48-source-corrections-2026-11-30.json',)
 SOURCE_AUDITS += ('data/editorial/research-completion-2026-12-05.json',)
+SOURCE_AUDITS += ('data/editorial/w50-impact-corrections-2026-12-14.json',)
 
 
 def reading_proof(key, root=ROOT):
