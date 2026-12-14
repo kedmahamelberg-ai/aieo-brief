@@ -92,6 +92,21 @@
           "ai": "none"
         }
       }
+    },
+    {
+      "key": "event:afd660e6-9a47-4c4e-b775-2880140a2472",
+      "source_urls": [
+        "https://news.un.org/zh/story/2026/12/1143351"
+      ],
+      "reason": "The full UN News report says AI can identify overlooked activity, but its assessments can hide uncertainty and create false confidence.",
+      "after": {
+        "for_ai": "AI can help identify overlooked activity, but its assessments can obscure uncertainty and create false confidence.",
+        "ai_direction": "mixed",
+        "box_effects": {
+          "human": "loss",
+          "ai": "mixed"
+        }
+      }
     }
   ]
 }
