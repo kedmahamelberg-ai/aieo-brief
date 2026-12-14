@@ -122,6 +122,20 @@
           "ai": "gain"
         }
       }
+    },
+    {
+      "key": "event:37e2ce92-b877-4e55-acef-8c1247302bbe",
+      "source_urls": [
+        "https://www.ledevoir.com/actualites/sante/1031945/pieges-aide-sante-mentale-intelligence-artificielle"
+      ],
+      "reason": "The psychiatrist describes risks to patients from unreliable advice; the article does not identify a loss to AI companies or the tools.",
+      "after": {
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "loss",
+          "ai": "none"
+        }
+      }
     }
   ]
 }
