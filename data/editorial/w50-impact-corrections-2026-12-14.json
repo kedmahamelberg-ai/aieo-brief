@@ -1,0 +1,70 @@
+{
+  "schema_version": "brief_source_audit_corrections_v1",
+  "reviewed_at": "2026-12-14",
+  "news": [
+    {
+      "key": "event:73a15abf-073a-4b1a-8998-dd187aa38963",
+      "source_urls": [
+        "https://www.spa.gov.sa/fr/N2749620"
+      ],
+      "reason": "The full French Saudi Press Agency report says participants recommended inclusive and equitable education and development of Arabic-language AI resources and models. These are recommendations, not enacted outcomes.",
+      "after": {
+        "for_humans": "Learners could benefit from more inclusive and equitable education if the conference recommendations are adopted.",
+        "for_ai": "The recommendations call for more Arabic-language AI resources and models for education.",
+        "human_direction": "gain",
+        "ai_direction": "gain",
+        "box_effects": {
+          "human": "gain",
+          "ai": "gain"
+        }
+      }
+    },
+    {
+      "key": "event:1c128f8d-46d1-4ed2-af0c-fc3aa183b00e",
+      "source_urls": [
+        "https://news.whut.edu.cn/zhxw/202612/t20261213_1440809.shtml"
+      ],
+      "reason": "The full university report says the school discussed discovering student potential and integrating AI more deeply into courses. These are goals and discussion, not measured outcomes.",
+      "after": {
+        "for_humans": "The proposed teaching changes aim to help students develop their abilities and potential.",
+        "for_ai": "The school discussed integrating AI more deeply into courses and teaching.",
+        "human_direction": "gain",
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "gain",
+          "ai": "none"
+        }
+      }
+    },
+    {
+      "key": "event:460c4199-de8a-4db9-9cb3-7200c24c9b2a",
+      "source_urls": [
+        "https://abc7news.com/post/california-bill-strengthen-artificial-intelligence-guardrails-lawmakers-aim-slow-development-improving-ai/20130433"
+      ],
+      "reason": "The full ABC7 report quotes advocates and lawmakers seeking AI safety oversight to protect people, including children. The bill is a proposal, not law.",
+      "after": {
+        "for_humans": "The proposed safeguards aim to reduce AI risks for people, including children.",
+        "human_direction": "gain",
+        "box_effects": {
+          "human": "gain",
+          "ai": "loss"
+        }
+      }
+    },
+    {
+      "key": "event:73a66624-d54c-4e9d-9d58-0e5a21b5b0fe",
+      "source_urls": [
+        "https://www.bfmtv.com/economie/entreprises/defense/les-geants-americains-de-l-intelligence-artificielle-palantir-et-anduril-integrent-le-classement-mondial-des-100-premiers-fabricants-d-armes-sur-fond-de-ventes-record_AD-202612070440.html"
+      ],
+      "reason": "The full BFMTV report cites SIPRI: Anduril and Palantir entered the top 100 with arms revenues of $1.89 billion and $1.37 billion, respectively, in 2025.",
+      "after": {
+        "for_ai": "Anduril and Palantir entered the top 100 arms makers, with 2025 arms revenues of $1.89 billion and $1.37 billion respectively.",
+        "ai_direction": "gain",
+        "box_effects": {
+          "human": "none",
+          "ai": "gain"
+        }
+      }
+    }
+  ]
+}
