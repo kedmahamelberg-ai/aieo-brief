@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-15T08:00:00+00:00",
-  "last_checked_at": "2026-12-15T08:28:29.014157+00:00",
+  "monitor_as_of": "2026-12-15T08:24:54+00:00",
+  "last_checked_at": "2026-12-15T08:58:12.104351+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5908,6 +5908,45 @@
       "ai_announcement_evidence_quote": "Today, the Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario, announced the national launch of AI for All: Essentials for Canadians , a free, bilingual online course developed by the Alberta Machine Intelligence Institute (Amii).",
       "body_paragraphs": [],
       "input_fingerprint": "dbce303241dfbcaedd6e2bc5749b5b6fdd4bfa800012e87a0586a1e1e4f06904"
+    },
+    "07c560aee21ff94b2fbf": {
+      "id": "07c560aee21ff94b2fbf",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "url": "https://www.gov.uk/government/news/pm-meeting-with-president-xi-of-china-14-dec-2026",
+      "date": "2026-12-15",
+      "headline": "Prime Minister Says AI Will Be Central to UK’s 2027 G20 Presidency",
+      "page_headline": "Prime Minister Says AI Will Be Central to UK’s 2027 G20 Presidency",
+      "summary": "The Prime Minister said AI would be central to the UK’s G20 Presidency, with the aim of fostering international consensus, and invited China’s President to attend next year’s summit in Manchester.",
+      "ai_announcement_evidence_quote": "Turning to AI, the Prime Minister said it would be a central part of his G20 Presidency as he worked to foster international consensus, extending an invitation to the President to attend the summit in Manchester next year.",
+      "body_paragraphs": [],
+      "input_fingerprint": "1774541c0cd149c2debac1c616c5debf4c12bd7c4d3833f58294028948391577"
+    },
+    "89b1b815dd2b4053fb36": {
+      "id": "89b1b815dd2b4053fb36",
+      "country": "Italy",
+      "country_code": "IT",
+      "url": "https://www.governo.it/it/articolo/vertice-g20-di-miami-incontro-del-presidente-meloni-con-il-presidente-della-repubblica-di",
+      "date": "2026-12-14",
+      "headline": "Italy and South Korea Agree to Work Toward an AI Partnership",
+      "page_headline": "Italy and South Korea Agree to Work Toward an AI Partnership",
+      "summary": "Italian Prime Minister Giorgia Meloni and South Korean President Lee Jae Myung agreed to work together on a dedicated artificial intelligence partnership; the announcement describes an agreement to pursue the partnership, not its implementation.",
+      "ai_announcement_evidence_quote": "Il colloquio ha permesso di approfondire in particolare modo il tema dell’intelligenza artificiale, sul quale i due leader hanno concordato di lavorare insieme a un partenariato dedicato.",
+      "body_paragraphs": [],
+      "input_fingerprint": "66c3bfafb691caa2b62eeea1448aebe589412a717affaa4e43bba871c7610997"
+    },
+    "420d83cf2c7f0bbf8d41": {
+      "id": "420d83cf2c7f0bbf8d41",
+      "country": "Iceland",
+      "country_code": "IS",
+      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-14-ny-alyktun-menntamalaradherra-evropurads-hlutverk-kennara-i-ad-efla-lydraedi-a-timum-gervigreindar",
+      "date": "2026-12-14",
+      "headline": "Council of Europe Ministers Adopt Resolution Addressing AI Use in Schools",
+      "page_headline": "Council of Europe Ministers Adopt Resolution Addressing AI Use in Schools",
+      "summary": "At a December 2026 conference, Council of Europe education ministers adopted a resolution for 2027–2030 that addresses how Europe should introduce and set limits on AI use in schools, alongside teachers’ role in promoting democratic values.",
+      "ai_announcement_evidence_quote": "Ráðherrarnir ræddu sérstaklega hlutverk kennara í mótun og viðhaldi lýðræðislegra gilda, en einnig hvernig Evrópa ætti að innleiða og setja skorður við notkun gervigreindar í skólum.",
+      "body_paragraphs": [],
+      "input_fingerprint": "bcc0dec0466b9633deea11afdc68f674a694fb79ad5e1bed02189fe82160616b"
     }
   },
   "checked": {
@@ -6362,7 +6401,10 @@
     "34b71d882c1ebf4a8000": "abbc9eed8e9367729c6a93192d9afeab69c22047126910bc4ceb2542efba7ce8",
     "d4e81427eba6e8795501": "d7b5c31c414a8f269131dff912938df386f88d3c0f5e35064e1c19da67c85858",
     "eedeb256d41ec6e291fa": "59311a09289153fb01f4dd7ef3a75665933c94959ec8cbe378c344f91b800a5d",
-    "f452f5b3bb6ad836530e": "dbce303241dfbcaedd6e2bc5749b5b6fdd4bfa800012e87a0586a1e1e4f06904"
+    "f452f5b3bb6ad836530e": "dbce303241dfbcaedd6e2bc5749b5b6fdd4bfa800012e87a0586a1e1e4f06904",
+    "07c560aee21ff94b2fbf": "1774541c0cd149c2debac1c616c5debf4c12bd7c4d3833f58294028948391577",
+    "89b1b815dd2b4053fb36": "66c3bfafb691caa2b62eeea1448aebe589412a717affaa4e43bba871c7610997",
+    "420d83cf2c7f0bbf8d41": "bcc0dec0466b9633deea11afdc68f674a694fb79ad5e1bed02189fe82160616b"
   },
   "retry": {},
   "pending": 0,
