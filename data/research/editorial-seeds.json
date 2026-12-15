@@ -466,8 +466,8 @@
       "for_humans": "",
       "for_ai": "",
       "body_paragraphs": [
-        "For the model with this history-dependent response, the team compared average errors across all estimated properties. With damage and elevated measurement noise, the unscented method had an error of 10.696%, compared with 13.025% for the Jacobian method.",
-        "In the same type of model without damage and with the baseline level of noise, the Jacobian method had the smaller error, 4.015% versus 5.315% for the unscented method."
+        "For the model with this history-dependent response, the team compared average errors across all estimated properties. In the damaged model with elevated noise, the unscented method had an error of 10.696%, compared with 13.025% for the Jacobian method.",
+        "In the undamaged model with baseline noise, the Jacobian method had the smaller error, 4.015% versus 5.315% for the unscented method."
       ],
       "claim_status": "study",
       "limitation": "The authors tested each combination of damage and noise on four simulations set aside for evaluation. These results do not establish which method would work better in a real building.",
