@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-14T14:26:35.433560+00:00",
-  "last_checked_at": "2026-12-14T15:08:23.450359+00:00",
+  "monitor_as_of": "2026-12-15T08:00:00+00:00",
+  "last_checked_at": "2026-12-15T08:28:29.014157+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5869,6 +5869,45 @@
       "ai_announcement_evidence_quote": "Canadians, part of Canada’s National AI Literacy Initiative and a key deliverable under Canada’s National Artificial Intelligence Strategy: AI for All.",
       "body_paragraphs": [],
       "input_fingerprint": "abbc9eed8e9367729c6a93192d9afeab69c22047126910bc4ceb2542efba7ce8"
+    },
+    "d4e81427eba6e8795501": {
+      "id": "d4e81427eba6e8795501",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "url": "https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy",
+      "date": "2026-12-15",
+      "headline": "UK Plan Sets Out Trusted AI Policy and Regional Growth Measures",
+      "page_headline": "UK Plan Sets Out Trusted AI Policy and Regional Growth Measures",
+      "summary": "The UK government’s Plan for Britain proposes treating AI as foundational to the economy and public services, with guardrails for its use and measures to develop regional AI clusters. The government also plans to prioritize British AI hardware investment at the next Spending Review.",
+      "ai_announcement_evidence_quote": "The Plan for Britain, published on Thursday, will treat AI as foundational to the whole economy and every public service, using it to make public services more personal – and freeing up doctors, teachers and police officers to spend more time with the people they serve Four guardrails for Trusted AI: human control, transparency, independent verification and keeping AI from those who would do harm",
+      "body_paragraphs": [],
+      "input_fingerprint": "d7b5c31c414a8f269131dff912938df386f88d3c0f5e35064e1c19da67c85858"
+    },
+    "eedeb256d41ec6e291fa": {
+      "id": "eedeb256d41ec6e291fa",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/15/content_WS6b209de7c6d00ca5f9a0ee97.html",
+      "date": "2026-12-15",
+      "headline": "Xi and Macron Call for China-France Cooperation on AI Governance",
+      "page_headline": "Xi and Macron Call for China-France Cooperation on AI Governance",
+      "summary": "Xi said China and France should jointly address global challenges including AI governance. Macron said France is ready to enhance coordination and cooperation with China on major global issues such as AI governance.",
+      "ai_announcement_evidence_quote": "[Photo/Xinhua] MIAMI, United States, Dec. 14 -- Chinese President Xi Jinping said Monday that China and France should jointly tackle global challenges like AI governance, energy security and climate change.",
+      "body_paragraphs": [],
+      "input_fingerprint": "59311a09289153fb01f4dd7ef3a75665933c94959ec8cbe378c344f91b800a5d"
+    },
+    "f452f5b3bb6ad836530e": {
+      "id": "f452f5b3bb6ad836530e",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html",
+      "date": "2026-12-14",
+      "headline": "Canada launches free bilingual AI literacy course for Canadians",
+      "page_headline": "Canada launches free bilingual AI literacy course for Canadians",
+      "summary": "The Government of Canada announced the national launch of AI for All: Essentials for Canadians, a free bilingual course developed by Amii to help Canadians understand and use AI responsibly.",
+      "ai_announcement_evidence_quote": "Today, the Honourable Evan Solomon, Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario, announced the national launch of AI for All: Essentials for Canadians , a free, bilingual online course developed by the Alberta Machine Intelligence Institute (Amii).",
+      "body_paragraphs": [],
+      "input_fingerprint": "dbce303241dfbcaedd6e2bc5749b5b6fdd4bfa800012e87a0586a1e1e4f06904"
     }
   },
   "checked": {
@@ -6320,7 +6359,10 @@
     "a0be603252daeef4b7b1": "4848cef47c979768b8ed8c1b2a7938698e80780b3729a738f4d92dd703e69f13",
     "127787ffaaf17cca4112": "4b4b75a0a8cbe4c438c042216ef64093e090e9cc564117aff7176669dd2d31f6",
     "1bf3089ef62955124d10": "0f8b9868b209e5bcd115c7f589e45c8e8f93185da6729dc109acc246339a41af",
-    "34b71d882c1ebf4a8000": "abbc9eed8e9367729c6a93192d9afeab69c22047126910bc4ceb2542efba7ce8"
+    "34b71d882c1ebf4a8000": "abbc9eed8e9367729c6a93192d9afeab69c22047126910bc4ceb2542efba7ce8",
+    "d4e81427eba6e8795501": "d7b5c31c414a8f269131dff912938df386f88d3c0f5e35064e1c19da67c85858",
+    "eedeb256d41ec6e291fa": "59311a09289153fb01f4dd7ef3a75665933c94959ec8cbe378c344f91b800a5d",
+    "f452f5b3bb6ad836530e": "dbce303241dfbcaedd6e2bc5749b5b6fdd4bfa800012e87a0586a1e1e4f06904"
   },
   "retry": {},
   "pending": 0,
