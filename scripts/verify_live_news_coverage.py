@@ -25,7 +25,7 @@ BRIEF = (os.environ.get('BRIEF_SITE_URL') or
 
 def verify(observatory, brief, homepage):
     release, relationship = validate_complete_export(observatory)
-    observatory_events = public_event_ids(release)
+    observatory_events = public_event_ids(release, include_owner_excluded=True)
     excluded = observatory_events & EXCLUDED_EVENT_IDS
     expected = observatory_events - excluded
     actual = [str(item.get('event_id') or '') for item in brief.get('stories') or []]
