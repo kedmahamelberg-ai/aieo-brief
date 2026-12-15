@@ -453,5 +453,79 @@
       ]
     },
     "supersedes_rejected_fingerprint": "bf2570597ce5f8dbf094e2d520217cc962d0e18eb8330c96c3b4f333b74db7f6"
+  },
+  "paper:67320a7573307aa277938a07": {
+    "metadata_sha256": "7ec8bf5e0bd11e11727353a27649cad358620542e9e21e7121186758c903385d",
+    "paper_text_sha256": "719467891a2e6da54748641ea9321914840e1d327a032ed959f32a38eb7d52b0",
+    "support_catalog_sha256": "65f05c58d84bb584dcc3e17c5504265350a242b291c27d5b386d7b04638d7dd1",
+    "draft": {
+      "editorial_headline": "Building simulations showed why neither method consistently gave better estimates",
+      "editorial_deck": "Researchers tested two ways to infer how a building responds to shaking when the force is unknown.",
+      "what_happened": "The researchers compared two methods using simulated buildings. They estimated properties such as stiffness, which describes how strongly a structure resists deformation. The method with smaller errors changed depending on the building’s condition and the amount of noise in the measurements.",
+      "why_it_matters": "A test on a damaged building could favor a different method from a test on an undamaged one. A single comparison can obscure that trade-off.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "Both methods tracked a loss of stiffness on the second floor. In the damaged model with noisier measurements, the new method reduced the combined error across estimated properties from 13.025% to 10.696%.",
+        "In the undamaged model with lower measurement noise, the older method had less error, 4.015% compared with 5.315%. The two methods gave broadly similar estimates of the building’s motion."
+      ],
+      "claim_status": "study",
+      "limitation": "The preprint compares simulations. The authors did not test the two methods together on a physical building.",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "rather than universal superiority"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "the joint final error decreases from 13.025% to 10.696%"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "the Jacobian method has lower joint error in the undamaged hysteretic baseline-noise condition"
+        }
+      ]
+    },
+    "supersedes_rejected_fingerprint": "200b5514d3b841fa6ac17ac9703801b13350657080f28f05e42828b5a7449707"
+  },
+  "paper:10c3e9640f46a931c9dcc103": {
+    "metadata_sha256": "0740845906551e5e807e5973c8a6d95ad2221189da3d7d9f527c08936edc6eea",
+    "paper_text_sha256": "12a08c49128b2122c0942153685f8e3e860ed379c6b59f3ff2ad5b89fa68bb9b",
+    "support_catalog_sha256": "211d6ccfebff9b46aa3bf6b231fb22f562a5a683d634705b378550af25682198",
+    "draft": {
+      "editorial_headline": "Simulated robot arms learned to reach targets in order without demonstrations",
+      "editorial_deck": "The researchers asked whether a robot could learn a sequence of movements without copying an example.",
+      "what_happened": "Researchers trained software for two simulated robot arms using information about how their joints move. On tests without obstacles, each arm completed more than 98% of target sequences with one to eight targets, the lengths used in training.",
+      "why_it_matters": "The researchers counted a success only when the arm completed the sequence. Longer sequences tested whether the software could handle more targets than it saw during training.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "The researchers generated reachable targets by moving a simulated arm at random. They kept the targets and discarded the paths, leaving the software to learn how to move between them.",
+        "For sequences of nine to twelve targets, the simulated Franka arm completed 95.0% and the PiPER arm completed 97.3%. These figures describe reaching targets in order, not picking up objects."
+      ],
+      "claim_status": "study",
+      "limitation": "The preprint reports simulations without obstacles or contact forces. Performance on physical robots remains untested.",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "joint-space and gripper goals without demonstrations"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "NMG exceeds 98% geometric success on both arms"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "NMG maintains 95.0% on Franka and 97.3% on PiPER"
+        }
+      ]
+    },
+    "supersedes_rejected_fingerprint": "0ea834eb35e16ed615f98fd94c837f6fa9a1070a92674551c63a530db61827d5"
   }
 }
