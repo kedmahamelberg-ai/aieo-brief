@@ -87,6 +87,8 @@ def validate_home_news_coverage(payload,html):
  if set(ids)&{item.get('event_id') for item in recent}:raise ValueError('Repeated current and recent home article')
  expected={'event:'+event_id for event_id in ids}|{item['key'] for item in recent}
  eligible=set((payload.get('complete_content') or {}).get('eligible_event_ids') or [])
+ from owner_news_exclusions import EXCLUDED_EVENT_IDS
+ eligible-=EXCLUDED_EVENT_IDS
  if eligible and eligible!=set(ids):
   raise ValueError(f'Brief current edition has {len(ids)} news records but {len(eligible)} eligible Observatory IDs')
  parser=NewsFeed();parser.feed(html)
