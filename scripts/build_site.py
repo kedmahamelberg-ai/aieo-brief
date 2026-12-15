@@ -35,7 +35,7 @@ from research_reading import restore_reading_scope, withhold_abstract_summary
 from research_affiliations import clean_institutions, apply_reviewed_affiliations
 from source_evidence_quality import assess_body
 from source_chronology import older_source_year
-from government_briefs import cards as government_cards, load as government_state, withdraw_record
+from government_briefs import cards as government_cards, load as government_state, withdraw_record, OWNER_REMOVED_GOVERNMENT_KEYS
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'_site'
 OBS=os.environ.get('OBSERVATORY_BASE_URL','https://observatory.hamelberg-ai.com').rstrip('/')
@@ -545,6 +545,8 @@ def main():
     current_keys={x['key'] for x in news}
     old=restore_split_archives(old,current_keys,release['release_id'],ROOT)
     allitems=retain_withheld_news(old, current_keys, release['release_id'])
+    for removed_key in OWNER_REMOVED_GOVERNMENT_KEYS:
+        allitems.pop(removed_key, None)
     governments=government_cards(ROOT)
     # Government publication is owned by its checked Monitor-derived cache.
     # Removed/corrected candidates must not survive in the general archive.
