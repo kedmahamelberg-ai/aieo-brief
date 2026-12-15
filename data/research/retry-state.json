@@ -1,49 +1,49 @@
 {
   "paper:3ffa2d84b6e20da2db465da1": {
-    "attempts": 71,
-    "last_attempt": "2026-12-15T15:37:10.555522+00:00"
+    "attempts": 72,
+    "last_attempt": "2026-12-15T15:43:36.509835+00:00"
   },
   "paper:beaf7b4a534a2a4135c21b97": {
-    "attempts": 74,
-    "last_attempt": "2026-12-15T15:37:11.618267+00:00"
+    "attempts": 75,
+    "last_attempt": "2026-12-15T15:43:38.765075+00:00"
   },
   "paper:be49d96abd2a3f5b615d1f08": {
     "attempts": 2,
     "last_attempt": "2026-11-03T19:50:31.264602+00:00"
   },
   "paper:7cba509615081b2bc0d1faf2": {
-    "attempts": 62,
-    "last_attempt": "2026-12-15T15:36:03.757121+00:00"
+    "attempts": 63,
+    "last_attempt": "2026-12-15T15:42:34.172461+00:00"
   },
   "paper:7de8e086b715a97caa852c62": {
-    "attempts": 62,
-    "last_attempt": "2026-12-15T15:36:13.298298+00:00"
+    "attempts": 63,
+    "last_attempt": "2026-12-15T15:42:41.349307+00:00"
   },
   "paper:565eb5d350d80d2a2f647f6b": {
-    "attempts": 62,
-    "last_attempt": "2026-12-15T15:36:30.140437+00:00"
+    "attempts": 63,
+    "last_attempt": "2026-12-15T15:43:02.685107+00:00"
   },
   "paper:7b04b0cfe00e0315f044cf2e": {
-    "attempts": 19,
-    "last_attempt": "2026-12-15T15:35:18.221343+00:00"
+    "attempts": 20,
+    "last_attempt": "2026-12-15T15:42:30.929410+00:00"
   },
   "paper:ec6dc31e1474fc7b560ac070": {
-    "attempts": 12,
-    "last_attempt": "2026-12-15T15:34:44.136190+00:00"
+    "attempts": 13,
+    "last_attempt": "2026-12-15T15:42:28.056898+00:00"
   },
   "paper:67320a7573307aa277938a07": {
-    "attempts": 3,
-    "last_attempt": "2026-12-15T15:34:07.661406+00:00",
+    "attempts": 4,
+    "last_attempt": "2026-12-15T15:42:03.216231+00:00",
     "last_diagnostic": {
       "error_type": "EditorialError",
       "stage": "scope_review",
       "code": "source_scope_review_failed",
       "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
       "failed_checks": [
-        "plain_english"
+        "no_unstated_effects"
       ]
     },
-    "rejected_fingerprint": "f6552c51941dfec1e257f14a169a7decf4f44cbe90252c87e06999e873ec7e64",
+    "rejected_fingerprint": "d960d3343140194254677c4e0e52fb5e9e7f464dbc8c3889f3a650e02a3393a3",
     "private_provenance_retained": true
   }
 }
