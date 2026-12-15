@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-15T10:46:48.578714+00:00",
-  "last_checked_at": "2026-12-15T10:56:55.410271+00:00",
+  "monitor_as_of": "2026-12-15T11:48:57+00:00",
+  "last_checked_at": "2026-12-15T11:57:58.502320+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -4726,19 +4726,6 @@
       "body_paragraphs": [],
       "input_fingerprint": "637be3e7ed724cca0dd828e0f85b2a2827f0679ff74a6da904f6cf51742dba18"
     },
-    "fb1b908345c517c232a0": {
-      "id": "fb1b908345c517c232a0",
-      "country": "Luxembourg",
-      "country_code": "LU",
-      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/01-janvier/01-secteur-audiovisuel.html",
-      "date": "2026-10-01",
-      "headline": "Luxembourg Launches Audiovisual Strategy Process Addressing AI Opportunities",
-      "page_headline": "Luxembourg Launches Audiovisual Strategy Process Addressing AI Opportunities",
-      "summary": "Luxembourg’s Ministry of Culture and Ministry of State announced work on a national audiovisual strategy, to be developed with sector participants. The strategy will address opportunities from artificial intelligence alongside other changes; a launch day is planned for autumn.",
-      "ai_announcement_evidence_quote": "Dans un contexte de profondes transformations liées notamment aux nouveaux usages, aux plateformes, aux opportunités de l'intelligence artificielle et aux évolutions du financement, la stratégie portera entre autres sur le développement des acteurs du secteur",
-      "body_paragraphs": [],
-      "input_fingerprint": "aeacf5704507597f61b08ccc6647bef7d9519ce63e6e4cfc8a7a3631c243c72f"
-    },
     "99b58384aeafdccdc9e0": {
       "id": "99b58384aeafdccdc9e0",
       "country": "China",
@@ -5960,6 +5947,58 @@
       "ai_announcement_evidence_quote": "The two sides have also agreed to establish a bilateral communication channel for AI incidents.",
       "body_paragraphs": [],
       "input_fingerprint": "389513a5017de050687eb3ad1be7a687f2797f679e18ae287ec31003261eff3c"
+    },
+    "3d39ac0a9b4304bf7997": {
+      "id": "3d39ac0a9b4304bf7997",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://www.whitehouse.gov/releases/2026/10/us-leads-international-coalition-to-endorse-kyoto-vision-for-a-golden-age-of-science/",
+      "date": "2026-10-04",
+      "headline": "US and 16 other countries endorse wider access to AI for scientific research",
+      "page_headline": "US and 16 other countries endorse wider access to AI for scientific research",
+      "summary": "At the Kyoto forum, ministers pledged to expand researchers’ access to AI tools, scientific data, computing infrastructure and experimental facilities. The White House described the technology as “super intelligence.”",
+      "ai_announcement_evidence_quote": "Harnessing super intelligence for science: Ministers recognized that SI is both accelerating existing research tasks and enabling entirely new forms of inquiry.",
+      "body_paragraphs": [],
+      "input_fingerprint": "e8fcafe98c0253992cf5bfb4459053e2d25b38952b97922a20872114f2fe571b"
+    },
+    "0fe138e23ddc38eeb320": {
+      "id": "0fe138e23ddc38eeb320",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/ai-digital-bridge-2026-halykaralyk-forumy-oz-zhumysyn-korytyndylady-31951",
+      "date": "2026-10-03",
+      "headline": "Kazakhstan recognises AI platform for accessing public services",
+      "page_headline": "Kazakhstan recognises AI platform for accessing public services",
+      "summary": "At AI & Digital Bridge 2026, Kazakhstan awarded egov.GPT its government technology prize. The AI platform lets people request public services in everyday language. The prime minister also reviewed AI tools for education and finance.",
+      "ai_announcement_evidence_quote": "GovTech Project of the Year – egov.GPT, табиғи тілдегі сұраныстар арқылы мемлекеттік қызметтер алуға мүмкіндік беретін жасанды интеллект платформасы",
+      "body_paragraphs": [],
+      "input_fingerprint": "ab5f112faab960a6ffb536fc466cff98acdcf172e91aa99db1a43fe11626b687"
+    },
+    "b65b3347e190a0404ed0": {
+      "id": "b65b3347e190a0404ed0",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/10/presidential-message-on-national-cybersecurity-awareness-month/",
+      "date": "2026-10-02",
+      "headline": "White House describes using AI to protect critical infrastructure",
+      "page_headline": "White House describes using AI to protect critical infrastructure",
+      "summary": "President Trump said the GOLD EAGLE partnership between the federal government and US companies uses AI to find cybersecurity vulnerabilities and protect critical infrastructure. The White House called the technology “Super Intelligence.”",
+      "ai_announcement_evidence_quote": "harness the power of American Super Intelligence to identify cybersecurity vulnerabilities at rapid speed",
+      "body_paragraphs": [],
+      "input_fingerprint": "d2dcd82934b5895740426166694cbaf305f9c350e0b31c80d14f2923f4748719"
+    },
+    "f4a9ad0d2501cfbd3450": {
+      "id": "f4a9ad0d2501cfbd3450",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "url": "https://www.admin.ch/de/newnsb/NJ04UgpFFUoA",
+      "date": "2026-10-02",
+      "headline": "Swiss Federal Council adopts guidelines for AI and automation in federal services",
+      "page_headline": "Swiss Federal Council adopts guidelines for AI and automation in federal services",
+      "summary": "Switzerland’s Federal Council adopted a report on using AI and automation to maintain public services as workloads rise and staffing tightens. Priorities include translation, processing applications and checking financial transactions.",
+      "ai_announcement_evidence_quote": "Gemäss der vom Bundesrat festgelegten Vision nutzt die Bundesverwaltung die Automatisierung und die künstliche Intelligenz als strategische digitale Fähigkeiten zur wirkungsvollen, effizienten und resilienten Erfüllung ihres gesetzlichen Auftrags.",
+      "body_paragraphs": [],
+      "input_fingerprint": "e98b15cc4d33a47f41b8135daf4efdaceb2971ad848c861ba101b3f6754ff32a"
     }
   },
   "checked": {
@@ -6324,7 +6363,6 @@
     "8bda62b2ec6f37a89a6d": "9781870fe753e455e538d878152d412f7aa9de05133d4b1c18abecb361d5b25d",
     "2168351c3ce14cb0ff43": "6b029ddc3a1365a81ed69c616861bf68362416da2973e35d93adc509470e569b",
     "925035c35d03bc29a338": "637be3e7ed724cca0dd828e0f85b2a2827f0679ff74a6da904f6cf51742dba18",
-    "fb1b908345c517c232a0": "aeacf5704507597f61b08ccc6647bef7d9519ce63e6e4cfc8a7a3631c243c72f",
     "99b58384aeafdccdc9e0": "508f4c7b245d0a076041223b22090954c83a879ff761008668bfbec9f6e9decf",
     "e7cc07a13bcd8cb37db2": "9f3e045095c149ebda40d70d9b62947509dc900a46b7ea22b778f98a0549107e",
     "b2b94ed991774b9a8231": "cd16aeb0c152e603695bf174d28659048820508574d371f3f591edcf6b28b300",
@@ -6418,7 +6456,11 @@
     "07c560aee21ff94b2fbf": "1774541c0cd149c2debac1c616c5debf4c12bd7c4d3833f58294028948391577",
     "89b1b815dd2b4053fb36": "66c3bfafb691caa2b62eeea1448aebe589412a717affaa4e43bba871c7610997",
     "420d83cf2c7f0bbf8d41": "bcc0dec0466b9633deea11afdc68f674a694fb79ad5e1bed02189fe82160616b",
-    "b24e3dab8916b3906dba": "389513a5017de050687eb3ad1be7a687f2797f679e18ae287ec31003261eff3c"
+    "b24e3dab8916b3906dba": "389513a5017de050687eb3ad1be7a687f2797f679e18ae287ec31003261eff3c",
+    "3d39ac0a9b4304bf7997": "e8fcafe98c0253992cf5bfb4459053e2d25b38952b97922a20872114f2fe571b",
+    "0fe138e23ddc38eeb320": "ab5f112faab960a6ffb536fc466cff98acdcf172e91aa99db1a43fe11626b687",
+    "b65b3347e190a0404ed0": "d2dcd82934b5895740426166694cbaf305f9c350e0b31c80d14f2923f4748719",
+    "f4a9ad0d2501cfbd3450": "e98b15cc4d33a47f41b8135daf4efdaceb2971ad848c861ba101b3f6754ff32a"
   },
   "retry": {},
   "pending": 0,
