@@ -321,6 +321,53 @@
           "ai": "mixed"
         }
       }
+    },
+    {
+      "key": "event:cc936ae3-3093-4092-be9f-21e1416bf8d1",
+      "source_urls": [
+        "https://www.europe1.fr/societe/intelligence-artificielle-seuls-6-des-actifs-lutilisent-quotidiennement-au-travail-selon-locde-1256096"
+      ],
+      "reason": "Europe 1 reports potential economy-wide productivity gains and worker concerns about privacy, bias and manipulation; it also reports broad personal use but limited daily workplace adoption.",
+      "after": {
+        "for_humans": "AI could improve productivity, but workers cite privacy, bias and manipulation risks as barriers to using it.",
+        "for_ai": "Many adults use generative AI, but daily workplace use remains limited, the OECD survey found.",
+        "human_direction": "mixed",
+        "ai_direction": "none",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "none"
+        }
+      }
+    },
+    {
+      "key": "event:55645ae5-6bd1-4624-9f31-1c5ea69f3cfe",
+      "source_urls": [
+        "https://www.cpajournal.com/2026/12/11/artificial-intelligence-and-the-ethics-of-self-study-2"
+      ],
+      "reason": "The complete CPA Journal essay identifies risks to assessment integrity and proposes a choice of testing rules to give accountants a fair alternative.",
+      "after": {
+        "for_humans": "AI can undermine test integrity; the author proposes giving accountants a choice of testing rules to support fair assessments.",
+        "human_direction": "mixed",
+        "box_effects": {
+          "human": "mixed",
+          "ai": "gain"
+        }
+      }
+    },
+    {
+      "key": "event:07339c37-e34a-4fb4-8760-d2672afc6eae",
+      "source_urls": [
+        "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226"
+      ],
+      "reason": "KCRA reports the order directs agencies to prepare an emergency shutoff, strengthen encryption and improve AI expertise to address risks.",
+      "after": {
+        "for_humans": "California agencies are to prepare an AI emergency shutoff and strengthen encryption to help protect people.",
+        "human_direction": "gain",
+        "box_effects": {
+          "human": "gain",
+          "ai": "loss"
+        }
+      }
     }
   ]
 }
