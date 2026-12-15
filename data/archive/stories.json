@@ -3885,11 +3885,11 @@
         "Ipsos surveyed more than 71,600 adults in 62 countries, with funding from Google. The OECD said general use was higher among younger and more educated people, while middle-aged workers reported more workplace use than younger workers.",
         "Use of AI for essential work tasks was also reported at low levels. The OECD said use was lower in some low-income countries, where more respondents also said they did not know about AI that creates content."
       ],
-      "for_humans": "Workers cited data privacy and risks of bias or manipulation as barriers to greater workplace use.",
-      "for_ai": "",
-      "human_direction": "loss",
+      "for_humans": "AI could improve productivity, but workers cite privacy, bias and manipulation risks as barriers to using it.",
+      "for_ai": "Many adults use generative AI, but daily workplace use remains limited, the OECD survey found.",
+      "human_direction": "mixed",
       "ai_direction": "none",
-      "human_label": "Risks",
+      "human_label": "Benefits and risks",
       "ai_label": "Context",
       "evidence_complete": true,
       "display_scope": "",
@@ -3922,8 +3922,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "none",
-        "human": "loss"
+        "human": "mixed",
+        "ai": "none"
       },
       "legacy_paths": [
         "story/development-cc936ae3-3093-4092-be9f-21e1416bf8d1/index.html"
@@ -4615,11 +4615,11 @@
         "The essay says the 2024 CPE standards it discusses do not mention AI use in assessments. It argues that providers should avoid easy-to-bypass fixes, such as blocking copying and pasting, and could instead build questions around clues in course materials.",
         "To illustrate, the author describes a tax-course exercise asking students to compare two versions of a tax form and connect the task to a recent assignment. The author says AI could spot a difference but would not know which point the assignment had focused on."
       ],
-      "for_humans": "Accountants could choose between test rules, while providers would take more responsibility for designing fair assessments.",
+      "for_humans": "AI can undermine test integrity; the author proposes giving accountants a choice of testing rules to support fair assessments.",
       "for_ai": "AI can answer technical multiple-choice questions with near-perfect accuracy, the essay says, challenging how self-study tests assess learning.",
-      "human_direction": "gain",
+      "human_direction": "mixed",
       "ai_direction": "gain",
-      "human_label": "Benefits",
+      "human_label": "Benefits and risks",
       "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
@@ -4652,8 +4652,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "gain",
-        "human": "gain"
+        "human": "mixed",
+        "ai": "gain"
       },
       "legacy_paths": [
         "story/development-55645ae5-6bd1-4624-9f31-1c5ea69f3cfe/index.html"
@@ -5153,7 +5153,7 @@
         "The order also directs agencies to update ways of scrambling information so they resist attacks involving AI and quantum computers, and to strengthen the state workforce’s AI expertise. It asks agencies to address risks from recursive self-improvement, a scenario in which an AI model designs its own successor without human input.",
         "Newsom’s office said the order and recently proposed state bills draw on recommendations from experts who met with the governor."
       ],
-      "for_humans": "The order aims to protect people from unsafe AI practices.",
+      "for_humans": "California agencies are to prepare an AI emergency shutoff and strengthen encryption to help protect people.",
       "for_ai": "Agencies are to plan a shutoff procedure for rogue AI and disclosure measures for developers.",
       "human_direction": "gain",
       "ai_direction": "loss",
@@ -5190,8 +5190,8 @@
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
       "box_effects": {
-        "ai": "loss",
-        "human": "gain"
+        "human": "gain",
+        "ai": "loss"
       },
       "legacy_paths": [
         "story/development-07339c37-e34a-4fb4-8760-d2672afc6eae/index.html"
@@ -8035,65 +8035,6 @@
       },
       "legacy_paths": [
         "story/development-a1815a59-35d4-40ea-a47b-8df2c1af97f7/index.html"
-      ],
-      "url_slug_version": 1
-    },
-    {
-      "key": "event:908e14af-7814-4cde-afe4-0c825c72551b",
-      "event_id": "908e14af-7814-4cde-afe4-0c825c72551b",
-      "kind": "news",
-      "slug": "bookseller-launches-industry-wide-survey-artificial-intelligence",
-      "path": "story/bookseller-launches-industry-wide-survey-artificial-intelligence/index.html",
-      "headline": "The Bookseller launches survey on artificial intelligence across book publishing",
-      "original_headline": "The Bookseller launches industry-wide survey on artificial intelligence",
-      "deck": "The survey will examine effects on working practices, creative work and professional relationships.",
-      "what_happened": "The Bookseller is running a survey on how artificial intelligence (AI) is used across the book trade. It will explore effects on working practices, creative work and professional relationships.",
-      "why_it_matters": "The survey raises questions about AI’s place in book publishing, including its effects on work and creative activity.",
-      "body_paragraphs": [
-        "The Bookseller announced the survey as a way to explore AI use and its effects across the book trade."
-      ],
-      "for_humans": "",
-      "for_ai": "",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
-      "evidence_complete": true,
-      "display_scope": "",
-      "sources": [
-        {
-          "publisher": "The Bookseller",
-          "headline": "The Bookseller launches industry-wide survey on artificial intelligence",
-          "url": "https://www.thebookseller.com/news/the-bookseller-launches-industry-wide-survey-on-artificial-intelligence",
-          "date": "2026-12-10",
-          "language": "un"
-        }
-      ],
-      "source_count": 1,
-      "publisher": "The Bookseller",
-      "date": "2026-12-10",
-      "display_date": "10 Dec 2026",
-      "markets": [
-        "GB"
-      ],
-      "market_label": "United Kingdom",
-      "topic": "work",
-      "topic_label": "Work & skills",
-      "reading_minutes": 1,
-      "summary_basis": "AIEO summary",
-      "claim_status": "reporting",
-      "limitation": "",
-      "has_editorial": true,
-      "access_recovery_validated": true,
-      "edition": "2026-W50",
-      "period_start": "2026-12-07",
-      "period_end": "2026-12-13",
-      "box_effects": {
-        "ai": "none",
-        "human": "none"
-      },
-      "legacy_paths": [
-        "story/development-908e14af-7814-4cde-afe4-0c825c72551b/index.html"
       ],
       "url_slug_version": 1
     },
