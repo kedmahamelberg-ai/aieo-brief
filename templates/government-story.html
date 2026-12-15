@@ -14,7 +14,7 @@
 </section>
 {% endif %}
 <p><a class="read-link" href="{{ story.url }}" target="_blank" rel="noopener noreferrer" data-source-link>Read the official announcement ↗</a></p>
-{% if story.withdrawn %}<p class="small-copy">{% if story.id == '8e13621aa943ba4113c5' %}The original statement concerns a school refurbishment and mentions AI only in passing, so it does not qualify for Governments say.{% else %}This item is awaiting a renewed content check and is not included in the current government feed.{% endif %}</p>{% endif %}
+{% if story.withdrawn %}<p class="small-copy">This item is awaiting a renewed content check and is not included in the current government feed.</p>{% endif %}
 </div>{{ conversation(story,minimal=true) }}</article>
 <aside class="article-rail"><section class="rail-section"><span class="eyebrow">GOVERNMENTS & AI</span><h2>More from {{ story.country }}.</h2><a class="text-link" href="{{ local('governments-say/index.html') }}?view=country&amp;country={{ story.country_code }}">Browse this country →</a></section><section class="rail-section"><h2>What else are governments saying?</h2><a class="text-link" href="{{ local('governments-say/index.html') }}">See the day overview →</a></section></aside>
 </div></main>
