@@ -461,16 +461,16 @@
     "draft": {
       "editorial_headline": "Neither method was consistently more accurate in building simulations",
       "editorial_deck": "One method gave more accurate estimates in a damaged model with noisy measurements. The other did better in an undamaged model with less noise.",
-      "what_happened": "Researchers tested two ways to estimate properties such as stiffness from a building’s motion when the force acting on it is unknown. They tested two models of a three-story building. In one, the way the first floor responded to a force depended on how it had moved before.",
+      "what_happened": "Researchers used the motion of two simulated three-story buildings to estimate properties such as stiffness without knowing the force applied. In one model, the first floor’s response depended on its past movement.",
       "why_it_matters": "Testing only one combination of damage and measurement noise could make one method look more reliable than it was across the simulations.",
       "for_humans": "",
       "for_ai": "",
       "body_paragraphs": [
-        "For the model with this history-dependent response, the team compared average errors across all estimated properties. In the damaged model with elevated noise, the unscented method had an error of 10.696%, compared with 13.025% for the Jacobian method.",
-        "In the undamaged model with baseline noise, the Jacobian method had the smaller error, 4.015% versus 5.315% for the unscented method."
+        "The older method approximates how the building responds near a single estimated state. The new method calculates how it would respond from several possible states instead. In the simulation where past movement mattered, the team compared average errors across the estimated properties. In the damaged model with noisier measurements, the new method had a smaller error, 10.696% versus 13.025% for the older method.",
+        "In the undamaged model with less measurement noise, the older method had a smaller error, 4.015% versus 5.315% for the new method."
       ],
       "claim_status": "study",
-      "limitation": "The authors tested each combination of damage and noise on four simulations set aside for evaluation. These results do not establish which method would work better in a real building.",
+      "limitation": "The team used four test simulations per condition. How the methods compare in real buildings remains uncertain.",
       "support": [
         {
           "field": "editorial_headline",
@@ -489,7 +489,7 @@
         }
       ]
     },
-    "supersedes_rejected_fingerprint": "5bfd8f89f57495a0caaef6466e32aff3759c32931fe9679288789ddcf0840154"
+    "supersedes_rejected_fingerprint": "f6552c51941dfec1e257f14a169a7decf4f44cbe90252c87e06999e873ec7e64"
   },
   "paper:10c3e9640f46a931c9dcc103": {
     "metadata_sha256": "0740845906551e5e807e5973c8a6d95ad2221189da3d7d9f527c08936edc6eea",
