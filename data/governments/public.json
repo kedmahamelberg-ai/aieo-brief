@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-15T14:22:58.211503+00:00",
-  "last_checked_at": "2026-12-15T14:26:52.487077+00:00",
+  "monitor_as_of": "2026-12-15T14:34:47+00:00",
+  "last_checked_at": "2026-12-15T14:38:57.314222+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6026,19 +6026,6 @@
       "body_paragraphs": [],
       "input_fingerprint": "e01709f286c4b1178e472e5c9b33a16ef3b98338c420b0be088c78023c30e43b"
     },
-    "963306a6bbcde9cd99ee": {
-      "id": "963306a6bbcde9cd99ee",
-      "country": "Iceland",
-      "country_code": "IS",
-      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-15-samradsfundur-med-samtokum-idnadarins",
-      "date": "2026-12-15",
-      "headline": "Iceland Foreign Ministry Consultation Discusses AI Developments and Hybrid Threats",
-      "page_headline": "Iceland Foreign Ministry Consultation Discusses AI Developments and Hybrid Threats",
-      "summary": "At a consultation with the Federation of Icelandic Industries, Iceland’s foreign minister and participants discussed developments in artificial intelligence alongside hybrid threats. CERT-IS representatives also reported on cybersecurity threats and preparedness.",
-      "ai_announcement_evidence_quote": "Finally, there was discussion of developments in artificial intelligence and hybrid threats.",
-      "body_paragraphs": [],
-      "input_fingerprint": "9268c56b64df3c0c79333f15dcaf39daf35d86b376fe2d74e4ef623f2534c426"
-    },
     "00857bb1b5462bc15c13": {
       "id": "00857bb1b5462bc15c13",
       "country": "Andorra",
@@ -6051,19 +6038,6 @@
       "ai_announcement_evidence_quote": "The reform also strengthens the professional development of managers through specific leadership and team management programs, and makes digital transformation a training priority, with particular attention to cybersecurity, data protection and artificial intelligence.",
       "body_paragraphs": [],
       "input_fingerprint": "54a4bc81b468120c6bcc503715164be27ebf6a5bc9d7f59c2c854c0fcd395369"
-    },
-    "8033abc8a82886902296": {
-      "id": "8033abc8a82886902296",
-      "country": "China",
-      "country_code": "CN",
-      "url": "https://english.www.gov.cn/news/202612/15/content_WS6b20f98cc6d00ca5f9a0ef01.html",
-      "date": "2026-12-15",
-      "headline": "Xi article calls for integrating AI into China’s modern industrial development",
-      "page_headline": "Xi article calls for integrating AI into China’s modern industrial development",
-      "summary": "A Qiushi Journal article compiling Xi Jinping’s remarks from October 2017 to January 2026 says China should grasp technological advances such as AI while deepening informatization and digitization, and lists AI among sectors that could drive new industrial growth.",
-      "ai_announcement_evidence_quote": "The article says China should grasp the new wave of technological revolution, such as AI, deepen informatization and digitization, meet the requirements of harmonious coexistence between humanity and nature, and achieve resource conservation and environmental friendliness.",
-      "body_paragraphs": [],
-      "input_fingerprint": "b787bc797cc9acfac6ed726a95d6f236743f9cf91650e434253e9da0d3bfbb56"
     }
   },
   "checked": {
@@ -6528,9 +6502,7 @@
     "f4a9ad0d2501cfbd3450": "e98b15cc4d33a47f41b8135daf4efdaceb2971ad848c861ba101b3f6754ff32a",
     "a48e2c6c45bb90994da2": "4fbed9515d349626030cf42221bf2b073d678375fe85c9f1ffd27a8564f8de2f",
     "888be743ab30e694aca1": "e01709f286c4b1178e472e5c9b33a16ef3b98338c420b0be088c78023c30e43b",
-    "963306a6bbcde9cd99ee": "9268c56b64df3c0c79333f15dcaf39daf35d86b376fe2d74e4ef623f2534c426",
-    "00857bb1b5462bc15c13": "54a4bc81b468120c6bcc503715164be27ebf6a5bc9d7f59c2c854c0fcd395369",
-    "8033abc8a82886902296": "b787bc797cc9acfac6ed726a95d6f236743f9cf91650e434253e9da0d3bfbb56"
+    "00857bb1b5462bc15c13": "54a4bc81b468120c6bcc503715164be27ebf6a5bc9d7f59c2c854c0fcd395369"
   },
   "retry": {},
   "pending": 0,
