@@ -6,6 +6,11 @@ import government_briefs as gov
 
 
 class OwnerRemovalTests(unittest.TestCase):
+    def test_registration_ignores_retired_keys_from_an_old_export(self):
+        retired = {'key': 'event:c7b446e6-64d4-5d20-b290-7b7ae3535013'}
+        retained = {'key': 'event:unrelated'}
+        self.assertEqual(gov.registration_items([retired, retained]), [retained])
+
     def test_removed_malta_id_cannot_return_from_feed_or_cached_records(self):
         from unittest.mock import patch
         ident = '8e13621aa943ba4113c5'

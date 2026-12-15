@@ -28,6 +28,11 @@ INTERMEDIATE_POLICY = 'government-ai-brief-v3'
 PUBLICATION_TIMEZONES = {'AD': 'Europe/Andorra', 'AM': 'Asia/Yerevan', 'AT': 'Europe/Vienna', 'BA': 'Europe/Sarajevo', 'BE': 'Europe/Brussels', 'BG': 'Europe/Sofia', 'BY': 'Europe/Minsk', 'EE': 'Europe/Tallinn', 'GE': 'Asia/Tbilisi', 'GR': 'Europe/Athens', 'HR': 'Europe/Zagreb', 'IS': 'Atlantic/Reykjavik', 'IT': 'Europe/Rome', 'MT': 'Europe/Malta', 'GB': 'Europe/London', 'MD': 'Europe/Chisinau', 'NL': 'Europe/Amsterdam', 'NO': 'Europe/Oslo', 'RS': 'Europe/Belgrade', 'DE': 'Europe/Berlin', 'SE': 'Europe/Stockholm', 'DK': 'Europe/Copenhagen', 'SI': 'Europe/Ljubljana', 'SK': 'Europe/Bratislava', 'PL': 'Europe/Warsaw', 'CZ': 'Europe/Prague', 'HU': 'Europe/Budapest', 'PT': 'Europe/Lisbon', 'MK': 'Europe/Skopje', 'KZ': 'Asia/Almaty', 'LI': 'Europe/Vaduz', 'RO': 'Europe/Bucharest', 'MC': 'Europe/Monaco', 'ME': 'Europe/Podgorica', 'LU': 'Europe/Luxembourg', 'AZ': 'Asia/Baku', 'XK': 'Europe/Belgrade', 'ES': 'Europe/Madrid', 'TR': 'Europe/Istanbul', 'UA': 'Europe/Kyiv', 'CH': 'Europe/Zurich', 'US': 'America/New_York', 'CA': 'America/Toronto', 'CN': 'Asia/Shanghai', 'SM': 'Europe/Rome', 'VA': 'Europe/Rome'}
 
 
+def registration_items(items):
+    """Keep retired identities out of community and UX indexes even on stale builds."""
+    return [row for row in items if row['key'] not in OWNER_REMOVED_GOVERNMENT_KEYS]
+
+
 def clean(value):
     return re.sub(r'\s+', ' ', str(value or '')).strip()
 
