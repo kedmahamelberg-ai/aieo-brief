@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-15T08:24:54+00:00",
-  "last_checked_at": "2026-12-15T08:58:12.104351+00:00",
+  "monitor_as_of": "2026-12-15T10:46:48.578714+00:00",
+  "last_checked_at": "2026-12-15T10:56:55.410271+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -5947,6 +5947,19 @@
       "ai_announcement_evidence_quote": "Ráðherrarnir ræddu sérstaklega hlutverk kennara í mótun og viðhaldi lýðræðislegra gilda, en einnig hvernig Evrópa ætti að innleiða og setja skorður við notkun gervigreindar í skólum.",
       "body_paragraphs": [],
       "input_fingerprint": "bcc0dec0466b9633deea11afdc68f674a694fb79ad5e1bed02189fe82160616b"
+    },
+    "b24e3dab8916b3906dba": {
+      "id": "b24e3dab8916b3906dba",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://us.china-embassy.gov.cn/eng/dshd/202610/t20261002_12035233.htm",
+      "date": "2026-10-01",
+      "headline": "Chinese ambassador says China and US agreed to a channel for AI incidents",
+      "page_headline": "Chinese ambassador says China and US agreed to a channel for AI incidents",
+      "summary": "Chinese Ambassador Xie Feng said China and the United States had agreed to set up a channel to communicate about AI incidents. He said the two sides planned to meet again in November to discuss AI risks and prevent misuse.",
+      "ai_announcement_evidence_quote": "The two sides have also agreed to establish a bilateral communication channel for AI incidents.",
+      "body_paragraphs": [],
+      "input_fingerprint": "389513a5017de050687eb3ad1be7a687f2797f679e18ae287ec31003261eff3c"
     }
   },
   "checked": {
@@ -6404,7 +6417,8 @@
     "f452f5b3bb6ad836530e": "dbce303241dfbcaedd6e2bc5749b5b6fdd4bfa800012e87a0586a1e1e4f06904",
     "07c560aee21ff94b2fbf": "1774541c0cd149c2debac1c616c5debf4c12bd7c4d3833f58294028948391577",
     "89b1b815dd2b4053fb36": "66c3bfafb691caa2b62eeea1448aebe589412a717affaa4e43bba871c7610997",
-    "420d83cf2c7f0bbf8d41": "bcc0dec0466b9633deea11afdc68f674a694fb79ad5e1bed02189fe82160616b"
+    "420d83cf2c7f0bbf8d41": "bcc0dec0466b9633deea11afdc68f674a694fb79ad5e1bed02189fe82160616b",
+    "b24e3dab8916b3906dba": "389513a5017de050687eb3ad1be7a687f2797f679e18ae287ec31003261eff3c"
   },
   "retry": {},
   "pending": 0,
