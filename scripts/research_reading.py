@@ -51,6 +51,14 @@ def verified_paper_reading(row):
             and bool(re.fullmatch(r'[0-9a-f]{64}', row.get('paper_text_sha256', ''))))
 
 
+def complete_research_article(row):
+    """Match the publication gate and require actual body copy."""
+    body = row.get('body_paragraphs')
+    return bool(row.get('has_editorial') and isinstance(body, list)
+                and any(isinstance(p, str) and p.strip() for p in body)
+                and verified_paper_reading(row))
+
+
 def restore_reading_scope(row):
     """Repair a collector-scope overwrite only when full-paper proof survives."""
     if row.get('evidence_scope') != 'paper_text' and verified_paper_reading(row):

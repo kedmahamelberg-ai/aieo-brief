@@ -6,7 +6,7 @@ turns an unverified draft into public copy.
 """
 import json
 from pathlib import Path
-from research_reading import read_paper
+from research_reading import complete_research_article, read_paper
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def source_ready_stubs(papers, reader=read_paper):
     failures = []
     for paper in papers:
-        if paper.get('has_editorial') or not (paper.get('arxiv_id') or paper.get('pdf_url') or paper.get('source') == 'pnas'):
+        if complete_research_article(paper) or not (paper.get('arxiv_id') or paper.get('pdf_url') or paper.get('source') == 'pnas'):
             continue
         reading = reader(paper)
         if reading.get('status') == 'read':

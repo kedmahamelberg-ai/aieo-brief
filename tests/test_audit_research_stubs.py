@@ -35,7 +35,9 @@ class ResearchStubAuditTests(unittest.TestCase):
 
     def test_accessible_full_paper_is_a_failure_without_retrying_a_model(self):
         papers = [{'key': 'paper:one', 'arxiv_id': '2611.23221v1', 'has_editorial': False},
-                  {'key': 'paper:two', 'arxiv_id': '2611.24936v1', 'has_editorial': True}]
+                  {'key': 'paper:two', 'arxiv_id': '2611.24936v1', 'has_editorial': True,
+                   'body_paragraphs': ['Verified findings.'], 'summary_basis': 'Summary of the paper',
+                   'full_text_status': 'read', 'paper_pages': 10, 'paper_text_sha256': 'a'*64}]
         calls = []
         def read(paper):
             calls.append(paper['key'])
@@ -43,6 +45,13 @@ class ResearchStubAuditTests(unittest.TestCase):
         result = source_ready_stubs(papers, read)
         self.assertEqual(calls, ['paper:one'])
         self.assertEqual(result[0]['key'], 'paper:one')
+
+    def test_missing_body_or_missing_proof_cannot_pass_on_flag(self):
+        row = {'key': 'paper:test', 'arxiv_id': '2612.22960v1', 'has_editorial': True,
+               'summary_basis': 'Summary of the paper', 'full_text_status': 'read',
+               'paper_pages': 27, 'paper_text_sha256': 'b'*64}
+        for change in ({}, {'body_paragraphs': ['  ']}, {'body_paragraphs': ['text'], 'paper_pages': 0}):
+            self.assertTrue(source_ready_stubs([{**row, **change}], lambda _: {'status':'read','url':'pdf'}))
 
     def test_inaccessible_full_paper_remains_withheld(self):
         paper = {'key': 'paper:one', 'arxiv_id': '2611.23221v1', 'has_editorial': False}
