@@ -459,18 +459,18 @@
     "paper_text_sha256": "719467891a2e6da54748641ea9321914840e1d327a032ed959f32a38eb7d52b0",
     "support_catalog_sha256": "65f05c58d84bb584dcc3e17c5504265350a242b291c27d5b386d7b04638d7dd1",
     "draft": {
-      "editorial_headline": "Building simulations showed why neither method consistently gave better estimates",
-      "editorial_deck": "Researchers tested two ways to infer how a building responds to shaking when the force is unknown.",
-      "what_happened": "The researchers compared two methods using simulated buildings. They estimated properties such as stiffness, which describes how strongly a structure resists deformation. The method with smaller errors changed depending on the building’s condition and the amount of noise in the measurements.",
-      "why_it_matters": "A test on a damaged building could favor a different method from a test on an undamaged one. A single comparison can obscure that trade-off.",
+      "editorial_headline": "Neither method was consistently more accurate in building simulations",
+      "editorial_deck": "One method gave more accurate estimates in a damaged model with noisy measurements. The other did better in an undamaged model with less noise.",
+      "what_happened": "Researchers tested two ways to estimate properties such as stiffness from a building’s motion when the force acting on it is unknown. They tested two models of a three-story building. In one, the way the first floor responded to a force depended on how it had moved before.",
+      "why_it_matters": "Testing only one combination of damage and measurement noise could make one method look more reliable than it was across the simulations.",
       "for_humans": "",
       "for_ai": "",
       "body_paragraphs": [
-        "Both methods tracked a loss of stiffness on the second floor. In the damaged model with noisier measurements, the new method reduced the combined error across estimated properties from 13.025% to 10.696%.",
-        "In the undamaged model with lower measurement noise, the older method had less error, 4.015% compared with 5.315%. The two methods gave broadly similar estimates of the building’s motion."
+        "For the model with this history-dependent response, the team compared average errors across all estimated properties. With damage and elevated measurement noise, the unscented method had an error of 10.696%, compared with 13.025% for the Jacobian method.",
+        "In the same type of model without damage and with the baseline level of noise, the Jacobian method had the smaller error, 4.015% versus 5.315% for the unscented method."
       ],
       "claim_status": "study",
-      "limitation": "The preprint compares simulations. The authors did not test the two methods together on a physical building.",
+      "limitation": "The authors tested each combination of damage and noise on four simulations set aside for evaluation. These results do not establish which method would work better in a real building.",
       "support": [
         {
           "field": "editorial_headline",
@@ -489,7 +489,7 @@
         }
       ]
     },
-    "supersedes_rejected_fingerprint": "200b5514d3b841fa6ac17ac9703801b13350657080f28f05e42828b5a7449707"
+    "supersedes_rejected_fingerprint": "5bfd8f89f57495a0caaef6466e32aff3759c32931fe9679288789ddcf0840154"
   },
   "paper:10c3e9640f46a931c9dcc103": {
     "metadata_sha256": "0740845906551e5e807e5973c8a6d95ad2221189da3d7d9f527c08936edc6eea",
@@ -503,7 +503,7 @@
       "for_humans": "",
       "for_ai": "",
       "body_paragraphs": [
-        "The researchers generated reachable targets by moving a simulated arm at random. They kept the targets and discarded the paths, leaving the software to learn how to move between them.",
+        "The researchers sampled a sequence of possible joint positions within each arm’s limits. They calculated reachable targets from those angles and discarded the sequence before training. That gave the software goals without showing it a route.",
         "For sequences of nine to twelve targets, the simulated Franka arm completed 95.0% and the PiPER arm completed 97.3%. These figures describe reaching targets in order, not picking up objects."
       ],
       "claim_status": "study",
@@ -526,6 +526,6 @@
         }
       ]
     },
-    "supersedes_rejected_fingerprint": "0ea834eb35e16ed615f98fd94c837f6fa9a1070a92674551c63a530db61827d5"
+    "supersedes_rejected_fingerprint": "bd6fcb9efa9a597cf780f7a8e67095be11f0e7a7761372cbb047e6836a740491"
   }
 }
