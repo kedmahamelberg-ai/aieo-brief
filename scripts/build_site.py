@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build a source-linked Brief and stable historical story pages; private inputs never ship."""
 from __future__ import annotations
+from owner_news_exclusions import EXCLUDED_EVENT_IDS
 from editorial_corrections import apply_corrections, corrections, reading_proof, reviewed_source_url_sets
 from source_copy_reviews import apply_source_copy_reviews
 from split_event_archive import restore_split_archives
@@ -522,7 +523,7 @@ def main():
                recovered_public_source_links() if not preview else {});research=papers();weekly_source_research=papers(sanitize=False);culture=culture_items()
     # Owner-requested removal: the publisher's article is behind a sign-in gate.
     # Filter both the current release and the archive to prevent republishing it.
-    owner_removed_news = {'event:908e14af-7814-4cde-afe4-0c825c72551b'}
+    owner_removed_news = {'event:' + event_id for event_id in EXCLUDED_EVENT_IDS}
     news = [item for item in news if item.get('key') not in owner_removed_news]
     apply_current_source_corrections(news,release['release_id'],ROOT);apply_corrections(research,ROOT);apply_corrections(weekly_source_research,ROOT)
     apply_source_copy_reviews(news,sym,ROOT,protected=corrections(ROOT))
