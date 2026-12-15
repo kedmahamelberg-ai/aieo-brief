@@ -4,6 +4,8 @@ from __future__ import annotations
 import re
 from urllib.parse import urlparse
 
+from owner_news_exclusions import EXCLUDED_EVENT_IDS
+
 
 def dated_source_year(url):
     """Return a year only for a publication-year path segment near the URL root."""
@@ -26,10 +28,11 @@ def older_source_year(event):
     return None
 
 
-def public_event_ids(release):
+def public_event_ids(release, *, include_owner_excluded=False):
     """IDs eligible for the current Brief edition after date checks."""
     return {str(event.get('effective_event_id') or event['event_id'])
-            for event in release['evidence'] if not older_source_year(event)}
+            for event in release['evidence'] if not older_source_year(event)
+            and (include_owner_excluded or str(event.get('effective_event_id') or event['event_id']) not in EXCLUDED_EVENT_IDS)}
 
 
 def public_directional_counts(release, relationship):

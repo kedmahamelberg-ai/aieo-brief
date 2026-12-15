@@ -11,6 +11,7 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
+from owner_news_exclusions import EXCLUDED_EVENT_IDS
 from brief_contract import relationship_fingerprint, validate_complete_export
 from source_chronology import public_event_ids
 from validate_public_site import validate_home_news_coverage
@@ -24,7 +25,9 @@ BRIEF = (os.environ.get('BRIEF_SITE_URL') or
 
 def verify(observatory, brief, homepage):
     release, relationship = validate_complete_export(observatory)
-    expected = public_event_ids(release)
+    observatory_events = public_event_ids(release, include_owner_excluded=True)
+    excluded = observatory_events & EXCLUDED_EVENT_IDS
+    expected = observatory_events - excluded
     actual = [str(item.get('event_id') or '') for item in brief.get('stories') or []]
     if brief.get('release_id') != release['release_id'] or any(
         brief.get(key) != release[key] for key in ('period_start', 'period_end')
@@ -46,7 +49,9 @@ def verify(observatory, brief, homepage):
         raise ValueError(f'{len(missing)} source-ready developments still lack a completed Brief article; '
                          f'headline cards do not complete publication. First IDs: {missing[:5]}')
     return {'release_id': release['release_id'], 'period_start': release['period_start'],
-            'period_end': release['period_end'], 'observatory_developments': len(expected),
+            'period_end': release['period_end'], 'observatory_developments': len(observatory_events),
+            'owner_excluded_event_ids': sorted(excluded),
+            'eligible_brief_developments': len(expected),
             'brief_records': len(actual), **coverage}
 
 
