@@ -15,6 +15,12 @@ from story_photos import named_photos, photo_registry
 
 ROOT = Path(__file__).resolve().parents[1]
 FEED = 'https://monitor.hamelberg-ai.com/government-data.json'
+# Explicit owner removal includes the old withdrawal page and future imports.
+OWNER_REMOVED_MONITOR_IDS = frozenset({'8e13621aa943ba4113c5'})
+OWNER_REMOVED_GOVERNMENT_KEYS = frozenset(
+    'event:' + str(uuid.uuid5(uuid.NAMESPACE_URL, FEED + '#' + ident))
+    for ident in OWNER_REMOVED_MONITOR_IDS
+)
 POLICY = 'government-ai-brief-v5'
 PREVIOUS_POLICY = 'government-ai-brief-v2'
 INTERMEDIATE_POLICY = 'government-ai-brief-v3'
@@ -52,6 +58,8 @@ def published_day(item):
 
 def candidate(item):
     """Use the Monitor's independent, source-checked AI announcement label."""
+    if item.get('id') in OWNER_REMOVED_MONITOR_IDS:
+        return False
     url = urlsplit(str(item.get('url') or ''))
     topics = item.get('topics')
     ai = item.get('ai_announcement') or {}
@@ -179,6 +187,8 @@ def cards(root=ROOT):
     registry = photo_registry(root)
     photos = registry['photos']
     for row in load(root).get('records', {}).values():
+        if row.get('id') in OWNER_REMOVED_MONITOR_IDS:
+            continue
         # A UUID5 gives these articles stable community identities without new
         # database key types. It never references an Observatory event record.
         key = 'event:' + str(uuid.uuid5(uuid.NAMESPACE_URL, FEED + '#' + row['id']))

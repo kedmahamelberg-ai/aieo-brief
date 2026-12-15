@@ -5,6 +5,18 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import government_briefs as gov
 
 
+class OwnerRemovalTests(unittest.TestCase):
+    def test_removed_malta_id_cannot_return_from_feed_or_cached_records(self):
+        from unittest.mock import patch
+        ident = '8e13621aa943ba4113c5'
+        self.assertIn('event:c7b446e6-64d4-5d20-b290-7b7ae3535013', gov.OWNER_REMOVED_GOVERNMENT_KEYS)
+        self.assertFalse(gov.candidate(source(id=ident)))
+        self.assertTrue(gov.candidate(source(id='another-release')))
+        with patch.object(gov, 'load', return_value={'records': {ident: {'id': ident}}}), \
+             patch.object(gov, 'photo_registry', return_value={'photos': {}}):
+            self.assertEqual(gov.cards(), [])
+
+
 def source(**changes):
     row = {'id': 'ai-item', 'country': 'Andorra', 'country_code': 'AD',
            'url': 'https://www.govern.ad/ca/w/ai', 'published_at': '2026-11-13T23:00:00Z',
