@@ -6,7 +6,7 @@ from __future__ import annotations
 import argparse,json,os,time
 import ai_runtime
 from editorial_corrections import is_locked
-from research_reading import read_paper, needs_upgrade, restore_reading_scope, withhold_abstract_summary, verified_paper_reading, READING_VERSION, PDF_READER_VERSION, HTML_READER_VERSION, PMC_READER_VERSION
+from research_reading import complete_research_article, read_paper, needs_upgrade, restore_reading_scope, withhold_abstract_summary, verified_paper_reading, READING_VERSION, PDF_READER_VERSION, HTML_READER_VERSION, PMC_READER_VERSION
 from collections import Counter
 from datetime import datetime,timezone,timedelta,date
 from pathlib import Path
@@ -24,7 +24,11 @@ def load():
     if not path.exists():raise ValueError('Collect recent research before generating summaries.')
     data=json.loads(path.read_text());p=ROOT/'data/research/public.json'
     public=json.loads(p.read_text()) if p.exists() else {'papers':[]}
-    return data,{r['key']:withhold_abstract_summary(restore_reading_scope(r)) for r in public['papers']}
+    old = {}
+    for row in public['papers']:
+        row = withhold_abstract_summary(restore_reading_scope(row))
+        old[row['key']] = row if complete_research_article(row) else {**row, 'has_editorial': False}
+    return data, old
 
 def pending(data,old):
     # A model change alone does not invalidate an already source-checked paper.
@@ -104,6 +108,20 @@ def unchanged_record(prior, paper):
     metadata.pop('pdf_url',None)
     return {**prior,**metadata}
 
+def reviewed_repairs(todo, retry, seeds):
+    """Prioritize changed drafts tied to the last rejection, after the retry gate."""
+    result = set()
+    for paper in todo:
+        key = paper['key']
+        seed = seeds.get(key, {})
+        rejected = retry.get(key, {}).get('rejected_fingerprint')
+        if (rejected and seed.get('supersedes_rejected_fingerprint') == rejected
+                and seed.get('metadata_sha256') == paper.get('metadata_sha256')
+                and seed.get('draft') and seed.get('paper_text_sha256')):
+            result.add(key)
+    return result
+
+
 def research_work_order(papers,old,retry,priority):
     def rank(p):
         prior=old.get(p['key'])
@@ -133,7 +151,7 @@ def main():
     # discovery export no longer contains them.
     repairs=[]
     for prior in old.values():
-        if verified_paper_reading(prior) or prior.get('key') in input_keys:
+        if complete_research_article(prior) or prior.get('key') in input_keys:
             continue
         if not (prior.get('arxiv_id') or prior.get('pdf_url')):
             continue
@@ -159,7 +177,7 @@ def main():
         retry_path.write_text(json.dumps(retry,indent=2)+'\n')
     priority_file=ROOT/'data/research/reading-priority.json'
     priority=json.loads(priority_file.read_text()) if priority_file.exists() else []
-    work=research_work_order(data['papers'],old,retry,priority)
+    work=research_work_order(data['papers'],old,retry,set(priority) | reviewed_repairs(todo,retry,seeds))
     for n,p in enumerate(work):
         if not safe_url(p.get('url')):continue
         prior=old.get(p['key'],{})

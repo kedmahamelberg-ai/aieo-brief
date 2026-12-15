@@ -12,10 +12,20 @@ import research_recovery as recovery
 from research_pdf import abstract_from_text
 from research_reading import READING_VERSION, restore_reading_scope
 import editorial_engine as engine
-from generate_research_summaries import actionable, rejection_fingerprint, merge_recent, pending, research_work_order, unchanged_record, version_bound_paper_seed
+from generate_research_summaries import reviewed_repairs, actionable, rejection_fingerprint, merge_recent, pending, research_work_order, unchanged_record, version_bound_paper_seed
 
 
 class ResearchRecovery(unittest.TestCase):
+    def test_reviewed_repairs_require_specific_rejection_and_current_metadata(self):
+        p = {'key':'a','metadata_sha256':'m'}
+        seed = {'metadata_sha256':'m','supersedes_rejected_fingerprint':'old',
+                'draft':{'headline':'changed'},'paper_text_sha256':'digest'}
+        retry = {'a':{'rejected_fingerprint':'old'}}
+        self.assertEqual(reviewed_repairs([p], retry, {'a':seed}), {'a'})
+        self.assertFalse(reviewed_repairs([], retry, {'a':seed}))
+        self.assertFalse(reviewed_repairs([p], {}, {'a':seed}))
+        self.assertFalse(reviewed_repairs([p], retry, {'a':{**seed,'metadata_sha256':'new'}}))
+
     def test_quote_choices_are_exact_bounded_passages(self):
         evidence = 'An exact sentence about the experiment. ' + 'Long evidence phrase ' * 80
         sources = [{'source_number': 1, 'evidence': evidence}]
