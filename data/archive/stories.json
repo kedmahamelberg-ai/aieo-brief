@@ -2,6 +2,382 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "book_title": "Tao Te Ching",
+      "content_fingerprint": "2f14389db70babd3797068a268413b0b8a9145ada3b02cb7728d807006f5785b",
+      "creator": "Laozi (traditional attribution)",
+      "creator_origin": "Chinese",
+      "culture_type": "quote",
+      "deck": "From Tao Te Ching. Translation by James Legge.",
+      "excerpt": "The great Tao (or way) is very level and easy; but people love the by-ways.",
+      "headline": "The great Tao (or way) is very level and easy; but people love the by-ways.",
+      "key": "culture:dc5a932d5b0e1adf15aaa608",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:216:quote:2f14389db70babd3797068a268413b0b8a9145ada3b02cb7728d807006f5785b",
+      "publisher": "Project Gutenberg",
+      "quote_context": "The great Tao (or way) is very level and easy; but people love the by-ways.",
+      "rights": {
+        "basis": "Author died ancient. Translator: James Legge, died 1897. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/216"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "823baa8873fdbf3597780e9e747c721e8fac6efdb6d0a5a786686f0de10c4726",
+      "source_locator": "PART 1.; paragraph 181 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/216",
+      "translator": "James Legge",
+      "work_date": "1891 translation",
+      "date": "2026-12-16",
+      "selected_on": "2026-12-16",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-dc5a932d5b0e1adf15aaa608",
+      "path": "culture/culture-dc5a932d5b0e1adf15aaa608/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "The great Tao (or way) is very level and easy; but people love the by-ways.",
+          "url": "https://www.gutenberg.org/ebooks/216",
+          "date": "1891 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "16 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-16",
+      "summary_basis": "Selected 16 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "The great Tao (or way) is very level and easy; but people love the by-ways.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "The great Tao (or way) is very level and easy; but people love the by-ways.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "bed446bb03836afa003a7250d70f27ed7b507de839969162c267ed3d12e70ea4",
+      "creator": "Robert Louis Stevenson",
+      "creator_origin": "Scottish",
+      "culture_type": "poetry",
+      "deck": "A poem by Robert Louis Stevenson.",
+      "excerpt": "Summer fading, winter comes--\nFrosty mornings, tingling thumbs,\nWindow robins, winter rooks,\nAnd the picture story-books.\n\nWater now is turned to stone\nNurse and I can walk upon;\nStill we find the flowing brooks\nIn the picture story-books.\n\nAll the pretty things put by,\nWait upon the children's eye,\nSheep and shepherds, trees and crooks,\nIn the picture story-books.\n\nWe may see how all things are\nSeas and cities, near and far,\nAnd the flying fairies' looks,\nIn the picture story-books.\n\nHow am I to sing your praise,\nHappy chimney-corner days,\nSitting safe in nursery nooks,\nReading picture story-books?",
+      "headline": "Picture-Books in Winter",
+      "key": "culture:c3c1bf20b70e76d4f0576167",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "Summer fading, winter comes--",
+        "Frosty mornings, tingling thumbs,",
+        "Window robins, winter rooks,",
+        "And the picture story-books.",
+        "",
+        "Water now is turned to stone",
+        "Nurse and I can walk upon;",
+        "Still we find the flowing brooks",
+        "In the picture story-books.",
+        "",
+        "All the pretty things put by,",
+        "Wait upon the children's eye,",
+        "Sheep and shepherds, trees and crooks,",
+        "In the picture story-books.",
+        "",
+        "We may see how all things are",
+        "Seas and cities, near and far,",
+        "And the flying fairies' looks,",
+        "In the picture story-books.",
+        "",
+        "How am I to sing your praise,",
+        "Happy chimney-corner days,",
+        "Sitting safe in nursery nooks,",
+        "Reading picture story-books?"
+      ],
+      "provenance_id": "poetrydb:Robert Louis Stevenson:Picture-Books in Winter",
+      "publisher": "PoetryDB",
+      "rights": {
+        "basis": "Original poem; author died 1894.",
+        "changes": "Verse and line breaks retained.",
+        "label": "Historical public-domain poem",
+        "url": "https://poetrydb.org/index.html"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "d4c55f8eaf9f80850e0336b0f66343e6dde2af17595d48478c3a251f1ba18c8c",
+      "source_locator": "Picture-Books in Winter",
+      "source_url": "https://poetrydb.org/title/Picture-Books%20in%20Winter:abs/lines.text",
+      "translator": "",
+      "work_date": "Before 1894",
+      "date": "2026-12-16",
+      "selected_on": "2026-12-16",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-c3c1bf20b70e76d4f0576167",
+      "path": "culture/culture-c3c1bf20b70e76d4f0576167/index.html",
+      "sources": [
+        {
+          "publisher": "PoetryDB",
+          "headline": "Picture-Books in Winter",
+          "url": "https://poetrydb.org/title/Picture-Books%20in%20Winter:abs/lines.text",
+          "date": "Before 1894",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "16 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-16",
+      "summary_basis": "Selected 16 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Summer fading, winter comes--\nFrosty mornings, tingling thumbs,\nWindow robins, winter rooks,\nAnd the picture story-books.\n\nWater now is turned to stone\nNurse and I can walk upon;\nStill we find the flowing brooks\nIn the picture story-books.\n\nAll the pretty things put by,\nWait upon the children's eye,\nSheep and shepherds, trees and crooks,\nIn the picture story-books.\n\nWe may see how all things are\nSeas and cities, near and far,\nAnd the flying fairies' looks,\nIn the picture story-books.\n\nHow am I to sing your praise,\nHappy chimney-corner days,\nSitting safe in nursery nooks,\nReading picture story-books?",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/2/21/Ravel_Ondine_Audio_Latso.ogg",
+      "creator": "Maurice Ravel",
+      "creator_origin": "French",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Maurice Ravel. 7 minutes to listen.",
+      "duration_seconds": 433,
+      "headline": "Ravel Ondine Audio Latso",
+      "key": "culture:78abd39a03cac8912ed5e636",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Ravel_Ondine_Audio_Latso.ogg",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Maurice_Ravel",
+      "original_recording_title": "Ravel Ondine Audio Latso",
+      "provenance_id": "commons:116721139",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Asuas",
+      "recording_description": "Gaspard de la nuit. 1 - Ondine Pianist: Giorgi Latso",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Asuas",
+        "label": "CC BY-SA 4.0 (source-declared)",
+        "source_credit": "Own work",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ravel_Ondine_Audio_Latso.ogg",
+      "work_date": "2022-03-20",
+      "date": "2026-12-16",
+      "selected_on": "2026-12-16",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-78abd39a03cac8912ed5e636",
+      "path": "culture/culture-78abd39a03cac8912ed5e636/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Ravel Ondine Audio Latso",
+          "url": "https://commons.wikimedia.org/wiki/File:Ravel_Ondine_Audio_Latso.ogg",
+          "date": "2022-03-20",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "16 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-16",
+      "summary_basis": "Selected 16 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Timaeus",
+      "content_fingerprint": "6c14b746f4647cbdfd7c36085171fa0b26a72e13568f80dd5e9b0b1dc2a970d5",
+      "creator": "Plato",
+      "creator_origin": "Greek",
+      "culture_type": "text",
+      "deck": "A passage from Timaeus. Translated by Benjamin Jowett.",
+      "excerpt": "Such is the nature of the liver, which is placed as we have described in order that it may give prophetic intimations. During the life of each individual these intimations are plainer, but after his death the liver becomes blind, and delivers oracles too obscure to be intelligible. The neighbouring organ (the spleen) is situated on the left-hand side, and is constructed with a view of keeping the liver bright and pure,—like a napkin, always ready prepared and at hand to clean the mirror. And hence, when any impurities arise in the region of the liver by reason of disorders of the body, the loose nature of the spleen, which is composed of a hollow and bloodless tissue, receives them all and clears them away, and when filled with the unclean matter, swells and festers, but, again, when the body is purged, settles down into the same place as before, and is humbled.",
+      "headline": "Timaeus · a short reading",
+      "key": "culture:5703560ca7dd69ed0dc0cb84",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:1572:passage:6c14b746f4647cbdfd7c36085171fa0b26a72e13568f80dd5e9b0b1dc2a970d5",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died -348. Translator: Benjamin Jowett, died 1893. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/1572"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "af8576f807a2d709ec13daf55fba8d0285af1ba15dcdb466bc50ae1d5080f7ad",
+      "source_locator": "PERSONS OF THE DIALOGUE: Socrates, Critias, Timaeus, Hermocrates.; paragraph 102 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/1572",
+      "translator": "Benjamin Jowett",
+      "work_date": "1892 translation",
+      "date": "2026-12-16",
+      "selected_on": "2026-12-16",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-5703560ca7dd69ed0dc0cb84",
+      "path": "culture/culture-5703560ca7dd69ed0dc0cb84/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Timaeus · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/1572",
+          "date": "1892 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "16 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-16",
+      "summary_basis": "Selected 16 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Such is the nature of the liver, which is placed as we have described in order that it may give prophetic intimations. During the life of each individual these intimations are plainer, but after his death the liver becomes blind, and delivers oracles too obscure to be intelligible. The neighbouring organ (the spleen) is situated on the left-hand side, and is constructed with a view of keeping the liver bright and pure,—like a napkin, always ready prepared and at hand to clean the mirror. And hence, when any impurities arise in the region of the liver by reason of disorders of the body, the loose nature of the spleen, which is composed of a hollow and bloodless tissue, receives them all and clears them away, and when filled with the unclean matter, swells and festers, but, again, when the body is purged, settles down into the same place as before, and is humbled.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Bamboo and Rocks in Clearing Skies",
+      "art_type": "Painting",
+      "balance_origin": "Japan",
+      "creator": "Ike Taiga (Japanese, 1723–1776)",
+      "creator_origin": "Japan, Edo period (1615–1868)",
+      "culture_type": "illustration",
+      "deck": "Bamboo and Rocks in Clearing Skies. Two-panel folding screen; ink on paper.",
+      "headline": "Bamboo and Rocks in Clearing Skies",
+      "image_path": "assets/culture/10a5987bb8a3a3587c8b127f.jpg",
+      "key": "culture:10a5987bb8a3a3587c8b127f",
+      "media_url": "https://openaccess-cdn.clevelandart.org/1958.337/1958.337_web.jpg",
+      "medium": "Two-panel folding screen; ink on paper",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/1958.337",
+      "provenance_id": "cma:135333",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Purchase from the J. H. Wade Fund",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/1958.337",
+      "work_date": "mid-1700s",
+      "date": "2026-12-16",
+      "selected_on": "2026-12-16",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-10a5987bb8a3a3587c8b127f",
+      "path": "culture/culture-10a5987bb8a3a3587c8b127f/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Bamboo and Rocks in Clearing Skies",
+          "url": "https://clevelandart.org/art/1958.337",
+          "date": "mid-1700s",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "16 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-16",
+      "summary_basis": "Selected 16 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "content_fingerprint": "102c4bb35dfb435f016b6ed6ca591273792d82915b83f5035d57914d52af2723",
       "creator": "Rabindranath Tagore",
       "creator_origin": "Indian · Bengali",
