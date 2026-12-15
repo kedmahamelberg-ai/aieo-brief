@@ -462,12 +462,12 @@
       "editorial_headline": "Neither method was consistently more accurate in building simulations",
       "editorial_deck": "One method gave more accurate estimates in a damaged model with noisy measurements. The other did better in an undamaged model with less noise.",
       "what_happened": "Researchers used the motion of two simulated three-story buildings to estimate properties such as stiffness without knowing the force applied. In one model, the first floor’s response depended on its past movement.",
-      "why_it_matters": "Testing only one combination of damage and measurement noise could make one method look more reliable than it was across the simulations.",
+      "why_it_matters": "Both methods tracked the loss of stiffness on the second floor in the damaged simulations. Neither was consistently more accurate across all the tests.",
       "for_humans": "",
       "for_ai": "",
       "body_paragraphs": [
-        "The older method approximates how the building responds near a single estimated state. The new method calculates how it would respond from several possible states instead. In the simulation where past movement mattered, the team compared average errors across the estimated properties. In the damaged model with noisier measurements, the new method had a smaller error, 10.696% versus 13.025% for the older method.",
-        "In the undamaged model with less measurement noise, the older method had a smaller error, 4.015% versus 5.315% for the new method."
+        "The older method approximates how the building responds near a single estimated state. The new method considers several possible states. For the building where past movement mattered, the researchers measured the combined error in the estimated properties from 12 to 16 seconds, expressing each error as a percentage of the property’s nominal value, the reference set for that property. In the damaged model with elevated measurement noise, the average combined error was 10.696% for the new method and 13.025% for the older one.",
+        "In the undamaged model with baseline noise, the older method had less error, 4.015% compared with 5.315% for the new one."
       ],
       "claim_status": "study",
       "limitation": "The team used four test simulations per condition. How the methods compare in real buildings remains uncertain.",
@@ -485,11 +485,11 @@
         {
           "field": "why_it_matters",
           "source_number": 1,
-          "quote": "the Jacobian method has lower joint error in the undamaged hysteretic baseline-noise condition"
+          "quote": "both estimators track the second-story stiffness loss"
         }
       ]
     },
-    "supersedes_rejected_fingerprint": "f6552c51941dfec1e257f14a169a7decf4f44cbe90252c87e06999e873ec7e64"
+    "supersedes_rejected_fingerprint": "d960d3343140194254677c4e0e52fb5e9e7f464dbc8c3889f3a650e02a3393a3"
   },
   "paper:10c3e9640f46a931c9dcc103": {
     "metadata_sha256": "0740845906551e5e807e5973c8a6d95ad2221189da3d7d9f527c08936edc6eea",
