@@ -527,5 +527,114 @@
       ]
     },
     "supersedes_rejected_fingerprint": "bd6fcb9efa9a597cf780f7a8e67095be11f0e7a7761372cbb047e6836a740491"
+  },
+  "paper:1549b143b1a1ba20226c2c57": {
+    "metadata_sha256": "ea01358f288f415a241bab17e6491f2b8db9c5fc313c2301eeb58d402d45c4ba",
+    "paper_text_sha256": "66da126ebd6b5efd62169576c1cb947de71ee017644fc550858c19656e4055ba",
+    "support_catalog_sha256": "b9fdd4b6d3bc033b1a566b7f67393b7f88c63ade5a76ef3a40f32c5759ca1471",
+    "draft": {
+      "editorial_headline": "AI traced more particles overall in simulated collisions",
+      "editorial_deck": "The conventional method still led for particles moving with high momentum across the beam.",
+      "what_happened": "Researchers tested how well computer programs could piece together particle paths from signals in a simulated detector. The best AI model matched paths to 93.31% of the selected particles. The conventional method matched 82.92%.",
+      "why_it_matters": "The overall result hides a reversal. For particles with high momentum perpendicular to the beam, the same AI model matched 90.89% and the conventional method matched 93.21%.",
+      "limitation": "The preprint reports simulations. This comparison excludes information about how signals cluster in the detector.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "The researchers knew which particle produced each signal. They compared both methods on the same simulated events and required selected particles to leave a minimum number of signals.",
+        "A match had to pass two tests. At least 90% of the signals on a path had to come from one particle. The path also had to include at least 90% of that particle’s signals."
+      ],
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "more efficient than the CKF tracks overall"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "the technical efficiency is 93.31% for GraphMF-kNN and 92.73% for the GNN, against 82.92% for the CKF tracks"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "it is 90.89% and 86.85% vs. 93.21% respectively"
+        }
+      ]
+    },
+    "supersedes_rejected_fingerprint": "4809a565455af5b92f62179579056cdc5e6a1209275130be108b1eff91483f9a"
+  },
+  "paper:9289c4e71c298456f8513ec3": {
+    "metadata_sha256": "ba6ef30e2f6ebd280aa5eafcac96b8d9f4ad4e995f8371b463fcc160fbcfcf73",
+    "paper_text_sha256": "679c12e3da0c84e8dae736a7a2956e32f088b5acdbe15e031ce980b9753fb5b8",
+    "support_catalog_sha256": "7a22bc1e5a33b800d894adbca5f094f8d85175da887216976c97182e7b5d71ce",
+    "draft": {
+      "editorial_headline": "How can researchers tell whether AI takes shortcuts?",
+      "editorial_deck": "Changing the wording of a familiar task can expose weaknesses in an apparently convincing answer.",
+      "what_happened": "Researchers propose studying how AI systems arrive at answers by testing competing explanations for the same behaviour. They draw on earlier studies in which language models performed well on analogies until researchers changed how they presented the problem.",
+      "why_it_matters": "A correct answer alone leaves open whether the system recognised a familiar pattern or worked out the relationship between the examples.",
+      "limitation": "This preprint proposes research methods and draws on existing studies. It reports no new experiment.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "The authors suggest changing surface details while keeping the ability under test the same. Researchers could then check whether the system still succeeds when familiar clues disappear.",
+        "They also recommend repeating tests and reporting the range of answers. A single response can depend on the wording of the question or the version of the model."
+      ],
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "Design controls for alternative strategies"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "this degraded when changing an analogy’s surface form"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "only with evidence that warrants it"
+        }
+      ]
+    }
+  },
+  "paper:3a82c3300838038ea648a877": {
+    "metadata_sha256": "3f7d8f7bd94fc7c6145cd199df5798b4478251be95479d4750cc3e28128e11c6",
+    "paper_text_sha256": "30081ed9b3d713d8aae3ebd90ff2ab46bf9160fd3a669127f7af6b2d6265636d",
+    "support_catalog_sha256": "5e7d8452058c1a3081013e9504733396c891ebb27525096c836e6b1ce3012515",
+    "draft": {
+      "editorial_headline": "An image generator skipped calculations while keeping a similar test score",
+      "editorial_deck": "Researchers changed how much work the model did at each step as it turned noise into an image.",
+      "what_happened": "Researchers ranked parts of an image generator by how much they affected the final picture. On an ImageNet test, skipping less influential parts cut the calculations by 40%. The model scored 2.32 on one image quality test, close to the full model’s 2.28.",
+      "why_it_matters": "The same model could work with different computing budgets. The researchers trained a small addition to adjust for the parts they skipped.",
+      "limitation": "The preprint reports this comparison for images measuring 256 pixels on each side.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "The researchers left the original model’s learned values unchanged and skipped most of the calculations they removed during the noisiest steps.",
+        "Lower scores are better on this test. Removing the same proportion of work at every step led to a sharp drop in quality beyond 30% removal."
+      ],
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "40%of its compute removed, mostly in the noisiest steps"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "reaches an FID of 2.32, close to the dense model’s 2.28"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "Every sparsity is thus served by the same weights"
+        }
+      ]
+    }
   }
 }
