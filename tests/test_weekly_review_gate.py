@@ -13,6 +13,25 @@ import weekly_review_gate
 
 
 class WeeklyReviewGateTests(unittest.TestCase):
+    def test_unapproved_week_with_pending_sections_only_saves_diagnostics(self):
+        from contextlib import chdir
+        m = prepare_weekly_review
+        release = dict(release_id="2026-W50", period_start="2026-12-07", period_end="2026-12-13")
+        pending = dict(release, editorial_status="pending", markets={"status": "pending"},
+                       research={"status": "pending"})
+        with tempfile.TemporaryDirectory() as folder, chdir(folder):
+            output = Path(folder) / "outputs"
+            with patch.multiple(m, ROOT=Path(folder), inputs=lambda: (release, {}),
+                                dbmaps=lambda _: ({}, {}, {}), cards=lambda *_: [], papers=lambda: [],
+                                apply_corrections=lambda *_: None,
+                                prepare_weekly_overviews=lambda *a, **kw: (pending, []),
+                                email_content=lambda *a, **kw: {"html": "pending"}), patch.dict(
+                                    os.environ, {"GITHUB_OUTPUT": str(output), "EXPECTED_RELEASE_ID": "2026-W50"}):
+                m.main()
+            self.assertIn("ready=false", output.read_text())
+            self.assertIn("needs_review=false", output.read_text())
+            self.assertTrue(Path("weekly-review-draft.json").exists())
+
     def approved_root(self, root: Path, release_id: str = "2026-W46") -> None:
         path = root / "data/weekly-overviews/approved" / f"{release_id}.json"
         path.parent.mkdir(parents=True)

@@ -27,6 +27,17 @@ RELEASE_ID = re.compile(r"202\d-W\d{2}\Z")
 IMAGE_TYPES = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png"}
 
 
+def require_reviewable(draft: dict) -> None:
+    overview = draft.get("overview", {})
+    if draft.get("requires_human_approval") is not True or overview.get("editorial_status") != "ready":
+        raise ValueError("Weekly review is incomplete")
+    for kind in ("markets", "research"):
+        section = overview.get(kind) or {}
+        if section.get("kind") != kind or section.get("status") != "ready" or not section.get("prose"):
+            raise ValueError(f"Weekly review is incomplete for {kind}")
+        validate_section(section)
+
+
 def load_draft(path: Path, expected_sha256: str) -> dict:
     data = path.read_bytes()
     if not re.fullmatch(r"[0-9a-f]{64}", expected_sha256):
@@ -48,8 +59,7 @@ def load_draft(path: Path, expected_sha256: str) -> dict:
     if ready != (draft.get("requires_human_approval") is True):
         raise ValueError("Weekly review readiness is inconsistent")
     if ready:
-        for kind in ("markets", "research"):
-            validate_section(overview[kind])
+        require_reviewable(draft)
     return draft
 
 
@@ -206,6 +216,7 @@ def email_content(draft: dict, run_url: str, *, root: Path = ROOT,
 
 
 def send_email(draft: dict, run_id: str) -> None:
+    require_reviewable(draft)
     recipient = os.environ["WEEKLY_REVIEW_TO_EMAIL"]
     if recipient != "kedma@hamelberg-ai.com":
         raise ValueError("Weekly review recipient is not the confirmed owner address")

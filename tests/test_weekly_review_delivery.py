@@ -32,6 +32,19 @@ class WeeklyReviewDeliveryTests(unittest.TestCase):
         self.reviews = [{'state': 'approved', 'user': {'login': 'kedmahamelberg-ai', 'id': 209744145},
                          'environments': [{'name': 'weekly-editorial'}]}]
 
+    def test_never_send_pending_or_empty_sections(self):
+        from weekly_review_delivery import send_email, require_reviewable
+        require_reviewable(self.draft)
+        for kind in ("markets", "research"):
+            for status in ("pending", "ready"):
+                draft = copy.deepcopy(self.draft)
+                draft["overview"][kind].update(status=status, prose=[])
+                with self.assertRaisesRegex(ValueError, "incomplete"):
+                    send_email(draft, "123")
+        self.draft["requires_human_approval"] = False
+        with self.assertRaisesRegex(ValueError, "incomplete"):
+            send_email(self.draft, "123")
+
     def test_exact_digest_and_checked_draft_required(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / 'draft.json'

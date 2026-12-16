@@ -15,8 +15,8 @@ from build_site import ROOT, cards, inputs, papers
 from editorial_corrections import apply_corrections
 from brief_database import dbmaps
 from weekly_overviews import prepare_weekly_overviews
-from weekly_editorials import eligible, ready_valid, validate_section
-from weekly_review_delivery import REPOSITORY, email_content
+from weekly_editorials import eligible, ready_valid
+from weekly_review_delivery import REPOSITORY, email_content, require_reviewable
 from weekly_review_gate import approved_for_release, reopen_requested
 
 
@@ -44,9 +44,6 @@ def main() -> None:
         news, research, release, ROOT, write_archive=False, allow_model=True
     )
     ready = overview.get("editorial_status") == "ready"
-    if ready:
-        for kind in ("markets", "research"):
-            validate_section(overview[kind])
     payload = {
         "schema_version": "aieo_weekly_review_draft_v1",
         "release_id": overview.get("release_id"),
@@ -58,6 +55,8 @@ def main() -> None:
         "reopen_approved": reopen_requested(),
         "overview": overview,
     }
+    if ready:
+        require_reviewable(payload)
     path = Path("weekly-review-draft.json")
     path.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
@@ -70,7 +69,7 @@ def main() -> None:
     )
     approved_path = ROOT / "data/weekly-overviews/approved" / (str(payload["release_id"]) + ".json")
     approved = json.loads(approved_path.read_text(encoding="utf-8")) if approved_path.exists() else {}
-    needs_review = not approved_path.exists() or (ready and any(
+    needs_review = ready and (not approved_path.exists() or any(
         not ready_valid(approved.get(kind, {}), {row["key"]: row for row in eligible(rows, release)})
         for kind, rows in (("markets", news), ("research", research))
     ))
