@@ -109,7 +109,16 @@ class WeeklyReviewGateTests(unittest.TestCase):
                 weekly_review_gate.main()
             self.assertIn("prepare=false", output.read_text())
 
-    def test_incomplete_github_run_list_fails_closed(self):
+    def test_incomplete_read_rechecks_for_waiting_owner_before_model_setup(self):
+        replies = [{"total_count": 1, "workflow_runs": []},
+                   {"total_count": 1, "workflow_runs": [{"id": 123, "status": "waiting"}]},
+                   {"total_count": 1, "artifacts": [{"name": "weekly-review-2026-W50-123", "expired": False}]}]
+        with patch.object(weekly_review_gate, "github_json", side_effect=replies), patch("time.sleep") as sleep:
+            self.assertTrue(weekly_review_gate.active_review_exists("2026-W50", "456", "test-token"))
+            sleep.assert_called_once_with(2)
+
+    @patch("time.sleep", return_value=None)
+    def test_incomplete_github_run_list_fails_closed(self, sleep):
         with patch.object(weekly_review_gate, "github_json", return_value={
                 "total_count": 101, "workflow_runs": []}):
             with self.assertRaisesRegex(ValueError, "complete active weekly review list"):
