@@ -20,6 +20,14 @@ class FocusedPaperReadability(unittest.TestCase):
              patch.object(engine, 'review_scope', side_effect=[rejected, {'grounding': {}}]) as review:
             result, _ = engine.write_story({}, {}, sources, kind='paper')
         self.assertEqual(model.call_count, 3)
+        for edit in model.call_args_list[1:]:
+            fields = edit.args[1]['properties']
+            self.assertEqual(fields['claim_status']['enum'], ['study'])
+            self.assertEqual(fields['limitation']['minLength'], 1)
+            self.assertNotIn('support', fields)
+            self.assertIn('110 words', edit.args[0])
+            self.assertIn('200 words', edit.args[0])
+
         self.assertIn('specific readability rejection', model.call_args.args[0])
         self.assertIn(sources[0]['evidence'], model.call_args.args[0])
         self.assertEqual(model.call_args.kwargs['stage'], 'reading_level')
