@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -70,13 +71,22 @@ def active_review_exists(release_id: str, current_run_id: str, token: str) -> bo
             or not token):
         raise ValueError("Weekly review run identity or GitHub token is missing")
     for status in ACTIVE_RUN_STATUSES:
-        runs = github_json(
-            f"/actions/workflows/prepare-weekly-review.yml/runs?status={status}&per_page=100",
-            token,
-        )
-        rows = runs.get("workflow_runs")
-        if (not isinstance(rows, list) or not isinstance(runs.get("total_count"), int)
-                or runs["total_count"] > len(rows)):
+        # Workflow state can change between the count and list reads.
+        # Retry only this read, never the writer, and keep failing closed.
+        for delay in (0, 2, 5):
+            if delay:
+                time.sleep(delay)
+            runs = github_json(
+                f"/actions/workflows/prepare-weekly-review.yml/runs?status={status}&per_page=100",
+                token,
+            )
+            rows = runs.get("workflow_runs")
+            count = runs.get("total_count")
+            if isinstance(rows, list) and isinstance(count, int) and count == len(rows):
+                break
+            print(f"Weekly gate incomplete for {status}: total={count!r}, "
+                  f"received={len(rows) if isinstance(rows, list) else 'missing'}")
+        else:
             raise ValueError("GitHub did not return the complete active weekly review list")
         for run in rows:
             run_id = run.get("id")
