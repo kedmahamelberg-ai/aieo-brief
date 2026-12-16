@@ -11,122 +11,511 @@
       "markets": {
         "kind": "markets",
         "eyebrow": "THE WEEK FROM ABOVE",
-        "title": "The weekly news review is being prepared",
-        "deck": "The review will appear when its sources and editorial checks are complete.",
-        "summary": "",
-        "scope_note": "",
-        "word_count": 0,
+        "title": "What a quiz can tell us about learning",
+        "deck": "Only 6% of people surveyed by the Organisation for Economic Co-operation and Development and its partners said they deliberately used generative artificial intelligence (AI) daily at work. That includes chatbots that generate replies. It excludes AI built into search or translation.",
+        "summary": "Only 6% of people surveyed by the Organisation for Economic Co-operation and Development and its partners said they deliberately used generative artificial intelligence (AI) daily at work. That includes chatbots that generate replies. It excludes AI built into search or translation. The training ranges from individual practice to planning for an organisation. The American Library Association describes a workshop that gives library staff activities to teach visitors how to use generative AI. At Peking University, participants in a course for mid-level leaders discussed how they might use AI in their jobs. At a workshop in Colombo, South Asian employers’ groups developed three proposals for using AI. Teaching a skill and testing it are different challenges. An essay in The CPA Journal asks how much a quiz reveals about an accountant’s understanding when AI can answer the multiple-choice questions.",
+        "scope_note": "Five selected stories from five discovery markets.",
+        "word_count": 153,
         "reading_minutes": 1,
-        "image_path": "assets/weekly-overviews/east-fork-toklat.jpg",
-        "image_alt": "The East Fork of the Toklat River flowing through a wide mountain valley in Denali National Park and Preserve",
-        "image_caption": "East Fork of the Toklat River, Denali National Park and Preserve",
-        "image_credit": "NPS Photo / Tim Rains",
-        "image_source_url": "https://npgallery.nps.gov/AssetDetail/e6ee57ae-3522-4861-8d29-db16ab53d0bb",
-        "image_rights": "Public domain · Full Granting Rights",
+        "image_path": "assets/culture/e45c8944729154ea78a514df.jpg",
+        "image_alt": "Books and Scholars’ Accoutrements",
+        "image_caption": "Books and Scholars’ Accoutrements",
+        "image_credit": "Yi Taek-gyun (Korean, 1808–after 1883) · Cleveland Museum of Art",
+        "image_source_url": "https://clevelandart.org/art/2011.37",
+        "image_rights": "CC0 image",
         "entries": [
-          {
-            "code": "CN",
-            "name": "China",
-            "count": 25,
-            "topic": "Work And Skills",
-            "sentence": "China: the discovery stream centred most often on work and skills, including “Renmin University Forum Discusses AI in Industries and Cities.”",
-            "story": {
-              "headline": "Renmin University Forum Discusses AI in Industries and Cities",
-              "path": "story/science-technology-daily-focuses-artificial-intelligence-university-china/index.html",
-              "publisher": "Renmin University News Network",
-              "source_url": "https://news.ruc.edu.cn/2130460941837611010.html"
-            }
-          },
           {
             "code": "US",
             "name": "United States",
-            "count": 18,
-            "topic": "Rules And Rights",
-            "sentence": "United States: the discovery stream centred most often on rules and rights, including “UConn Plans AI Course Where Students Will Propose State Spending.”",
+            "topic": "Work & skills",
             "story": {
-              "headline": "UConn Plans AI Course Where Students Will Propose State Spending",
-              "path": "story/new-graduate-class-artificial-intelligence-culminate-state-legislators/index.html",
-              "publisher": "UConn Today",
-              "source_url": "https://today.uconn.edu/2026/12/new-graduate-class-on-artificial-intelligence-to-culminate-in-students-offering-policy-recommendations-to-state-legislators"
-            }
-          },
-          {
-            "code": "GB",
-            "name": "United Kingdom",
-            "count": 12,
-            "topic": "Rules And Rights",
-            "sentence": "United Kingdom: rules and rights stood out in the selected coverage; one example was “The 74 Million Writer Finds Alpha Students Reading at Different Levels.”",
-            "story": {
-              "headline": "The 74 Million Writer Finds Alpha Students Reading at Different Levels",
-              "path": "story/can-artificial-intelligence-teach-reading-alpha-could-yes/index.html",
-              "publisher": "The 74 Million",
-              "source_url": "https://www.the74million.org/article/can-artificial-intelligence-teach-reading-at-alpha-school-answer-could-be-yes"
-            }
-          },
-          {
-            "code": "FR",
-            "name": "France",
-            "count": 10,
-            "topic": "Work And Skills",
-            "sentence": "France: work and skills stood out in the selected coverage; one example was “Rayman Remake Hides Developers’ Message Against Ubisoft’s AI Plans.”",
-            "story": {
-              "headline": "Rayman Remake Hides Developers’ Message Against Ubisoft’s AI Plans",
-              "path": "story/generative-ai-remote-work-rayman-remake-against-ubisoft/index.html",
-              "publisher": "next.ink",
-              "source_url": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft"
+              "path": "story/development-55645ae5-6bd1-4624-9f31-1c5ea69f3cfe/index.html",
+              "headline": "CPA Journal Essay Urges Providers to Redesign AI-Era Accounting Tests",
+              "publisher": "The CPA Journal"
             }
           },
           {
             "code": "CA",
             "name": "Canada",
-            "count": 23,
-            "topic": "Rules And Rights",
-            "sentence": "Canada: the discovery stream centred most often on rules and rights, including “Microsoft president calls for ban on AI models designing successors without….”",
+            "topic": "Work & skills",
             "story": {
-              "headline": "Microsoft president calls for ban on AI models designing successors without human oversight",
-              "path": "story/microsoft-automation-ai-development-must-prohibited/index.html",
-              "publisher": "Le Devoir",
-              "source_url": "https://www.ledevoir.com/economie/techno/1031087/microsoft-automatisation-developpement-ia-doit-etre-interdite"
+              "path": "story/development-0d42a7b7-0c81-48d6-8284-4325c0296db2/index.html",
+              "headline": "American Library Association outlines training to help staff teach generative AI",
+              "publisher": "American Library Association"
+            }
+          },
+          {
+            "code": "CN",
+            "name": "China",
+            "topic": "Work & skills",
+            "story": {
+              "path": "story/development-7a7ddb17-90de-4687-8722-7d665afc24e8/index.html",
+              "headline": "Peking University Trains 57 Mid-Level Leaders in Artificial Intelligence",
+              "publisher": "北京大学新闻网"
+            }
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "topic": "Work & skills",
+            "story": {
+              "path": "story/development-3e4a2097-7642-4686-b08c-941e035fcdec/index.html",
+              "headline": "OECD Survey Finds Daily Generative AI Use at Work Is Rare",
+              "publisher": "Next.ink"
+            }
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "topic": "Work & skills",
+            "story": {
+              "path": "story/development-2f772307-e2b7-4460-a2f5-aca4337870aa/index.html",
+              "headline": "South Asian Employers’ Groups Develop Three Artificial Intelligence Proposals",
+              "publisher": "International Labour Organization"
             }
           }
         ],
         "active_market_count": 5,
         "editorial_version": "kedma-weekly-v10",
-        "status": "pending",
-        "prose": [],
-        "papers": [],
-        "pending_reason": "generation_pending",
-        "input_hash": "0594c913df71573fe243e3df6c9b8b3c0a1f07f3550412a209170ca43932a3ae",
-        "attempts": 0
+        "status": "ready",
+        "author": "Kedma Hamelberg",
+        "prose": [
+          [
+            {
+              "text": "Only 6% of people surveyed by the Organisation for Economic Co-operation and Development and its partners said they deliberately used generative artificial intelligence (AI) daily at work. That includes chatbots that generate replies. It excludes AI built into search or translation.",
+              "source_key": "event:3e4a2097-7642-4686-b08c-941e035fcdec",
+              "path": "story/development-3e4a2097-7642-4686-b08c-941e035fcdec/index.html"
+            }
+          ],
+          [
+            {
+              "text": "The training ranges from individual practice to planning for an organisation.",
+              "source_key": "",
+              "path": ""
+            },
+            {
+              "text": "The American Library Association describes a workshop that gives library staff activities to teach visitors how to use generative AI.",
+              "source_key": "event:0d42a7b7-0c81-48d6-8284-4325c0296db2",
+              "path": "story/development-0d42a7b7-0c81-48d6-8284-4325c0296db2/index.html"
+            },
+            {
+              "text": "At Peking University, participants in a course for mid-level leaders discussed how they might use AI in their jobs.",
+              "source_key": "event:7a7ddb17-90de-4687-8722-7d665afc24e8",
+              "path": "story/development-7a7ddb17-90de-4687-8722-7d665afc24e8/index.html"
+            },
+            {
+              "text": "At a workshop in Colombo, South Asian employers’ groups developed three proposals for using AI.",
+              "source_key": "event:2f772307-e2b7-4460-a2f5-aca4337870aa",
+              "path": "story/development-2f772307-e2b7-4460-a2f5-aca4337870aa/index.html"
+            }
+          ],
+          [
+            {
+              "text": "Teaching a skill and testing it are different challenges.",
+              "source_key": "",
+              "path": ""
+            },
+            {
+              "text": "An essay in The CPA Journal asks how much a quiz reveals about an accountant’s understanding when AI can answer the multiple-choice questions.",
+              "source_key": "event:55645ae5-6bd1-4624-9f31-1c5ea69f3cfe",
+              "path": "story/development-55645ae5-6bd1-4624-9f31-1c5ea69f3cfe/index.html"
+            }
+          ]
+        ],
+        "source_hashes": {
+          "event:55645ae5-6bd1-4624-9f31-1c5ea69f3cfe": "b4fcbe8284f0b49620abbd9f7c3e01331c91d2a0653fa8f9ad0bb0bf729ee182",
+          "event:0d42a7b7-0c81-48d6-8284-4325c0296db2": "d69b052161d5b4098f7dd181cdbd48c5ee902dbefc7f54aadf6be534c21aace7",
+          "event:7a7ddb17-90de-4687-8722-7d665afc24e8": "c33af74811e1071e5bef6316dc5bbe04fadfd96099433d3d1d2b2824b99d892c",
+          "event:3e4a2097-7642-4686-b08c-941e035fcdec": "d856d4e9b476301543d8667892757935fd7fa48c8ce8abbffe98c7d026316fcd",
+          "event:2f772307-e2b7-4460-a2f5-aca4337870aa": "c254021cea04bd33de67940abdb270c346c3e1492e445855424813f396d3b66e"
+        },
+        "image_key": "culture:e45c8944729154ea78a514df",
+        "image_work_key": "0b33ab36d0022c2758890a7c4c6b3bdd720b1820e306a45a5a050c1fde261149",
+        "image_reason": "The books in the title of this folding screen are a familiar symbol of learning.",
+        "review_checks": {
+          "grounded": true,
+          "clear_high_school_language": true,
+          "coherent_prose": true,
+          "meaningful_connection": true,
+          "source_limits_preserved": true,
+          "no_invented_personal_experience": true,
+          "image_metaphor_supported": true
+        },
+        "image_reason_visible": false,
+        "human_approved": true
       },
       "research": {
         "kind": "research",
         "eyebrow": "THE RESEARCH COMPASS",
-        "title": "The weekly research review is being prepared",
-        "deck": "The review will appear when its sources and editorial checks are complete.",
-        "summary": "",
+        "title": "Two ways to score AI on research tasks",
+        "deck": "Two studies show why the goal matters when testing artificial intelligence (AI). Both are preprints. They may change and other scientists may not yet have reviewed them.",
+        "summary": "Two studies show why the goal matters when testing artificial intelligence (AI). Both are preprints. They may change and other scientists may not yet have reviewed them. In one test, AI systems improved earlier results on 30 of 41 selected physics problems. They reached the preset goals on 12. Each task had six hours and eight computer cores, the parts of a computer that do the work. Meta researchers tested eight models on 29 tasks in language model research. Language models work with text. The strongest model met expert targets in 3.4% of attempts. Trials lasted 3 to 14 hours on one computer with eight graphics processing units. These processors can perform many calculations at once. Tasks needing several computers were excluded. The authors plan to raise the targets as methods improve. Beating an earlier result and meeting a target are different achievements. Neither test shows how well AI can do research in general.",
         "scope_note": "",
-        "word_count": 0,
+        "word_count": 163,
         "reading_minutes": 1,
-        "image_path": "assets/weekly-overviews/milky-way-yellowstone.jpg",
-        "image_alt": "The Milky Way and stars reflected on a backcountry lake in Yellowstone National Park",
-        "image_caption": "Milky Way reflected over a backcountry lake, Yellowstone National Park",
-        "image_credit": "Neal Herbert / NPS",
-        "image_source_url": "https://npgallery.nps.gov/AssetDetail/2ef91b9f-ad6d-4c60-9a57-d2386724aeb7",
-        "image_rights": "Public domain · Full Granting Rights",
-        "papers": [],
+        "image_path": "assets/culture/f3a25ab030029aa80838b927.jpg",
+        "image_alt": "Figure Studies for the Sistine Ceiling (verso)",
+        "image_caption": "Figure Studies for the Sistine Ceiling (verso)",
+        "image_credit": "Michelangelo Buonarroti (Italian, 1475–1564) · Cleveland Museum of Art",
+        "image_source_url": "https://clevelandart.org/art/1940.465.b",
+        "image_rights": "CC0 image",
+        "papers": [
+          {
+            "key": "paper:2617a59707109a3a581aa6fc",
+            "doi": "",
+            "arxiv_id": "2612.17333v1",
+            "original_headline": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+            "url": "https://arxiv.org/abs/2612.17333v1",
+            "date": "2026-12-10",
+            "authors": [
+              "Jiacheng Zhu",
+              "Yuxiang Wei",
+              "Fred Zhang",
+              "Kilian Lieret",
+              "John Yang",
+              "Yichuan Wang",
+              "Zhifei Li",
+              "Andy Su",
+              "Dinghuai Zhang",
+              "Pengcheng Yin",
+              "Yi Zhang",
+              "Yining Yang",
+              "Chao Zhou",
+              "Chen Liang",
+              "JX Lin",
+              "Joseph E. Gonzalez",
+              "Matei Zaharia",
+              "Tri Dao",
+              "Naila Murray",
+              "Luke Zettlemoyer",
+              "Tianhe Yu",
+              "Zhiqing Sun",
+              "Madian Khabsa",
+              "Siqi Zuo",
+              "Rui Hou"
+            ],
+            "institutions": [
+              "Meta FAIR",
+              "Meta TBD",
+              "Stanford University",
+              "UC Berkeley",
+              "Princeton University",
+              "University of Washington"
+            ],
+            "affiliation_source_url": "https://arxiv.org/html/2612.17333v1",
+            "affiliation_checked_at": "2026-12-11T05:54:08.007873+00:00",
+            "affiliation_fallback_checked_at": "2026-12-11T05:54:08.007873+00:00",
+            "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
+            "source_verified_at": "2026-12-13T18:12:48.303242+00:00",
+            "publisher": "arXiv",
+            "source": "arxiv",
+            "research_label": "Preprint",
+            "evidence_scope": "paper_text",
+            "access": "Open paper",
+            "journal_reference": "",
+            "metadata_sha256": "8a769a9a3fdc8df65cb66f8557a0972622d03710ef4f01d00a20aa8cff6831f4",
+            "pdf_url": "https://arxiv.org/pdf/2612.17333v1",
+            "has_editorial": true,
+            "headline": "Current automated systems rarely meet expert-set targets on research tasks",
+            "deck": "A test measures whether automated systems can carry out demanding language-model research, including building a model in several stages.",
+            "what_happened": "Meta researchers made 29 open-ended tasks to test automated systems on language-model research. Tasks ran on one computer with eight graphics-processing units, for 3 to 14 hours. Of eight advanced models tested, the strongest met expert-set targets in 3.4% of attempts.",
+            "why_it_matters": "The test gives researchers a way to track performance on complex AI research tasks. It measures progress in this setting, not whether systems can automate research generally.",
+            "body_paragraphs": [
+              "One test linked five tasks, from initial model training through later adjustments, to see if a system could build a language model from scratch.",
+              "The tasks used one computer, leaving out problems needing multiple computers. The authors also plan to raise expert-set targets as methods improve."
+            ],
+            "limitation": "This is a preprint. The test covers tasks on one computer with eight graphics-processing units, in trials up to 14 hours; it excludes problems needing multiple computers. Expert-set targets can rise as methods improve.",
+            "summary_basis": "Summary of the paper",
+            "reading_minutes": 1,
+            "pmc_reader_version": 0,
+            "claim_status": "study",
+            "summary_status": "ready",
+            "prompt_version": "aieo-brief-editorial-v3-whole-evidence-independent-axes",
+            "model_revision": "gpt-6-luna:low:aieo-openai-json-v1",
+            "editorial_engine_version": "aieo-editorial-runtime-v14-source-specific-news",
+            "research_reading_version": "paper-practitioner-v1",
+            "pdf_reader_version": 2,
+            "html_reader_version": 1,
+            "full_text_status": "read",
+            "full_text_retry_after": "2026-12-18",
+            "paper_text_sha256": "ac13362dfd91a14cc3e4cdef69de90ab475bedcb64cf262f284b011b9cd62add",
+            "paper_pages": 34,
+            "kind": "research",
+            "slug": "paper-2617a59707109a3a581aa6fc",
+            "path": "research/paper-2617a59707109a3a581aa6fc/index.html",
+            "source_count": 1,
+            "sources": [
+              {
+                "publisher": "arXiv",
+                "headline": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+                "url": "https://arxiv.org/abs/2612.17333v1",
+                "date": "2026-12-10",
+                "language": "en"
+              }
+            ],
+            "display_date": "10 Dec 2026",
+            "markets": [],
+            "market_label": "Research",
+            "topic": "research",
+            "topic_label": "Science & research",
+            "human_direction": "unresolved",
+            "ai_direction": "unresolved",
+            "for_humans": "",
+            "for_ai": "",
+            "human_label": "",
+            "ai_label": "",
+            "evidence_complete": false,
+            "display_scope": "",
+            "edition": "2026-12",
+            "label": "Preprint"
+          },
+          {
+            "key": "paper:b5ca056bbb6dcd077c8e8ab2",
+            "doi": "",
+            "arxiv_id": "2612.18501v1",
+            "original_headline": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+            "url": "https://arxiv.org/abs/2612.18501v1",
+            "date": "2026-12-11",
+            "authors": [
+              "Yixiong Chen",
+              "Yue Ma",
+              "Shujia Liang",
+              "Bo Liu",
+              "Yichen Feng",
+              "Xinyi Bai",
+              "Yitong Li",
+              "Xinyang Han",
+              "Yuetai Li",
+              "Cara Li",
+              "Yiyou Sun",
+              "Sunan Xiang",
+              "Weichen Zhang",
+              "Zhuofeng Li",
+              "Bartłomiej Czech",
+              "Xiaoyan Fan",
+              "Huanhai Zhou",
+              "Uday Singh",
+              "Huta Banjade",
+              "Somnath Das",
+              "Kenneth Shum",
+              "Yunlin Peng",
+              "Kangkai Liang",
+              "Jionghao Wang",
+              "Kaouther Tlili",
+              "Liangchen Yan",
+              "Chenzhuo Xue",
+              "Yixian Chen",
+              "Hodjat Mariji",
+              "Yufeng Wang",
+              "Yuan He",
+              "Xiao Huang",
+              "Ke Lin",
+              "Ru Wang",
+              "Jinduo Zhang",
+              "Morteza Ahmadi",
+              "Lakhan Bainsla",
+              "Shizai Chu",
+              "Sergei Dyda",
+              "Paul Escapil-Inchauspé",
+              "Chao Han",
+              "Kangqiao Liu",
+              "Nisha Sheoran",
+              "Khuram Walayat",
+              "Chongyuan Xu",
+              "Saiyang Zhang",
+              "Chengqi Zhang",
+              "Zehong Zhao",
+              "Min Chen",
+              "Xiao Cui",
+              "Chan Li",
+              "Xinge Liu",
+              "Zheng Miao",
+              "Shang Wang",
+              "Fu Xu",
+              "Lida Xu",
+              "Zhongyi Yang",
+              "Allen Zang",
+              "Minhan Gao",
+              "Fubin Yan",
+              "Ruxuan Dong",
+              "Jingxu Xie",
+              "Liheng Lai",
+              "Anthony Qin",
+              "Yifan Wang",
+              "Ted Rothschild",
+              "Anwesha Mishra",
+              "Rudra Bharat",
+              "Muktahal Birring",
+              "Robert S. MacKay",
+              "Radha Poovendran",
+              "Péter Kránitz",
+              "Alan Yuille"
+            ],
+            "institutions": [
+              "Johns Hopkins University",
+              "University of California San Diego",
+              "Stanford University",
+              "University of Washington",
+              "Cornell University",
+              "The University of Hong Kong",
+              "University of California, Berkeley",
+              "Harvard University",
+              "Google",
+              "Texas A&M University",
+              "Independent researcher",
+              "The Hong Kong University of Science and Technology",
+              "IISER Thiruvananthapuram",
+              "University of Hyderabad",
+              "The Chinese University of Hong Kong",
+              "Stockholm University",
+              "INSP Paris",
+              "University of Virginia",
+              "Princeton University",
+              "Flatiron Institute",
+              "Stony Brook University",
+              "Duke University",
+              "The University of Tokyo",
+              "Tampere University",
+              "University of Texas at Austin",
+              "University of Alabama",
+              "Universidad Adolfo Ibáñez",
+              "Ansys (Synopsys)",
+              "ICTP-SISSA Trieste",
+              "University of Pittsburgh",
+              "University of Toronto",
+              "Lehigh University",
+              "Technion – Israel Institute of Technology",
+              "University of Maryland",
+              "University of Chicago",
+              "AfterQuery",
+              "University of Warwick",
+              "HUN-REN Wigner Research Centre for Physics"
+            ],
+            "affiliation_source_url": "https://arxiv.org/html/2612.18501v1",
+            "affiliation_checked_at": "2026-12-14T03:48:12.138625+00:00",
+            "affiliation_fallback_checked_at": "2026-12-14T03:48:12.138625+00:00",
+            "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
+            "source_verified_at": "2026-12-14T03:48:12.138625+00:00",
+            "publisher": "arXiv",
+            "source": "arxiv",
+            "research_label": "Preprint",
+            "evidence_scope": "paper_text",
+            "access": "Open paper",
+            "journal_reference": "",
+            "metadata_sha256": "fcdb9358d91b9ebfd4db903a0455af4f6126462a5a7a92266eed4ed83ee48651",
+            "pdf_url": "https://arxiv.org/pdf/2612.18501v1",
+            "has_editorial": true,
+            "headline": "Tested artificial intelligence systems improved prior results on 30 open physics problems",
+            "deck": "A preprint tested 20 artificial intelligence setups on 41 open physics problems, giving each task six hours and eight computer cores.",
+            "what_happened": "Researchers built a test to see whether artificial intelligence systems could improve existing results in physics. Across 1,200 runs using 20 combinations of models and software, they improved results on 30 of 41 problems and met preset goals on 12. They did better on proof and calculation tasks than on building new ideas or optimization.",
+            "why_it_matters": "The findings show where these tested systems made progress and where they struggled on selected physics problems. They may help researchers measure artificial intelligence-assisted science, but do not prove broad research ability.",
+            "body_paragraphs": [
+              "Authors report 35 findings judged new after comparison with published work; 38 of 45 documented findings passed independent checks. The test covered 50 tasks in seven physics fields, including nine repeat tasks.",
+              "The paper is a preprint. Its findings cover a selected physics test, not all science. The authors propose later extending it to experimental physics and having systems pose problems."
+            ],
+            "limitation": "This is a preprint. The findings cover tested systems on a selected physics test, with six hours and eight computer cores per task.",
+            "summary_basis": "Summary of the paper",
+            "reading_minutes": 1,
+            "pmc_reader_version": 0,
+            "claim_status": "study",
+            "summary_status": "ready",
+            "prompt_version": "aieo-brief-editorial-v3-whole-evidence-independent-axes",
+            "model_revision": "gpt-6-luna:low:aieo-openai-json-v1",
+            "editorial_engine_version": "aieo-editorial-runtime-v14-source-specific-news",
+            "research_reading_version": "paper-practitioner-v1",
+            "pdf_reader_version": 2,
+            "html_reader_version": 1,
+            "full_text_status": "read",
+            "full_text_retry_after": "2026-12-21",
+            "paper_text_sha256": "73afa06daf1ec6412262cb9bb6702f5e73d57e51845d6f492d765cab1b1d53f0",
+            "paper_pages": 28,
+            "kind": "research",
+            "slug": "paper-b5ca056bbb6dcd077c8e8ab2",
+            "path": "research/paper-b5ca056bbb6dcd077c8e8ab2/index.html",
+            "source_count": 1,
+            "sources": [
+              {
+                "publisher": "arXiv",
+                "headline": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+                "url": "https://arxiv.org/abs/2612.18501v1",
+                "date": "2026-12-11",
+                "language": "en"
+              }
+            ],
+            "display_date": "11 Dec 2026",
+            "markets": [],
+            "market_label": "Research",
+            "topic": "research",
+            "topic_label": "Science & research",
+            "human_direction": "unresolved",
+            "ai_direction": "unresolved",
+            "for_humans": "",
+            "for_ai": "",
+            "human_label": "",
+            "ai_label": "",
+            "evidence_complete": false,
+            "display_scope": "",
+            "edition": "2026-12",
+            "label": "Preprint"
+          }
+        ],
         "paper_count": 32,
         "affiliation_verified_count": 25,
         "editorial_version": "kedma-weekly-v10",
-        "status": "pending",
-        "prose": [],
-        "pending_reason": "generation_pending",
-        "input_hash": "842512e2057a67fe06026705657dd77ce7f7c8ee03b35dacbaf2cb3cb74d652e",
-        "attempts": 0
+        "status": "ready",
+        "author": "Kedma Hamelberg",
+        "prose": [
+          [
+            {
+              "text": "Two studies show why the goal matters when testing artificial intelligence (AI). Both are preprints. They may change and other scientists may not yet have reviewed them.",
+              "source_key": "",
+              "path": ""
+            }
+          ],
+          [
+            {
+              "text": "In one test, AI systems improved earlier results on 30 of 41 selected physics problems. They reached the preset goals on 12. Each task had six hours and eight computer cores, the parts of a computer that do the work.",
+              "source_key": "paper:b5ca056bbb6dcd077c8e8ab2",
+              "path": "research/paper-b5ca056bbb6dcd077c8e8ab2/index.html"
+            }
+          ],
+          [
+            {
+              "text": "Meta researchers tested eight models on 29 tasks in language model research. Language models work with text. The strongest model met expert targets in 3.4% of attempts. Trials lasted 3 to 14 hours on one computer with eight graphics processing units. These processors can perform many calculations at once. Tasks needing several computers were excluded. The authors plan to raise the targets as methods improve.",
+              "source_key": "paper:2617a59707109a3a581aa6fc",
+              "path": "research/paper-2617a59707109a3a581aa6fc/index.html"
+            }
+          ],
+          [
+            {
+              "text": "Beating an earlier result and meeting a target are different achievements. Neither test shows how well AI can do research in general.",
+              "source_key": "",
+              "path": ""
+            }
+          ]
+        ],
+        "source_hashes": {
+          "paper:2617a59707109a3a581aa6fc": "4e2e08e77d0136bb01e4ce22e961c90aee37957dc2ec9dc999b1475e9724f6b0",
+          "paper:b5ca056bbb6dcd077c8e8ab2": "414222743d9c064c4c31220fbd767cfd77f58e047f99f1704bae60785b18167c"
+        },
+        "image_key": "culture:f3a25ab030029aa80838b927",
+        "image_work_key": "f4952189484f0e662520ef377ed9ce40ebcedb166fa46c03e537d68708f6c63b",
+        "image_reason": "Michelangelo’s figure studies for the Sistine ceiling suggest the difference between progress on a task and completing a whole project.",
+        "review_checks": {
+          "grounded": true,
+          "clear_high_school_language": true,
+          "coherent_prose": true,
+          "meaningful_connection": true,
+          "source_limits_preserved": true,
+          "no_invented_personal_experience": true,
+          "image_metaphor_supported": true
+        },
+        "image_reason_visible": false,
+        "human_approved": true
       },
       "editorial_version": "kedma-weekly-v10",
-      "editorial_status": "pending",
-      "content_sha256": "e76d78cdbafce103c45d7c0adb4819ee98039c4e78507ee5a1de380a8865743e"
+      "editorial_status": "ready",
+      "content_sha256": "2a4a6ec94320a15e1f0b6ac7fff67efc7b7d3433d6786ffdcd911fbab3ad4af3"
     },
     {
       "schema_version": "aieo_weekly_overview_v1",
