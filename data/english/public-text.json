@@ -8732,6 +8732,24 @@
       },
       "output_sha256": "f9115312eb35be8bad1ed1a2226182fd40f1078b494a3c371f74446253221643",
       "policy": "brief-english-display-v1"
+    },
+    "41554bc4ec58e4089e194a10b0e1d5be374f72dd9dc97d4c2299dfe1c5631944": {
+      "english": {
+        "0": "This is a preprint."
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "9677df73da89d82de8d9b1910f7067a3bedaf208ae914783c3da5844ff7540a9",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
