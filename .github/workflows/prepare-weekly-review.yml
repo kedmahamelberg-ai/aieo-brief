@@ -74,7 +74,7 @@ jobs:
           EXPECTED_RELEASE_ID: ${{ steps.gate.outputs.release_id }}
         run: python scripts/prepare_weekly_review.py
       - name: Keep the review for human approval
-        if: steps.review.outputs.needs_review == 'true'
+        if: steps.review.outputs.draft_sha256 != ''
         uses: actions/upload-artifact@v4
         with:
           name: weekly-review-${{ steps.gate.outputs.release_id }}-${{ github.run_id }}
@@ -82,9 +82,14 @@ jobs:
             weekly-review-draft.json
             weekly-review-preview.html
           retention-days: 30
+      - name: Flag incomplete sections after saving diagnostics
+        if: steps.review.outputs.draft_sha256 != '' && steps.review.outputs.ready != 'true'
+        run: |
+          echo "::error::Weekly review incomplete. See the preparation log and private artifact for the failed checks. No approval requested."
+          exit 1
   email:
     needs: prepare
-    if: needs.prepare.outputs.needs_review == 'true'
+    if: needs.prepare.outputs.ready == 'true' && needs.prepare.outputs.needs_review == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
