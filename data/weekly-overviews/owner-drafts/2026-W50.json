@@ -53,32 +53,34 @@
     "image_reason": "A boat builder brings to mind the difference between answering a question and practising a skill."
   },
   "research": {
-    "title": "A better answer can still fall short",
+    "title": "What counts as progress in AI research",
     "paragraphs": [
       [
         {
-          "text": "Two preprints offer a lesson in how to read an AI score.",
+          "text": "Improving on an earlier result and reaching a goal are two ways to measure progress. Two preprints show why the difference matters.",
           "source_key": ""
-        },
+        }
+      ],
+      [
         {
-          "text": "In a physics test, AI systems improved earlier results on 30 of 41 problems. They reached the goals set in advance on just 12. Each task had a six-hour limit.",
+          "text": "In one physics test, AI systems improved earlier results on 30 of 41 problems. They met the goals set in advance on 12. The researchers gave each task six hours and eight computer cores.",
           "source_key": "paper:b5ca056bbb6dcd077c8e8ab2"
         }
       ],
       [
         {
-          "text": "In a separate study, researchers at Meta gave AI systems tasks such as building a language model from scratch. The strongest model met the targets set by experts in 3.4% of attempts. Each trial used one computer for up to 14 hours.",
+          "text": "At Meta, researchers tested eight models on tasks such as building a language model. The best met targets set by experts in 3.4% of attempts. Trials lasted 3 to 14 hours on one computer. Tasks that needed several computers were left out.",
           "source_key": "paper:2617a59707109a3a581aa6fc"
         }
       ],
       [
         {
-          "text": "It would be easy to rank the systems by those numbers. But beating an earlier result and meeting a target are different tests, even on the same physics problem.",
+          "text": "These results tell us how the systems did on the chosen tasks. They leave open how much of a research project AI could carry out on its own.",
           "source_key": ""
         }
       ]
     ],
-    "image_key": "culture:985da4fffcd4e122757fdada",
-    "image_reason": "A view of Florence suggests how a change of viewpoint can change what we notice."
+    "image_key": "culture:f3a25ab030029aa80838b927",
+    "image_reason": "Michelangelo’s figure studies for the Sistine ceiling suggest the difference between progress on a task and completing a whole project."
   }
 }
