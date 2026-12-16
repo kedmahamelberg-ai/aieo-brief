@@ -537,7 +537,7 @@
       "editorial_deck": "The conventional method still led for particles moving with high momentum across the beam.",
       "what_happened": "Researchers tested how well computer programs could piece together particle paths from signals in a simulated detector. The best AI model matched paths to 93.31% of the selected particles. The conventional method matched 82.92%.",
       "why_it_matters": "The overall result hides a reversal. For particles with high momentum perpendicular to the beam, the same AI model matched 90.89% and the conventional method matched 93.21%.",
-      "limitation": "The preprint reports simulations. This comparison excludes information about how signals cluster in the detector.",
+      "limitation": "In this preprint’s simulations, the AI model used signal positions alone. The conventional method also used signal clusters to estimate measurement uncertainty.",
       "for_humans": "",
       "for_ai": "",
       "body_paragraphs": [
@@ -563,7 +563,7 @@
         }
       ]
     },
-    "supersedes_rejected_fingerprint": "4809a565455af5b92f62179579056cdc5e6a1209275130be108b1eff91483f9a"
+    "supersedes_rejected_fingerprint": "7c7a2736386525a0aa51bbb87b6e3c7070e0b50e6a702c483e0ab558bf84b2eb"
   },
   "paper:9289c4e71c298456f8513ec3": {
     "metadata_sha256": "ba6ef30e2f6ebd280aa5eafcac96b8d9f4ad4e995f8371b463fcc160fbcfcf73",
