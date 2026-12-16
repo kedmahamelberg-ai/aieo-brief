@@ -104,6 +104,12 @@ class WeeklyEditorialTests(unittest.TestCase):
             self.assertEqual(len(section['source_hashes']), count)
             self.assertNotRegex(section['title']+' '+section['summary'], '[:\u2013\u2014]')
 
+    def test_research_glossary_matches_public_preprint_warning(self):
+        from weekly_editorials import RESEARCH_TERMS
+        warning = "Preprints may change and have not necessarily been peer reviewed."
+        self.assertIn(warning, RESEARCH_TERMS)
+        self.assertIn(warning, (Path(__file__).resolve().parents[1] / "templates/collection.html").read_text())
+
     def test_owner_draft_keeps_exact_prose_and_requires_independent_review(self):
         original = self.generate()
         supplied = {'release_id': self.release['release_id'],

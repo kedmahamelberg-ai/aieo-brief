@@ -397,6 +397,17 @@ def validate_section(section):
         raise ValueError('Weekly source list does not match linked prose')
 
 
+# Keep the qualification used on the public research page. These definitions
+# explain vocabulary only and cannot establish facts about an individual study.
+RESEARCH_TERMS = (
+    "Brief research guide: Preprints may change and have not necessarily been peer reviewed. "
+    "Peer review means other experts evaluate the work. Never infer a specific paper’s review status. "
+    "A language model works with language such as text. A computer core performs calculations. "
+    "Graphics processing units are processors that can perform many calculations at once. "
+    "Use this glossary only for definitions, never as evidence of a study result or setup. "
+)
+
+
 def create_section(kind, selected, pictures, base, call, recent_style=None, owner_seed=None):
     recent_style = recent_style or {'openings': [], 'titles': [], 'question_used_last_week': False}
     # Long opaque database keys are easy for the writer to omit or mistype.
@@ -452,7 +463,7 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
            'Keep each source passage to one concise sentence or clause. '
            'Do not treat discovery market as a claim about where an event happened, and do not generalize '
            'five stories into a national trend. ' if kind == 'markets' else
-           'Connect these two papers through a specific shared question or complementary approach, '
+           RESEARCH_TERMS + 'Connect these two papers through a specific shared question or complementary approach, '
            'while retaining each finding and its limitation. Keep each paper passage concise. '
            'Do not imply a collaboration. ')
         + 'Choose one supplied artwork as a metaphor or inspiration for the review. '
