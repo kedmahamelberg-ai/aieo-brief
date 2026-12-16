@@ -12,40 +12,36 @@
     "paper:b5ca056bbb6dcd077c8e8ab2"
   ],
   "markets": {
-    "title": "What a test score can hide",
+    "title": "Learning to use AI at work",
     "paragraphs": [
       [
         {
-          "text": "An accountant gets every answer right on a quiz.The score alone tells us little about who did the work.",
-          "source_key": ""
+          "text": "Only 6% of people surveyed by the OECD and its partners said they deliberately used generative AI every day for work.",
+          "source_key": "event:3e4a2097-7642-4686-b08c-941e035fcdec"
         },
         {
-          "text": "An essay in The CPA Journal argues that AI can answer the multiple-choice questions used in training for accountants.",
-          "source_key": "event:55645ae5-6bd1-4624-9f31-1c5ea69f3cfe"
+          "text": "The most interesting part of a training course may be the task people try for themselves.",
+          "source_key": ""
         }
       ],
       [
         {
-          "text": "The American Library Association offers staff a workshop with activities they can use to teach visitors about generative AI.",
+          "text": "The American Library Association describes a workshop that gives library staff hands-on activities for teaching people about generative AI.",
           "source_key": "event:0d42a7b7-0c81-48d6-8284-4325c0296db2"
         },
         {
-          "text": "At Peking University, participants in a course for managers discussed how they might use AI in their own jobs.",
+          "text": "At Peking University, participants in a course for mid-level leaders discussed how they might use AI in their jobs.",
           "source_key": "event:7a7ddb17-90de-4687-8722-7d665afc24e8"
         },
         {
-          "text": "In Colombo, South Asian employers’ groups drew up three proposals for using AI.",
+          "text": "At a workshop in Colombo, South Asian employers’ groups developed three proposals for using AI.",
           "source_key": "event:2f772307-e2b7-4460-a2f5-aca4337870aa"
         }
       ],
       [
         {
-          "text": "Training is one thing. Daily use is another. In a survey by the OECD and its partners, only 6% said they deliberately used generative AI at work every day.",
-          "source_key": "event:3e4a2097-7642-4686-b08c-941e035fcdec"
-        },
-        {
-          "text": "A more revealing test might be to ask someone to explain a choice they made with AI and why they trusted it.",
-          "source_key": ""
+          "text": "An essay in The CPA Journal raises a problem for accountants in training. If AI can answer the multiple-choice questions, a passing score may tell us little about what the accountant understands.",
+          "source_key": "event:55645ae5-6bd1-4624-9f31-1c5ea69f3cfe"
         }
       ]
     ],
@@ -53,29 +49,29 @@
     "image_reason": "A boat builder brings to mind the difference between answering a question and practising a skill."
   },
   "research": {
-    "title": "What counts as progress in AI research",
+    "title": "Two ways to score AI on research tasks",
     "paragraphs": [
       [
         {
-          "text": "Improving on an earlier result and reaching a goal are two ways to measure progress. Two preprints show why the difference matters.",
+          "text": "An AI system can beat an earlier result and still miss the goal. Two preprints show why it helps to ask what counts as success.",
           "source_key": ""
         }
       ],
       [
         {
-          "text": "In one physics test, AI systems improved earlier results on 30 of 41 problems. They met the goals set in advance on 12. The researchers gave each task six hours and eight computer cores.",
+          "text": "In one test, AI systems improved earlier results on 30 of 41 selected physics problems. They reached the preset goals on 12. Each task had six hours and eight computer cores, the parts of a computer that do the work.",
           "source_key": "paper:b5ca056bbb6dcd077c8e8ab2"
         }
       ],
       [
         {
-          "text": "At Meta, researchers tested eight models on tasks such as building a language model. The best met targets set by experts in 3.4% of attempts. Trials lasted 3 to 14 hours on one computer. Tasks that needed several computers were left out.",
+          "text": "Meta researchers tested eight models on 29 tasks about building and training language models. The best model met expert targets in 3.4% of attempts. Trials lasted 3 to 14 hours on one computer with eight graphics processors. The test left out tasks needing several computers. Experts may raise the targets as methods improve.",
           "source_key": "paper:2617a59707109a3a581aa6fc"
         }
       ],
       [
         {
-          "text": "These results tell us how the systems did on the chosen tasks. They leave open how much of a research project AI could carry out on its own.",
+          "text": "Both scores depend on the tasks and tools the researchers chose. Neither study tells us how well AI can do research in general.",
           "source_key": ""
         }
       ]

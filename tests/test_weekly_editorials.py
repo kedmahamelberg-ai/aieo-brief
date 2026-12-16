@@ -132,10 +132,12 @@ class WeeklyEditorialTests(unittest.TestCase):
         stages = []
         def reject(prompt, **kwargs):
             stages.append(kwargs['stage'])
-            return {name: name != 'grounded' for name in CHECKS}
+            return {**{name: name != 'grounded' for name in CHECKS},
+                    'revision_note': 'Source A describes a proposal, not a launch.'}
         withheld = self.generate(call=reject)
         self.assertEqual(stages, ['weekly_review', 'weekly_review'])
         self.assertEqual(withheld['editorial_status'], 'pending')
+        self.assertIn('Source A describes a proposal', withheld['markets']['last_error'])
         self.assertTrue(all(withheld[k]['status'] == 'pending' for k in ('markets','research')))
 
     def test_cached_prose_does_not_change_on_daily_rebuild(self):
