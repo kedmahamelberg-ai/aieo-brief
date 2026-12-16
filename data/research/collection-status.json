@@ -1,7 +1,7 @@
 {
   "schema_version": "aieo_research_inputs_v1",
-  "period_start": "2026-12-09",
-  "period_end": "2026-12-15",
+  "period_start": "2026-12-10",
+  "period_end": "2026-12-16",
   "providers": [
     {
       "source": "arxiv",
@@ -11,7 +11,7 @@
     {
       "source": "pnas",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "source": "ssrn",
@@ -21,40 +21,46 @@
   ],
   "affiliation_enrichment": [
     {
-      "key": "paper:eba5ac08c99c74c56b840e7a",
-      "status": "not_matched",
-      "source_verified": true,
-      "institutions": 0
-    },
-    {
-      "key": "paper:67320a7573307aa277938a07",
-      "status": "primary_paper",
+      "key": "paper:e32517fd8f28803be892dec6",
+      "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 1
     },
     {
-      "key": "paper:0bda4dcbb786db9b325dc163",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 2
-    },
-    {
-      "key": "paper:87965fd6ef7549909b328498",
+      "key": "paper:5e9358e4f7a4161b6f64d200",
       "status": "not_matched",
       "source_verified": true,
       "institutions": 0
     },
     {
-      "key": "paper:3b26effd184d416ed7334880",
+      "key": "paper:3b04d52709ff0cb60a778f93",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 1
+    },
+    {
+      "key": "paper:3a82c3300838038ea648a877",
       "status": "not_matched",
       "source_verified": true,
       "institutions": 0
     },
     {
-      "key": "paper:c1a5769f0ab438469f5f44b2",
-      "status": "primary_paper",
+      "key": "paper:9289c4e71c298456f8513ec3",
+      "status": "arxiv_authors",
       "source_verified": true,
-      "institutions": 3
+      "institutions": 14
+    },
+    {
+      "key": "paper:1549b143b1a1ba20226c2c57",
+      "status": "not_matched",
+      "source_verified": true,
+      "institutions": 0
+    },
+    {
+      "key": "paper:27534f47ec818310394e014e",
+      "status": "not_matched",
+      "source_verified": false,
+      "institutions": 0
     },
     {
       "key": "paper:ec6dc31e1474fc7b560ac070",
