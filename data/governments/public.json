@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-16T23:40:03+00:00",
-  "last_checked_at": "2026-12-16T23:53:13.704145+00:00",
+  "monitor_as_of": "2026-12-17T08:00:00+00:00",
+  "last_checked_at": "2026-12-17T08:23:16.621921+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6506,6 +6506,58 @@
       "ai_announcement_evidence_quote": "For the period ahead, he identified as priorities implementing the National Industrial Development Plan, encouraging the use of artificial intelligence in the economy and society, strengthening exports and competitiveness, completing infrastructure investments, and continuing investment in education, healthcare and defence.",
       "body_paragraphs": [],
       "input_fingerprint": "2c59ba338d70c9ac281d7cecfb64b68fb2f6b5ce40dabe3f3bac870bad9f6c03"
+    },
+    "1cf259faa2c2375c6105": {
+      "id": "1cf259faa2c2375c6105",
+      "country": "Greece",
+      "country_code": "GR",
+      "url": "https://media.gov.gr/i-kritiki-skepsi-sto-epikentro-tis-politikis-tis-ngee-gia-tin-paideia-sta-mesa/",
+      "date": "2026-12-17",
+      "headline": "Greek media literacy workshops teach students responsible AI use",
+      "page_headline": "Greek media literacy workshops teach students responsible AI use",
+      "summary": "The General Secretariat for Communication and Information says its media literacy workshops teach young people to verify information, recognize fake news and use artificial intelligence responsibly.",
+      "ai_announcement_evidence_quote": "Through experiential workshops, young people become familiar with tools for verifying information, recognizing fake news and using artificial intelligence responsibly.",
+      "body_paragraphs": [],
+      "input_fingerprint": "91ff352788f986bb49cceeca7d0a2948f9035dc5a74bd3eaf2ace8a11f733d18"
+    },
+    "ab4aec9fae0f02218a60": {
+      "id": "ab4aec9fae0f02218a60",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-invests-in-modelling-to-build-an-affordable-reliable-energy-future.html",
+      "date": "2026-12-16",
+      "headline": "Canada Funds HEC Montréal Energy Model Using Machine Learning",
+      "page_headline": "Canada Funds HEC Montréal Energy Model Using Machine Learning",
+      "summary": "Natural Resources Canada lists a $550,000 project for HEC Montréal to develop an open-source energy systems optimization model integrating machine learning, as part of five funded energy modelling projects.",
+      "ai_announcement_evidence_quote": "Recipient: Corporation de l’École des hautes études commerciales de Montréal (HEC Montréal) Location: Montreal, Quebec Funding amount: $550,000 Description: This project will develop an open-source optimization energy systems model that integrates innovative machine learning techniques.",
+      "body_paragraphs": [],
+      "input_fingerprint": "dda1ac8b99f123bf7aa495b99044d4d68122cb9ffad06084e01e83d0f82e9f04"
+    },
+    "1e8af6cae70d681fbb26": {
+      "id": "1e8af6cae70d681fbb26",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-highlights-launch-of-free-ai-literacy-course-for-canadians.html",
+      "date": "2026-12-16",
+      "headline": "Canada Highlights Launch of Free Bilingual AI Literacy Course for Canadians",
+      "page_headline": "Canada Highlights Launch of Free Bilingual AI Literacy Course for Canadians",
+      "summary": "Innovation, Science and Economic Development Canada highlighted the launch of Amii’s free bilingual course, AI for All: Essentials for Canadians, which teaches Canadians to understand AI, identify AI-generated content and make informed decisions.",
+      "ai_announcement_evidence_quote": "Across six chapters, the course provides practical learning that will help Canadians understand how AI is being used in everyday life.",
+      "body_paragraphs": [],
+      "input_fingerprint": "5a7ad5e2cd8ffe55efb3559bd330850056dbbd6f826a55baee8d4ce019ecc7de"
+    },
+    "62384eb2f3cb13864046": {
+      "id": "62384eb2f3cb13864046",
+      "country": "Iceland",
+      "country_code": "IS",
+      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-16-gervigreind-stydur-vid-talmeinathjonustu-talmeinafraedinga-a-landspitala",
+      "date": "2026-12-16",
+      "headline": "Iceland to Test AI Speech Analysis at Landspítali",
+      "page_headline": "Iceland to Test AI Speech Analysis at Landspítali",
+      "summary": "Iceland’s Ministry of Health is funding a six-month test of ALDA at Landspítali. The AI tool will automatically process and analyse speech samples to assess whether it can improve efficiency, support diagnosis, and enhance services.",
+      "ai_announcement_evidence_quote": "The technology solution uses Icelandic language technology and artificial intelligence to automatically process and analyse speech samples.",
+      "body_paragraphs": [],
+      "input_fingerprint": "df00ac48d14f7d5c7bdd4ae971717f92df7e14bf78c983762cbd56f5e3ee7d69"
     }
   },
   "checked": {
@@ -7006,7 +7058,11 @@
     "564ff5b98fe4ebbef2cf": "1fec50e78cdfc8c310d0d6a9ebd1ac6f659f2b1bc900bcbc1f4c720a8843f69c",
     "2af24e14e361f2da7b51": "d2af845eb2400dbcff29e2a647e0203d4118d720be55d05f5ffbafd8fa5cce77",
     "778060971a2dfa1843fe": "94b10fb9f734ec74684375f34562f5cda6175467329725f108e368ac4df79db7",
-    "b89c9fdcd78863fd8951": "2c59ba338d70c9ac281d7cecfb64b68fb2f6b5ce40dabe3f3bac870bad9f6c03"
+    "b89c9fdcd78863fd8951": "2c59ba338d70c9ac281d7cecfb64b68fb2f6b5ce40dabe3f3bac870bad9f6c03",
+    "1cf259faa2c2375c6105": "91ff352788f986bb49cceeca7d0a2948f9035dc5a74bd3eaf2ace8a11f733d18",
+    "ab4aec9fae0f02218a60": "dda1ac8b99f123bf7aa495b99044d4d68122cb9ffad06084e01e83d0f82e9f04",
+    "1e8af6cae70d681fbb26": "5a7ad5e2cd8ffe55efb3559bd330850056dbbd6f826a55baee8d4ce019ecc7de",
+    "62384eb2f3cb13864046": "df00ac48d14f7d5c7bdd4ae971717f92df7e14bf78c983762cbd56f5e3ee7d69"
   },
   "retry": {},
   "pending": 0,
