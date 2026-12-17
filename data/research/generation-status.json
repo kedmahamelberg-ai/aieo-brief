@@ -1,21 +1,21 @@
 {
-  "generated": 2,
+  "generated": 6,
   "failed": 1,
   "metadata_only": 8,
   "deferred": 0,
-  "unchanged": 5,
+  "unchanged": 2,
   "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
   "failure_counts": {
-    "claim_grounding_failed": 1
+    "research_length": 1
   },
   "failed_items": [
     {
-      "key": "paper:1549b143b1a1ba20226c2c57",
+      "key": "paper:e458b1c6478cc16995807fda",
       "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "claim_grounding_failed",
+      "stage": "draft_validation",
+      "code": "research_length",
       "engine_version": "aieo-editorial-runtime-v14-source-specific-news"
     }
   ],
-  "updated_at": "2026-12-16T21:09:32.368804+00:00"
+  "updated_at": "2026-12-17T18:10:54.420831+00:00"
 }
