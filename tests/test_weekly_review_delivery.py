@@ -32,6 +32,22 @@ class WeeklyReviewDeliveryTests(unittest.TestCase):
         self.reviews = [{'state': 'approved', 'user': {'login': 'kedmahamelberg-ai', 'id': 209744145},
                          'environments': [{'name': 'weekly-editorial'}]}]
 
+    def test_send_both_sections_without_html_or_images(self):
+        from weekly_review_delivery import send_email
+        env = dict(WEEKLY_REVIEW_TO_EMAIL="kedma@hamelberg-ai.com",
+                   RESEND_API_KEY="test", RESEND_FROM_EMAIL="test@example.org")
+        with patch.dict("os.environ", env), patch("weekly_review_delivery.requests.post") as post:
+            send_email(self.draft, "123")
+        message = post.call_args.kwargs["json"]
+        for kind in ("markets", "research"):
+            section = self.draft["overview"][kind]
+            self.assertIn(section["title"], message["text"])
+            for paragraph in section["prose"]:
+                self.assertIn(" ".join(part["text"] for part in paragraph).strip(), message["text"])
+        self.assertIn("/actions/runs/123", message["text"])
+        self.assertIn("GitHub run artifacts", message["html"])
+        self.assertIn("weekly-review-preview.html", [a["filename"] for a in message["attachments"]])
+
     def test_never_send_pending_or_empty_sections(self):
         from weekly_review_delivery import send_email, require_reviewable
         require_reviewable(self.draft)
