@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-18T15:43:28+00:00",
-  "last_checked_at": "2026-12-18T15:45:07.320807+00:00",
+  "monitor_as_of": "2026-12-18T16:52:13+00:00",
+  "last_checked_at": "2026-12-18T16:53:33.865671+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6297,7 +6297,7 @@
       "summary": "Chinese President Xi Jinping said at the G20 Summit in Miami that AI development should be people-centered and guided by the principle of using it for good.",
       "ai_announcement_evidence_quote": "[Photo/Xinhua] MIAMI, United States, Dec. 15 -- Chinese President Xi Jinping said on Tuesday that developing artificial intelligence should uphold a people-centered approach and the principle for the positive and for good.",
       "body_paragraphs": [],
-      "input_fingerprint": "9f58248a3f2f129ea44b5629e7bd2cdd259725074b86fca7cb1a73e857fa07e3"
+      "input_fingerprint": "9a89f998f4fa819b8aac835e723cfc6696c81310e51a8ea0712c61b29df93f4a"
     },
     "afc6a36d489d0dbdefce": {
       "id": "afc6a36d489d0dbdefce",
@@ -6792,6 +6792,19 @@
       "ai_announcement_evidence_quote": "Her doctoral research focuses on the use of digital platforms, particularly those incorporating artificial intelligence tools, in the amicable settlement of class actions in Quebec and France.",
       "body_paragraphs": [],
       "input_fingerprint": "e66d1c108e38f675097fff6068f644cdb8222e34f1ac741ead5b8731cf5a4ac8"
+    },
+    "a0f86683883058697eec": {
+      "id": "a0f86683883058697eec",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
+      "date": "2026-12-17",
+      "headline": "White House reports $1 billion Google settlement over Gemini AI chatbot access for children",
+      "page_headline": "White House reports $1 billion Google settlement over Gemini AI chatbot access for children",
+      "summary": "The White House said Google was required to pay $1 billion in a Federal Trade Commission settlement over enabling its Gemini AI chatbot for children without parental consent.",
+      "ai_announcement_evidence_quote": "Forced Google to pay a record $1 billion in an FTC settlement, the largest children’s online privacy penalty in history, for turning on its Gemini SI chatbot for kids without parental consent.",
+      "body_paragraphs": [],
+      "input_fingerprint": "a6ef198f9e563f14e3d52f5520021c307adfb26daf70bc7f87c7d099790af294"
     }
   },
   "checked": {
@@ -7276,7 +7289,7 @@
     "f42ff4dc103faf676028": "31d2203a1746d40f2a2898aace1583fafbe22008d9edff8330b4d50125956a44",
     "d5cf99249618a803d7a2": "bb4f7667289a3a1c03a6e7fee8f489d12196cee99c9708d027d6515212594009",
     "126c65e9f199b6c43579": "91b72daaf5b899d819288560a51ff2270f17e7296a1fde66271d80d321c71130",
-    "5ba689d0838e3c43c637": "9f58248a3f2f129ea44b5629e7bd2cdd259725074b86fca7cb1a73e857fa07e3",
+    "5ba689d0838e3c43c637": "9a89f998f4fa819b8aac835e723cfc6696c81310e51a8ea0712c61b29df93f4a",
     "afc6a36d489d0dbdefce": "4e1e5801a474fee86845a619559b0b72ef92b943a64cac20d148039747e520aa",
     "8c595329d3334fae87bd": "86a758f1b93afe788b14ad17e20b3edaefeec430b43ef4666485ac4ad43d19e6",
     "e6f10cc34075143f8a56": "644ff255d436b3b8d1c26960acffca03d6886da2975bfa0864f5054c58835150",
@@ -7314,7 +7327,8 @@
     "91c8d8ebb41e26c10480": "ca7fc6d8828e2827f0d7983428f47f63a995a4204ffbe3702a84a3216062d332",
     "147dda8d56c80780aaff": "2009eea575cc6040deb50b839fce3b7c61b0c1e40b29fbcad82daa5016c8b171",
     "1edddbbd84ff10952d33": "b1d89555963199fc93a010e5b5c827156e2bdc445eb2c4f290b857faeeba4b97",
-    "82317ff6ec3757903f5b": "e66d1c108e38f675097fff6068f644cdb8222e34f1ac741ead5b8731cf5a4ac8"
+    "82317ff6ec3757903f5b": "e66d1c108e38f675097fff6068f644cdb8222e34f1ac741ead5b8731cf5a4ac8",
+    "a0f86683883058697eec": "a6ef198f9e563f14e3d52f5520021c307adfb26daf70bc7f87c7d099790af294"
   },
   "retry": {},
   "pending": 0,
