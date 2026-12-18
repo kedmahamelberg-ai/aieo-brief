@@ -4,10 +4,14 @@ from __future__ import annotations
 import json
 import os
 import time
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 import requests
 
+from government_brief_schedule import changed_live_feed
+from government_briefs import POLICY
+from verify_live_government_coverage import GovernmentCards
 from brief_database import dbmaps
 from english_publication import EnglishPublication
 from build_site import cards, inputs, apply_current_source_corrections
@@ -39,6 +43,50 @@ def publication_busy(runs, fetch_jobs, current_run_id=None):
     return False
 
 
+def saved_government_behind(state, html, now):
+    """Only recover a proven older deployment, after allowing for CDN propagation."""
+    parser = GovernmentCards()
+    parser.feed(html)
+    sync = parser.sync or {}
+    if (state.get('policy') != POLICY or state.get('pending') or state.get('failures')
+            or not state.get('records') or set(state['records']) != set(state.get('checked') or {})):
+        return False
+    try:
+        saved, live, source, deployed = [
+            datetime.fromisoformat(value.replace('Z', '+00:00'))
+            for value in (state['last_checked_at'], sync['data-last-checked'],
+                          state['monitor_as_of'], sync['data-monitor-as-of'])]
+    except (AttributeError, KeyError, ValueError):
+        return False
+    return (all(d.tzinfo for d in (saved, live, source, deployed))
+            and live < saved <= now - timedelta(minutes=10) and deployed <= source)
+
+
+def government_recovery_due(session, runs, jobs, state, now):
+    if any(run['name'] == 'Update Brief Government AI Announcements'
+           and run['status'] != 'completed' for run in runs):
+        return False
+    response = session.get(brief_url() + '/governments-say/',
+                           params={'checkpoint_check': int(now.timestamp())},
+                           headers={'Cache-Control': 'no-cache'}, timeout=30)
+    response.raise_for_status()
+    if not saved_government_behind(state, response.text, now):
+        return False
+    # Hold a prior checkpoint publication attempt for investigation. Never
+    # loop on a failed build or a CDN that is still serving an old page.
+    for run in runs:
+        if (run['name'] == 'Publish Saved News Checkpoints' and run['status'] == 'completed'
+                and datetime.fromisoformat(run['created_at'].replace('Z', '+00:00'))
+                >= datetime.fromisoformat(state['last_checked_at'].replace('Z', '+00:00'))
+                and any(job['name'].startswith('publish /') and job.get('conclusion') != 'skipped'
+                        for job in jobs(run['jobs_url']))):
+            print('Prior saved publication found. Leave the mismatch visible to parity verification.')
+            return False
+    # A newer Monitor edit belongs to the normal importer. This path only
+    # republishes a saved checkpoint whose records and fingerprints still match.
+    return not changed_live_feed(state)
+
+
 def main():
     repository = os.environ.get('GITHUB_REPOSITORY', 'kedmahamelberg-ai/aieo-brief')
     headers = {'Accept': 'application/vnd.github+json',
@@ -51,7 +99,9 @@ def main():
             result = session.get(url, headers=headers, timeout=30)
             result.raise_for_status()
             return result.json()['jobs']
-        busy = publication_busy(response.json()['workflow_runs'], jobs, os.environ.get('GITHUB_RUN_ID'))
+        runs = response.json()['workflow_runs']
+        recover = False
+        busy = publication_busy(runs, jobs, os.environ.get('GITHUB_RUN_ID'))
         pending = []
         blocked = []
         if not busy:
@@ -73,15 +123,20 @@ def main():
                                  headers={'Cache-Control': 'no-cache'}, timeout=30)
             result.raise_for_status()
             pending = newly_available(display, result.json())
-    report = {'publication_busy': busy, 'accepted_articles_not_live': None if busy else len(pending),
-              'event_ids': pending, 'display_blocked_ids': blocked, 'needs_publish': bool(pending)}
+            if not pending and os.environ.get('GITHUB_EVENT_NAME') != 'push':
+                state = json.loads((ROOT / 'data/governments/public.json').read_text())
+                recover = government_recovery_due(session, runs, jobs, state, datetime.now(timezone.utc))
+    publish = bool(pending) or recover
+    report = {'recover_saved_government': recover, 'publication_busy': busy, 'accepted_articles_not_live': None if busy else len(pending),
+              'event_ids': pending, 'display_blocked_ids': blocked, 'needs_publish': publish}
     print(json.dumps(report, indent=2))
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
-            output.write('needs_publish=' + str(bool(pending)).lower() + '\n')
+            output.write('needs_publish=' + str(publish).lower() + '\n')
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as output:
             output.write('Checkpoint comparison skipped: another publisher is active.\n' if busy
+                         else 'Republish saved government checkpoint.\n' if recover
                          else 'Accepted news checkpoint: ' + str(len(pending))
                          + ' completed articles awaiting publication.\n'
                          + str(len(blocked)) + ' saved articles held by the English display check.\n')
