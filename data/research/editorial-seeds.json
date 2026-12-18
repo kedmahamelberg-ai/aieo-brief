@@ -636,5 +636,41 @@
         }
       ]
     }
+  },
+  "paper:e458b1c6478cc16995807fda": {
+    "metadata_sha256": "5a20a16f51895a00a03a8708048ad7e86cce70d1f393538d0651e44b81c3ec9d",
+    "paper_text_sha256": "1a60a68aa41871b73cced2af21bc122964c59159ee08e79869e6bf7ed130ad1d",
+    "support_catalog_sha256": "9bf265bf12076fff0acfc16ac9d59c82d094db9a24f0643e862549261d2fc215",
+    "draft": {
+      "editorial_headline": "A video generator recreated a building after the camera turned away",
+      "editorial_deck": "Researchers tested whether generated scenes stayed consistent when the camera returned to an earlier view.",
+      "what_happened": "Video generators can lose track of a scene as they add new frames. Researchers trained a model to generate video in short sections. In one example, it recreated a building when the camera returned to the same view 20 seconds later.",
+      "why_it_matters": "Keeping a record of every frame can take up considerable computer memory. The team tested whether the model could use a shorter record instead.",
+      "limitation": "The researchers report that even the compressed record keeps growing as the video gets longer.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "The team trained one version to compress information from older frames and select relevant details when creating the next part of the video.",
+        "Both versions recreated the building. In a 30-second video test on one graphics processor, peak memory use for the measured parts of the generator fell by 72% compared with keeping the full history."
+      ],
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "recover the building view"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "rotates away from the 3.75s view and returns at 23.75s"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "72% at 30s compared to the full KV"
+        }
+      ]
+    }
   }
 }
