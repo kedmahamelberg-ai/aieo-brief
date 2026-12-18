@@ -4716,7 +4716,7 @@
       "summary": "The Prime Minister said AI would be central to the UK’s G20 Presidency, with the aim of fostering international consensus, and invited China’s President to attend next year’s summit in Manchester.",
       "ai_announcement_evidence_quote": "Turning to AI, the Prime Minister said it would be a central part of his G20 Presidency as he worked to foster international consensus, extending an invitation to the President to attend the summit in Manchester next year.",
       "body_paragraphs": [],
-      "input_fingerprint": "1774541c0cd149c2debac1c616c5debf4c12bd7c4d3833f58294028948391577",
+      "input_fingerprint": "77db794c4365fc9fe624cc6303dc63e01a09d6fdcd92aff4ab0dcb6ba50e7eca",
       "page_description": "The Prime Minister said AI would be central to the UK’s G20 Presidency, with the aim of fostering international consensus, and invited China’s President to attend next year’s summit in Manchester.",
       "announcement_paragraphs": [
         "The Prime Minister said AI would be central to the UK’s G20 Presidency, with the aim of fostering international consensus, and invited China’s President to attend next year’s summit in Manchester."
@@ -6298,22 +6298,20 @@
       "country_code": "MC",
       "url": "https://www.gouv.mc/actualites/l-imsee-presente-sa-premiere-etude-sur-les-metiers-dans-le-secteur-prive-a-monaco",
       "date": "2026-12-15",
-      "headline": "IMSEE Study on Monaco Employment Collaborated with the Directorate’s Data/AI Division",
-      "page_headline": "IMSEE Study on Monaco Employment Collaborated with the Directorate’s Data/AI Division",
-      "summary": "IMSEE published a study of private-sector occupations, developed in collaboration with the Data/AI Division of the Directorate for the Development of Digital Services.",
+      "headline": "Government announcement removed from this feed",
+      "page_headline": "Government announcement removed from this feed",
+      "summary": "",
       "ai_announcement_evidence_quote": "The study is the result of collaboration between IMSEE and the Data/AI Division of the Directorate for the Development of Digital Services.",
       "body_paragraphs": [],
       "input_fingerprint": "3a058de34f3496b0d9e756753fb1a637d6d6415096051187caf8525e81740154",
-      "page_description": "IMSEE published a study of private-sector occupations, developed in collaboration with the Data/AI Division of the Directorate for the Development of Digital Services.",
-      "announcement_paragraphs": [
-        "IMSEE published a study of private-sector occupations, developed in collaboration with the Data/AI Division of the Directorate for the Development of Digital Services."
-      ],
+      "page_description": "This announcement is not included in the current Governments say feed. The official source remains available.",
+      "announcement_paragraphs": [],
       "key": "event:40ac48d5-5f45-5bbf-aea5-629118dd163a",
       "kind": "news",
       "section": "governments",
       "slug": "imsee-study-monaco-employment-collaborated-directorates-ai-division",
       "path": "story/imsee-study-monaco-employment-collaborated-directorates-ai-division/index.html",
-      "deck": "IMSEE published a study of private-sector occupations, developed in collaboration with the Data/AI Division of the Directorate for the Development of Digital Services.",
+      "deck": "This announcement is not included in the current Governments say feed. The official source remains available.",
       "publisher": "Government of Monaco",
       "source_count": 1,
       "sources": [
@@ -6329,17 +6327,17 @@
       "markets": [],
       "market_label": "Monaco",
       "topic": "policy",
-      "topic_label": "Government & AI",
+      "topic_label": "Government announcement",
       "human_direction": "none",
       "ai_direction": "none",
       "human_label": "Context",
       "ai_label": "Context",
       "for_humans": "",
       "for_ai": "",
-      "has_editorial": true,
+      "has_editorial": false,
       "evidence_complete": false,
-      "summary_basis": "Monitor government narrative · source-checked AI announcement",
-      "reading_minutes": 1,
+      "summary_basis": "Archived government announcement",
+      "reading_minutes": 0,
       "edition": "Governments · 2026-12",
       "publication_language": "en",
       "english_status": "checked",
@@ -6347,7 +6345,12 @@
       "legacy_paths": [
         "story/government-40ac48d5-5f45-5bbf-aea5-629118dd163a/index.html"
       ],
-      "url_slug_version": 1
+      "url_slug_version": 1,
+      "ticker_message": "",
+      "withdrawn": true,
+      "what_happened": "",
+      "why_it_matters": "",
+      "limitation": ""
     },
     {
       "id": "bcdfb42a751eccc8e493",
