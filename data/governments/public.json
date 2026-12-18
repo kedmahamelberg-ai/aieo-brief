@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-18T08:00:00+00:00",
-  "last_checked_at": "2026-12-18T08:23:25.890418+00:00",
+  "monitor_as_of": "2026-12-18T14:51:11.441413+00:00",
+  "last_checked_at": "2026-12-18T14:53:52.505396+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6766,6 +6766,45 @@
       "ai_announcement_evidence_quote": "The DERM artificial intelligence solution analyses the images and suggests next steps.",
       "body_paragraphs": [],
       "input_fingerprint": "2009eea575cc6040deb50b839fce3b7c61b0c1e40b29fbcad82daa5016c8b171"
+    },
+    "bfd622b0bb55260f5fbe": {
+      "id": "bfd622b0bb55260f5fbe",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "url": "https://www.admin.ch/de/newnsb/3OvmZI0ptnz9",
+      "date": "2026-12-18",
+      "headline": "Swiss federal strategy promotes competent, trustworthy and efficient use of AI",
+      "page_headline": "Swiss federal strategy promotes competent, trustworthy and efficient use of AI",
+      "summary": "Switzerland’s Federal Council was briefed on the federal data strategy, which complements the existing strategy promoting competent, trustworthy and efficient use of AI systems in the federal administration.",
+      "ai_announcement_evidence_quote": "Zusammenspiel mit anderen Bundesstrategien Die Strategie Daten der Bundesverwaltung ergänzt die bestehenden Strategien des Bundes, beispielsweise die Strategie zum Einsatz von KI-Systemen in der Bundesverwaltung, die eine kompetente, vertrauenswürdige und effiziente Verwendung von künstlicher Intelligenz (KI) in der Bundesverwaltung fördert.",
+      "body_paragraphs": [],
+      "input_fingerprint": "5cdecfab48b15405de3954f292d9b97c7a417baafafcabafa6836934f9edbef5"
+    },
+    "1edddbbd84ff10952d33": {
+      "id": "1edddbbd84ff10952d33",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "url": "https://www.admin.ch/de/newnsb/M4LpWbWtY8YV",
+      "date": "2026-12-18",
+      "headline": "Switzerland Extends GESDA Support, Including Cooperation on AI Summit Preparations",
+      "page_headline": "Switzerland Extends GESDA Support, Including Cooperation on AI Summit Preparations",
+      "summary": "The Federal Council decided to continue supporting GESDA through 2032, subject to parliamentary approval of funding. The FDFA is continuing cooperation with the foundation in preparations for the AI Summit scheduled for Geneva in June 2027.",
+      "ai_announcement_evidence_quote": "The Federal Department of Foreign Affairs (FDFA) worked with the foundation, in particular during Switzerland’s presidency of the UN Security Council and its OSCE Chairpersonship, and is continuing this cooperation in preparations for the AI Summit, which will take place in Geneva in June 2027.",
+      "body_paragraphs": [],
+      "input_fingerprint": "b1d89555963199fc93a010e5b5c827156e2bdc445eb2c4f290b857faeeba4b97"
+    },
+    "82317ff6ec3757903f5b": {
+      "id": "82317ff6ec3757903f5b",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/law-commission-canada/news/2026/12/law-commission-of-canada-announces-fall-winter-2026-2027-emerging-scholars.html",
+      "date": "2026-12-17",
+      "headline": "Emerging scholar researches AI-enabled platforms for class action settlements",
+      "page_headline": "Emerging scholar researches AI-enabled platforms for class action settlements",
+      "summary": "The Law Commission of Canada selected Catherine Samaha as an Emerging Scholar for Fall-Winter 2026-2027. Her doctoral research examines digital platforms, including those using AI tools, for amicable class action settlements in Quebec and France.",
+      "ai_announcement_evidence_quote": "Her doctoral research focuses on the use of digital platforms, particularly those incorporating artificial intelligence tools, in the amicable settlement of class actions in Quebec and France.",
+      "body_paragraphs": [],
+      "input_fingerprint": "e66d1c108e38f675097fff6068f644cdb8222e34f1ac741ead5b8731cf5a4ac8"
     }
   },
   "checked": {
@@ -7286,7 +7325,10 @@
     "c4d560b255d6db39a158": "620fecfd4cbbdd0a297b72ee358c1da26771f8c2bbcf000e3369023fb55e3127",
     "9fee3379ca58d1f9de60": "611d392c7c4216aadb0147bfdf762fdb0b7180745766f99ab53e39bebfa6b7c9",
     "91c8d8ebb41e26c10480": "ca7fc6d8828e2827f0d7983428f47f63a995a4204ffbe3702a84a3216062d332",
-    "147dda8d56c80780aaff": "2009eea575cc6040deb50b839fce3b7c61b0c1e40b29fbcad82daa5016c8b171"
+    "147dda8d56c80780aaff": "2009eea575cc6040deb50b839fce3b7c61b0c1e40b29fbcad82daa5016c8b171",
+    "bfd622b0bb55260f5fbe": "5cdecfab48b15405de3954f292d9b97c7a417baafafcabafa6836934f9edbef5",
+    "1edddbbd84ff10952d33": "b1d89555963199fc93a010e5b5c827156e2bdc445eb2c4f290b857faeeba4b97",
+    "82317ff6ec3757903f5b": "e66d1c108e38f675097fff6068f644cdb8222e34f1ac741ead5b8731cf5a4ac8"
   },
   "retry": {},
   "pending": 0,
