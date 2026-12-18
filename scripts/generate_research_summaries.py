@@ -14,7 +14,7 @@ from brief_contract import PROMPT_VERSION,digest,safe_url
 from editorial_engine import write_story,failure_diagnostic,EditorialError,ENGINE_VERSION,RESEARCH_WRITING_VERSION,research_quotes
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE_REJECTIONS={'source_scope_review_failed','claim_grounding_failed','draft_quote_unsupported',
-                   'unsupported_number','source_wording_copied','research_unexplained_shorthand'}
+                   'unsupported_number','source_wording_copied','research_unexplained_shorthand','research_length'}
 from research_affiliations import apply_reviewed_affiliations, numbered_pdf_affiliations, prefer_primary_affiliations
 
 PUBLIC_FIELDS=('key','doi','arxiv_id','original_headline','url','date','authors','institutions','affiliation_source_url','affiliation_checked_at','affiliation_fallback_checked_at','affiliation_fallback_version','source_verified_at','publisher','source','research_label','evidence_scope','access','journal_reference','license_urls','metadata_sha256','pdf_url','abstract_source_url','abstract_format')
@@ -50,6 +50,29 @@ def version_bound_paper_seed(seed, paper, reading):
     return all(isinstance(item,dict) and item.get('source_number')==1
                and isinstance(item.get('quote'),str) and len(item['quote'])>=12
                and item['quote'].casefold() in text for item in support)
+
+
+def matches_reviewed_draft(seed, paper, reading, sources):
+    """An abstract refresh may change metadata without changing a versioned PDF."""
+    if not seed.get('draft') or reading.get('status') != 'read':
+        return False
+    same_metadata = seed.get('metadata_sha256') == paper.get('metadata_sha256')
+    if same_metadata and version_bound_paper_seed(seed, paper, reading):
+        return True
+    if not (seed.get('paper_text_sha256')
+            and seed['paper_text_sha256'] == reading.get('text_sha256')
+            and seed.get('support_catalog_sha256') == digest(research_quotes(sources))):
+        return False
+    if same_metadata:
+        return True
+    import re
+    version = seed.get('verified_arxiv_id') or ''
+    return bool(re.fullmatch(r'[0-9]{4}[.][0-9]{4,5}v[1-9][0-9]*', version)
+                and paper.get('arxiv_id') == version
+                and reading.get('format') == 'pdf'
+                and reading.get('url') == paper.get('pdf_url') == 'https://arxiv.org/pdf/' + version
+                and seed.get('original_headline')
+                and seed['original_headline'] == paper.get('original_headline'))
 
 
 def rejection_fingerprint(p, seed):
@@ -231,7 +254,8 @@ def main():
             kind='paper'
             seed=seeds.get(p['key'],{})
             event={'event_title':p['original_headline'],'research_label':p.get('research_label','Research')}
-            if seed.get('metadata_sha256')==p['metadata_sha256'] and ((not full and seed.get('evidence_scope','abstract')=='abstract') or (full and ((seed.get('paper_text_sha256')==reading['text_sha256'] and seed.get('support_catalog_sha256')==digest(research_quotes(sources))) or version_bound_paper_seed(seed,p,reading)))):event['draft_seed']=seed.get('draft')
+            if full and matches_reviewed_draft(seed, p, reading, sources):
+                event['draft_seed'] = seed['draft']
             draft,proof=write_story(event,{},sources,kind=kind,deadline=deadline)
             record={**base,**{k:draft[k] for k in ('what_happened','why_it_matters','body_paragraphs','limitation','claim_status')},'headline':draft['editorial_headline'],'deck':draft['editorial_deck'],'has_editorial':True,'summary_status':'ready','summary_basis':'Summary of the paper' if full else 'Summary of the abstract (from PDF)' if p.get('abstract_format')=='pdf' else 'Summary of the abstract','prompt_version':PROMPT_VERSION,'model_revision':ai_runtime.identity()['revision'] if ai_runtime.uses_openai() else 'local','reading_minutes':max(1,round(len(' '.join(draft['body_paragraphs']).split())/220))}
             record.update(editorial_engine_version=ENGINE_VERSION,research_reading_version=READING_VERSION,pdf_reader_version=PDF_READER_VERSION,

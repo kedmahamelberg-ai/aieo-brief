@@ -369,6 +369,9 @@ def copied_phrase(copy,sources):
  return False
 
 RESEARCH_BUDGET = (
+ 'Write graphics processor and central processor in full. Omit optional chip brands and '
+ 'affiliations rather than inventing a description of a company. Do not infer everyday '
+ 'effects or a trade-off from timing and accuracy comparisons. '
  'Target 90 words combined for what_happened, why_it_matters and limitation (maximum 110 words). '
  'Target 150 words with both body paragraphs included (maximum 200 words). '
  'When explaining jargon, replace it instead of appending definitions. Preserve evidence and scope. '

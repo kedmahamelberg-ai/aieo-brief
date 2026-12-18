@@ -71,6 +71,23 @@ class ResearchRecovery(unittest.TestCase):
         get.return_value.text = html.replace('Study title', 'Unrelated paper')
         self.assertIsNone(recovery.recover(self.paper(), get))
 
+    def test_abstract_refresh_requires_unchanged_versioned_pdf_and_catalog(self):
+        from generate_research_summaries import matches_reviewed_draft, digest, research_quotes, SOURCE_REJECTIONS
+        self.assertIn('research_length', SOURCE_REJECTIONS)
+        sources = [{'evidence': 'The complete paper includes the test conditions.'}]
+        paper = dict(arxiv_id='2612.27215v1', original_headline='Paper title',
+                     pdf_url='https://arxiv.org/pdf/2612.27215v1', metadata_sha256='updated')
+        seed = dict(metadata_sha256='old', verified_arxiv_id=paper['arxiv_id'],
+                    original_headline=paper['original_headline'], paper_text_sha256='text',
+                    support_catalog_sha256=digest(research_quotes(sources)), draft={'headline':'Test'})
+        reading = dict(status='read', format='pdf', url=paper['pdf_url'], text_sha256='text')
+        self.assertTrue(matches_reviewed_draft(seed, paper, reading, sources))
+        for key in ('status', 'text_sha256', 'url', 'format'):
+            self.assertFalse(matches_reviewed_draft(seed, paper, {**reading,key:'changed'}, sources))
+        for key in ('arxiv_id', 'original_headline', 'pdf_url'):
+            self.assertFalse(matches_reviewed_draft(seed, {**paper,key:'changed'}, reading, sources))
+        self.assertFalse(matches_reviewed_draft(seed, paper, reading, [{'evidence':'Other evidence here.'}]))
+
     def test_full_paper_seed_requires_exact_immutable_version_and_quotes(self):
         quote = 'sublinear excess misclassification error and sublinear abstention error'
         paper = {'arxiv_id': '2611.37947v1',
