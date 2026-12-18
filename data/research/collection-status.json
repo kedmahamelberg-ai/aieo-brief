@@ -1,7 +1,7 @@
 {
   "schema_version": "aieo_research_inputs_v1",
-  "period_start": "2026-12-11",
-  "period_end": "2026-12-17",
+  "period_start": "2026-12-12",
+  "period_end": "2026-12-18",
   "providers": [
     {
       "source": "arxiv",
@@ -21,40 +21,40 @@
   ],
   "affiliation_enrichment": [
     {
-      "key": "paper:f6723bff3ee5403f6322645c",
+      "key": "paper:6584a950b6ee5e42d28a935e",
       "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 3
     },
     {
-      "key": "paper:75b9d2f687ae92bcccba1573",
+      "key": "paper:1725ebfa5b97492df76c0447",
       "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 4
     },
     {
-      "key": "paper:e237a5776785d3f67307ae77",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 2
-    },
-    {
-      "key": "paper:56f3f4798f95eaec170281ff",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 2
-    },
-    {
-      "key": "paper:e458b1c6478cc16995807fda",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 5
-    },
-    {
-      "key": "paper:46048f15565658cfc4247f92",
+      "key": "paper:b42675343df73f0998372fe4",
       "status": "not_matched",
       "source_verified": true,
       "institutions": 0
+    },
+    {
+      "key": "paper:c3be9e8c5a3071c7ac216a03",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 2
+    },
+    {
+      "key": "paper:84ea2ca7aab780e433db209f",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 1
+    },
+    {
+      "key": "paper:d3869c541622e4433defbac6",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 3
     },
     {
       "key": "paper:27534f47ec818310394e014e",
@@ -63,7 +63,7 @@
       "institutions": 1
     },
     {
-      "key": "paper:1549b143b1a1ba20226c2c57",
+      "key": "paper:e458b1c6478cc16995807fda",
       "status": "primary_paper",
       "source_verified": true,
       "institutions": 2
