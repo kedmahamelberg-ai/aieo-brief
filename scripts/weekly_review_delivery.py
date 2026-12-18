@@ -177,6 +177,10 @@ def email_content(draft: dict, run_url: str, *, root: Path = ROOT,
         '<p style="margin:0 0 24px;color:#1a6971;font:700 13px Arial,sans-serif">'
         + status_label + ' · Unpublished preview</p>',
     ]
+    if ready:
+        body.append('<p>News and Research are below. If the preview is missing, '
+                    'open weekly-review-preview.html from the attachment or the '
+                    '<a href="' + html.escape(run_url, quote=True) + '">GitHub run artifacts</a>.</p>')
     for kind in ("markets", "research"):
         section = overview[kind]
         image = images.get(kind)
@@ -215,6 +219,26 @@ def email_content(draft: dict, run_url: str, *, root: Path = ROOT,
     }
 
 
+def review_text(draft: dict, run_url: str) -> str:
+    """An independent readable alternative for clients that strip HTML or images."""
+    require_reviewable(draft)
+    lines = [f"The Brief · {draft['release_id']} · Unpublished owner review",
+             f"{draft['period_start']} to {draft['period_end']}"]
+    for kind, label in (("markets", "News"), ("research", "Research")):
+        section = draft["overview"][kind]
+        lines.extend([label, section["title"], "By " + section["author"]])
+        for paragraph in section["prose"]:
+            paragraph_text = " ".join(part["text"] for part in paragraph).strip()
+            if not paragraph_text:
+                raise ValueError(f"Empty {label} review paragraph")
+            lines.append(paragraph_text)
+        sources = ([entry["story"] for entry in section["entries"]]
+                   if kind == "markets" else section["papers"])
+        lines.extend("https://brief.hamelberg-ai.com/" + row["path"] for row in sources)
+    lines.extend(["Review the draft and decide on GitHub", run_url])
+    return "\n\n".join(lines)
+
+
 def send_email(draft: dict, run_id: str) -> None:
     require_reviewable(draft)
     recipient = os.environ["WEEKLY_REVIEW_TO_EMAIL"]
@@ -224,6 +248,7 @@ def send_email(draft: dict, run_id: str) -> None:
         raise ValueError("Invalid workflow run ID")
     run_url = "https://github.com/" + REPOSITORY + "/actions/runs/" + run_id
     message = email_content(draft, run_url)
+    message["text"] = review_text(draft, run_url)
     # The email displays artwork and prose together using CID images. Keep
     # the identical self-contained page attached for offline visual review.
     preview = email_content(draft, run_url, image_mode="data")["html"].encode("utf-8")
