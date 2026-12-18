@@ -20,6 +20,8 @@ class FocusedPaperReadability(unittest.TestCase):
              patch.object(engine, 'review_scope', side_effect=[rejected, {'grounding': {}}]) as review:
             result, _ = engine.write_story({}, {}, sources, kind='paper')
         self.assertEqual(model.call_count, 3)
+        for call in model.call_args_list:
+            self.assertIn(engine.RESEARCH_BUDGET, call.args[0])
         for edit in model.call_args_list[1:]:
             fields = edit.args[1]['properties']
             self.assertEqual(fields['claim_status']['enum'], ['study'])
