@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-17T14:00:00+00:00",
-  "last_checked_at": "2026-12-17T15:05:23.837987+00:00",
+  "monitor_as_of": "2026-12-18T08:00:00+00:00",
+  "last_checked_at": "2026-12-18T08:23:25.890418+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6727,6 +6727,45 @@
       "ai_announcement_evidence_quote": "At the same time, substantial investments in AI continue to support the global economy, but uncertainty about future developments remains high.",
       "body_paragraphs": [],
       "input_fingerprint": "620fecfd4cbbdd0a297b72ee358c1da26771f8c2bbcf000e3369023fb55e3127"
+    },
+    "9fee3379ca58d1f9de60": {
+      "id": "9fee3379ca58d1f9de60",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+      "date": "2026-12-17",
+      "headline": "UK Invests £34.5 Million in Open AI Tools for Drug Discovery",
+      "page_headline": "UK Invests £34.5 Million in Open AI Tools for Drug Discovery",
+      "summary": "The UK will invest £34.5 million through UKRI in a consortium developing open datasets, AI models and tools to accelerate drug discovery. The Prime Minister will convene a council to advise on the goal of reducing pre-clinical discovery to 100 days by 2030.",
+      "ai_announcement_evidence_quote": "This will back a UK-led consortium to build open datasets, AI models and tools that any scientist can use to find and test promising drug candidates faster.",
+      "body_paragraphs": [],
+      "input_fingerprint": "611d392c7c4216aadb0147bfdf762fdb0b7180745766f99ab53e39bebfa6b7c9"
+    },
+    "91c8d8ebb41e26c10480": {
+      "id": "91c8d8ebb41e26c10480",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/pacific-economic-development/news/2026/12/backgrounder-government-of-canada-invests-366-million-to-help-bc-businesses-grow-and-compete-globally.html",
+      "date": "2026-12-17",
+      "headline": "Canada Invests in B.C. AI Drug Discovery and Medical Technology Companies",
+      "page_headline": "Canada Invests in B.C. AI Drug Discovery and Medical Technology Companies",
+      "summary": "PacifiCan announced $36.6 million for 14 B.C. businesses. Investments include support for Variational AI to expand its AI-powered drug discovery platform and Sonic Incytes to develop and commercialize AI-guided ultrasound technology.",
+      "ai_announcement_evidence_quote": "Variational AI - $2,754,870 Vancouver-based Variational AI has developed an artificial intelligence platform that discovers new drugs to fight cancer, diseases of the brain, inflammation, and other diseases.",
+      "body_paragraphs": [],
+      "input_fingerprint": "ca7fc6d8828e2827f0d7983428f47f63a995a4204ffbe3702a84a3216062d332"
+    },
+    "147dda8d56c80780aaff": {
+      "id": "147dda8d56c80780aaff",
+      "country": "Iceland",
+      "country_code": "IS",
+      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-17-gervigreind-notud-vid-skimun-a-hudbreytingum",
+      "date": "2026-12-17",
+      "headline": "Icelandic health centres pilot AI screening of skin changes",
+      "page_headline": "Icelandic health centres pilot AI screening of skin changes",
+      "summary": "Five health centres in North Iceland and the capital region will pilot DERM, which uses AI to analyse images of skin changes and suggest next steps. Doctors review results and decide whether further assessment is needed.",
+      "ai_announcement_evidence_quote": "The DERM artificial intelligence solution analyses the images and suggests next steps.",
+      "body_paragraphs": [],
+      "input_fingerprint": "2009eea575cc6040deb50b839fce3b7c61b0c1e40b29fbcad82daa5016c8b171"
     }
   },
   "checked": {
@@ -7244,7 +7283,10 @@
     "58d3497c4486d37a2cce": "fc6385fabae106a0431d9aa3ec4afe2db75fe49a0ad12e30cf7f7d5f68711704",
     "daa517f829331f946dbc": "3cfbbdcee5094685b7ef0cb476ee18f6efda662becc9062185d02722c3cfa404",
     "b341bfd4c88746ac9931": "e8f3b4daf969033eb5f302fd86d092d41c24660f65ee01397941b9538d0961b3",
-    "c4d560b255d6db39a158": "620fecfd4cbbdd0a297b72ee358c1da26771f8c2bbcf000e3369023fb55e3127"
+    "c4d560b255d6db39a158": "620fecfd4cbbdd0a297b72ee358c1da26771f8c2bbcf000e3369023fb55e3127",
+    "9fee3379ca58d1f9de60": "611d392c7c4216aadb0147bfdf762fdb0b7180745766f99ab53e39bebfa6b7c9",
+    "91c8d8ebb41e26c10480": "ca7fc6d8828e2827f0d7983428f47f63a995a4204ffbe3702a84a3216062d332",
+    "147dda8d56c80780aaff": "2009eea575cc6040deb50b839fce3b7c61b0c1e40b29fbcad82daa5016c8b171"
   },
   "retry": {},
   "pending": 0,
