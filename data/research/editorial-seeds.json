@@ -638,11 +638,13 @@
     }
   },
   "paper:e458b1c6478cc16995807fda": {
-    "metadata_sha256": "5a20a16f51895a00a03a8708048ad7e86cce70d1f393538d0651e44b81c3ec9d",
+    "verified_arxiv_id": "2612.27215v1",
+    "original_headline": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+    "metadata_sha256": "c77c7bc26b3fd26af51cbd695a3fb0052a8c9f9e7dd8f7de07d370858fb6b282",
     "paper_text_sha256": "1a60a68aa41871b73cced2af21bc122964c59159ee08e79869e6bf7ed130ad1d",
     "support_catalog_sha256": "9bf265bf12076fff0acfc16ac9d59c82d094db9a24f0643e862549261d2fc215",
     "draft": {
-      "editorial_headline": "A video generator recreated a building after the camera turned away",
+      "editorial_headline": "Researchers saw a video generator recreate a building after a camera turn",
       "editorial_deck": "Researchers tested whether generated scenes stayed consistent when the camera returned to an earlier view.",
       "what_happened": "Video generators can lose track of a scene as they add new frames. Researchers trained a model to generate video in short sections. In one example, it recreated a building when the camera returned to the same view 20 seconds later.",
       "why_it_matters": "Keeping a record of every frame can take up considerable computer memory. The team tested whether the model could use a shorter record instead.",
@@ -671,6 +673,162 @@
           "quote": "72% at 30s compared to the full KV"
         }
       ]
+    },
+    "supersedes_rejected_fingerprint": "18fa41182b63aac8960eda913df3f07f4b64089af0402447a6ce1f9aa8786d64"
+  },
+  "paper:d3869c541622e4433defbac6": {
+    "verified_arxiv_id": "2612.29429v1",
+    "original_headline": "Hybrid Analytic Differentiability for Physics Simulation",
+    "metadata_sha256": "e981228e1651432dba5a08443bee511a5a305a9bc0dddc271af0f741dfa6d8f4",
+    "paper_text_sha256": "e2cab854ae646bba4b9f4ababe10640ce0796a7a346dc45ae5b986e0e2d26490",
+    "support_catalog_sha256": "4664ad3dd0d7b7bb761237dfcc5ee1a1272d043bc91b875189381cc0ab619307",
+    "draft": {
+      "editorial_headline": "Researchers tuned a simulated push without changing how objects move",
+      "editorial_deck": "In a virtual row of dominoes, the team adjusted the first push to bring down the chain quickly.",
+      "what_happened": "Researchers calculated how a small change in a starting condition would affect the outcome of a physics simulation. They tested the method on 16 tasks, including toppling dominoes and making a simulated robot jump.",
+      "why_it_matters": "Changing how a simulator handles collisions can change the motion it predicts. The researchers kept the original rules for motion intact.",
+      "limitation": "The calculation assumes that the same collision choices apply as in the original simulation.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "In one test, the team varied the starting speed of a ball at one end of a row of five swinging balls. The goal was to transfer as much energy as possible to the ball at the other end.",
+        "The researchers reported identical motion for identical inputs before and after adding their calculation. They could still work out how adjusting a starting speed would change the result."
+      ],
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "Dominos optimizes a push force"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "across 16 different tasks"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "results from the forward pass remain bit-identical"
+        }
+      ]
+    },
+    "supersedes_rejected_fingerprint": "21c86b4d5b3dc13284f0235512b989d279adc6de88c6e0adeca56b070d989e64"
+  },
+  "paper:b42675343df73f0998372fe4": {
+    "verified_arxiv_id": "2612.29444v1",
+    "original_headline": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "metadata_sha256": "46704e745c8acbdb762e0d593be0acf06f72e2ca89d6c28645c323fd55daaaf4",
+    "paper_text_sha256": "50833a50c4c624ecd0714cde7cc8ae72d9371133cd99451c7138d00474636793",
+    "support_catalog_sha256": "0d9eecea9c277b266c132f73c1259bd1b59fba07c1cfa19763e0e73266f51053",
+    "draft": {
+      "editorial_headline": "Researchers sped up video generation by predicting some intermediate results",
+      "editorial_deck": "The software checks its predictions each time it runs the full calculation again.",
+      "what_happened": "A team tested a shortcut for models that generate video. Instead of running the model at every step, the software predicts some results from earlier ones. The researchers reported faster generation across four models on four types of hardware.",
+      "why_it_matters": "Each full calculation also shows how far the previous prediction missed. That information helps the software decide when to run the model again.",
+      "limitation": "Individual frames can drift further from the original output as videos get longer.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "The team compared the shortcut with running each model without it. Across the 16 combinations of models and devices, the researchers reported speedups ranging from 2.4 to 3.8 times.",
+        "Skipping calls to the model also reduced the energy used by the graphics processor. The authors report savings of 59% to 74% in those tests."
+      ],
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "predicting model outputs in place of selected evaluations"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "four models on edge"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "feedback that calibrates the predictor"
+        }
+      ]
+    },
+    "supersedes_rejected_fingerprint": "bc170761124af19569d99c01bd940d2cbc7b4a0809c025d11f441f8ef782c9a7"
+  },
+  "paper:84ea2ca7aab780e433db209f": {
+    "verified_arxiv_id": "2612.29435v1",
+    "original_headline": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+    "metadata_sha256": "b6eb7ea85c97eeb8dd8d723508e78f4d07aa96e5524e71ecb0083774926b9306",
+    "paper_text_sha256": "501f5e669623a2f6fe67f3f0786571e2ac103fa967d6ec95425c89dd33a9ff8d",
+    "support_catalog_sha256": "c298977276f95995d1ed9ceeaadadee5edcb63b1c60a089f3aa80a3bef3e744f",
+    "draft": {
+      "editorial_headline": "Predicting bits together helped a model recognise common image patterns",
+      "editorial_deck": "An image generator can miss frequent combinations even when it knows how often each bit appears.",
+      "what_happened": "Researchers tested how a model predicts the strings of zeros and ones that represent parts of an image. Predicting how the bits fit together improved the probabilities it assigned to image codes in two tests.",
+      "why_it_matters": "A bit can be equally likely to be zero or one while still telling us something about its neighbour. Treating the two as independent loses that clue.",
+      "limitation": "The team kept the underlying image models fixed in these comparisons.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "Consider the example in the paper. Two patterns, 01 and 10, each occur 40 percent of the time. The other two each occur 10 percent of the time. Looking at each bit separately gives all four patterns the same chance.",
+        "The team compared its method with predicting each bit separately and with predicting one bit at a time using earlier answers. In both tests on the Imagenette image collection, the new method captured about three quarters of the improvement from predicting one bit at a time."
+      ],
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "multiplying exact marginals can underestimate common tokens"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "two frozen Imagenette contexts"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "Suppose 01 and 10 each occur"
+        }
+      ]
     }
+  },
+  "paper:1725ebfa5b97492df76c0447": {
+    "verified_arxiv_id": "2612.29447v1",
+    "original_headline": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+    "metadata_sha256": "bd998c85efa873f637e5a80410bbfa303ac7af1c8150b4dde0b42b30e46c6514",
+    "paper_text_sha256": "7023ee84920a3db2c976fe03fc94e4021eb736420fc5eac92e37cff7ef155699",
+    "support_catalog_sha256": "eb1df07b5c879a0b300ca91e2ae277be4fca228692d4b2c65d3b07ab991a6747",
+    "draft": {
+      "editorial_headline": "Storing fewer values sped up image searches in a large collection",
+      "editorial_deck": "Two ways of storing the same image descriptions returned the same matches in the researchers’ test.",
+      "what_happened": "Researchers trained an image model to produce descriptions made of numbers, many of them zero. Storing only the nonzero values and their positions let the team search the ImageNet collection faster.",
+      "why_it_matters": "The team could compare search speed while keeping the information about each image the same. Both versions found the same nearest matches.",
+      "limitation": "The speed advantage varied with collection size and hardware.",
+      "for_humans": "",
+      "for_ai": "",
+      "body_paragraphs": [
+        "For 200 searches, the median time per query on the central processor fell from 85.7 milliseconds to 7.5 milliseconds. The version storing every value used 16 processing threads. The version skipping zeros used one.",
+        "The researchers also timed searches on a graphics processor. There, skipping zeros brought a smaller speedup, from 2.20 milliseconds to 0.71 milliseconds per query."
+      ],
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "faster exact search across1.28M images"
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "CPU latency / query"
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "so both return the same neigh- bors"
+        }
+      ]
+    },
+    "supersedes_rejected_fingerprint": "ce560b66df7abe6d3163fa80a1f801efcbced38b87ac68a991a945143afafe65"
   }
 }
