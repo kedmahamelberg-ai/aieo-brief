@@ -1038,6 +1038,74 @@
       "url_slug_version": 1
     },
     {
+      "id": "4eba64e9a3173af07d23",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
+      "date": "2026-12-18",
+      "headline": "White House reports $1 billion Google settlement over children’s access to Gemini AI",
+      "page_headline": "United States — White House reports $1 billion Google settlement over children’s access to Gemini AI",
+      "summary": "The White House says Google agreed to a $1 billion settlement with the Federal Trade Commission for enabling its Gemini AI chatbot for children without parental consent.",
+      "ai_announcement_evidence_quote": "Forced Google to pay a record $1 billion FTC settlement — the largest children’s online privacy penalty in history — for turning on its Gemini AI chatbot for kids without parental consent.",
+      "body_paragraphs": [],
+      "input_fingerprint": "9f13107b73f729e447239b711e6d5808fc6932040c20126b65ad12df5fc5a8f9",
+      "page_description": "The White House says Google agreed to a $1 billion settlement with the Federal Trade Commission for enabling its Gemini AI chatbot for children without parental consent.",
+      "announcement_paragraphs": [
+        "The White House says Google agreed to a $1 billion settlement with the Federal Trade Commission for enabling its Gemini AI chatbot for children without parental consent."
+      ],
+      "key": "event:348c050c-0355-5008-a828-32f86025d732",
+      "kind": "news",
+      "section": "governments",
+      "slug": "white-house-1-billion-google-settlement-gemini-ai",
+      "path": "story/white-house-1-billion-google-settlement-gemini-ai/index.html",
+      "deck": "The White House says Google agreed to a $1 billion settlement with the Federal Trade Commission for enabling its Gemini AI chatbot for children without parental consent.",
+      "publisher": "Government of United States",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of United States",
+          "headline": "Official government announcement",
+          "url": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
+          "date": "2026-12-18",
+          "language": ""
+        }
+      ],
+      "display_date": "18 Dec 2026",
+      "markets": [],
+      "market_label": "United States",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · source-checked AI announcement",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-12",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
+      "legacy_paths": [
+        "story/government-348c050c-0355-5008-a828-32f86025d732/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "book_title": "Dhammapada",
       "content_fingerprint": "60ce065c072027425faaa453cfc84be56f611ca21c14baf179f118da1ce30ac7",
       "creator": "Traditional Buddhist verse",
