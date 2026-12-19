@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-19T14:18:26.121195+00:00",
-  "last_checked_at": "2026-12-19T15:08:58.147877+00:00",
+  "monitor_as_of": "2026-12-19T22:23:09.960782+00:00",
+  "last_checked_at": "2026-12-19T22:23:29.646501+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6896,6 +6896,19 @@
       "ai_announcement_evidence_quote": "Οι δημοσιογράφοι, οι καθηγητές, εμείς χρηματοδοτούμε τέτοιες δράσεις και δίνουμε ευκαιρία στα παιδιά να δουν ένα βίντεο AI πώς μπορεί να τους κοροϊδέψει.",
       "body_paragraphs": [],
       "input_fingerprint": "919e3382ac333d182936c84c3d0e891d02d0d86ea40008005c156aabcac2647d"
+    },
+    "4eba64e9a3173af07d23": {
+      "id": "4eba64e9a3173af07d23",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
+      "date": "2026-12-18",
+      "headline": "White House reports $1 billion Google settlement over children’s access to Gemini AI",
+      "page_headline": "White House reports $1 billion Google settlement over children’s access to Gemini AI",
+      "summary": "The White House says Google agreed to a $1 billion settlement with the Federal Trade Commission for enabling its Gemini AI chatbot for children without parental consent.",
+      "ai_announcement_evidence_quote": "Forced Google to pay a record $1 billion FTC settlement — the largest children’s online privacy penalty in history — for turning on its Gemini AI chatbot for kids without parental consent.",
+      "body_paragraphs": [],
+      "input_fingerprint": "9f13107b73f729e447239b711e6d5808fc6932040c20126b65ad12df5fc5a8f9"
     }
   },
   "checked": {
@@ -7426,7 +7439,8 @@
     "a2a59352796e46010149": "7e5deb4e389808fc914ea0ab52d98e4c17a302ba60054ae59fb8cc9037b1bd4a",
     "13b40b2687baf69fd4ba": "f1456b154a716bc0777e0706bc9dacef454e23105655024c9ce1f6f789eb91d9",
     "9e26df4e62f3e2248ea6": "436c64621ea23c8b6390a00e4dadda5487a852c2a5ff5a72c536bc3bdf1c2c35",
-    "d1537f25ce58bf6aaeeb": "919e3382ac333d182936c84c3d0e891d02d0d86ea40008005c156aabcac2647d"
+    "d1537f25ce58bf6aaeeb": "919e3382ac333d182936c84c3d0e891d02d0d86ea40008005c156aabcac2647d",
+    "4eba64e9a3173af07d23": "9f13107b73f729e447239b711e6d5808fc6932040c20126b65ad12df5fc5a8f9"
   },
   "retry": {},
   "pending": 0,
