@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-18T22:41:45+00:00",
-  "last_checked_at": "2026-12-18T22:53:40.887759+00:00",
+  "monitor_as_of": "2026-12-19T08:00:00+00:00",
+  "last_checked_at": "2026-12-19T08:23:27.433853+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6857,6 +6857,19 @@
       "ai_announcement_evidence_quote": "predviđeno nešto manje od milijardu eura ulaganja u digitalnu transformaciju s ciljem daljnjeg razvijanja digitalnih vještina, osiguravanja pristupa računalima i podacima, zaštite prava građana pri uporabi umjetne inteligencije te pomoći da istraživanje i inovacije zažive u gospodarstvu.",
       "body_paragraphs": [],
       "input_fingerprint": "7e5deb4e389808fc914ea0ab52d98e4c17a302ba60054ae59fb8cc9037b1bd4a"
+    },
+    "13b40b2687baf69fd4ba": {
+      "id": "13b40b2687baf69fd4ba",
+      "country": "Iceland",
+      "country_code": "IS",
+      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-18-godur-gangur-i-adgerdaaaetlun-fyrir-fjolmidla",
+      "date": "2026-12-18",
+      "headline": "Iceland reports media-literacy education agreement covering AI and cybersecurity",
+      "page_headline": "Iceland reports media-literacy education agreement covering AI and cybersecurity",
+      "summary": "Iceland’s Culture, Innovation and Higher Education Ministry reports that an agreement with Netvís was signed in October to expand media-literacy education, including on artificial intelligence and cybersecurity.",
+      "ai_announcement_evidence_quote": "Átak í fræðslu um miðlalæsi Vel á veg komin Samningur við Netvís um aukna fræðslu, meðal annars um gervigreind og netöryggi, var undirritaður í október.",
+      "body_paragraphs": [],
+      "input_fingerprint": "f1456b154a716bc0777e0706bc9dacef454e23105655024c9ce1f6f789eb91d9"
     }
   },
   "checked": {
@@ -7384,7 +7397,8 @@
     "618c652524fdfead2c08": "2d34319be91bf625d0bb2af96a5fd1f4af955684c6eca289726ed5371896157c",
     "5f3993f4305b3e93dde5": "c29ff5030c62eb534dfcc265eeda6336ccb79382a9930fae6b317dbaf8b6df74",
     "c116aa6bcd262311396b": "6e3f5ffcba631b7b1205cce7c234c875ce26da7e567eb6ee78507c0735fed338",
-    "a2a59352796e46010149": "7e5deb4e389808fc914ea0ab52d98e4c17a302ba60054ae59fb8cc9037b1bd4a"
+    "a2a59352796e46010149": "7e5deb4e389808fc914ea0ab52d98e4c17a302ba60054ae59fb8cc9037b1bd4a",
+    "13b40b2687baf69fd4ba": "f1456b154a716bc0777e0706bc9dacef454e23105655024c9ce1f6f789eb91d9"
   },
   "retry": {},
   "pending": 0,
