@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-19T08:00:00+00:00",
-  "last_checked_at": "2026-12-19T08:23:27.433853+00:00",
+  "monitor_as_of": "2026-12-19T08:21:31+00:00",
+  "last_checked_at": "2026-12-19T08:38:51.079006+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6870,6 +6870,19 @@
       "ai_announcement_evidence_quote": "Átak í fræðslu um miðlalæsi Vel á veg komin Samningur við Netvís um aukna fræðslu, meðal annars um gervigreind og netöryggi, var undirritaður í október.",
       "body_paragraphs": [],
       "input_fingerprint": "f1456b154a716bc0777e0706bc9dacef454e23105655024c9ce1f6f789eb91d9"
+    },
+    "9e26df4e62f3e2248ea6": {
+      "id": "9e26df4e62f3e2248ea6",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/overheden-en-publieke-dienstverleners-gaan-deals-sluiten-om-digitalisering-te-versnellen",
+      "date": "2026-12-18",
+      "headline": "Dutch governments agree to pursue government-wide AI use and scale-up",
+      "page_headline": "Dutch governments agree to pursue government-wide AI use and scale-up",
+      "summary": "Dutch governments and public service providers have decided to work towards a digital deal for government-wide use and scaling up of AI applications. The deal’s funding and implementation arrangements are yet to be set out.",
+      "ai_announcement_evidence_quote": "- Government-wide use and scaling up of AI applications;",
+      "body_paragraphs": [],
+      "input_fingerprint": "436c64621ea23c8b6390a00e4dadda5487a852c2a5ff5a72c536bc3bdf1c2c35"
     }
   },
   "checked": {
@@ -7398,7 +7411,8 @@
     "5f3993f4305b3e93dde5": "c29ff5030c62eb534dfcc265eeda6336ccb79382a9930fae6b317dbaf8b6df74",
     "c116aa6bcd262311396b": "6e3f5ffcba631b7b1205cce7c234c875ce26da7e567eb6ee78507c0735fed338",
     "a2a59352796e46010149": "7e5deb4e389808fc914ea0ab52d98e4c17a302ba60054ae59fb8cc9037b1bd4a",
-    "13b40b2687baf69fd4ba": "f1456b154a716bc0777e0706bc9dacef454e23105655024c9ce1f6f789eb91d9"
+    "13b40b2687baf69fd4ba": "f1456b154a716bc0777e0706bc9dacef454e23105655024c9ce1f6f789eb91d9",
+    "9e26df4e62f3e2248ea6": "436c64621ea23c8b6390a00e4dadda5487a852c2a5ff5a72c536bc3bdf1c2c35"
   },
   "retry": {},
   "pending": 0,
