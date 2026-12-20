@@ -8769,6 +8769,182 @@
       },
       "output_sha256": "ad5f72bd98e4bd5a6fc58229b5b61e1ecafe10d7dbcded10e8551616339490cd",
       "policy": "brief-english-display-v1"
+    },
+    "487b2d8361243c6f8a5771136c639d29b9e378544b81067bce18146e478cef78": {
+      "english": {
+        "0": "Original reporting at Jiangnan University News Network. No checked Brief article is available yet.",
+        "1": "Jiangnan University News Network",
+        "2": "Jiangnan University News Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "72847872a0a0f3cfdc0ab731e6c3805093305547a656a61add4bc071e26a38fb",
+      "policy": "brief-english-display-v1"
+    },
+    "ea8c4c6f38ebeccea4648fd40e9896269015ca08e8dd3a883975560516277925": {
+      "english": {
+        "0": "In Saône-et-Loire, artificial intelligence targets the flavesce...",
+        "1": "In Saône-et-Loire, artificial intelligence targets the flavesce..."
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "4b05958a46001bb118660a7dd00af8b14762e6c8fb6ef1940f555b482f229fe2",
+      "policy": "brief-english-display-v1"
+    },
+    "f3433075754d41dc9ee4a3ed23cedb947d9a5315eafec11b55b65b926e6612ed": {
+      "english": {
+        "0": "Original reporting at Beijing Daily. No checked Brief article is available yet.",
+        "1": "Beijing Daily",
+        "2": "Beijing Daily"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "baef8eb020b753e0b53bf5b0673eb794d1d25eb390a2ccd0a53e26ed16998cbe",
+      "policy": "brief-english-display-v1"
+    },
+    "67ca5668803bb1b9e8a571f9f1a292d70aefac712bdd9aa53d78f41c0c246622": {
+      "english": {
+        "0": "Original reporting at the Ministry of Foreign Affairs of the People's Republic of China. No checked Brief article is available yet.",
+        "1": "Ministry of Foreign Affairs of the People's Republic of China",
+        "2": "Ministry of Foreign Affairs of the People's Republic of China",
+        "3": "Ministry of Foreign Affairs of the People's Republic of China"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "fa6e8b6d420b19a5a6f8d9827dc16ebff9997545208d35e8595bf622ad4207a8",
+      "policy": "brief-english-display-v1"
+    },
+    "951aad8152da09768368e5497ab1823983aa75ae1d87628534d45c9806772418": {
+      "english": {
+        "0": "Caixin",
+        "1": "Caixin"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "9795fede319cc0d0f3277c99dd684f1be198703eb5dd687073b82ba9a31735ac",
+      "policy": "brief-english-display-v1"
+    },
+    "8fffe12d837eb50c78052754e89ffc5870143bd8fd5e70c3b3b0d8b9d39abef6": {
+      "english": {
+        "0": "Original reporting at Shanghai International Studies University. No checked Brief article is available yet.",
+        "1": "Shanghai International Studies University",
+        "2": "Shanghai International Studies University"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "830a0b74caf2c14a6e19b630e311afcd9f1a6d4ed81f1940bcbcc42ef12e04cd",
+      "policy": "brief-english-display-v1"
+    },
+    "e6bb4d9d9f74739aa8a515f45b5d407fa7871bc187575cc8202fcb068304218d": {
+      "english": {
+        "0": "Modu AI, the South Korean AI aiming to compete with ChatGPT and Claude",
+        "1": "Modu AI, the South Korean AI aiming to compete with ChatGPT and Claude"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "a440546caf2f7180d01d8f9583b9eff4d643041165300f1b81ccf8e73f7da134",
+      "policy": "brief-english-display-v1"
+    },
+    "5ce1a839485f7ae303dc256f74a9974738467dc3888d31e77a04e5d9dfcaac41": {
+      "english": {
+        "0": "China Education News Network",
+        "1": "China Education News Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "2e3fe91a7ab5b4694f4d0321bc30fad97b1ff7909be160fbee9082a06e953336",
+      "policy": "brief-english-display-v1"
+    },
+    "7b309357b46bf7ffb648ab0ea33c62a1471101eb4e1b4832c3367488c3cda8bf": {
+      "english": {
+        "0": "Jiangnan University News",
+        "1": "Jiangnan University News"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "3241d4278f439e05914ecc60d3f9592ad832d2736bd221348bbc7ff0c7e86b06",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
@@ -8792,6 +8968,7 @@
     "b453a9314535ccb1b1015d15fe0264586e559bf01cb9f14f78377f61b1276473": "brief-english-failure-v1",
     "db72ffb4a02254aa74afa99fd70dd5ae3a59aa0f7e29175aa1bad48e87835c7d": "brief-english-failure-v1",
     "f3caa0e8ec6241f9b1a576698c7678c0507c71aa052d50041fa3e4f9e2b814ff": "brief-english-failure-v1",
-    "3079ce9a88e859894e62029f87b7a3264ffd3164c204297d24a703b6fe44bd01": "brief-english-failure-v1"
+    "3079ce9a88e859894e62029f87b7a3264ffd3164c204297d24a703b6fe44bd01": "brief-english-failure-v1",
+    "5804353a11bef8656367395298fd0cecdb6b96a8ac7a7dd7e8906aef425f3b34": "brief-english-failure-v1"
   }
 }
