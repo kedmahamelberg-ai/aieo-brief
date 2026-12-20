@@ -8945,6 +8945,25 @@
       },
       "output_sha256": "3241d4278f439e05914ecc60d3f9592ad832d2736bd221348bbc7ff0c7e86b06",
       "policy": "brief-english-display-v1"
+    },
+    "754ba23e2229c3db601fa8522ac8b024f59bc4b9fc5765ae0c69a393a28a0ba3": {
+      "english": {
+        "0": "Beijing Daily",
+        "1": "Beijing Daily"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "20b786d38a160deeb8cc592c2c1501ffac96f0b4d7244e5a3cef9e20755b15cf",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
