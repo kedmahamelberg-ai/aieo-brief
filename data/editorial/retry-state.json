@@ -1,21 +1,7 @@
 {
-  "bacb6a2ceff0c59bc8bd18a3d2d5c246686fddad3034e36efd7b6b4327313f5e": {
-    "attempts": 2,
-    "last_attempt": "2026-12-20T19:03:10.089623+00:00",
-    "last_code": "source_scope_review_failed",
-    "stage": "generation",
-    "feedback_retry_attempted": true
-  },
   "218d0bd09e946fba3f74c0e14d1ef33c302611f2e74b3cc49de184a69e964317": {
     "attempts": 2,
     "last_attempt": "2026-12-20T19:05:42.324780+00:00",
-    "last_code": "source_scope_review_failed",
-    "stage": "generation",
-    "feedback_retry_attempted": true
-  },
-  "881c69ffd6b24a37b06414ef3fc47da95faa074069596b3edad634c2e422a590": {
-    "attempts": 2,
-    "last_attempt": "2026-12-20T19:07:17.026561+00:00",
     "last_code": "source_scope_review_failed",
     "stage": "generation",
     "feedback_retry_attempted": true
@@ -105,21 +91,29 @@
     "feedback_retry_attempted": true
   },
   "bfd9350c6f1c58b90ab76bc60e7ad39df1a729f570b6db9f70c191a164daaf6d": {
-    "attempts": 1,
-    "last_attempt": "2026-12-20T18:58:55.014597+00:00",
+    "attempts": 2,
+    "last_attempt": "2026-12-20T23:11:58.063129+00:00",
     "last_code": "source_scope_review_failed",
-    "stage": "generation"
-  },
-  "6048fb5bf64cbde2a814a2e24414b53d2fd521e2c2f59587ac950c372492839b": {
-    "attempts": 1,
-    "last_attempt": "2026-12-20T18:59:46.052319+00:00",
-    "last_code": "source_scope_review_failed",
-    "stage": "generation"
+    "stage": "generation",
+    "feedback_retry_attempted": true
   },
   "d131ff7445f8473d93c61d097eea379f74a5b1b69a4fd2a0dde267f5112c9120": {
-    "attempts": 1,
-    "last_attempt": "2026-12-20T19:01:04.268333+00:00",
+    "attempts": 2,
+    "last_attempt": "2026-12-20T23:13:56.200817+00:00",
     "last_code": "source_scope_review_failed",
+    "stage": "generation",
+    "feedback_retry_attempted": true
+  },
+  "a852b12a533312bc0df31b07787c21232a9276e7bf547a1ce12371ca51119a11": {
+    "attempts": 1,
+    "last_attempt": "2026-12-20T23:10:26.999881+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "dba14764051b087b806aa61f9c16f0aad52ee1a0daaecf506856eca7e5b794ca": {
+    "attempts": 1,
+    "last_attempt": "2026-12-20T23:10:48.990685+00:00",
+    "last_code": "claim_grounding_failed",
     "stage": "generation"
   }
 }
