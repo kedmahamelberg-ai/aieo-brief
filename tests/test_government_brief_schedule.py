@@ -147,3 +147,26 @@ class GovernmentBriefScheduleTests(unittest.TestCase):
             self.assertTrue(import_due(state, now, check_feed=True))
         with patch('government_brief_schedule.changed_live_feed', return_value=False):
             self.assertFalse(import_due(state, now, check_feed=True))
+
+
+class MonitorPublicationRaceTests(unittest.TestCase):
+    def test_only_wait_for_an_old_cutoff_during_collection(self):
+        from unittest.mock import patch
+        from government_brief_schedule import changed_live_feed
+        for instant, cutoff, wait in (
+            ('2026-12-20T14:08:48Z', '2026-12-20T08:00:00Z', True),
+            ('2026-07-20T07:09:00Z', '2026-07-19T13:00:00Z', True),
+            ('2026-12-20T14:08:48Z', '2026-12-20T14:00:00Z', False),
+            ('2026-12-20T14:23:00Z', '2026-12-20T08:00:00Z', False),
+        ):
+            old = {'items': [], 'as_of': instant, 'latest_source_collection_cutoff': cutoff}
+            item = {'id': 'new', 'country': 'Canada', 'country_code': 'CA',
+                    'url': 'https://example.ca/news', 'published_date': '2026-12-20',
+                    'translation_complete': True, 'classification_status': 'provisional',
+                    'topics': ['artificial_intelligence'], 'english_summary': 'Canada funds AI security.',
+                    'ticker_message': 'Canada funds AI security.'}
+            new = dict(old, items=[item])
+            with patch('government_brief_schedule.read_live_feed', side_effect=[old, new]) as read, patch('government_brief_schedule.sleep') as delay:
+                self.assertEqual(changed_live_feed({}, datetime.fromisoformat(instant.replace('Z','+00:00'))), wait)
+                self.assertEqual(read.call_count, 1 + int(wait))
+                self.assertEqual(delay.call_count, int(wait))
