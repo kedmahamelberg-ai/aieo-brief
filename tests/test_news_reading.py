@@ -18,6 +18,21 @@ from validate_public_site import validate_news_layout, validate_news_boxes
 
 
 class NewsReading(unittest.TestCase):
+    def test_box_verdict_placeholders_and_source_bound_context(self):
+        for text in ('Human outcome: none is stated; context.',
+                     'Change to AI tools or their use: none is stated; context.'):
+            self.assertTrue(news_reading.style_problem({'for_ai': text}))
+        row = {'key': 'event:7a69d208-4c78-40a4-959d-68fe3255a763', 'kind': 'news',
+               'sources': [{'url': 'https://www.semafor.com/article/12/14/2026/microsoft-president-joins-growing-calls-for-ai-regulation'}]}
+        editorial_corrections.apply_corrections([row], ROOT)
+        news_reading.prepare_display([row])
+        validate_news_boxes(row)
+        self.assertIn('lawmakers', row['for_humans'])
+        self.assertIn('Microsoft', row['for_ai'])
+        row['sources'] = []
+        with self.assertRaisesRegex(ValueError, 'source changed'):
+            editorial_corrections.apply_corrections([row], ROOT)
+
     def test_french_percent_range_keeps_both_endpoints_without_inventing_values(self):
         draft,sources=fixture()
         sources[0]['evidence'] += ' Entre 60 et 75 % des adultes; gains potentiels de +0,2 à 0,6 % par an.'
