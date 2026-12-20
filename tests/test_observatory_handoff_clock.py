@@ -32,3 +32,20 @@ class ObservatoryHandoffClock(unittest.TestCase):
         self.assertIn("news_limit: '0'",writer)
         self.assertIn("- '.github/workflows/follow-observatory.yml'",handoff)
         self.assertIn("cron: '41 * * * *'",handoff)
+
+    def test_pending_private_review_alone_cannot_redeploy_public_site(self):
+        publish=job(workflow('follow-observatory.yml'),'publish')
+        condition=next(line for line in publish.splitlines() if line.strip().startswith('if:'))
+        self.assertNotIn('needs_weekly_review',condition)
+        for flag in ('needs_update','needs_daily_refresh','needs_editorial_retry'):
+            self.assertIn(f"needs.check.outputs.{flag} == 'true'",condition)
+        self.assertIn("BRIEF_WRITE_WEEKLY_OVERVIEWS: 'false'",workflow('build-brief-preview.yml'))
+        self.assertIn('python scripts/prepare_weekly_review.py',workflow('prepare-weekly-review.yml'))
+
+    def test_social_package_requires_deployment_and_an_actual_production_attempt(self):
+        social=workflow('prepare-social-review.yml')
+        self.assertIn('actions: read',social)
+        self.assertIn('python3 scripts/news_verification_due.py',social)
+        self.assertRegex(social,r"if: steps.publication.outputs.due == 'true'\s+id: completion")
+        self.assertIn("steps.production.outcome == 'success' || steps.production.outcome == 'failure'",social)
+        self.assertLess(social.index('verify_live_news_coverage.py'),social.index('id: production'))
