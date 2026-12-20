@@ -28,6 +28,36 @@ def newly_available(current, published):
             and not live.get(item['event_id'], {}).get('has_editorial')]
 
 
+def reviewed_box_updates(display, published, reviews):
+    """Republish only a reviewed, exact transition on the same live story."""
+    live = {row['event_id']: row for row in published.get('stories', [])}
+    by_key = {r['key']: r for r in reviews if r.get('before')}
+    pending = []
+    for row in display:
+        review = by_key.get(row.get('key'))
+        old = live.get(row.get('event_id'))
+        if not review or not old or old.get('key') != row.get('key'):
+            continue
+        if not all(item.get('has_editorial') and item.get('body_paragraphs')
+                   and item.get('edition') == published.get('release_id')
+                   and [s.get('url') for s in item.get('sources', [])] == review['source_urls']
+                   for item in (old, row)):
+            continue
+        if (all(old.get(k) == review['before'][k] and row.get(k) == review['after'][k]
+                for k in ('for_humans', 'for_ai'))
+                and any(old[k] != row[k] for k in ('for_humans', 'for_ai'))):
+            pending.append(row['event_id'])
+    return pending
+
+
+def attempted_checkpoint(runs, fetch_jobs, sha):
+    return any(sha and run.get('head_sha') == sha
+               and run.get('name') == 'Publish Saved News Checkpoints'
+               and run.get('status') == 'completed'
+               and any(j.get('name', '').startswith('publish /') and j.get('conclusion') != 'skipped'
+                       for j in fetch_jobs(run['jobs_url'])) for run in runs)
+
+
 def publication_busy(runs, fetch_jobs, current_run_id=None):
     for run in runs:
         if run.get('status') == 'completed' or (current_run_id is not None and str(run.get('id')) == str(current_run_id)):
@@ -122,7 +152,13 @@ def main():
                                  params={'checkpoint_check': int(time.time())},
                                  headers={'Cache-Control': 'no-cache'}, timeout=30)
             result.raise_for_status()
-            pending = newly_available(display, result.json())
+            published = result.json()
+            pending = newly_available(display, published)
+            from editorial_corrections import W51_IMPACT
+            reviewed = reviewed_box_updates(display, published,
+                json.loads((ROOT / W51_IMPACT).read_text())['news'])
+            if reviewed and not attempted_checkpoint(runs, jobs, os.environ.get('GITHUB_SHA')):
+                pending.extend(reviewed)
             if not pending and os.environ.get('GITHUB_EVENT_NAME') != 'push':
                 state = json.loads((ROOT / 'data/governments/public.json').read_text())
                 recover = government_recovery_due(session, runs, jobs, state, datetime.now(timezone.utc))
