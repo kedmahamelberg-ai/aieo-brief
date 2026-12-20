@@ -16,6 +16,13 @@ class OpenAIEditorial(unittest.TestCase):
         env.start(); self.addCleanup(env.stop)
         ai.selected_policy.cache_clear(); self.addCleanup(ai.selected_policy.cache_clear)
 
+    def test_news_review_context_is_bounded_and_only_for_reviewed_attempts(self):
+        self.assertEqual(engine.news_revision_context({}), '')
+        context = engine.news_revision_context({'prior_review_feedback': '631 teams ' + 'x'*3500})
+        self.assertIn('631 teams', context)
+        self.assertIn('each impact box', context)
+        self.assertNotIn('x'*3001, context)
+
     def test_whole_article_reaches_writer_without_lossy_intermediate_notes(self):
         body=('A full source paragraph in Chinese 中文 and French français. ' * 200)+'The concluding limitation must stay.'
         with patch.object(engine, 'call_json') as model:

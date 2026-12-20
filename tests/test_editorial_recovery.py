@@ -330,8 +330,9 @@ class EditorialRecovery(unittest.TestCase):
         with patch.object(engine, 'call_json', return_value=edited) as model, \
              patch.object(engine, 'review_scope', side_effect=[rejection, rejection]) as review:
             with self.assertRaises(engine.EditorialError):
-                engine.write_story({'draft_seed': copy.deepcopy(draft)}, {}, sources, kind='news')
+                engine.write_story({'draft_seed': copy.deepcopy(draft), 'prior_review_feedback': 'Keep the team count.'}, {}, sources, kind='news')
         self.assertEqual(model.call_count, 1)
+        self.assertIn('Keep the team count.', model.call_args.args[0])
         self.assertEqual(review.call_count, 2)
 
     def test_news_removes_only_named_unsupported_paragraph_then_rechecks_all_fields(self):

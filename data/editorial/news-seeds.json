@@ -4190,6 +4190,42 @@
           }
         ]
       }
+    },
+    "c82b0013-3f8b-43a1-9486-a75dfdba9fd0": {
+      "evidence_sha256": [
+        "c87cae40fdb88185f26f7b5dbccb7b88edf453ea623e3a71fbba16bb95330267"
+      ],
+      "draft": {
+        "editorial_headline": "Anhui AI contest attracts 631 teams, with 24 reaching the final",
+        "editorial_deck": "The national contest was one of three competitions that Anhui brought together to attract researchers, entrepreneurs and investors.",
+        "what_happened": "Business teams from China and abroad registered to compete to show how they could put artificial intelligence to work. The national contest offered eight tracks across seven cities. Hefei hosted the final on December 18 and 19, Science and Technology Daily reported.",
+        "why_it_matters": "Each competition served a different purpose. One sought new talent, another helped researchers test ideas and a third brought teams face to face with potential investors.",
+        "for_humans": "The business competition arranged meetings for teams with investors and representatives of industrial parks.",
+        "for_ai": "Researchers worldwide could use an AI research tool and a lab that runs experiments automatically.",
+        "body_paragraphs": [
+          "The University of Science and Technology of China ran the research competition. It awarded prizes to 19 teams and helped launch six science and technology projects.",
+          "In the separate business competition, 12 teams won awards. Anhui’s science and technology department helped organize the contest."
+        ],
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "共吸引631个海内外创业团队报名参赛，24支团队晋级总决赛"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "在芜湖、合肥、亳州等7市设置8个不同领域赛道"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "形成了引领、引商、引才三位一体的竞赛格局"
+          }
+        ]
+      }
     }
   }
 }
