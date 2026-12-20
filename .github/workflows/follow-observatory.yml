@@ -62,9 +62,11 @@ jobs:
     secrets: inherit
   publish:
     needs: [check, editorial]
+    # Pending weekly prose belongs to Prepare Weekly Brief Review. This public
+    # build disables weekly drafting, so it cannot resolve that pending state.
     # Build after the writer has saved accepted articles and its checkpoint,
     # including partial success when another draft failed source review.
-    if: always() && needs.check.result == 'success' && (needs.check.outputs.needs_update == 'true' || needs.check.outputs.needs_daily_refresh == 'true' || needs.check.outputs.needs_weekly_review == 'true' || needs.check.outputs.needs_editorial_retry == 'true')
+    if: always() && needs.check.result == 'success' && (needs.check.outputs.needs_update == 'true' || needs.check.outputs.needs_daily_refresh == 'true' || needs.check.outputs.needs_editorial_retry == 'true')
     uses: ./.github/workflows/build-brief-preview.yml
     secrets: inherit
 
