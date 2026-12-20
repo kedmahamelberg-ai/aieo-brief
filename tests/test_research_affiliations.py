@@ -8,6 +8,10 @@ from research_affiliations import clean_institutions, _arxiv_institutions, numbe
 
 
 class AffiliationNotes(unittest.TestCase):
+    def test_internship_note_is_not_an_affiliation(self):
+        names = ['Carnegie Mellon University', 'NVIDIA', 'Work done during internship at NVIDIA']
+        self.assertEqual(clean_institutions(names), names[:2])
+
     def test_navigation_notes_and_list_of_authors(self):
         self.assertEqual(clean_institutions(["LG InnotekProject PageCode",
             "University of Singapore*Equal contribution",

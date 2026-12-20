@@ -100,6 +100,8 @@ def clean_institutions(values, authors=()):
         name = re.split(r"\s*(?:E-?mail)\s*:", _plain(value), maxsplit=1, flags=re.I)[0].strip().rstrip(' .,:;')
         name = re.sub(r'^\\addr\s*', '', name, flags=re.I)
         name = re.sub(r"^The authors are with (?:the )?", "", name, flags=re.I)
+        if re.match(r"^work (?:done|completed|performed) during (?:an? )?internship\b", name, re.I):
+            continue
         # arXiv sometimes splits one affiliation into department, institution,
         # and city cells; a city must not be published as an institution.
         if re.fullmatch(r"[^,]+,\s*(?:Germany|USA|United States|UK|France|Canada|China)", name, re.I):

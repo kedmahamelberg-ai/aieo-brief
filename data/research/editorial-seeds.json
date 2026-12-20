@@ -683,16 +683,16 @@
     "paper_text_sha256": "e2cab854ae646bba4b9f4ababe10640ce0796a7a346dc45ae5b986e0e2d26490",
     "support_catalog_sha256": "4664ad3dd0d7b7bb761237dfcc5ee1a1272d043bc91b875189381cc0ab619307",
     "draft": {
-      "editorial_headline": "Researchers tuned a simulated push without changing how objects move",
+      "editorial_headline": "Researchers tuned a domino push while keeping the simulator’s rules intact",
       "editorial_deck": "In a virtual row of dominoes, the team adjusted the first push to bring down the chain quickly.",
       "what_happened": "Researchers calculated how a small change in a starting condition would affect the outcome of a physics simulation. They tested the method on 16 tasks, including toppling dominoes and making a simulated robot jump.",
       "why_it_matters": "Changing how a simulator handles collisions can change the motion it predicts. The researchers kept the original rules for motion intact.",
-      "limitation": "The calculation assumes that the same collision choices apply as in the original simulation.",
+      "limitation": "The calculation holds key collision details fixed, including which objects touch. A change that creates a new contact can fall outside that assumption.",
       "for_humans": "",
       "for_ai": "",
       "body_paragraphs": [
-        "In one test, the team varied the starting speed of a ball at one end of a row of five swinging balls. The goal was to transfer as much energy as possible to the ball at the other end.",
-        "The researchers reported identical motion for identical inputs before and after adding their calculation. They could still work out how adjusting a starting speed would change the result."
+        "In a simulated Newton’s cradle, five balls hang in a row. The researchers varied the initial angular velocity of the rightmost pendulum, or how fast it began to swing, to maximise the energy transferred to the leftmost ball.",
+        "For the same inputs, the simulation produced identical motion with and without the new calculation. The team could use that calculation to decide how to adjust the next trial."
       ],
       "claim_status": "study",
       "support": [
@@ -713,7 +713,7 @@
         }
       ]
     },
-    "supersedes_rejected_fingerprint": "21c86b4d5b3dc13284f0235512b989d279adc6de88c6e0adeca56b070d989e64"
+    "supersedes_rejected_fingerprint": "a5ebf69eb8e82d76b155177f71146de125ae1da96c3af0525db994cf35476bf3"
   },
   "paper:b42675343df73f0998372fe4": {
     "verified_arxiv_id": "2612.29444v1",
@@ -723,15 +723,15 @@
     "support_catalog_sha256": "0d9eecea9c277b266c132f73c1259bd1b59fba07c1cfa19763e0e73266f51053",
     "draft": {
       "editorial_headline": "Researchers sped up video generation by predicting some intermediate results",
-      "editorial_deck": "The software checks its predictions each time it runs the full calculation again.",
+      "editorial_deck": "The method starts with full calculations, then uses those results to predict some later steps.",
       "what_happened": "A team tested a shortcut for models that generate video. Instead of running the model at every step, the software predicts some results from earlier ones. The researchers reported faster generation across four models on four types of hardware.",
-      "why_it_matters": "Each full calculation also shows how far the previous prediction missed. That information helps the software decide when to run the model again.",
-      "limitation": "Individual frames can drift further from the original output as videos get longer.",
+      "why_it_matters": "Once predictions begin, a fresh calculation can reveal how far a prediction missed. The software uses this feedback to decide when to calculate again.",
+      "limitation": "In one model, the accelerated videos diverged more from the original output as video length increased.",
       "for_humans": "",
       "for_ai": "",
       "body_paragraphs": [
         "The team compared the shortcut with running each model without it. Across the 16 combinations of models and devices, the researchers reported speedups ranging from 2.4 to 3.8 times.",
-        "Skipping calls to the model also reduced the energy used by the graphics processor. The authors report savings of 59% to 74% in those tests."
+        "The researchers also measured accelerator energy per video. Compared with full generation on the same hardware, the shortcut reduced that energy use by 59% to 74%."
       ],
       "claim_status": "study",
       "support": [
@@ -752,7 +752,7 @@
         }
       ]
     },
-    "supersedes_rejected_fingerprint": "bc170761124af19569d99c01bd940d2cbc7b4a0809c025d11f441f8ef782c9a7"
+    "supersedes_rejected_fingerprint": "226474431d3c2c049881e2c4b9e429ec4ee870ac31fc484610ac27ae6e0d3515"
   },
   "paper:84ea2ca7aab780e433db209f": {
     "verified_arxiv_id": "2612.29435v1",
@@ -761,8 +761,8 @@
     "paper_text_sha256": "501f5e669623a2f6fe67f3f0786571e2ac103fa967d6ec95425c89dd33a9ff8d",
     "support_catalog_sha256": "c298977276f95995d1ed9ceeaadadee5edcb63b1c60a089f3aa80a3bef3e744f",
     "draft": {
-      "editorial_headline": "Predicting bits together helped a model recognise common image patterns",
-      "editorial_deck": "An image generator can miss frequent combinations even when it knows how often each bit appears.",
+      "editorial_headline": "Predicting bits together improved probability estimates for image codes",
+      "editorial_deck": "Estimating how often each bit appears can leave a model underestimating common combinations.",
       "what_happened": "Researchers tested how a model predicts the strings of zeros and ones that represent parts of an image. Predicting how the bits fit together improved the probabilities it assigned to image codes in two tests.",
       "why_it_matters": "A bit can be equally likely to be zero or one while still telling us something about its neighbour. Treating the two as independent loses that clue.",
       "limitation": "The team kept the underlying image models fixed in these comparisons.",
@@ -770,7 +770,7 @@
       "for_ai": "",
       "body_paragraphs": [
         "Consider the example in the paper. Two patterns, 01 and 10, each occur 40 percent of the time. The other two each occur 10 percent of the time. Looking at each bit separately gives all four patterns the same chance.",
-        "The team compared its method with predicting each bit separately and with predicting one bit at a time using earlier answers. In both tests on the Imagenette image collection, the new method captured about three quarters of the improvement from predicting one bit at a time."
+        "On two tests using the Imagenette image collection, the researchers measured how much probability the model gave the correct codes. Predicting bits together recovered about three quarters of the gain from predicting them one by one using earlier answers."
       ],
       "claim_status": "study",
       "support": [
@@ -790,7 +790,8 @@
           "quote": "Suppose 01 and 10 each occur"
         }
       ]
-    }
+    },
+    "supersedes_rejected_fingerprint": "7cfdad79408dd8e951fecdf1b015faa0ec1bfa26fcf1c55a7e6c74afc539ffd4"
   },
   "paper:1725ebfa5b97492df76c0447": {
     "verified_arxiv_id": "2612.29447v1",
