@@ -29,12 +29,12 @@
             "name": "China",
             "count": 21,
             "topic": "Work And Skills",
-            "sentence": "China: the discovery stream centred most often on work and skills, including “Sichuan forms AI standards committee and holds center launch ceremony.”",
+            "sentence": "China: the discovery stream centred most often on work and skills, including “Shantou Reports 174 Firms Providing AI Services to Overseas Customers.”",
             "story": {
-              "headline": "Sichuan forms AI standards committee and holds center launch ceremony",
-              "path": "story/sichuan-forms-ai-standards-committee-holds-launch-ceremony/index.html",
-              "publisher": "Xinhua Net",
-              "source_url": "https://sc.news.cn/20261219/4227670133644168865361d1eef03084/c.html"
+              "headline": "Shantou Reports 174 Firms Providing AI Services to Overseas Customers",
+              "path": "story/development-38cd9b54-9f44-4cb2-a3e4-193b875b5e8c/index.html",
+              "publisher": "rmlt.com.cn",
+              "source_url": "https://www.rmlt.com.cn/2026/1218/759754.shtml"
             }
           },
           {
@@ -42,12 +42,12 @@
             "name": "United States",
             "count": 17,
             "topic": "Rules And Rights",
-            "sentence": "United States: selected reporting leaned toward rules and rights, with “York College Club Hosts Student Discussion on Artificial Intelligence Readiness” as one visible signal.",
+            "sentence": "United States: selected reporting leaned toward rules and rights, with “Georgetown outlines AI principles, course guidance and tech-free areas” as one visible signal.",
             "story": {
-              "headline": "York College Club Hosts Student Discussion on Artificial Intelligence Readiness",
-              "path": "story/york-college-club-hosts-student-discussion-intelligence-readiness/index.html",
-              "publisher": "York College",
-              "source_url": "https://www.york.cuny.edu/news/york-students-explore-readiness-for-artificial-intelligence"
+              "headline": "Georgetown outlines AI principles, course guidance and tech-free areas",
+              "path": "story/georgetown-releases-new-principles-inspired-jesuit-artificial-intelligence/index.html",
+              "publisher": "Georgetown University",
+              "source_url": "https://www.georgetown.edu/news/georgetown-releases-new-principles-inspired-by-jesuit-values-to-help-navigate-artificial-intelligence"
             }
           },
           {
@@ -55,12 +55,12 @@
             "name": "United Kingdom",
             "count": 17,
             "topic": "Everyday Use",
-            "sentence": "United Kingdom: selected reporting leaned toward everyday use, with “Chris Skinner examines robot children and AI-equipped sex dolls” as one visible signal.",
+            "sentence": "United Kingdom: selected reporting leaned toward everyday use, with “Medly AI researcher urges trials of AI marking for school homework” as one visible signal.",
             "story": {
-              "headline": "Chris Skinner examines robot children and AI-equipped sex dolls",
-              "path": "story/chris-skinner-examines-robot-children-ai-equipped-sex-dolls/index.html",
-              "publisher": "Chris Skinner's blog",
-              "source_url": "https://thefinanser.com/2026/12/from-artificial-intelligence-to-artificial-intimacy"
+              "headline": "Medly AI researcher urges trials of AI marking for school homework",
+              "path": "story/england-s-exam-system-needs-address-artificial-intelligence/index.html",
+              "publisher": "Politics.co.uk",
+              "source_url": "https://www.politics.co.uk/2026/12/englands-exam-system-needs-to-reckon-with-artificial-intelligence"
             }
           },
           {
@@ -81,12 +81,12 @@
             "name": "Canada",
             "count": 18,
             "topic": "Rules And Rights",
-            "sentence": "Canada: selected reporting leaned toward rules and rights, with “OMC | Connecting Businesses Through Generative AI” as one visible signal.",
+            "sentence": "Canada: selected reporting leaned toward rules and rights, with “Adobe Adds an Opt-Out for Generative AI Tools in Photoshop and…” as one visible signal.",
             "story": {
-              "headline": "OMC | Connecting Businesses Through Generative AI",
-              "path": "story/omc-connecting-businesses-through-generative-ai/index.html",
-              "publisher": "World Trade Organization",
-              "source_url": "https://www.wto.org/french/tratop_f/dtt_f/aicasestudy/idb_f.htm"
+              "headline": "Adobe Adds an Opt-Out for Generative AI Tools in Photoshop and Lightroom",
+              "path": "story/how-turn-off-generative-ai-photoshop-lightroom/index.html",
+              "publisher": "Fstoppers",
+              "source_url": "https://fstoppers.com/artificial-intelligence/adobe-lets-photographers-turn-generative-ai-photoshop-and-lightroom-906054"
             }
           }
         ],
@@ -95,7 +95,9 @@
         "status": "pending",
         "prose": [],
         "papers": [],
-        "pending_reason": "sources_incomplete"
+        "pending_reason": "generation_pending",
+        "input_hash": "c3665c3e84fdb3b7451bbdf8410a979fe2a0f667e204df2ca23899fc5707b560",
+        "attempts": 0
       },
       "research": {
         "kind": "research",
@@ -124,7 +126,7 @@
       },
       "editorial_version": "kedma-weekly-v10",
       "editorial_status": "pending",
-      "content_sha256": "5ab2bda8ef3b555d5b139ac103e92db946b3fc56a18c6adad6a94fe63d749ba8"
+      "content_sha256": "2fec80a8471a42eb9aebd0bb08d0909c3026cebce9d850d3b4d376a166172860"
     },
     {
       "schema_version": "aieo_weekly_overview_v1",
