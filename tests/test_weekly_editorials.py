@@ -361,6 +361,32 @@ class WeeklyEditorialTests(unittest.TestCase):
         self.assertEqual(stages.count('weekly_review_shape_repair'), 2)
         self.assertEqual(stages.count('weekly_review_repeat'), 2)
 
+    def test_revision_keeps_plain_language_feedback_during_length_repair(self):
+        from weekly_editorials import revision_budget
+        self.assertIn('Cut at least 51 words', revision_budget('weekly_length: 186 words'))
+        self.assertIn('Expand', revision_budget('weekly_length: 59 words'))
+        stages = []
+        def revise(prompt, **kwargs):
+            stage = kwargs['stage']
+            stages.append(stage)
+            if stage == 'weekly_review':
+                return {**dict.fromkeys(CHECKS, True), 'clear_high_school_language': False,
+                        'revision_note': 'Explain negligence protections.'}
+            if stage == 'weekly_review_repeat':
+                return dict.fromkeys(CHECKS, True)
+            draft = self.call(prompt, **kwargs)
+            if stage == 'weekly_review_repair':
+                draft['paragraphs'][-1][-1]['text'] += ' more' * 150
+            if stage == 'weekly_review_shape_repair':
+                self.assertIn('Cut at least', prompt)
+                payload = json.loads(prompt.split('\n')[-1])
+                self.assertEqual(payload['reviewer_observations'], 'Explain negligence protections.')
+                self.assertEqual(payload['failed_checks'], ['clear_high_school_language'])
+            return draft
+        self.assertEqual(self.generate(call=revise)['editorial_status'], 'ready')
+        self.assertEqual(stages, ['weekly_draft', 'weekly_review', 'weekly_review_repair',
+                                  'weekly_review_shape_repair', 'weekly_review_repeat'] * 2)
+
     def test_revision_shape_repair_cannot_override_failed_independent_review(self):
         stages = []
         def reject(prompt, **kwargs):
