@@ -8964,6 +8964,25 @@
       },
       "output_sha256": "20b786d38a160deeb8cc592c2c1501ffac96f0b4d7244e5a3cef9e20755b15cf",
       "policy": "brief-english-display-v1"
+    },
+    "91a2046872ec59cc399d5167aa74d1ba97a70808404c6d67a530f0d5b45e0d1d": {
+      "english": {
+        "0": "Shanghai International Studies University",
+        "1": "Shanghai International Studies University"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "8c9edb17734730ee3b30aa8b478f4d8c9e43e6ff1b0737b0325c4b052d5ba7e6",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
