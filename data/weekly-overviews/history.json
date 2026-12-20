@@ -3,6 +3,131 @@
   "overviews": [
     {
       "schema_version": "aieo_weekly_overview_v1",
+      "release_id": "2026-W51",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-20",
+      "display_date": "2026-12-20",
+      "path": "week-from-above/2026-w51/index.html",
+      "markets": {
+        "kind": "markets",
+        "eyebrow": "THE WEEK FROM ABOVE",
+        "title": "The weekly news review is being prepared",
+        "deck": "The review will appear when its sources and editorial checks are complete.",
+        "summary": "",
+        "scope_note": "",
+        "word_count": 0,
+        "reading_minutes": 1,
+        "image_path": "assets/weekly-overviews/east-fork-toklat.jpg",
+        "image_alt": "The East Fork of the Toklat River flowing through a wide mountain valley in Denali National Park and Preserve",
+        "image_caption": "East Fork of the Toklat River, Denali National Park and Preserve",
+        "image_credit": "NPS Photo / Tim Rains",
+        "image_source_url": "https://npgallery.nps.gov/AssetDetail/e6ee57ae-3522-4861-8d29-db16ab53d0bb",
+        "image_rights": "Public domain · Full Granting Rights",
+        "entries": [
+          {
+            "code": "CN",
+            "name": "China",
+            "count": 21,
+            "topic": "Work And Skills",
+            "sentence": "China: the discovery stream centred most often on work and skills, including “Sichuan forms AI standards committee and holds center launch ceremony.”",
+            "story": {
+              "headline": "Sichuan forms AI standards committee and holds center launch ceremony",
+              "path": "story/sichuan-forms-ai-standards-committee-holds-launch-ceremony/index.html",
+              "publisher": "Xinhua Net",
+              "source_url": "https://sc.news.cn/20261219/4227670133644168865361d1eef03084/c.html"
+            }
+          },
+          {
+            "code": "US",
+            "name": "United States",
+            "count": 17,
+            "topic": "Rules And Rights",
+            "sentence": "United States: selected reporting leaned toward rules and rights, with “York College Club Hosts Student Discussion on Artificial Intelligence Readiness” as one visible signal.",
+            "story": {
+              "headline": "York College Club Hosts Student Discussion on Artificial Intelligence Readiness",
+              "path": "story/york-college-club-hosts-student-discussion-intelligence-readiness/index.html",
+              "publisher": "York College",
+              "source_url": "https://www.york.cuny.edu/news/york-students-explore-readiness-for-artificial-intelligence"
+            }
+          },
+          {
+            "code": "GB",
+            "name": "United Kingdom",
+            "count": 17,
+            "topic": "Everyday Use",
+            "sentence": "United Kingdom: selected reporting leaned toward everyday use, with “Chris Skinner examines robot children and AI-equipped sex dolls” as one visible signal.",
+            "story": {
+              "headline": "Chris Skinner examines robot children and AI-equipped sex dolls",
+              "path": "story/chris-skinner-examines-robot-children-ai-equipped-sex-dolls/index.html",
+              "publisher": "Chris Skinner's blog",
+              "source_url": "https://thefinanser.com/2026/12/from-artificial-intelligence-to-artificial-intimacy"
+            }
+          },
+          {
+            "code": "FR",
+            "name": "France",
+            "count": 15,
+            "topic": "Business And Investment",
+            "sentence": "France: selected reporting leaned toward business and investment, with “French Catholic observatory weighs AI’s usefulness against risks to people’s freedom…” as one visible signal.",
+            "story": {
+              "headline": "French Catholic observatory weighs AI’s usefulness against risks to people’s freedom to choose",
+              "path": "story/french-catholic-observatory-weighs-ais-usefulness-freedom-choose/index.html",
+              "publisher": "Église catholique en France",
+              "source_url": "https://eglise.catholique.fr/sengager-dans-la-societe-2/innovation-societe-eglise/575738-lintelligence-artificielle-de-quoi-parle-t-on-quallons-nous-en-faire-histoire-usages-et-questions-ethiques"
+            }
+          },
+          {
+            "code": "CA",
+            "name": "Canada",
+            "count": 18,
+            "topic": "Rules And Rights",
+            "sentence": "Canada: selected reporting leaned toward rules and rights, with “OMC | Connecting Businesses Through Generative AI” as one visible signal.",
+            "story": {
+              "headline": "OMC | Connecting Businesses Through Generative AI",
+              "path": "story/omc-connecting-businesses-through-generative-ai/index.html",
+              "publisher": "World Trade Organization",
+              "source_url": "https://www.wto.org/french/tratop_f/dtt_f/aicasestudy/idb_f.htm"
+            }
+          }
+        ],
+        "active_market_count": 5,
+        "editorial_version": "kedma-weekly-v10",
+        "status": "pending",
+        "prose": [],
+        "papers": [],
+        "pending_reason": "sources_incomplete"
+      },
+      "research": {
+        "kind": "research",
+        "eyebrow": "THE RESEARCH COMPASS",
+        "title": "The weekly research review is being prepared",
+        "deck": "The review will appear when its sources and editorial checks are complete.",
+        "summary": "",
+        "scope_note": "",
+        "word_count": 0,
+        "reading_minutes": 1,
+        "image_path": "assets/weekly-overviews/milky-way-yellowstone.jpg",
+        "image_alt": "The Milky Way and stars reflected on a backcountry lake in Yellowstone National Park",
+        "image_caption": "Milky Way reflected over a backcountry lake, Yellowstone National Park",
+        "image_credit": "Neal Herbert / NPS",
+        "image_source_url": "https://npgallery.nps.gov/AssetDetail/2ef91b9f-ad6d-4c60-9a57-d2386724aeb7",
+        "image_rights": "Public domain · Full Granting Rights",
+        "papers": [],
+        "paper_count": 25,
+        "affiliation_verified_count": 20,
+        "editorial_version": "kedma-weekly-v10",
+        "status": "pending",
+        "prose": [],
+        "pending_reason": "generation_pending",
+        "input_hash": "36bddb01a4869483c8bf1446c829acdfcb53280839e18ff7e4d86d6760d55369",
+        "attempts": 0
+      },
+      "editorial_version": "kedma-weekly-v10",
+      "editorial_status": "pending",
+      "content_sha256": "5ab2bda8ef3b555d5b139ac103e92db946b3fc56a18c6adad6a94fe63d749ba8"
+    },
+    {
+      "schema_version": "aieo_weekly_overview_v1",
       "release_id": "2026-W50",
       "period_start": "2026-12-07",
       "period_end": "2026-12-13",
