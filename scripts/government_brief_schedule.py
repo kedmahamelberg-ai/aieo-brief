@@ -51,7 +51,7 @@ def feed_has_changes(state, snapshot):
     return bool((set(records) | set(checked)) - seen)
 
 
-def changed_live_feed(state):
+def read_live_feed():
     request = Request(FEED, headers={"Cache-Control": "no-cache", "User-Agent": "AIEO-Brief-daily-government-sync/1.0"})
     # A transient CDN/server outage must not abort the daily check on its first GET.
     # Retry only reads, with a fixed bound; persistent failures remain visible.
@@ -69,7 +69,27 @@ def changed_live_feed(state):
         sleep(2 ** (attempt + 1))
     if len(payload) > MAX_SNAPSHOT_BYTES:
         raise ValueError("Monitor government snapshot exceeds 25 MB")
-    return feed_has_changes(state, json.loads(payload))
+    return json.loads(payload)
+
+
+def changed_live_feed(state, now=None):
+    """Allow a scheduled Monitor deployment to finish before declaring no changes."""
+    snapshot = read_live_feed()
+    if feed_has_changes(state, snapshot):
+        return True
+    local = (now or datetime.now(AMSTERDAM)).astimezone(AMSTERDAM)
+    cutoff = snapshot.get('latest_source_collection_cutoff')
+    if local.hour in (9, 15) and local.minute < 15 and cutoff:
+        expected = local.replace(minute=0, second=0, microsecond=0)
+        observed = datetime.fromisoformat(cutoff.replace('Z', '+00:00'))
+        if observed.tzinfo is None:
+            raise ValueError('Monitor collection cutoff must include a timezone')
+        if observed < expected:
+            # One read only. Keep the normal verifier and the 16:05 gate intact.
+            print('Monitor still shows the previous collection. Rechecking once in 45 seconds.')
+            sleep(45)
+            return feed_has_changes(state, read_live_feed())
+    return False
 
 def is_due(state, now):
     local = now.astimezone(AMSTERDAM)
@@ -91,7 +111,7 @@ def is_due(state, now):
 def import_due(state, now, check_feed=False):
     if is_due(state, now):
         return True
-    return check_feed and changed_live_feed(state)
+    return check_feed and changed_live_feed(state, now)
 
 def main():
     parser = argparse.ArgumentParser()
