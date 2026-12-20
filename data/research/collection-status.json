@@ -1,7 +1,7 @@
 {
   "schema_version": "aieo_research_inputs_v1",
-  "period_start": "2026-12-13",
-  "period_end": "2026-12-19",
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-20",
   "providers": [
     {
       "source": "arxiv",
@@ -63,12 +63,6 @@
       "institutions": 1
     },
     {
-      "key": "paper:e458b1c6478cc16995807fda",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 2
-    },
-    {
       "key": "paper:ec6dc31e1474fc7b560ac070",
       "status": "cached",
       "source_verified": false,
@@ -124,7 +118,7 @@
     }
   ],
   "recovery": {
-    "recovered": 9,
+    "recovered": 8,
     "unavailable": 1
   }
 }
