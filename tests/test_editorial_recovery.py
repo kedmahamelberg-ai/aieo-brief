@@ -158,6 +158,10 @@ class EditorialRecovery(unittest.TestCase):
         self.assertFalse(items[0]['blocked'])
         self.assertEqual(items[0]['event']['prior_review_feedback'],'Expand the abbreviation.')
         self.assertTrue(all(x['blocked'] for x in items[1:]))
+        seeded=item('scope','source_scope_review_failed')
+        seeded['event']['draft_seed']={'editorial_headline':'Already reviewed'}
+        self.assertEqual(news.recover_reviewed_feedback([seeded],state,Client()),0)
+        self.assertTrue(seeded['blocked'])
 
     def test_repair_selection_preserves_valid_public_summary_across_model_change(self):
         missing='00000000-0000-0000-0000-000000000001'
@@ -330,8 +334,9 @@ class EditorialRecovery(unittest.TestCase):
         with patch.object(engine, 'call_json', return_value=edited) as model, \
              patch.object(engine, 'review_scope', side_effect=[rejection, rejection]) as review:
             with self.assertRaises(engine.EditorialError):
-                engine.write_story({'draft_seed': copy.deepcopy(draft)}, {}, sources, kind='news')
+                engine.write_story({'draft_seed': copy.deepcopy(draft), 'prior_review_feedback': 'Keep the team count.'}, {}, sources, kind='news')
         self.assertEqual(model.call_count, 1)
+        self.assertIn('Keep the team count.', model.call_args.args[0])
         self.assertEqual(review.call_count, 2)
 
     def test_news_removes_only_named_unsupported_paragraph_then_rechecks_all_fields(self):
