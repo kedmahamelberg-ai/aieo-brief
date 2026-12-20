@@ -4226,6 +4226,42 @@
           }
         ]
       }
+    },
+    "017e6693-90fa-4e11-89ea-3bd547e253fc": {
+      "evidence_sha256": [
+        "75bc86aa66d52de1c0a99bde9884d5e263eefd09b62e7bb757fcfbd1ad01e0bd"
+      ],
+      "draft": {
+        "editorial_headline": "Alibaba Cloud leads new AI industry association in Hangzhou",
+        "editorial_deck": "The group brings together 47 founding members, including companies working on chips, speech recognition and self-driving vehicles.",
+        "what_happened": "A new association for the AI industry held its founding meeting in Hangzhou on December 19. Alibaba Cloud will lead the group. Its first council includes 17 organizations involved in areas ranging from computing and research to investment.",
+        "why_it_matters": "Companies lack a common way to decide where AI would be most useful, according to a report presented at the meeting. The report proposes a way to compare possible uses before choosing which projects to support.",
+        "for_humans": "Zhou Wenbiao called on the association to help people develop skills for the AI industry.",
+        "for_ai": "Alibaba Cloud plans to work with other members to put research to use on problems companies face.",
+        "body_paragraphs": [
+          "The group aims to serve technology businesses, especially privately owned firms and small and medium-sized companies. Speakers also asked it to help solve technical problems and offer advice on strategy.",
+          "Alibaba Cloud and the State Information Center’s big data department published the report together. The report says some organizations still use AI only in limited ways."
+        ],
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "阿里云作为产业科协牵头单位"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "首届理事会由17家单位组成"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "当前AI应用存在浅层化、遴选缺少统一标尺等痛点"
+          }
+        ]
+      }
     }
   }
 }
