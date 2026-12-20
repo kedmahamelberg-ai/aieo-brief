@@ -408,6 +408,18 @@ RESEARCH_TERMS = (
 )
 
 
+def revision_budget(error):
+    # Use the same title + prose count as validate_draft. Never truncate a citation.
+    match = re.match(r'weekly_length: (\d+) words', str(error))
+    if not match:
+        return ''
+    count = int(match[1])
+    if count > 180:
+        return (f'Cut at least {count - 135} words to reach 135 or fewer. '
+                'Rebuild around the linked claims and their limits. Remove background and repeated conclusions. ')
+    return 'Expand to 105 to 135 words using the supplied methods and limits only. '
+
+
 def create_section(kind, selected, pictures, base, call, recent_style=None, owner_seed=None):
     recent_style = recent_style or {'openings': [], 'titles': [], 'question_used_last_week': False}
     # Long opaque database keys are easy for the writer to omit or mistype.
@@ -442,6 +454,8 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
         'Use one idea per sentence. Explain each technical term in ordinary words or leave it out. '
         + ('Budget about 18 words per news source and 30 for the title and transitions. '
            if kind == 'markets' else
+           'Spend up to 10 words on the title, 45 per study and 30 on the connection. '
+           'Count linked text and surrounding prose together. '
            'For each study say what people tested, what happened and where the result may not apply. '
            'Explain what a score means before comparing results. ')
         + 'Use normal, natural punctuation, but no markup or raw URL. '
@@ -460,6 +474,8 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
         'Do not attach a source key to a neighboring passage about another source. '
         'Spaces between parts will be inserted. Order the sources to make the narrative flow. '
         + ('Use one different news development from each of the five assigned discovery markets. '
+           'Explain legal terms by saying who could be held responsible, for what and under which conditions. '
+           'Keep proposed changes distinct from existing law. '
            'Keep each source passage to one concise sentence or clause. '
            'Do not treat discovery market as a claim about where an event happened, and do not generalize '
            'five stories into a national trend. ' if kind == 'markets' else
@@ -506,7 +522,7 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
             if owner_seed is not None:
                 raise
             draft = call(
-                'Correct this draft without adding facts. The validation failure was '
+                revision_budget(error) + 'Correct this draft without adding facts. The validation failure was '
                 + str(error) + '. Every part must contain exactly a nonempty text string '
                 'and a source_key string. Use an empty source_key for unlinked text. '
                 'Use no contractions anywhere in the title, prose, or artwork reason. '
@@ -557,7 +573,7 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
         draft = call(
             'Revise this weekly draft to address these failed editorial checks: '
             + ', '.join(failed) + '. '
-            + ('Rewrite for a teenager. Replace jargon with everyday verbs and split long sentences. '
+            + ('Rewrite each flagged phrase in context. Replace the jargon itself with who acts and what happens. Keep legal conditions and uncertainty. Check linked text too. '
                if 'clear_high_school_language' in failed else '')
             + 'Keep every source key exactly once and stay strictly '
             'within the supplied evidence. Preserve study limits and attribution. '
@@ -576,14 +592,15 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
             # repair, within the same deadline and spending cap, then check it
             # independently again. A repair never supplies its own verdict.
             draft = call(
-                'Keep title and prose to 105 to 135 words. Cut repetition, never citations. The validation failure was '
+                revision_budget(error) + 'Keep title and prose to 105 to 135 words. Cut repetition, never citations. The validation failure was '
                 + str(error) + '. Include every supplied source key exactly once on the '
                 'passage supported by that source. Keep all study limitations and attribution. '
                 'Return two to four paragraphs of nonempty text/source_key parts, the same '
                 'draft schema, supported numbers and an eligible artwork marker.\n'
                 + json.dumps({'requirements': brief, 'sources': source_payload,
                               'artworks': picture_payload, 'recent_style': recent_style,
-                              'draft': draft}, ensure_ascii=False),
+                              'draft': draft, 'reviewer_observations': note,
+                              'failed_checks': failed}, ensure_ascii=False),
                 schema=DRAFT_SCHEMA, deadline=deadline, stage='weekly_review_shape_repair')
             validate_draft(draft, model_selected, model_pictures, recent_openings, recent_titles,
                            enforce_style=True, questions_allowed=questions_allowed)
