@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-19T22:23:09.960782+00:00",
-  "last_checked_at": "2026-12-19T22:23:29.646501+00:00",
+  "monitor_as_of": "2026-12-20T08:00:00+00:00",
+  "last_checked_at": "2026-12-20T08:23:25.544838+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6909,6 +6909,32 @@
       "ai_announcement_evidence_quote": "Forced Google to pay a record $1 billion FTC settlement — the largest children’s online privacy penalty in history — for turning on its Gemini AI chatbot for kids without parental consent.",
       "body_paragraphs": [],
       "input_fingerprint": "9f13107b73f729e447239b711e6d5808fc6932040c20126b65ad12df5fc5a8f9"
+    },
+    "8eefdb2daffe392001dd": {
+      "id": "8eefdb2daffe392001dd",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/20/content_WS6b27347ec6d00ca5f9a0f0e2.html",
+      "date": "2026-12-20",
+      "headline": "Wang Yi proposed WAICO support to help member countries address AI risks.",
+      "page_headline": "Wang Yi proposed WAICO support to help member countries address AI risks.",
+      "summary": "At a Shanghai plenary, WAICO adopted internal rules, appointed its first secretary-general and discussed 2027 priorities. Wang Yi urged cooperation on AI opportunities and risks, outlining China’s support for member countries’ AI development, training and safety.",
+      "ai_announcement_evidence_quote": "",
+      "body_paragraphs": [],
+      "input_fingerprint": "dc1cd16d2e97458a77c8d5ea915f9289265f02150dac69434965608f6011e1c4"
+    },
+    "bf31c33eded162c1d31f": {
+      "id": "bf31c33eded162c1d31f",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/20/content_WS6b27343ec6d00ca5f9a0f0e0.html",
+      "date": "2026-12-20",
+      "headline": "China and Kenya Pledge to Make AI Cooperation a Model of China-Africa Partnership",
+      "page_headline": "China and Kenya Pledge to Make AI Cooperation a Model of China-Africa Partnership",
+      "summary": "China’s Wang Yi said China is willing to work with Kenya, a founding member of WAICO, to make bilateral AI cooperation a model of China-Africa cooperation.",
+      "ai_announcement_evidence_quote": "Wang, also a member of the Political Bureau of the Communist Party of China Central Committee, said that China appreciates Kenya for taking the lead in joining WAICO, and is willing to work with Kenya to make bilateral cooperation in artificial intelligence (AI) a model of China-Africa cooperation.",
+      "body_paragraphs": [],
+      "input_fingerprint": "bf5fb139e7db22649bf07d9b6669c9d49c4104726ad64e6409a4715be0ae2899"
     }
   },
   "checked": {
@@ -7440,7 +7466,9 @@
     "13b40b2687baf69fd4ba": "f1456b154a716bc0777e0706bc9dacef454e23105655024c9ce1f6f789eb91d9",
     "9e26df4e62f3e2248ea6": "436c64621ea23c8b6390a00e4dadda5487a852c2a5ff5a72c536bc3bdf1c2c35",
     "d1537f25ce58bf6aaeeb": "919e3382ac333d182936c84c3d0e891d02d0d86ea40008005c156aabcac2647d",
-    "4eba64e9a3173af07d23": "9f13107b73f729e447239b711e6d5808fc6932040c20126b65ad12df5fc5a8f9"
+    "4eba64e9a3173af07d23": "9f13107b73f729e447239b711e6d5808fc6932040c20126b65ad12df5fc5a8f9",
+    "8eefdb2daffe392001dd": "dc1cd16d2e97458a77c8d5ea915f9289265f02150dac69434965608f6011e1c4",
+    "bf31c33eded162c1d31f": "bf5fb139e7db22649bf07d9b6669c9d49c4104726ad64e6409a4715be0ae2899"
   },
   "retry": {},
   "pending": 0,
