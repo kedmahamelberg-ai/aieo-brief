@@ -9,6 +9,26 @@ from check_saved_news import newly_available, publication_busy, POLICY, governme
 
 
 class SavedNews(unittest.TestCase):
+    def test_exact_reviewed_boxes_only_and_no_replay(self):
+        from check_saved_news import reviewed_box_updates, attempted_checkpoint
+        old = dict(event_id='a', key='event:a', edition='w', has_editorial=True,
+                   body_paragraphs=['text'], sources=[{'url':'original'}],
+                   for_humans='old', for_ai='context')
+        new = dict(old, for_humans='new')
+        review = dict(key='event:a', source_urls=['original'],
+                      before=dict(for_humans='old', for_ai='context'),
+                      after=dict(for_humans='new', for_ai='context'))
+        def due(row):
+            return reviewed_box_updates([new], dict(release_id='w', stories=[row]), [review])
+        self.assertEqual(due(old), ['a'])
+        for row in [new, dict(old, for_ai='edited'), dict(old, edition='v'),
+                    dict(old, sources=[]), dict(old, has_editorial=False)]:
+            self.assertEqual(due(row), [])
+        run = dict(head_sha='rev', name='Publish Saved News Checkpoints',
+                   status='completed', jobs_url='jobs')
+        self.assertTrue(attempted_checkpoint([run], lambda _: [dict(name='publish / build', conclusion='failure')], 'rev'))
+        self.assertFalse(attempted_checkpoint([run], lambda _: [dict(name='publish', conclusion='skipped')], 'rev'))
+
     @patch('check_saved_news.changed_live_feed', return_value=False)
     def test_saved_import_survives_failed_publish(self, changed):
         session = Mock()
