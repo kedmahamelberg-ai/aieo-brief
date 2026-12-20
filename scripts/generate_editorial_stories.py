@@ -167,6 +167,9 @@ def recover_reviewed_feedback(items,state,client):
     proofs={row['input_sha256']:row.get('proof') or {} for row in rows}
     recovered=0
     for item in eligible:
+        # A supplied draft already received its permitted wording edit in write_story.
+        # Replaying it ignores writer feedback and repeats the identical rejected input.
+        if isinstance(item.get('event',{}).get('draft_seed'),dict):continue
         proof=proofs.get(item['fp'],{})
         diagnostic=proof.get('diagnostic') or {}
         feedback=proof.get('private_retry_feedback')
