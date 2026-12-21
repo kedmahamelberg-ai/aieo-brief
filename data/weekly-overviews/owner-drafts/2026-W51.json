@@ -1,0 +1,92 @@
+{
+  "release_id": "2026-W51",
+  "market_keys": {
+    "US": "event:6a6325c9-bd55-491c-b894-eba4636ffa1e",
+    "CA": "event:cb2ea035-391d-471f-b0f4-bf665384ce69",
+    "CN": "event:fa3cecdd-a7f0-4ac9-b203-38b789ddfcf9",
+    "FR": "event:c9967784-0ca9-4dca-aef7-238dd0a61558",
+    "GB": "event:71904857-f1e9-4dbe-8fbe-37a55324664a"
+  },
+  "paper_keys": [
+    "paper:ea250e366fb20dd6dcc5b9c5",
+    "paper:e237a5776785d3f67307ae77"
+  ],
+  "markets": {
+    "title": "If AI answers first, who gets the practice?",
+    "paragraphs": [
+      [
+        {
+          "text": "A second opinion is useful. First you need a chance to form your own.",
+          "source_key": ""
+        },
+        {
+          "text": "Harvard Medical School describes a proposal for trainees to assess what they see in digestive tract exams before consulting artificial intelligence (AI).",
+          "source_key": "event:cb2ea035-391d-471f-b0f4-bf665384ce69"
+        }
+      ],
+      [
+        {
+          "text": "Georgetown University plans some assignments that students will do without technology.",
+          "source_key": "event:6a6325c9-bd55-491c-b894-eba4636ffa1e"
+        },
+        {
+          "text": "In England, a Medly AI researcher proposes trials of AI marking for homework, with teachers free to change the marks.",
+          "source_key": "event:71904857-f1e9-4dbe-8fbe-37a55324664a"
+        }
+      ],
+      [
+        {
+          "text": "At work, the question becomes whose judgment shapes the result.",
+          "source_key": ""
+        },
+        {
+          "text": "A Caixin opinion piece calls for pairing AI with the experience of people in China’s factories.",
+          "source_key": "event:fa3cecdd-a7f0-4ac9-b203-38b789ddfcf9"
+        },
+        {
+          "text": "France’s Ministry of Culture has designed forms that let arts grant applicants explain how and why they use AI.",
+          "source_key": "event:c9967784-0ca9-4dca-aef7-238dd0a61558"
+        }
+      ],
+      [
+        {
+          "text": "There is a difference between making a choice and signing off on one.",
+          "source_key": ""
+        }
+      ]
+    ],
+    "image_key": "culture:58eb5648d8fac223126fd7a1",
+    "image_reason": "The boatbuilder brings to mind the judgment that comes from practising a craft."
+  },
+  "research": {
+    "title": "Which moment should a robot remember?",
+    "paragraphs": [
+      [
+        {
+          "text": "Imagine losing your keys. A replay of your whole day would take hours to watch. You want the moment you put them down.",
+          "source_key": ""
+        }
+      ],
+      [
+        {
+          "text": "In seven simulated tasks, robots received instructions after events unfolded. Selecting details helped them put events in order and connect facts. The full history worked for simpler tasks like locating objects. The authors call for tests in a wider range of real settings.",
+          "source_key": "paper:e237a5776785d3f67307ae77"
+        }
+      ],
+      [
+        {
+          "text": "Another team traced simulated failures back to the step that went wrong. Successful retries became training examples. On a real robot arm, the system succeeded in 17 of 25 trials. The training itself remains difficult to run on real robots.",
+          "source_key": "paper:ea250e366fb20dd6dcc5b9c5"
+        }
+      ],
+      [
+        {
+          "text": "Both studies are preprints and may change. One looks for a clue. The other looks for a place to try again.",
+          "source_key": ""
+        }
+      ]
+    ],
+    "image_key": "culture:a82bf76e81555fac970298fd",
+    "image_reason": "A staircase gives us a way to picture a robot retracing its steps to find the one that mattered."
+  }
+}
