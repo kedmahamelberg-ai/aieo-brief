@@ -28,6 +28,16 @@ class NewsReading(unittest.TestCase):
         self.assertIn('keep each count with its source, qualifier and group', prompt)
         self.assertIn('More than 300 people attended', prompt)
 
+    def test_review_keeps_the_population_and_middle_value(self):
+        draft, sources = fixture()
+        sources[0]['evidence'] += ' Out of eleven journals, nine formed the group with a median of 244 days.'
+        with patch.object(engine, 'call_json', return_value=accepted_review()) as model:
+            engine.review_scope(draft, sources, news=True)
+        prompt = model.call_args.args[0]
+        self.assertIn('Keep each statistic with the group it describes', prompt)
+        self.assertIn('describe the middle value in order', prompt)
+        self.assertIn('nine formed the group', prompt)
+
     def test_box_verdict_placeholders_and_source_bound_context(self):
         for text in ('Human outcome: none is stated; context.',
                      'Change to AI tools or their use: none is stated; context.'):

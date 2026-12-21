@@ -4299,6 +4299,47 @@
           }
         ]
       }
+    },
+    "5c107bb2-954d-4139-a349-4f24d6790328": {
+      "evidence_sha256": [
+        "2858195eb4269663f39bf0df59a171561670258130f783714619a8f01f1f9868"
+      ],
+      "draft": {
+        "editorial_headline": "Journal delays can leave AI research out of date, professor warns",
+        "editorial_deck": "The journal Futures reported six days to a first decision and 282 days to acceptance.",
+        "what_happened": "University of Ferrara professor Claudio Nastruzzi compared the time from submission to acceptance at 11 journals. He focused on nine journals ranked in the top quarter of their fields. When he put those nine times in order, the fifth was 244 days.",
+        "why_it_matters": "An AI company can replace a model while a paper about it is still under review. Nastruzzi argues that readers may then struggle to repeat the experiment on the same model.",
+        "body_paragraphs": [
+          "The nine journals reported times ranging from 105 to 282 days. Nastruzzi included two faster journals for comparison but left them out of the calculation.",
+          "A first decision can mean that an editor rejected a paper or sent it to other researchers for review. Nastruzzi wants journals to report how long each step takes and to post accepted papers immediately."
+        ],
+        "for_humans": "Researchers could learn how an AI model performed only after the company has replaced it.",
+        "for_ai": "RELX, which owns the publisher Elsevier, says AI helps it develop and launch products faster.",
+        "claim_status": "opinion",
+        "limitation": "Nastruzzi chose the 11 journals to examine delays, so the figures describe this sample alone.",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "The final article can end up documenting a system that no longer exists in the form originally tested."
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "Futures reports six days and 282 days respectively."
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "Across the nine Q1 journals, the median time from submission to acceptance was 244 days"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "the contemporary model can be renamed, updated or replaced."
+          }
+        ]
+      }
     }
   }
 }
