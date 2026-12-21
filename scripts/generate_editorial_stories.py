@@ -71,6 +71,26 @@ def reviewed_first_article_seed(seed, latest, sources):
                 and [item.get("quality", {}).get("body_sha256") for item in sources]
                     == seed.get("evidence_sha256"))
 
+def reviewed_article_only(sources,seed):
+    """Match the corrected Observatory extraction while a legacy snapshot is retained."""
+    sidebar=seed.get('reviewed_sidebar')
+    if not sidebar or len(sources)!=1:
+        return sources
+    source=sources[0]
+    if (source['source_url']!=sidebar['source_url']
+            or source['quality']['body_sha256']!=sidebar['original_sha256']):
+        return sources
+    text=source['evidence']
+    start,end=sidebar['start'],sidebar['end']
+    if not 0<start<end<len(text) or not text[start:end].startswith('À lire aussi'):
+        return sources
+    cleaned=text[:start]+text[end:]
+    quality=assess_body({'body_text':cleaned,'content_basis':'full_source'})
+    if not quality['usable_complete_body'] or [quality['body_sha256']]!=seed.get('evidence_sha256'):
+        return sources
+    return [{**source,'evidence':cleaned,'quality':quality}]
+
+
 def candidates(release,sym,maps,force=False):
     stories,readiness,evidence,versions=maps;axis={r['event_id']:r for r in sym['evidence']};selected=[]
     approved=corrections(ROOT)
@@ -133,6 +153,8 @@ def candidates(release,sym,maps,force=False):
                                 'evidence':body,'source_url':supplement['source_url'],'quality':quality})
         if not sources or not relation['axes'].get('evidence_complete'):counts['source_not_ready']+=1;continue
         seed=seeds.get(eid,{})
+        if not latest and seed.get('reviewed_sidebar'):
+            sources=reviewed_article_only(sources,seed)
         if seed and [s.get('quality',{}).get('body_sha256') for s in sources]==seed.get('evidence_sha256'):
             event={**event,'draft_seed':seed['draft']}
         fp=fingerprint(event,relation['axes'],sources)

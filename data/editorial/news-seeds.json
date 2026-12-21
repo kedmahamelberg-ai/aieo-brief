@@ -4628,6 +4628,48 @@
           }
         ]
       }
+    },
+    "7f22f14e-e8f3-447b-b59b-b9318b0998ce": {
+      "evidence_sha256": [
+        "70073c61ee8bf9836a6e683f8ef0925f920144022fa2c4c369213f5cf9c31ff4"
+      ],
+      "draft": {
+        "editorial_headline": "Carney calls for a global council to manage AI risks",
+        "editorial_deck": "Canada’s prime minister wants countries to share warnings about the most advanced AI models.",
+        "what_happened": "Canadian Prime Minister Mark Carney said artificial intelligence could threaten humanity’s survival. He argued that countries can manage the risk and called for a global AI safety council.",
+        "why_it_matters": "Carney wants to borrow an approach from finance. The international body he cited monitors the financial system and recommends how countries should respond.",
+        "body_paragraphs": [
+          "Carney said Canada takes warnings from AI researchers Geoffrey Hinton and Yoshua Bengio seriously. Canada’s AI minister, Evan Solomon, called for urgent action but left open whether the council would go ahead.",
+          "In November, Canada joined four other countries and leaders of AI companies in signing a declaration. They agreed to work on common ways to assess risks, share information and raise the alarm early."
+        ],
+        "for_humans": "Carney says governments can manage risks that researchers warn could threaten human survival.",
+        "for_ai": "Leaders of OpenAI, Microsoft, Anthropic and Cohere joined the call for common ways to assess risks from advanced models.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "M. Carney milite à l’échelle internationale en faveur de la création d’un conseil mondial de sécurité de l’IA."
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "représentait un risque existentiel pour l’humanité, mais qu’il était possible de gérer ce risque."
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "Celui-ci s’inspirerait du Conseil de stabilité financière"
+          }
+        ]
+      },
+      "reviewed_sidebar": {
+        "original_sha256": "cd50e01983f38169746442ba766f40571de23233f3e5585f51e1dc02107ae93a",
+        "source_url": "https://www.ledevoir.com/economie/techno/1032488/ottawa-rend-disponibles-tous-canadiens-formations-ia",
+        "start": 3036,
+        "end": 3328
+      }
     }
   }
 }
