@@ -9003,6 +9003,26 @@
       },
       "output_sha256": "a98f71b3f71bb368247f03b1f3ff5ced8980bf34fd2743b77e41be481fa16066",
       "policy": "brief-english-display-v1"
+    },
+    "6f3be60e6a4e09db28005d5d48354d97005ec135b363a8085089a1d52cfbf64d": {
+      "english": {
+        "0": "Optimal Sequential Calibration",
+        "1": "Optimal Sequential Calibration",
+        "2": "Optimal Sequential Calibration"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "472b13d3db793a1b5d9e8dd9d2e7b7048730cdb7b49d316fc2816cc688e6f5ed",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
