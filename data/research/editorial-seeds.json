@@ -837,18 +837,18 @@
     "paper_text_sha256": "13bec36c474b7f70010281b3254215aba48315a24aac634ecc5c330534cfcdfd",
     "support_catalog_sha256": "244f60832fbdfc6d5b0e2f3c3e640a255403c6bf66a32c662e01804fd6424354",
     "draft": {
-      "editorial_headline": "Sleep study authors correct how much data they kept",
-      "editorial_deck": "A correction to a study of a garment that tracks sleep also fixes a mix-up between two breathing labels.",
-      "what_happened": "The team that studied a smart garment for tracking sleep says it kept about 90% of the data after processing. The original paper reported about 80%. The researchers also corrected a chart that mixed up breathing through the nose and mouth.",
-      "why_it_matters": "Anyone comparing the two breathing patterns should use the updated chart. In the original version, each pattern had the other’s label.",
+      "editorial_headline": "Sleep study authors correct the share of data they kept",
+      "editorial_deck": "The correction also fixes two labels in a chart about breathing.",
+      "what_happened": "The researchers who studied a garment for tracking sleep corrected their description of how much data they used. They kept about 90% after processing. Their original account said about 80%.",
+      "why_it_matters": "In a chart comparing breathing patterns, the authors had swapped the labels for breathing through the nose and breathing through the mouth.",
+      "limitation": "The authors say the errors did not change their findings or conclusions.",
+      "body_paragraphs": [
+        "The team excluded 10% of the data. In those cases, a participant had yet to fall asleep or the researchers were unsure how to classify the person’s sleep.",
+        "The correction includes a new version of a table comparing the garment with other sleep monitors. The reference numbers in its column headings had shifted during editing."
+      ],
       "for_humans": "",
       "for_ai": "",
       "claim_status": "study",
-      "limitation": "The authors say the corrections leave the study’s findings and conclusions unchanged.",
-      "body_paragraphs": [
-        "The researchers excluded 10% of the data. In those cases, the participant was still awake or the team could not tell which stage of sleep to assign.",
-        "The paper also compares the garment with other devices that track sleep. During editing, reference numbers shifted in the table headings. The updated table points readers to the correct studies."
-      ],
       "support": [
         {
           "field": "editorial_headline",
@@ -861,16 +861,105 @@
           "quote_id": 6
         },
         {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote_id": 9
+        },
+        {
           "field": "what_happened",
           "source_number": 1,
           "quote_id": 7
+        }
+      ]
+    },
+    "supersedes_rejected_fingerprint": "ca4580bf327b6937647fa262685a7990eb288b1a3cf4cf3e63c24b8e8291fca6"
+  },
+  "paper:9df2cc838f0c6e7696990707": {
+    "metadata_sha256": "9b1fe1d1d81f9f24a56bc259d5c6088c54c7d1941383d3b74de41c8765420ac7",
+    "paper_text_sha256": "37d9ff9da35bda35e4463a486ef638ae62a5c28eddeabce867d3bf986af9ee10",
+    "support_catalog_sha256": "22c45e5b6ddffff4a18091ba1016d8c25b2c35420eefd194c1bd38827df3a0c1",
+    "draft": {
+      "editorial_headline": "A forecasting method can pick between just two probabilities each round",
+      "editorial_deck": "When a forecaster gives the same chance many times, how often does the event actually happen?",
+      "what_happened": "Georgy Noarov studied repeated forecasts for events with two possible outcomes. He proved that a method choosing at random between at most two probabilities each round can match the best possible rate at which total error grows in the worst case.",
+      "why_it_matters": "The method can keep making predictions without a fixed stopping point. It also works without knowing the exact rate it aims to match.",
+      "limitation": "This preprint gives a mathematical proof for events with two possible outcomes.",
+      "body_paragraphs": [
+        "The study groups predictions that give exactly the same probability. For each group, it compares that prediction with how often the event occurred. Larger groups count more toward the total error.",
+        "Noarov compared two cases. In one, an opponent can react to earlier forecasts. In the other, the opponent sets the challenge in advance. The worst-case error grows at the same rate in both, up to smaller factors."
+      ],
+      "for_humans": "",
+      "for_ai": "",
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote_id": 2
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 0
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote_id": 0
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 4
+        }
+      ]
+    },
+    "supersedes_rejected_fingerprint": "2178beb7c3527cae8f42e25b753f1ab1d17fd6ab8b22ac6d5c20d37ea938bed3",
+    "verified_arxiv_id": "2612.31356v1",
+    "original_headline": "Optimal Sequential Calibration"
+  },
+  "paper:88b867e8a025b421a67b5657": {
+    "metadata_sha256": "d889fc17e8d01bc73db84e6929cb67f6a2c1f75ddd6a268d9d46c951e46f2390",
+    "paper_text_sha256": "46691a6c9a8a768146b00e3a5dcd46186d2fb4775664d90652310da0a7b38710",
+    "support_catalog_sha256": "2fb002d06d2895514c3862c57c55e515b6dde95d95fbdb94ff359fbb765ea365",
+    "draft": {
+      "editorial_headline": "The same review rule missed very different shares of word errors",
+      "editorial_deck": "Software that reads documents can give a wrong word a high confidence score.",
+      "what_happened": "Researchers tested five systems that read documents. They asked what would happen if people checked only words with scores below 0.95. For one system, this rule would miss 16.82% of observed word errors. For another, it would miss 96.05%.",
+      "why_it_matters": "The amount of work would also differ. The rule would flag 36.17% of the first system’s scored words and 0.19% of the second system’s scored words.",
+      "limitation": "The preprint warns that mistakes in the reference text or in matching words can affect the results.",
+      "body_paragraphs": [
+        "The team used 300 PDF files containing 644 pages. To check a word, the researchers compared it with the corresponding word in a reference text.",
+        "The researchers recommend checking two things when choosing a score for review. How much text would people need to read, and how many errors would still get through?"
+      ],
+      "for_humans": "",
+      "for_ai": "",
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote_id": 8
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 8
         },
         {
           "field": "why_it_matters",
           "source_number": 1,
           "quote_id": 9
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 9
         }
       ]
-    }
+    },
+    "supersedes_rejected_fingerprint": "7c7d0e8c4ee528bc0c305c4563f441fe71eb1cd7ebe6e50173f2a92420a53fab",
+    "verified_arxiv_id": "2612.31361v1",
+    "original_headline": "CaRP: Confidence and Reliability in Parsing"
   }
 }
