@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-21T08:22:26.942999+00:00",
-  "last_checked_at": "2026-12-21T08:23:36.852462+00:00",
+  "monitor_as_of": "2026-12-21T14:00:00+00:00",
+  "last_checked_at": "2026-12-21T14:23:28.379213+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6948,6 +6948,32 @@
       "ai_announcement_evidence_quote": "Strengthening federal cyber defences: Further enhancing the security of Government of Canada networks and digital services through advanced threat detection, stronger security controls, AI-enabled tools to identify vulnerabilities and respond to threats, secure-by-design technologies and modernized cryptographic protections.",
       "body_paragraphs": [],
       "input_fingerprint": "5d06de6a8abb1274c948df3ea62ce3cd44b4d304920f20b8a5f59cce236424be"
+    },
+    "6f65bf6129f7d744a691": {
+      "id": "6f65bf6129f7d744a691",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "url": "https://www.gov.uk/government/news/new-industry-and-lower-bills-for-communities-in-wales-through-ten-year-plan-for-britain",
+      "date": "2026-12-21",
+      "headline": "UK plan backs Welsh AI clusters and prioritises investment in British AI hardware",
+      "page_headline": "UK plan backs Welsh AI clusters and prioritises investment in British AI hardware",
+      "summary": "The government’s Wales plan says Welsh AI clusters will make chips and core components, with public finance, private investment and procurement supporting the sector. It will prioritise British AI hardware investment at the next Spending Review.",
+      "ai_announcement_evidence_quote": "The North Wales AI Growth Zone is being developed alongside investment in the UK’s first small modular nuclear reactors on Anglesey, which is backed by £2.6 billion of UK Government investment.",
+      "body_paragraphs": [],
+      "input_fingerprint": "63e8f05836e4bd54f55eb2816ce96df7dc390cc5e1b74ad85de29166f6a3103a"
+    },
+    "6b7954ffc5f773541415": {
+      "id": "6b7954ffc5f773541415",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/olzhas-bektenov-zhogary-gylymi-tehnikalyk-komissiyanyn-otyrysyn-otkizdi-2027-2029-zhyldarga-arnalgan-basym-gylymi-zertteu-bagyttary-bekitildi-32240",
+      "date": "2026-12-21",
+      "headline": "Kazakhstan plans AI-assisted crop research and clinical tools under new science assignments",
+      "page_headline": "Kazakhstan plans AI-assisted crop research and clinical tools under new science assignments",
+      "summary": "At a commission meeting chaired by Prime Minister Olzhas Bektenov, Kazakhstan approved 66 science assignments, including plans to use AI in developing grain varieties and in cancer detection and cardiovascular clinical decision support.",
+      "ai_announcement_evidence_quote": "Plans include developing 26 new varieties and hybrids of grain crops using biotechnology and artificial intelligence, as well as designing an agrotechnology hub model that brings together science, education, and production.",
+      "body_paragraphs": [],
+      "input_fingerprint": "170f66b52de8e162409e6563a8083ccfa96bd6649ebf5dcd60bd231b1cc8070b"
     }
   },
   "checked": {
@@ -7482,7 +7508,9 @@
     "4eba64e9a3173af07d23": "9f13107b73f729e447239b711e6d5808fc6932040c20126b65ad12df5fc5a8f9",
     "8eefdb2daffe392001dd": "dc1cd16d2e97458a77c8d5ea915f9289265f02150dac69434965608f6011e1c4",
     "bf31c33eded162c1d31f": "84b5649ae7f21cda7145663a97da8380a814bc92cedc7e3aa0cf8b561b37e69c",
-    "311670d372a24205dda9": "5d06de6a8abb1274c948df3ea62ce3cd44b4d304920f20b8a5f59cce236424be"
+    "311670d372a24205dda9": "5d06de6a8abb1274c948df3ea62ce3cd44b4d304920f20b8a5f59cce236424be",
+    "6f65bf6129f7d744a691": "63e8f05836e4bd54f55eb2816ce96df7dc390cc5e1b74ad85de29166f6a3103a",
+    "6b7954ffc5f773541415": "170f66b52de8e162409e6563a8083ccfa96bd6649ebf5dcd60bd231b1cc8070b"
   },
   "retry": {},
   "pending": 0,
