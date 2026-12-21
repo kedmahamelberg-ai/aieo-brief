@@ -1,7 +1,7 @@
 {
   "schema_version": "aieo_research_inputs_v1",
-  "period_start": "2026-12-14",
-  "period_end": "2026-12-20",
+  "period_start": "2026-12-15",
+  "period_end": "2026-12-21",
   "providers": [
     {
       "source": "arxiv",
@@ -21,38 +21,38 @@
   ],
   "affiliation_enrichment": [
     {
-      "key": "paper:6584a950b6ee5e42d28a935e",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 3
-    },
-    {
-      "key": "paper:1725ebfa5b97492df76c0447",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 4
-    },
-    {
-      "key": "paper:b42675343df73f0998372fe4",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 2
-    },
-    {
-      "key": "paper:c3be9e8c5a3071c7ac216a03",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 2
-    },
-    {
-      "key": "paper:84ea2ca7aab780e433db209f",
-      "status": "primary_paper",
+      "key": "paper:88b867e8a025b421a67b5657",
+      "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 1
     },
     {
-      "key": "paper:d3869c541622e4433defbac6",
-      "status": "source_reviewed",
+      "key": "paper:88cc229239c592b624f34589",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 2
+    },
+    {
+      "key": "paper:9df2cc838f0c6e7696990707",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 1
+    },
+    {
+      "key": "paper:30c0a3ca14954dd0dd42eee3",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 6
+    },
+    {
+      "key": "paper:ea250e366fb20dd6dcc5b9c5",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 1
+    },
+    {
+      "key": "paper:ef351ada3a89905b341f0b8c",
+      "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 2
     },
