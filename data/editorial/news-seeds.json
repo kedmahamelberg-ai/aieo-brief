@@ -4196,15 +4196,14 @@
         "c87cae40fdb88185f26f7b5dbccb7b88edf453ea623e3a71fbba16bb95330267"
       ],
       "draft": {
-        "editorial_headline": "Anhui AI contest attracts 631 teams, with 24 reaching the final",
-        "editorial_deck": "Hefei hosted the national final and an awards ceremony for a series of three competitions on December 18 and 19.",
-        "what_happened": "The national contest for uses of artificial intelligence (AI) drew 631 teams from China and abroad. It offered eight tracks across seven cities. Of those teams, 24 reached the final.",
-        "why_it_matters": "Each competition served a different purpose. One sought new talent, another helped researchers test ideas and a third brought teams face to face with potential investors.",
-        "for_humans": "The business competition arranged meetings for teams with investors and representatives of industrial parks.",
-        "for_ai": "The University of Science and Technology of China made an AI research tool available to researchers worldwide.",
+        "editorial_headline": "Anhui hosts the final of a national AI contest",
+        "editorial_deck": "Teams from China and abroad competed in eight categories.",
+        "what_happened": "Anhui hosted the final of a national competition for new uses of artificial intelligence (AI). Of the 631 teams that entered, 24 reached the final in Hefei.",
+        "why_it_matters": "Anhui held three contests with different goals. The national contest aimed to attract talent. A separate business contest brought teams together with investors.",
+        "for_humans": "Teams in the business contest met investors and representatives of industrial parks.",
+        "for_ai": "",
         "body_paragraphs": [
-          "The University of Science and Technology of China ran the research competition. It awarded prizes to 19 teams and helped launch six science and technology projects.",
-          "In the separate business competition, 12 teams won awards. Anhui’s science and technology department helped organize the contest."
+          "Organizers held events in seven cities, including Wuhu, Hefei and Bozhou. The national contest awarded one first prize, three second prizes and six third prizes."
         ],
         "claim_status": "reporting",
         "limitation": "",
@@ -4232,15 +4231,14 @@
         "75bc86aa66d52de1c0a99bde9884d5e263eefd09b62e7bb757fcfbd1ad01e0bd"
       ],
       "draft": {
-        "editorial_headline": "Alibaba Cloud leads new AI industry association in Hangzhou",
-        "editorial_deck": "The first 47 members work in fields including chips, speech recognition and self-driving vehicles.",
-        "what_happened": "An association for the artificial intelligence (AI) industry held its first meeting in Hangzhou on December 19. Alibaba Cloud leads the group. Its first council includes 17 organizations.",
-        "why_it_matters": "The report proposes a way to compare possible uses of AI so companies can decide which projects deserve support.",
-        "for_humans": "Zhou Wenbiao called on the association to help people develop skills for the AI industry.",
-        "for_ai": "Alibaba Cloud plans to work with other members to put research to use on problems companies face.",
+        "editorial_headline": "Alibaba Cloud leads a new AI association in Hangzhou",
+        "editorial_deck": "The group brings together 47 founding members.",
+        "what_happened": "A new artificial intelligence (AI) industry association held its first meeting in Hangzhou on December 19. Alibaba Cloud leads the group. A total of 17 organizations make up its first council.",
+        "why_it_matters": "Alibaba Cloud plans to work with members to put research into practice. One issue raised at the meeting was how to choose between different uses of AI.",
+        "for_humans": "Zhou Wenbiao called for the association to train people for work in the industry.",
+        "for_ai": "Alibaba Cloud plans to work with members on problems companies face.",
         "body_paragraphs": [
-          "The association will focus on technology companies, especially private firms and small and medium-sized businesses. Zhou Wenbiao urged the group to help solve technical problems and offer advice on strategy.",
-          "The report presented at the meeting identifies two problems. Some uses of AI remain limited, and companies lack a common way to choose among possible projects."
+          "Members include organizations that work on chips, speech recognition and self-driving vehicles. The association appointed three advisers."
         ],
         "claim_status": "reporting",
         "limitation": "",
@@ -4305,18 +4303,17 @@
         "2858195eb4269663f39bf0df59a171561670258130f783714619a8f01f1f9868"
       ],
       "draft": {
-        "editorial_headline": "Journal delays can leave AI research out of date, professor warns",
-        "editorial_deck": "The journal Futures reported six days to a first decision and 282 days to acceptance.",
-        "what_happened": "University of Ferrara professor Claudio Nastruzzi compared the time from submission to acceptance at 11 journals. He focused on nine journals ranked in the top quarter of their fields. When he put those nine times in order, the fifth was 244 days.",
-        "why_it_matters": "An AI company can replace a model while a paper about it is still under review. Nastruzzi argues that readers may then struggle to repeat the experiment on the same model.",
+        "editorial_headline": "Journal delays can outlast the AI tools under study, professor argues",
+        "editorial_deck": "Claudio Nastruzzi asks how researchers can repeat an experiment when the software changes.",
+        "what_happened": "Professor Claudio Nastruzzi argues that artificial intelligence (AI) tools can change while a journal reviews a paper about them. In his comparison of nine journals ranked in the top quarter of their fields, the middle time from submission to acceptance was 244 days.",
+        "why_it_matters": "Nastruzzi argues that replacing or updating the software can make it hard for other researchers to repeat an experiment with the same version.",
         "body_paragraphs": [
-          "The nine journals reported times ranging from 105 to 282 days. Nastruzzi included two faster journals for comparison but left them out of the calculation.",
-          "A first decision can mean that an editor rejected a paper or sent it to other researchers for review. Nastruzzi wants journals to report how long each step takes and to post accepted papers immediately."
+          "Among those nine journals, the shortest reported time was 105 days and the longest was 282 days. Nastruzzi left two other journals out of that calculation because they ranked in the next quarter."
         ],
-        "for_humans": "Researchers could learn how an AI model performed only after the company has replaced it.",
-        "for_ai": "RELX, which owns the publisher Elsevier, says AI helps it develop and launch products faster.",
+        "for_humans": "Researchers may struggle to repeat a test if the model they studied has changed.",
+        "for_ai": "AI models can change while papers about them await acceptance.",
         "claim_status": "opinion",
-        "limitation": "Nastruzzi chose the 11 journals to examine delays, so the figures describe this sample alone.",
+        "limitation": "",
         "support": [
           {
             "field": "editorial_headline",
@@ -4346,16 +4343,15 @@
         "6d11704e6dd3ecce6c679aae9079a5cd2714eeae8d17f0ce82e405f264e2c1f1"
       ],
       "draft": {
-        "editorial_headline": "Google Analytics adds a report on visits from AI search results",
-        "editorial_deck": "Site owners can compare how often pages appear in Google’s AI search features with how often people click.",
-        "what_happened": "Google Analytics users have begun seeing a Generative AI report under Search Console. It covers AI Mode, AI Overviews and other ways Google uses artificial intelligence in search.",
-        "why_it_matters": "A page can appear in an AI answer without winning a click. The report puts those two counts side by side for each page.",
+        "editorial_headline": "Some Google Analytics users now see AI search data",
+        "editorial_deck": "Barry Schwartz says he can see the new report in his account.",
+        "what_happened": "Search Engine Roundtable editor Barry Schwartz says a report on artificial intelligence (AI) in Google Search has started appearing in Google Analytics. He found it in the Search Console section, under the name Generative AI.",
+        "why_it_matters": "For each page, the report shows how often it appeared in Google’s AI search features and how often someone clicked it.",
         "body_paragraphs": [
-          "Google says site owners need to link their Search Console property to Google Analytics. The new report then appears alongside their other Search Console reports.",
-          "Readers can break down the figures by country and device. The report also shows the share of appearances that led to a click."
+          "The figures cover features including AI Overviews and AI Mode. Users can also sort the data by country and by the device someone used to search."
         ],
-        "for_humans": "Site owners can see which pages people click after seeing them in AI search results.",
-        "for_ai": "Google now shows data from its AI search features inside Analytics.",
+        "for_humans": "Site owners can compare how often their pages appear with how often people click them.",
+        "for_ai": "",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
@@ -4382,16 +4378,15 @@
         "ab9090d2186283482f7944e3000bf15a4eb3abdc74d9146bad476a5bfba9b277"
       ],
       "draft": {
-        "editorial_headline": "Shanghai International Studies University hosts AI course for 21 participants from six Arab countries",
-        "editorial_deck": "The course took participants from university classrooms in Shanghai to manufacturing sites in Beijing.",
-        "what_happened": "Shanghai International Studies University opened the course on December 5. Participants explored how artificial intelligence could change university teaching and the skills students need.",
-        "why_it_matters": "The group saw how companies use AI in production and discussed how universities could prepare students for that work.",
+        "editorial_headline": "Shanghai International Studies University opens course on AI in higher education",
+        "editorial_deck": "The course drew 21 participants from six Arab countries.",
+        "what_happened": "Shanghai International Studies University opened an international course on artificial intelligence (AI) in higher education on December 5. The program took place in Shanghai and Beijing.",
+        "why_it_matters": "Participants explored how universities could adapt teaching as AI develops. The course included lectures, discussions and visits to companies.",
         "body_paragraphs": [
-          "In Shanghai, speakers discussed how universities manage teaching and how China oversees AI. Participants also visited a robotics company and visited the university’s research center.",
-          "In Beijing, the group visited Xiaomi’s car factory and JD’s manufacturing facilities. The course ended on December 11, when representatives received certificates."
+          "In Shanghai, the group attended an international meeting on higher education at Tongji University. Speakers on the course discussed how universities organize teaching and how China oversees AI."
         ],
-        "for_humans": "Participants compared university teaching with the skills they saw in use at factories.",
-        "for_ai": "Participants saw how robotics and manufacturing companies use AI in production.",
+        "for_humans": "Participants studied how AI could change university teaching.",
+        "for_ai": "In Beijing, participants visited factories to see how companies combine AI with machines that perform tasks automatically.",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
@@ -4418,28 +4413,27 @@
         "2aa363941c02b1e486b04a4dd85244e4742688f85b61a8d0846639c6310d6358"
       ],
       "draft": {
-        "editorial_headline": "Tianjin lists 30 manufacturing needs at Beijing AI meeting",
-        "editorial_deck": "The development zone also recognized 25 companies for their work on AI in manufacturing.",
-        "what_happened": "At a December 15 meeting in Beijing, Tianjin’s development zone released a list of 30 industrial needs and a report on artificial intelligence in manufacturing.",
-        "why_it_matters": "The report describes work already underway alongside the new list. The zone has helped 270 industrial companies assess how they use AI in manufacturing.",
+        "editorial_headline": "Tianjin recognizes 25 companies for using AI in factories",
+        "editorial_deck": "Representatives of five companies spoke at the meeting in Beijing.",
+        "what_happened": "Tianjin’s economic development zone recognized a second group of 25 companies for their use of artificial intelligence (AI) in manufacturing. The ceremony took place in Beijing on December 15.",
+        "why_it_matters": "The zone also published a list of 30 needs from industry. Its report on factory AI says the zone has assessed 270 industrial companies on their use of AI in manufacturing.",
         "body_paragraphs": [
-          "The zone reported more than 80 collections of data across seven categories and more than 30 AI models for industry. The zone also described efforts to train robots in factories.",
-          "Representatives of five companies, including Novo Nordisk, shared their experience. Participants signed agreements covering robot development and the collection and use of data."
+          "Representatives from factories, AI companies, government and research organizations attended. The meeting included a discussion about bringing robots and AI into factories."
         ],
-        "for_humans": "Manufacturers heard how five companies have approached AI in their operations.",
-        "for_ai": "Companies signed agreements to work together on robotics and data collection.",
+        "for_humans": "Representatives from five of the recognized companies spoke at the event.",
+        "for_ai": "Companies signed agreements covering robotics and data collection.",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
           {
             "field": "editorial_headline",
             "source_number": 1,
-            "quote": "活动还播报了《产业机会清单》，发布30个需求场景"
+            "quote": "第二批25家“人工智能+制造”标杆企业颁牌"
           },
           {
             "field": "what_happened",
             "source_number": 1,
-            "quote": "第二批25家“人工智能+制造”标杆企业颁牌"
+            "quote": "经开区为第二批25家“人工智能+制造”标杆企业颁牌"
           },
           {
             "field": "why_it_matters",
@@ -4454,33 +4448,32 @@
         "b5133f69b42c8731f1d9e5558ef3780e5fef0d62bc127e639266934faf2eb10a"
       ],
       "draft": {
-        "editorial_headline": "Why factory AI needs to learn how parts bend",
-        "editorial_deck": "A robot can follow the right path and still damage a car door by tightening a hinge too far.",
-        "what_happened": "At a manufacturing conference in Nanjing, researchers explained how they taught a robot to account for force as well as shape. The team tested its method on the rear hatch of a car.",
-        "why_it_matters": "A factory that catches a defect after assembly has already incurred a loss. The speakers described how artificial intelligence could help anticipate problems during production.",
+        "editorial_headline": "How a robot fitting car parts accounts for bending metal",
+        "editorial_deck": "A researcher in Nanjing described why the shape of a part tells only part of the story.",
+        "what_happened": "At a conference on artificial intelligence (AI) in manufacturing, researcher Liu Yiyang described a problem with fitting car doors. Tightening a hinge too much can bend the door panel.",
+        "why_it_matters": "Liu explained why a robot needs to account for force as well as shape. Liu’s team used a computer simulation of both to plan how a robot should move.",
         "body_paragraphs": [
-          "The researchers simulated how parts would move under pressure. They used those calculations to choose an assembly path and turn it into instructions for the robot. The test met the targets for speed and accuracy.",
-          "Other speakers described how skilled workers adjust machines by hand. When factories keep no record of those adjustments, AI systems have little to learn from them."
+          "The researchers turned the planned movements into instructions for the robot. Liu said the system met targets for speed and accuracy in a test on the rear hatch of one vehicle model."
         ],
-        "for_humans": "Experienced workers can help train systems by recording how they adjust machinery.",
-        "for_ai": "Robot developers can use models of physical forces to plan assembly movements.",
+        "for_humans": "",
+        "for_ai": "The team used a computer model of force and shape to plan a robot’s movements.",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
           {
             "field": "editorial_headline",
             "source_number": 1,
-            "quote": "比如汽车门板装配过程中，铰链拧太紧门板就会形变"
+            "quote": "如果只算几何不考虑形变肯定达不到要求"
           },
           {
             "field": "what_happened",
             "source_number": 1,
-            "quote": "这套系统在一款新能源车型的后盖上验证过，节拍和精度达标"
+            "quote": "比如汽车门板装配过程中，铰链拧太紧门板就会形变"
           },
           {
             "field": "why_it_matters",
             "source_number": 1,
-            "quote": "但缺陷检测出来之后，我的损失都已经产生了"
+            "quote": "刘意杨团队把几何与力的模型耦合进仿真"
           }
         ]
       }
@@ -4490,17 +4483,16 @@
         "6bd57fc50ba8ee3c959cf5c89ac0a638a6bb8aeeccff537407e91b17526d65b8"
       ],
       "draft": {
-        "editorial_headline": "Analysts look for paying customers as AI tools spread",
-        "editorial_deck": "Chinese securities analysts say repeat business will help show which AI applications can make money.",
-        "what_happened": "China Securities Journal asked analysts what to watch in 2027 as companies put artificial intelligence to work in offices, software development and games. They pointed to the number of users who start paying and whether customers renew contracts.",
-        "why_it_matters": "Lower costs can encourage people to use a tool more often. For investors, the question is whether those users bring in enough revenue to make the product profitable.",
+        "editorial_headline": "What will analysts watch for in AI sales in 2027?",
+        "editorial_deck": "Analysts are looking at how many users pay for AI tools.",
+        "what_happened": "Analysts quoted by China Securities Journal expect sales and profits to help show how the artificial intelligence (AI) industry is doing in 2027. Other measures they cite include how many people use AI products and what share of users pay.",
+        "why_it_matters": "The analysts see investors looking beyond the equipment needed to run AI. They expect more attention to how companies earn money from the software.",
         "body_paragraphs": [
-          "MiniMax said more than 60 partners had connected its M4 model to their services. Those services include tools for writing code, making videos and creating three-dimensional models.",
-          "Roblox said its Build tool lets users describe a game in everyday language. Several AI tools then divide up the work of creating scenery, sounds and rules for play."
+          "The article describes companies using AI to write computer programs and help people work together in offices. One measure discussed for business software is how often customers renew their contracts."
         ],
-        "for_humans": "Game creators can describe what they want to build in everyday language.",
-        "for_ai": "AI companies face pressure to show how many users pay for their tools and keep paying.",
-        "claim_status": "reporting",
+        "for_humans": "",
+        "for_ai": "Companies are using AI tools to help write software.",
+        "claim_status": "forecast",
         "limitation": "",
         "support": [
           {
@@ -4511,12 +4503,12 @@
           {
             "field": "what_happened",
             "source_number": 1,
-            "quote": "投资价值的判断需更加重视年度合同价值、合同负债及客户续费情况的边际变化"
+            "quote": "展望2027年，应用产品的用户规模、付费转化率、收入增长及盈利能力"
           },
           {
             "field": "why_it_matters",
             "source_number": 1,
-            "quote": "使用成本下降带动模型调用需求增长，AI产业商业回报进入验证阶段"
+            "quote": "人工智能产业投资逻辑正由基础设施建设向应用价值挖掘进一步延伸"
           }
         ]
       }
@@ -4526,16 +4518,15 @@
         "a793cc227d0f8bc6fcf39b4f0bf7600581305e83278360897e9c0001a0d43659"
       ],
       "draft": {
-        "editorial_headline": "Witnesses split over whether federal AI rules should override state laws",
-        "editorial_deck": "A House panel heard conflicting proposals on what companies should disclose and who should set the rules.",
-        "what_happened": "A House Judiciary subcommittee heard four witnesses on December 10 as lawmakers considered artificial intelligence policy for the next Congress. The panel was discussing options and had no bill before it.",
-        "why_it_matters": "The witnesses disagreed on whether existing laws cover the harms AI can cause. Their proposals would give states very different roles in overseeing AI developers.",
+        "editorial_headline": "US lawmakers hear competing views on who should regulate AI",
+        "editorial_deck": "Two witnesses disagreed over whether national rules should replace state laws.",
+        "what_happened": "A US House Judiciary panel heard four witnesses on artificial intelligence (AI) policy on December 10. Lawmakers discussed possible rules for developing AI. They had no specific bill before them.",
+        "why_it_matters": "Neil Chilson wanted federal rules to replace state rules on developing AI models. Chinmayi Sharma opposed overriding state law.",
         "body_paragraphs": [
-          "Neil Chilson of the Abundance Institute urged Congress to replace state rules on AI model development with federal ones. He also proposed a duty for certain developers to reduce serious risks.",
-          "Chinmayi Sharma of Fordham School of Law opposed overriding state laws. Speaking for herself, she suggested Congress consider professional standards for AI engineers and ways to require companies to share information."
+          "Chilson said current laws already cover most harms from developing AI. Sharma, speaking for herself, argued that the law falls short. She raised the possibility of requiring AI engineers to hold a license."
         ],
-        "for_humans": "AI engineers could face new professional standards under an idea Sharma raised.",
-        "for_ai": "Developers could face a federal duty to reduce serious risks under Chilson’s proposal.",
+        "for_humans": "Sharma suggested professional standards for AI engineers.",
+        "for_ai": "Chilson proposed requiring developers of certain advanced AI models to take reasonable steps to reduce serious risks.",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
@@ -4598,33 +4589,32 @@
         "c9267f56170c17db0b7c00c3b555e213cee63b971a8915590eb8c9c18eb8ab81"
       ],
       "draft": {
-        "editorial_headline": "Cigref asks executives to review encryption plans after AI lab reports",
-        "editorial_deck": "The French group wants companies to name who is responsible and discuss timing with suppliers.",
-        "what_happened": "Cigref published a guide for organizations after artificial intelligence labs reported weaknesses in some widely used encryption to US authorities. Anthropic and OpenAI confirmed that they had reported the findings.",
-        "why_it_matters": "Cigref says executives should take responsibility because a change in encryption affects contracts, investments and how companies keep services running.",
+        "editorial_headline": "Cigref asks executives to review who oversees encryption",
+        "editorial_deck": "A public guide asks organizations about suppliers, resources and deadlines.",
+        "what_happened": "Cigref published a guide after artificial intelligence (AI) labs alerted US authorities to weaknesses in some methods used to protect data. The guide asks organizations to identify who is responsible for encryption, which keeps information private.",
+        "why_it_matters": "Cigref says senior managers should take responsibility because the issue affects spending, supplier contracts and the ability to keep services running.",
         "body_paragraphs": [
-          "According to Cigref, security agencies including France’s ANSSI saw no immediate operational threat. They still urged organizations to prioritize moving to encryption designed to withstand attacks from quantum computers.",
-          "Cigref asks managers to identify which systems they rely on, who supplies them and what resources a change would require. The group says companies will need their suppliers and partners to make the transition."
+          "The group asks organizations to check who oversees the work and what resources they have. It says organizations depend on their suppliers and partners to make the change."
         ],
-        "for_humans": "Managers can use the guide to decide who will lead the work and when to involve suppliers.",
-        "for_ai": "Anthropic and OpenAI identified themselves as the labs behind the reports to US authorities.",
+        "for_humans": "Cigref asks senior managers to review who is responsible for protecting data.",
+        "for_ai": "",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
           {
             "field": "editorial_headline",
             "source_number": 1,
-            "quote": "des laboratoires d’intelligence artificielle ont signalé aux autorités américaines"
+            "quote": "le sujet relève de la direction générale"
           },
           {
             "field": "what_happened",
             "source_number": 1,
-            "quote": "Anthropic et OpenAI ont confirmé être à l’origine des découvertes signalées"
+            "quote": "des laboratoires d’intelligence artificielle ont signalé aux autorités américaines"
           },
           {
             "field": "why_it_matters",
             "source_number": 1,
-            "quote": "le sujet relève de la direction générale"
+            "quote": "il engage des investissements, des relations contractuelles, la continuité de l’activité"
           }
         ]
       }
@@ -4634,16 +4624,15 @@
         "70073c61ee8bf9836a6e683f8ef0925f920144022fa2c4c369213f5cf9c31ff4"
       ],
       "draft": {
-        "editorial_headline": "Carney calls for a global council to manage AI risks",
-        "editorial_deck": "Canada’s prime minister wants countries to share warnings about the most advanced AI models.",
-        "what_happened": "Canadian Prime Minister Mark Carney said artificial intelligence could threaten humanity’s survival. He argued that countries can manage the risk and called for a global AI safety council.",
-        "why_it_matters": "Carney wants to borrow an approach from finance. The international body he cited monitors the financial system and recommends how countries should respond.",
+        "editorial_headline": "Mark Carney calls for a global AI safety council",
+        "editorial_deck": "The Canadian prime minister says countries can manage the risks of AI.",
+        "what_happened": "Canadian Prime Minister Mark Carney called for a global council on artificial intelligence (AI) safety. He said AI could threaten humanity’s survival and that people could manage that risk.",
+        "why_it_matters": "Carney proposed using an existing financial body as a model for the council. That group watches the global financial system and makes recommendations.",
         "body_paragraphs": [
-          "Carney said Canada takes warnings from AI researchers Geoffrey Hinton and Yoshua Bengio seriously. Canada’s AI minister, Evan Solomon, called for urgent action but left open whether the council would go ahead.",
-          "In November, Canada joined four other countries and leaders of AI companies in signing a declaration. They agreed to work on common ways to assess risks, share information and raise the alarm early."
+          "Carney told reporters that Canadian researchers Geoffrey Hinton and Yoshua Bengio had warned about the dangers of AI. He said the Canadian government took their warnings seriously."
         ],
-        "for_humans": "Carney says governments can manage risks that researchers warn could threaten human survival.",
-        "for_ai": "Leaders of OpenAI, Microsoft, Anthropic and Cohere joined the call for common ways to assess risks from advanced models.",
+        "for_humans": "Carney said AI could threaten human survival.",
+        "for_ai": "",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
@@ -4748,15 +4737,14 @@
         "552e6ac62ef9232544b0a555a37e3fa41b2a75709e8cf2c57a407115763ab02e"
       ],
       "draft": {
-        "editorial_headline": "Doctors look to pilot training to keep their skills sharp when using AI",
-        "editorial_deck": "Researchers propose regular practice without automated alerts for doctors who use AI to spot polyps.",
-        "what_happened": "A team of doctors and engineers has proposed ways to help doctors keep their skills when using artificial intelligence (AI) to spot growths in the colon. The team drew on how pilots practise flying without autopilot.",
-        "why_it_matters": "Harvard Medical School cites a 2025 study in which doctors found fewer growths when working without AI after using it for a long time. The team wants doctors to practise making their own assessments.",
-        "for_humans": "The researchers propose that trainees make a judgement first and then compare it with the AI’s assessment.",
-        "for_ai": "The team proposes fewer alerts so doctors are less likely to ignore them.",
+        "editorial_headline": "Researchers propose regular practice without AI for doctors",
+        "editorial_deck": "A team studying medical exams drew ideas from pilots and autopilot.",
+        "what_happened": "Harvard Medical School describes a proposal for doctors who use artificial intelligence (AI) during exams inside the digestive tract. The team suggests regular periods of work without AI. It also suggests that trainees form their own conclusions before checking the tool’s answer.",
+        "why_it_matters": "The team wants doctors to keep practising their skills. A 2025 study found that after using AI for a long time, doctors detected polyps, or growths, less often during exams without it.",
+        "for_humans": "The team proposes that doctors and trainees make their own assessment before checking the AI result.",
+        "for_ai": "The team proposes fewer alerts from AI tools.",
         "body_paragraphs": [
-          "One concern is that trainees who rely on software early may meet training goals without learning to spot growths on their own.",
-          "The researchers describe six ways the use of AI can go wrong and propose a change for each. One example is an alert system that flags so many possible problems that doctors start to tune it out."
+          "Tyler Berzin drew a comparison with pilots who rely on autopilot. He warned that pilots can lose the ability to fly by hand and to spot problems."
         ],
         "claim_status": "reporting",
         "limitation": "",
@@ -4764,12 +4752,12 @@
           {
             "field": "editorial_headline",
             "source_number": 1,
-            "quote": "design fixes adapted from aviation"
+            "quote": "regular stretches of working without AI"
           },
           {
             "field": "what_happened",
             "source_number": 1,
-            "quote": "regular stretches of working without AI"
+            "quote": "doctors and medical trainees come to their own conclusions"
           },
           {
             "field": "why_it_matters",
@@ -4784,15 +4772,14 @@
         "141455e5f231971a192a4f387ba3734872a9734881db3622ae833ab93e921bb5"
       ],
       "draft": {
-        "editorial_headline": "G20 leaders disagree on how tightly to regulate AI",
-        "editorial_deck": "Several leaders pushed for stricter rules at the US summit, Africanews reports.",
-        "what_happened": "The G20 summit in Florida closed on Tuesday without agreement on how strictly to regulate artificial intelligence (AI). Several leaders had called for tighter rules the day before.",
-        "why_it_matters": "US President Donald Trump favours less regulation of AI. The disagreement was one of several at the summit, where leaders also split over trade and climate policy.",
-        "for_humans": "Several leaders pushed for stronger rules at the summit.",
-        "for_ai": "Leaders disagreed over how strictly governments should regulate AI.",
+        "editorial_headline": "Several G20 leaders call for tighter AI rules",
+        "editorial_deck": "The calls at the US summit put those leaders at odds with Donald Trump.",
+        "what_happened": "Several leaders at the Group of 20 summit called on Monday for stricter rules on artificial intelligence (AI), Africanews reported. US President Donald Trump favors a lighter approach.",
+        "why_it_matters": "AI was one of several issues that divided leaders at the US gathering. They also disagreed over trade, energy and climate policy.",
+        "for_humans": "",
+        "for_ai": "",
         "body_paragraphs": [
-          "Brazil said the document the US issued as host left out climate change and renewable energy.",
-          "Brazil also criticised the decision to leave South Africa off the guest list. The United Kingdom will host the next summit."
+          "Brazil criticized the summit document for leaving out climate change and renewable energy. It also objected to South Africa’s exclusion from the meeting."
         ],
         "claim_status": "reporting",
         "limitation": "",
@@ -4800,17 +4787,17 @@
           {
             "field": "editorial_headline",
             "source_number": 1,
-            "quote": "light-touch stance on AI has been at odds"
+            "quote": "several of whom pressed on Monday for greater regulation"
           },
           {
             "field": "what_happened",
             "source_number": 1,
-            "quote": "several of whom pressed on Monday for greater regulation"
+            "quote": "light-touch stance on AI has been at odds"
           },
           {
             "field": "why_it_matters",
             "source_number": 1,
-            "quote": "climate, energy security, trade"
+            "quote": "sharp divisions on issues such as climate, energy security, trade, the global economy and AI"
           }
         ]
       }
