@@ -18,6 +18,16 @@ from validate_public_site import validate_news_layout, validate_news_boxes
 
 
 class NewsReading(unittest.TestCase):
+    def test_multisource_population_scope(self):
+        draft, sources = fixture()
+        sources.append(dict(sources[0], source_number=2,
+                            evidence='More than 300 people attended, including international organizations.'))
+        with patch.object(engine, 'call_json', return_value=accepted_review()) as model:
+            engine.review_scope(draft, sources, news=True)
+        prompt = model.call_args.args[0]
+        self.assertIn('keep each count with its source, qualifier and group', prompt)
+        self.assertIn('More than 300 people attended', prompt)
+
     def test_box_verdict_placeholders_and_source_bound_context(self):
         for text in ('Human outcome: none is stated; context.',
                      'Change to AI tools or their use: none is stated; context.'):
