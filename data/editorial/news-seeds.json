@@ -4340,6 +4340,294 @@
           }
         ]
       }
+    },
+    "9f21ed9f-1178-4e2e-b3aa-465a646bfa46": {
+      "evidence_sha256": [
+        "6d11704e6dd3ecce6c679aae9079a5cd2714eeae8d17f0ce82e405f264e2c1f1"
+      ],
+      "draft": {
+        "editorial_headline": "Google Analytics adds a report on visits from AI search results",
+        "editorial_deck": "Site owners can compare how often pages appear in Google’s AI search features with how often people click.",
+        "what_happened": "Google Analytics users have begun seeing a Generative AI report under Search Console. It covers AI Mode, AI Overviews and other ways Google uses artificial intelligence in search.",
+        "why_it_matters": "A page can appear in an AI answer without winning a click. The report puts those two counts side by side for each page.",
+        "body_paragraphs": [
+          "Google says site owners need to link their Search Console property to Google Analytics. The new report then appears alongside their other Search Console reports.",
+          "Readers can break down the figures by country and device. The report also shows the share of appearances that led to a click."
+        ],
+        "for_humans": "Site owners can see which pages people click after seeing them in AI search results.",
+        "for_ai": "Google now shows data from its AI search features inside Analytics.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "Google Analytics added the Generative AI report from Google Search Console"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "AI Mode, AI Overviews and other Search Generative AI experiences"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "impressions, clicks, and click-through rate (CTR) for each of your pages"
+          }
+        ]
+      }
+    },
+    "e24a1f4a-7865-4c7d-a63c-79a8dab0e738": {
+      "evidence_sha256": [
+        "ab9090d2186283482f7944e3000bf15a4eb3abdc74d9146bad476a5bfba9b277"
+      ],
+      "draft": {
+        "editorial_headline": "Shanghai International Studies University hosts AI course for 21 participants from six Arab countries",
+        "editorial_deck": "The course took participants from university classrooms in Shanghai to manufacturing sites in Beijing.",
+        "what_happened": "Shanghai International Studies University opened the course on December 5. Participants explored how artificial intelligence could change university teaching and the skills students need.",
+        "why_it_matters": "The group saw how companies use AI in production and discussed how universities could prepare students for that work.",
+        "body_paragraphs": [
+          "In Shanghai, speakers discussed how universities manage teaching and how China oversees AI. Participants also visited a robotics company and visited the university’s research center.",
+          "In Beijing, the group visited Xiaomi’s car factory and JD’s manufacturing facilities. The course ended on December 11, when representatives received certificates."
+        ],
+        "for_humans": "Participants compared university teaching with the skills they saw in use at factories.",
+        "for_ai": "Participants saw how robotics and manufacturing companies use AI in production.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "来自6个阿拉伯国家的21名学员参加"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "12月5日，研修班在上海外国语大学正式开班"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "进一步认识科技创新与产业变革对高等教育人才培养提出的新要求"
+          }
+        ]
+      }
+    },
+    "38285398-2555-49eb-8e76-309686d78d44": {
+      "evidence_sha256": [
+        "2aa363941c02b1e486b04a4dd85244e4742688f85b61a8d0846639c6310d6358"
+      ],
+      "draft": {
+        "editorial_headline": "Tianjin lists 30 manufacturing needs at Beijing AI meeting",
+        "editorial_deck": "The development zone also recognized 25 companies for their work on AI in manufacturing.",
+        "what_happened": "At a December 15 meeting in Beijing, Tianjin’s development zone released a list of 30 industrial needs and a report on artificial intelligence in manufacturing.",
+        "why_it_matters": "The report describes work already underway alongside the new list. The zone has helped 270 industrial companies assess how they use AI in manufacturing.",
+        "body_paragraphs": [
+          "The zone reported more than 80 collections of data across seven categories and more than 30 AI models for industry. The zone also described efforts to train robots in factories.",
+          "Representatives of five companies, including Novo Nordisk, shared their experience. Participants signed agreements covering robot development and the collection and use of data."
+        ],
+        "for_humans": "Manufacturers heard how five companies have approached AI in their operations.",
+        "for_ai": "Companies signed agreements to work together on robotics and data collection.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "活动还播报了《产业机会清单》，发布30个需求场景"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "第二批25家“人工智能+制造”标杆企业颁牌"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "累计完成270家工业企业“人工智能+制造”诊断服务"
+          }
+        ]
+      }
+    },
+    "6f82e614-1884-4d8b-ac84-8b8a3f434c57": {
+      "evidence_sha256": [
+        "b5133f69b42c8731f1d9e5558ef3780e5fef0d62bc127e639266934faf2eb10a"
+      ],
+      "draft": {
+        "editorial_headline": "Why factory AI needs to learn how parts bend",
+        "editorial_deck": "A robot can follow the right path and still damage a car door by tightening a hinge too far.",
+        "what_happened": "At a manufacturing conference in Nanjing, researchers explained how they taught a robot to account for force as well as shape. The team tested its method on the rear hatch of a car.",
+        "why_it_matters": "A factory that catches a defect after assembly has already incurred a loss. The speakers described how artificial intelligence could help anticipate problems during production.",
+        "body_paragraphs": [
+          "The researchers simulated how parts would move under pressure. They used those calculations to choose an assembly path and turn it into instructions for the robot. The test met the targets for speed and accuracy.",
+          "Other speakers described how skilled workers adjust machines by hand. When factories keep no record of those adjustments, AI systems have little to learn from them."
+        ],
+        "for_humans": "Experienced workers can help train systems by recording how they adjust machinery.",
+        "for_ai": "Robot developers can use models of physical forces to plan assembly movements.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "比如汽车门板装配过程中，铰链拧太紧门板就会形变"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "这套系统在一款新能源车型的后盖上验证过，节拍和精度达标"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "但缺陷检测出来之后，我的损失都已经产生了"
+          }
+        ]
+      }
+    },
+    "34c3092c-b2fa-4f21-8e44-fda1ca56a6d9": {
+      "evidence_sha256": [
+        "6bd57fc50ba8ee3c959cf5c89ac0a638a6bb8aeeccff537407e91b17526d65b8"
+      ],
+      "draft": {
+        "editorial_headline": "Analysts look for paying customers as AI tools spread",
+        "editorial_deck": "Chinese securities analysts say repeat business will help show which AI applications can make money.",
+        "what_happened": "China Securities Journal asked analysts what to watch in 2027 as companies put artificial intelligence to work in offices, software development and games. They pointed to the number of users who start paying and whether customers renew contracts.",
+        "why_it_matters": "Lower costs can encourage people to use a tool more often. For investors, the question is whether those users bring in enough revenue to make the product profitable.",
+        "body_paragraphs": [
+          "MiniMax said more than 60 partners had connected its M4 model to their services. Those services include tools for writing code, making videos and creating three-dimensional models.",
+          "Roblox said its Build tool lets users describe a game in everyday language. Several AI tools then divide up the work of creating scenery, sounds and rules for play."
+        ],
+        "for_humans": "Game creators can describe what they want to build in everyday language.",
+        "for_ai": "AI companies face pressure to show how many users pay for their tools and keep paying.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "应用产品的用户规模、付费转化率、收入增长及盈利能力"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "投资价值的判断需更加重视年度合同价值、合同负债及客户续费情况的边际变化"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "使用成本下降带动模型调用需求增长，AI产业商业回报进入验证阶段"
+          }
+        ]
+      }
+    },
+    "537265dd-fc73-43c7-bc79-ce87be42473a": {
+      "evidence_sha256": [
+        "a793cc227d0f8bc6fcf39b4f0bf7600581305e83278360897e9c0001a0d43659"
+      ],
+      "draft": {
+        "editorial_headline": "Witnesses split over whether federal AI rules should override state laws",
+        "editorial_deck": "A House panel heard conflicting proposals on what companies should disclose and who should set the rules.",
+        "what_happened": "A House Judiciary subcommittee heard four witnesses on December 10 as lawmakers considered artificial intelligence policy for the next Congress. The panel was discussing options and had no bill before it.",
+        "why_it_matters": "The witnesses disagreed on whether existing laws cover the harms AI can cause. Their proposals would give states very different roles in overseeing AI developers.",
+        "body_paragraphs": [
+          "Neil Chilson of the Abundance Institute urged Congress to replace state rules on AI model development with federal ones. He also proposed a duty for certain developers to reduce serious risks.",
+          "Chinmayi Sharma of Fordham School of Law opposed overriding state laws. Speaking for herself, she suggested Congress consider professional standards for AI engineers and ways to require companies to share information."
+        ],
+        "for_humans": "AI engineers could face new professional standards under an idea Sharma raised.",
+        "for_ai": "Developers could face a federal duty to reduce serious risks under Chilson’s proposal.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "She opposed federal preemption of state law"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "The hearing, \"Agents of Change: The Current State of Artificial Intelligence Policy,\" featured four witnesses"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "existing laws already address most harms associated with AI development"
+          }
+        ]
+      }
+    },
+    "f39b486a-9e0a-4662-a17b-f8541d5bad78": {
+      "evidence_sha256": [
+        "2ceb01472c60131f69b2e9db87073c54764ee1fe8afd0179ca79b5b72a302ff9"
+      ],
+      "draft": {
+        "editorial_headline": "AI policy researcher Sophia Lu wins a Marshall Scholarship",
+        "editorial_deck": "The Georgetown graduate plans to study how history can help policymakers address AI risks.",
+        "what_happened": "Georgetown graduate Sophia Lu is one of 56 recipients of the 2027 Marshall Scholarship. The award funds graduate study in the United Kingdom, where Lu plans to explore artificial intelligence through philosophy and history.",
+        "why_it_matters": "Lu wants policymakers to give job losses and the habit of handing thinking tasks to machines as much attention as the risk of catastrophe.",
+        "body_paragraphs": [
+          "For her Georgetown thesis, Lu interviewed 70 people in creative work, including actors, concept artists and stunt performers. She asked how AI was changing work and creativity.",
+          "Lu now works at RAND, where she looks at ways for government, industry and civic groups to work together to reduce risks from advanced AI."
+        ],
+        "for_humans": "The scholarship gives Lu funding to study in the United Kingdom.",
+        "for_ai": "Lu wants technology companies to work with government and civic groups on risks from advanced AI.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "Georgetown alumna Sophia Lu (SFS’26) has won the 2027 Marshall Scholarship"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "Lu is one of 56 recipients"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "confronting cognitive offloading, job displacement and social fragmentation with equal urgency"
+          }
+        ]
+      }
+    },
+    "f1af7a01-3e6d-4708-beca-4ce9e119ff50": {
+      "evidence_sha256": [
+        "c9267f56170c17db0b7c00c3b555e213cee63b971a8915590eb8c9c18eb8ab81"
+      ],
+      "draft": {
+        "editorial_headline": "Cigref asks executives to review encryption plans after AI lab reports",
+        "editorial_deck": "The French group wants companies to name who is responsible and discuss timing with suppliers.",
+        "what_happened": "Cigref published a guide for organizations after artificial intelligence labs reported weaknesses in some widely used encryption to US authorities. Anthropic and OpenAI confirmed that they had reported the findings.",
+        "why_it_matters": "Cigref says executives should take responsibility because a change in encryption affects contracts, investments and how companies keep services running.",
+        "body_paragraphs": [
+          "According to Cigref, security agencies including France’s ANSSI saw no immediate operational threat. They still urged organizations to prioritize moving to encryption designed to withstand attacks from quantum computers.",
+          "Cigref asks managers to identify which systems they rely on, who supplies them and what resources a change would require. The group says companies will need their suppliers and partners to make the transition."
+        ],
+        "for_humans": "Managers can use the guide to decide who will lead the work and when to involve suppliers.",
+        "for_ai": "Anthropic and OpenAI identified themselves as the labs behind the reports to US authorities.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "des laboratoires d’intelligence artificielle ont signalé aux autorités américaines"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "Anthropic et OpenAI ont confirmé être à l’origine des découvertes signalées"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "le sujet relève de la direction générale"
+          }
+        ]
+      }
     }
   }
 }

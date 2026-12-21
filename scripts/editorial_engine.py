@@ -575,13 +575,13 @@ Aim for 8-14 words in the headline, allowing more if attribution or scope requir
    if kind in ('preprint','abstract','paper'):
     draft=preserve_research_publication_status(draft,event.get('research_label'))
    if kind=='news':draft=news_reading.expand_opening_ai(draft)
-   if kind=='news' and news_reading.style_problem(draft):
+   if kind=='news' and news_reading.draft_style_problem(draft):
     readable_schema=copy.deepcopy(SCHEMA)
     readable_schema['properties'].pop('support')
     readable_schema['required'].remove('support')
     public_draft={k:draft.get(k) for k in readable_schema['required']}
     editing_prompt=('Edit the public news draft using this reader contract. Preserve its facts, attribution, uncertainty, dates, numbers and source position. Add no claims or examples. Keep empty dimensions empty. Private support is retained separately, and all finished fields will be checked against the original sources.\n'
-      +news_reading.INSTRUCTIONS+'\nCorrection required: '+news_reading.style_problem(draft)+'\nDRAFT: '+json.dumps(public_draft,ensure_ascii=False))
+      +news_reading.INSTRUCTIONS+'\nCorrection required: '+news_reading.draft_style_problem(draft)+'\nDRAFT: '+json.dumps(public_draft,ensure_ascii=False))
     edited=call_json(editing_prompt,readable_schema,deadline=deadline,attempt=attempt,stage='reading_level')
     if any(k not in edited for k in readable_schema['required']):raise ValueError('The draft has an empty required field.')
     draft.update({k:edited[k] for k in readable_schema['required']})
