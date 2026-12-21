@@ -96,5 +96,29 @@ class DailySocialPolicy(unittest.TestCase):
         self.assertTrue(social.illustrative_candidate(page('People in a professional workshop'),'people'))
         self.assertTrue(social.illustrative_candidate(page('Forest path'),'metaphor'))
 
+    def test_four_daily_news_requires_a_topic_photo_scope(self):
+        topic=dict(id='MON08_CA',kind='News',market='CA',path='story/canada-ai/index.html')
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); output=root/'output';(output/'sources').mkdir(parents=True)
+            with patch.object(social,'ROOT',root):
+                with self.assertRaisesRegex(ValueError,'Photo scope manifest lacks source-checked News story'):
+                    social.new_photos([topic],{'source_urls':[],'sha256':[]},output,'2026-W50')
+
+    def test_news_cover_has_no_illustrative_photograph_label(self):
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);(root/'assets').mkdir();(root/'sources').mkdir()
+            Image.new('RGBA',(64,64),'white').save(root/'assets/favicon-512.png')
+            Image.new('RGB',(1080,650),'red').save(root/'sources/photo.jpg')
+            topic=dict(id='MON08_CA',kind='News',country='Canada',hook='What changed?',fact='A finding.',photo='MON08_CA')
+            photos={'MON08_CA':dict(local_source='sources/photo.jpg',photo_role='illustrative')}
+            with patch.object(social,'ROOT',root):
+                social.render([topic],photos,root)
+            cover=Image.open(root/'assets/MON08_CA_carousel_1.png')
+            red,green,blue=cover.getpixel((25,862))
+            self.assertGreater(red,240)
+            self.assertLess(green,10)
+            self.assertLess(blue,10)
+
 
 if __name__=='__main__':unittest.main()
