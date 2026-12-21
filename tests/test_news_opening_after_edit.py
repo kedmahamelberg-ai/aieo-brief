@@ -30,6 +30,13 @@ def fixture():
 
 
 class NewsOpeningAfterEditTests(unittest.TestCase):
+    def test_readability_contract_limits_explanations_to_supplied_evidence(self):
+        for phrase in ('only if the supplied source supports that explanation',
+                       'replace the jargon with a plain description',
+                       'Never supply a definition from outside knowledge',
+                       'difference between registration and attendance'):
+            self.assertIn(phrase, news_reading.INSTRUCTIONS)
+
     def setUp(self):
         provider = patch.object(engine.ai_runtime, 'uses_openai', return_value=False)
         provider.start()
