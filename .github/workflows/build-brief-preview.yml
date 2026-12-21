@@ -7,7 +7,9 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ['scripts/**', 'templates/**', 'assets/**', 'config/**', 'data/**', 'tests/**', 'supabase/**', 'package*.json', 'requirements.txt', '.github/**']
+    # Seed-only changes have their own editorial workflows. Publish from
+    # their saved checkpoints, never from a competing pre-review build.
+    paths: ['scripts/**', 'templates/**', 'assets/**', 'config/**', 'data/**', '!data/editorial/news-seeds.json', '!data/research/editorial-seeds.json', 'tests/**', 'supabase/**', 'package*.json', 'requirements.txt', '.github/**']
   workflow_run:
     workflows: ['Update Brief News and Research', 'Update Brief Daily Culture', 'Refresh Brief Research']
     types: [completed]
