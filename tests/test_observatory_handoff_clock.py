@@ -11,6 +11,18 @@ def job(text,name):
     return re.search(r'(?ms)^  '+re.escape(name)+r':\n(.*?)(?=^  [a-z][a-z_-]*:|\Z)',text).group(1)
 
 class ObservatoryHandoffClock(unittest.TestCase):
+    def test_seed_only_pushes_wait_for_editorial_publication(self):
+        build = workflow('build-brief-preview.yml')
+        paths = re.search(r"(?m)^    paths: (.+)$", build).group(1)
+        for seed, owner in [('data/editorial/news-seeds.json', 'follow-observatory.yml'),
+                            ('data/research/editorial-seeds.json', 'refresh-brief-research.yml')]:
+            self.assertLess(paths.index("'data/**'"), paths.index("'!" + seed + "'"))
+            self.assertIn("- '" + seed + "'", workflow(owner))
+        self.assertIn('needs: [check, editorial]', job(workflow('follow-observatory.yml'), 'publish'))
+        self.assertIn('uses: ./.github/workflows/build-brief-preview.yml',
+                      job(workflow('follow-observatory.yml'), 'publish'))
+        self.assertIn("'Refresh Brief Research'", build.split('workflow_run:', 1)[1].split('types:', 1)[0])
+
     def test_external_checkpoint_completion_wakes_existing_serial_handoff(self):
         handoff=workflow('follow-observatory.yml')
         checkpoint_name=re.search(r'(?m)^name: (.+)$',workflow('publish-saved-news.yml')).group(1)
