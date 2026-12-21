@@ -4262,6 +4262,43 @@
           }
         ]
       }
+    },
+    "1fcf3af5-c372-4ba1-b033-e1efb7125fd3": {
+      "evidence_sha256": [
+        "2e7dd15e7642303416b802f0599a07d4f72c060b6f43c046b07b5de071303dc1",
+        "c2cb0e3997006aa6c6c7861fb59dea521039f5f5fc75f260ee0df54bbf66657f"
+      ],
+      "draft": {
+        "editorial_headline": "World AI Cooperation Organization begins work at Shanghai meeting",
+        "editorial_deck": "The council appointed Chen Jie as its first secretary-general and agreed on rules for meetings and finances.",
+        "what_happened": "The World Artificial Intelligence (AI) Cooperation Organization began work on December 19, according to China’s foreign ministry. Its council held its first full meeting in Shanghai and appointed Chen Jie as secretary-general.",
+        "why_it_matters": "China’s foreign minister, Wang Yi, said countries still take different approaches to AI rules. He called for the organization to support work at the United Nations on rules that countries can agree on.",
+        "body_paragraphs": [
+          "About 300 delegates from founding member countries attended the council meeting. Delegates discussed how countries are managing AI and what the organization should focus on in 2027.",
+          "The council also approved rules for its own meetings, its administrative office and its finances."
+        ],
+        "for_humans": "Wang called for wider access to AI technology and services.",
+        "for_ai": "Wang urged countries to monitor AI, give early warnings about risks and prepare to respond to emergencies.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 2,
+            "quote": "此次会议召开标志着世界人工智能合作组织正式投入实体化运行"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 2,
+            "quote": "任命陈杰为世界人工智能合作组织首任秘书长"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "支持最终形成联合国主导、各方协商一致的规则体系"
+          }
+        ]
+      }
     }
   }
 }
