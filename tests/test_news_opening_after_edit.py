@@ -65,6 +65,20 @@ class NewsOpeningAfterEditTests(unittest.TestCase):
         self.assertIn('artificial intelligence (AI)', calls[-1]['what_happened'])
         self.assertIn('artificial intelligence (AI)', review.call_args.args[0]['what_happened'])
 
+    def test_spelled_out_and_mixed_openings_define_the_first_use_once(self):
+        for opening, expected in [
+            ('Artificial intelligence can help.', 'Artificial intelligence (AI) can help.'),
+            ('The panel discussed artificial intelligence and AI policy.',
+             'The panel discussed artificial intelligence (AI) and AI policy.'),
+            ('The AI panel discussed artificial intelligence.',
+             'The artificial intelligence (AI) panel discussed artificial intelligence.'),
+            ('OpenAI launched a service.', 'OpenAI launched a service.'),
+        ]:
+            draft={'what_happened':opening}
+            for _ in range(2):
+                self.assertEqual(news_reading.expand_opening_ai(draft)['what_happened'],expected)
+        self.assertEqual(news_reading.expand_opening_ai({}),{})
+
     def test_helper_is_idempotent_and_does_not_infer_ai_from_a_chatbot(self):
         draft = {'what_happened': 'The group tested a chatbot.', 'support': [{'quote': 'AI'}]}
         before = copy.deepcopy(draft)

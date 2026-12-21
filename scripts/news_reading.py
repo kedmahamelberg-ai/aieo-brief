@@ -7,8 +7,14 @@ VERSION = 'news-concise-effects-v3'
 def expand_opening_ai(draft):
     """Expand existing vocabulary after edits; never infer a new AI claim."""
     opening = draft.get('what_happened', '')
-    if re.search(r'\bAI\b', opening) and not re.search(r'artificial intelligence', opening, re.I):
-        draft['what_happened'] = re.sub(r'\bAI\b', 'artificial intelligence (AI)', opening, count=1)
+    if opening and not re.search(r'\bartificial intelligence\s*\(AI\)', opening, re.I):
+        # Define whichever form occurs first, preserving title case. Never
+        # infer the topic from boxes, supporting quotes or product names.
+        def define(match):
+            term=match.group()
+            return ('artificial intelligence' if term=='AI' else term)+' (AI)'
+        draft['what_happened'] = re.sub(
+            r'\b(?:AI|(?i:artificial intelligence))\b',define,opening,count=1)
     return draft
 EFFECT_LABELS = {'gain': 'Benefits', 'loss': 'Risks', 'mixed': 'Benefits and risks',
                  'none': 'Context', 'unresolved': 'Context'}
