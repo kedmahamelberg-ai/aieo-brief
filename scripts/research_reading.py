@@ -19,6 +19,13 @@ PNAS_ARXIV_MANUSCRIPTS = {
     '10.1073/pnas.2609978123': '2602.00333v1',
     '10.1073/pnas.2612349123': '2603.14728v1',
 }
+# Exact publisher PDFs in the NIH open collection. A host alone is never proof.
+PNAS_PMC_PDFS = {
+    '10.1073/pnas.2638566123': (
+        'https://pmc-oa-opendata.s3.amazonaws.com/PMC13875323.1/PMC13875323.1.pdf',
+        '1aeb8b0e1310900315073231d2fd4fa59338015e61b1a88f71146fdd894599b1',
+    ),
+}
 MAX_PDF_BYTES = 64 * 1024 * 1024
 MAX_HTML_BYTES = 8 * 1024 * 1024
 MAX_PAPER_CHARS = 600000
@@ -298,7 +305,21 @@ def read_pmc_xml(paper):
         return {'status': 'pmc_unavailable'}
 
 
+def pmc_pdf_pin(paper):
+    if paper.get('source') == 'pnas' and not paper.get('arxiv_id'):
+        return PNAS_PMC_PDFS.get(str(paper.get('doi', '')).lower())
+
+
+def with_pmc_pdf(paper):
+    pin = pmc_pdf_pin(paper)
+    return {**paper, 'pdf_url': pin[0]} if pin else paper
+
+
 def read_paper(paper):
+    pin = pmc_pdf_pin(paper)
+    if pin:
+        return read_pdf(with_pmc_pdf(paper))
+
     if paper.get('source') == 'pnas' and not paper.get('arxiv_id'):
         pmc = read_pmc_xml(paper)
         if pmc['status'] == 'read':
@@ -311,10 +332,15 @@ def read_paper(paper):
             reading = read_arxiv_html(candidate)
             if reading['status'] == 'read':
                 return {**reading, 'arxiv_id': manuscript}
+    return read_pdf(paper)
+
+
+def read_pdf(paper):
+    pin = pmc_pdf_pin(paper)
     url = paper.get('pdf_url', '')
     if not url and paper.get('arxiv_id'):
         url = 'https://arxiv.org/pdf/' + paper['arxiv_id']
-    if not allowed_pdf(url):
+    if not (pin and url == pin[0]) and not allowed_pdf(url):
         return read_arxiv_html(paper) if paper.get('arxiv_id') else {'status': 'no_supported_pdf'}
     try:
         # Follow only redirects within the original-source allowlist.
@@ -322,6 +348,8 @@ def read_paper(paper):
             with requests.get(url, stream=True, allow_redirects=False, timeout=45,
                               headers={'User-Agent': 'AIEO-Brief (paper reading; https://brief.hamelberg-ai.com)'}) as response:
                 if response.is_redirect:
+                    if pin:
+                        return {'status': 'unsupported_pdf_redirect'}
                     from urllib.parse import urljoin
                     url = urljoin(url, response.headers.get('Location', ''))
                     if not allowed_pdf(url):
@@ -335,7 +363,13 @@ def read_paper(paper):
                         return read_arxiv_html(paper) if paper.get('arxiv_id') else {'status': 'pdf_size_limit'}
                     parts.append(chunk)
                 try:
-                    return {**extract_paper(b''.join(parts), paper['original_headline']), 'status': 'read', 'url': url, 'format': 'pdf'}
+                    content = b''.join(parts)
+                    if pin and hashlib.sha256(content).hexdigest() != pin[1]:
+                        return {'status': 'paper_identity_mismatch'}
+                    result = extract_paper(content, paper['original_headline'])
+                    if pin and paper['doi'].lower() not in result['text'].split('[PDF page 2]')[0].lower():
+                        return {'status': 'paper_identity_mismatch'}
+                    return {**result, 'status': 'read', 'url': url, 'format': 'pdf'}
                 except Exception:
                     if paper.get('arxiv_id'):
                         return read_arxiv_html(paper)
