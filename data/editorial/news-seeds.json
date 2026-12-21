@@ -4670,6 +4670,150 @@
         "start": 3036,
         "end": 3328
       }
+    },
+    "50742f12-0147-416a-a5c4-75a5a4c9a3d6": {
+      "evidence_sha256": [
+        "97eb7955b60101e30fd16a86ed58866bd9b4a60be2c435269b689e7400483183"
+      ],
+      "draft": {
+        "editorial_headline": "Jiangnan University brings students from five countries together to study AI in cities",
+        "editorial_deck": "Participants studied how cities use artificial intelligence and visited a company to see the technology at work.",
+        "what_happened": "Jiangnan University closed its international summer camp on artificial intelligence (AI) in cities on December 18. Students from Egypt, Spain, Russia, India and Morocco took part in the programme.",
+        "why_it_matters": "The company visit gave students a chance to see how businesses use the technology they had studied in class.",
+        "for_humans": "Students paired classroom lessons with a visit to a company that uses AI.",
+        "for_ai": "The course focused on how cities can use AI.",
+        "body_paragraphs": [
+          "The university’s School of Artificial Intelligence and Computer Science organised the camp. Participants also visited the university’s history museum and the Wuxi Museum.",
+          "Three students spoke about their experiences at the closing ceremony. All participants received certificates."
+        ],
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "来自埃及、西班牙、俄罗斯、印度和摩洛哥的学员"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "面向智慧城市的人工智能技术国际夏令营"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "直观了解AI技术在产业端的落地实践"
+          }
+        ]
+      }
+    },
+    "efce3b09-b385-4c3c-a533-4925e79cadb6": {
+      "evidence_sha256": [
+        "2cfb8869a0263af5f23a39e8050d2fab83e9859ec89810fad0f5cd88992453f5"
+      ],
+      "draft": {
+        "editorial_headline": "Google limits access to its Gemini Titanium security model",
+        "editorial_deck": "The company is offering its new artificial intelligence model to a small group of security partners.",
+        "what_happened": "Google introduced its artificial intelligence (AI) model Gemini Titanium on December 16. Infosecurity Magazine reports that only partners Google approves for the most restricted level of its Fairwind programme can use the model.",
+        "why_it_matters": "Partners face extra checks and stricter security requirements to gain access. Google says early testers reported more than 100 previously unknown security flaws in 48 hours.",
+        "for_humans": "Security researchers and teams reported previously unknown flaws during an early test, according to Google.",
+        "for_ai": "Google has limited the model to approved partners in its Fairwind programme.",
+        "body_paragraphs": [
+          "Google says five researchers and research groups took part in the test. The company said the process of notifying those responsible for the affected systems was under way.",
+          "The partners’ work includes checking browsers for flaws and helping security teams investigate threats."
+        ],
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "AI model designed for cybersecurity operations, Gemini Titanium"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "select group of approved partners"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "additional vetting and stronger security controls"
+          }
+        ]
+      }
+    },
+    "cb2ea035-391d-471f-b0f4-bf665384ce69": {
+      "evidence_sha256": [
+        "552e6ac62ef9232544b0a555a37e3fa41b2a75709e8cf2c57a407115763ab02e"
+      ],
+      "draft": {
+        "editorial_headline": "Doctors look to pilot training to keep their skills sharp when using AI",
+        "editorial_deck": "Researchers propose regular practice without automated alerts for doctors who use AI to spot polyps.",
+        "what_happened": "A team of doctors and engineers has proposed ways to help doctors keep their skills when using artificial intelligence (AI) to spot growths in the colon. The team drew on how pilots practise flying without autopilot.",
+        "why_it_matters": "Harvard Medical School cites a 2025 study in which doctors found fewer growths when working without AI after using it for a long time. The team wants doctors to practise making their own assessments.",
+        "for_humans": "The researchers propose that trainees make a judgement first and then compare it with the AI’s assessment.",
+        "for_ai": "The team proposes fewer alerts so doctors are less likely to ignore them.",
+        "body_paragraphs": [
+          "One concern is that trainees who rely on software early may meet training goals without learning to spot growths on their own.",
+          "The researchers describe six ways the use of AI can go wrong and propose a change for each. One example is an alert system that flags so many possible problems that doctors start to tune it out."
+        ],
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "design fixes adapted from aviation"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "regular stretches of working without AI"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "physicians’ polyp-detection rates fell"
+          }
+        ]
+      }
+    },
+    "ea4e83b4-2f4b-4cdd-b297-337cf180547a": {
+      "evidence_sha256": [
+        "141455e5f231971a192a4f387ba3734872a9734881db3622ae833ab93e921bb5"
+      ],
+      "draft": {
+        "editorial_headline": "G20 leaders disagree on how tightly to regulate AI",
+        "editorial_deck": "Several leaders pushed for stricter rules at the US summit, Africanews reports.",
+        "what_happened": "The G20 summit in Florida closed on Tuesday without agreement on how strictly to regulate artificial intelligence (AI). Several leaders had called for tighter rules the day before.",
+        "why_it_matters": "US President Donald Trump favours less regulation of AI. The disagreement was one of several at the summit, where leaders also split over trade and climate policy.",
+        "for_humans": "Several leaders pushed for stronger rules at the summit.",
+        "for_ai": "Leaders disagreed over how strictly governments should regulate AI.",
+        "body_paragraphs": [
+          "Brazil said the document the US issued as host left out climate change and renewable energy.",
+          "Brazil also criticised the decision to leave South Africa off the guest list. The United Kingdom will host the next summit."
+        ],
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "light-touch stance on AI has been at odds"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "several of whom pressed on Monday for greater regulation"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "climate, energy security, trade"
+          }
+        ]
+      }
     }
   }
 }
