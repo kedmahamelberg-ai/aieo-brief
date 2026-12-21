@@ -831,5 +831,46 @@
       ]
     },
     "supersedes_rejected_fingerprint": "ce560b66df7abe6d3163fa80a1f801efcbced38b87ac68a991a945143afafe65"
+  },
+  "paper:7b04b0cfe00e0315f044cf2e": {
+    "metadata_sha256": "4373143bede01f1c9100413daf80bb822c90bd3c8d4d596c2990b9e03b1b68de",
+    "paper_text_sha256": "13bec36c474b7f70010281b3254215aba48315a24aac634ecc5c330534cfcdfd",
+    "support_catalog_sha256": "244f60832fbdfc6d5b0e2f3c3e640a255403c6bf66a32c662e01804fd6424354",
+    "draft": {
+      "editorial_headline": "Sleep study authors correct how much data they kept",
+      "editorial_deck": "A correction to a study of a garment that tracks sleep also fixes a mix-up between two breathing labels.",
+      "what_happened": "The team that studied a smart garment for tracking sleep says it kept about 90% of the data after processing. The original paper reported about 80%. The researchers also corrected a chart that mixed up breathing through the nose and mouth.",
+      "why_it_matters": "Anyone comparing the two breathing patterns should use the updated chart. In the original version, each pattern had the other’s label.",
+      "for_humans": "",
+      "for_ai": "",
+      "claim_status": "study",
+      "limitation": "The authors say the corrections leave the study’s findings and conclusions unchanged.",
+      "body_paragraphs": [
+        "The researchers excluded 10% of the data. In those cases, the participant was still awake or the team could not tell which stage of sleep to assign.",
+        "The paper also compares the garment with other devices that track sleep. During editing, reference numbers shifted in the table headings. The updated table points readers to the correct studies."
+      ],
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote_id": 7
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 6
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 7
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote_id": 9
+        }
+      ]
+    }
   }
 }

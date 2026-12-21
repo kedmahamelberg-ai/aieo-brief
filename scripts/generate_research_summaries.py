@@ -6,7 +6,7 @@ from __future__ import annotations
 import argparse,json,os,time
 import ai_runtime
 from editorial_corrections import is_locked
-from research_reading import complete_research_article, read_paper, needs_upgrade, restore_reading_scope, withhold_abstract_summary, verified_paper_reading, READING_VERSION, PDF_READER_VERSION, HTML_READER_VERSION, PMC_READER_VERSION
+from research_reading import with_pmc_pdf, complete_research_article, read_paper, needs_upgrade, restore_reading_scope, withhold_abstract_summary, verified_paper_reading, READING_VERSION, PDF_READER_VERSION, HTML_READER_VERSION, PMC_READER_VERSION
 from collections import Counter
 from datetime import datetime,timezone,timedelta,date
 from pathlib import Path
@@ -199,6 +199,9 @@ def main():
         repairs.append({**prior,'abstract':'','publisher':prior.get('publisher',''),
                         'source':prior.get('source',''),'original_headline':prior.get('original_headline') or prior.get('headline','')})
     data['papers'].extend(repairs)
+    # A newly verified locator releases the old URL's hold once. Keep it
+    # stable across discovery runs, including after a successful reading.
+    data['papers'] = [with_pmc_pdf(p) for p in data['papers']]
     retry_path=ROOT/'data/research/retry-state.json'
     retry=json.loads(retry_path.read_text()) if retry_path.exists() else {}
     seed_path=ROOT/'data/research/editorial-seeds.json'
