@@ -57,6 +57,31 @@ def draft_punctuation_problem(draft):
     return ''
 
 
+INSTRUCTIONS += (
+    ' Keep the full name of the institution in the original, including words such as International Studies. '
+    'For a course or workshop describe what people saw or studied. Do not infer changes to the AI itself. '
+    'Prefer concrete counts and actions over terms like application returns or business continuity. '
+    'For search statistics say how often a page appeared and how often someone clicked it. '
+    'For proposals name the proposer and the specific people covered. Do not promise the proposed result.'
+)
+
+
+def draft_style_problem(draft):
+    # Run before the existing readability edit, including the headline and deck.
+    for field in ('editorial_headline','editorial_deck','what_happened','why_it_matters',
+                  'for_humans','for_ai','limitation','body_paragraphs'):
+        value=draft.get(field) or ''
+        for sentence in value if isinstance(value,list) else [value]:
+            if re.search(r'\b(?:application returns|business continuity)\b',sentence,re.I):
+                return f'News plain English: describe the concrete result in {field} using source wording.'
+            if (re.search(r'\b(?:click-through rate|impressions)\b',sentence,re.I)
+                    and re.search(r'\b(?:clicks?|search console|analytics)\b',sentence,re.I)
+                    and not re.search(r'\b(?:appeared|appears?|shown|displayed|how often)\b',sentence,re.I)):
+                return f'News plain English: explain search counts in {field} or omit the technical term.'
+
+    return style_problem(draft)
+
+
 def style_problem(draft):
     for field in ('for_humans', 'for_ai'):
         text = str(draft.get(field) or '').strip()

@@ -53,9 +53,11 @@ def crossref(source,start,end,limit):
   # Crossref supplies updates/retractions; those references remain explicit.
   updates=row.get('update-to') or []
   if any(str(u.get('type')).lower()=='retraction' for u in updates):continue
+  correction=any(str(u.get('type','')).lower() in {'correction','erratum','corrigendum'}
+                 for u in updates)
   licenses=[x.get('URL','') for x in row.get('license') or []]
   authors=[plain((a.get('given','')+' '+a.get('family',''))) for a in row.get('author') or []]
-  out.append({'key':identity(doi,''),'doi':doi,'arxiv_id':PNAS_ARXIV_MANUSCRIPTS.get(doi,''),'original_headline':title,'abstract':abstract,'pdf_url':('https://arxiv.org/pdf/'+PNAS_ARXIV_MANUSCRIPTS[doi] if doi in PNAS_ARXIV_MANUSCRIPTS else next(iter(publisher_pdf_urls(doi,row.get('link'))),'')),'url':'https://doi.org/'+quote(doi,safe='/'),'date':day,'authors':authors,'publisher':'PNAS' if source=='pnas' else 'SSRN','source':source,'research_label':('Journal article · full text from matching arXiv manuscript' if doi in PNAS_ARXIV_MANUSCRIPTS else 'Journal article') if source=='pnas' else 'Working paper / preprint','evidence_scope':'abstract' if abstract else 'metadata_only','access':'Open matching manuscript on arXiv' if doi in PNAS_ARXIV_MANUSCRIPTS else 'Check access at publisher' if source=='pnas' else 'Check access at source','license_urls':licenses,'metadata_sha256':hashlib.sha256((title+'\n'+abstract).encode()).hexdigest()})
+  out.append({'key':identity(doi,''),'doi':doi,'arxiv_id':PNAS_ARXIV_MANUSCRIPTS.get(doi,''),'original_headline':title,'abstract':abstract,'pdf_url':('https://arxiv.org/pdf/'+PNAS_ARXIV_MANUSCRIPTS[doi] if doi in PNAS_ARXIV_MANUSCRIPTS else next(iter(publisher_pdf_urls(doi,row.get('link'))),'')),'url':'https://doi.org/'+quote(doi,safe='/'),'date':day,'authors':authors,'publisher':'PNAS' if source=='pnas' else 'SSRN','source':source,'research_label':'Journal correction' if correction else ('Journal article · full text from matching arXiv manuscript' if doi in PNAS_ARXIV_MANUSCRIPTS else 'Journal article') if source=='pnas' else 'Working paper / preprint','evidence_scope':'abstract' if abstract else 'metadata_only','access':'Open matching manuscript on arXiv' if doi in PNAS_ARXIV_MANUSCRIPTS else 'Check access at publisher' if source=='pnas' else 'Check access at source','license_urls':licenses,'metadata_sha256':hashlib.sha256((title+'\n'+abstract).encode()).hexdigest()})
   if len(out)>=limit:break
  return out
 

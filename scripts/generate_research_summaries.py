@@ -30,9 +30,27 @@ def load():
         old[row['key']] = row if complete_research_article(row) else {**row, 'has_editorial': False}
     return data, old
 
+def waiting_for_full_text(paper,prior):
+    # A withheld paper is not a new job on every hourly wake-up. A new
+    # manuscript, locator or reader can still be assessed immediately.
+    if prior.get('has_editorial') or prior.get('full_text_status')!='pdf_unavailable':
+        return False
+    if not prior.get('metadata_sha256') or any((paper.get(k) or '')!=(prior.get(k) or '')
+            for k in ('metadata_sha256','doi','arxiv_id','pdf_url','url')):
+        return False
+    if any(prior.get(k,version)!=version for k,version in (
+            ('pdf_reader_version',PDF_READER_VERSION),('html_reader_version',HTML_READER_VERSION),
+            ('pmc_reader_version',PMC_READER_VERSION if paper.get('source')=='pnas' else 0))):
+        return False
+    try:
+        return date.today()<date.fromisoformat(prior.get('full_text_retry_after',''))
+    except (ValueError,TypeError):
+        return False
+
+
 def pending(data,old):
     # A model change alone does not invalidate an already source-checked paper.
-    return [p for p in data['papers'] if not is_locked(p['key'],ROOT) and (p.get('abstract') or p.get('pdf_url') or p.get('arxiv_id')) and not (old.get(p['key'],{}).get('metadata_sha256')==p['metadata_sha256'] and old[p['key']].get('prompt_version')==PROMPT_VERSION and old[p['key']].get('has_editorial') and old[p['key']].get('editorial_engine_version')==ENGINE_VERSION and not needs_upgrade(old[p['key']]) and not (p.get('pdf_url') and p.get('pdf_url') != old[p['key']].get('pdf_url')))]
+    return [p for p in data['papers'] if not is_locked(p['key'],ROOT) and not waiting_for_full_text(p,old.get(p['key'],{})) and (p.get('abstract') or p.get('pdf_url') or p.get('arxiv_id')) and not (old.get(p['key'],{}).get('metadata_sha256')==p['metadata_sha256'] and old[p['key']].get('prompt_version')==PROMPT_VERSION and old[p['key']].get('has_editorial') and old[p['key']].get('editorial_engine_version')==ENGINE_VERSION and not needs_upgrade(old[p['key']]) and not (p.get('pdf_url') and p.get('pdf_url') != old[p['key']].get('pdf_url')))]
 
 def version_bound_paper_seed(seed, paper, reading):
     """Use a reviewed draft only for its immutable, title-checked full manuscript."""
@@ -204,6 +222,10 @@ def main():
     for n,p in enumerate(work):
         if not safe_url(p.get('url')):continue
         prior=old.get(p['key'],{})
+        if waiting_for_full_text(p,prior):
+            counts['deferred']+=1
+            selected.append({**prior,'research_label':p.get('research_label') or prior.get('research_label')})
+            continue
         reviewed_affiliations = apply_reviewed_affiliations(p)
         if not reviewed_affiliations:
             p = prefer_primary_affiliations(prior, p)
