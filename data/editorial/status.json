@@ -2,22 +2,21 @@
   "release_id": "2026-W51",
   "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
   "counts": {
-    "unchanged": 54,
+    "unchanged": 60,
     "source_not_ready": 0,
     "source_date_mismatch": 0,
-    "new_registry": 13,
-    "needs_model": 13,
+    "new_registry": 7,
+    "needs_model": 7,
     "needs_rebind": 0,
     "blocked_rejections": 0,
-    "selected": 13,
-    "generated": 6,
+    "selected": 7,
+    "generated": 2,
     "rebound": 0,
-    "failed": 7,
+    "failed": 5,
     "deferred": 0
   },
   "failure_counts": {
-    "claim_grounding_failed": 4,
-    "source_scope_review_failed": 3
+    "claim_grounding_failed": 5
   },
   "failed_items": [
     {
@@ -38,24 +37,11 @@
       "event_id": "f1af7a01-3e6d-4708-beca-4ce9e119ff50",
       "error_type": "EditorialError",
       "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "no_unstated_effects"
-      ]
+      "code": "claim_grounding_failed",
+      "engine_version": "aieo-editorial-runtime-v14-source-specific-news"
     },
     {
       "event_id": "38285398-2555-49eb-8e76-309686d78d44",
-      "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "headline_supported"
-      ]
-    },
-    {
-      "event_id": "9f21ed9f-1178-4e2e-b3aa-465a646bfa46",
       "error_type": "EditorialError",
       "stage": "scope_review",
       "code": "claim_grounding_failed",
@@ -67,18 +53,7 @@
       "stage": "scope_review",
       "code": "claim_grounding_failed",
       "engine_version": "aieo-editorial-runtime-v14-source-specific-news"
-    },
-    {
-      "event_id": "5c107bb2-954d-4139-a349-4f24d6790328",
-      "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "population_preserved",
-        "plain_english"
-      ]
     }
   ],
-  "updated_at": "2026-12-21T10:18:56.569993+00:00"
+  "updated_at": "2026-12-21T10:38:21.557282+00:00"
 }
