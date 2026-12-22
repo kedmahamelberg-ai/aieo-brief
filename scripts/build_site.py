@@ -31,7 +31,7 @@ from search_metadata import identity_graph, canonical_local, weekly_overview_wit
 from spotlight import spotlight_feed
 from story_photos import photo_registry, story_photo
 from editorial_artifacts import isolated_artifact
-from research_reading import restore_reading_scope, withhold_abstract_summary
+from research_reading import ready_for_research_feed, restore_reading_scope, withhold_abstract_summary
 from research_affiliations import clean_institutions, apply_reviewed_affiliations
 from source_evidence_quality import assess_body
 from source_chronology import older_source_year
@@ -601,7 +601,19 @@ def main():
     for item in news:
         for axis in counts:
             counts[axis][item[axis + '_direction']] += 1
+    # Preserve the records in the recovery archive and keep shared links alive.
+    # Only complete readings belong in discovery, recommendations, RSS and counts.
     research=[public_by_key[x['key']] for x in research]
+    held_research=[x for x in research if not ready_for_research_feed(x)]
+    research=[x for x in research if ready_for_research_feed(x)]
+    discoverable=[x for x in allcards if x.get('kind')!='research' or ready_for_research_feed(x)]
+    for item in allcards:
+        if item.get('kind')=='research' and not ready_for_research_feed(item):
+            item.update(has_editorial=False, reading_minutes=0, summary_basis='Publication record',
+                        headline=item['original_headline'], deck='The Brief has not verified a full-paper summary. The publisher provides the original research and access options.',
+                        what_happened='', why_it_matters='', body_paragraphs=[], limitation='')
+    for row in held_research:
+        print(f"::warning::Research held from publication: {row['key']} ({row.get('full_text_status') or 'editorial review'})")
     culture=[public_by_key[x['key']] for x in culture]
     governments=[public_by_key[x['key']] for x in governments]
     for item in allcards:
@@ -675,7 +687,7 @@ def main():
         prefix='../'*len(Path(path).parent.parts)
         local=lambda value:canonical_local(value,prefix)
         # Full text stays in HTML. The interaction payload only needs metadata.
-        local_items=allcards+weekly_items if ctx.get('page')=='saved' else allcards if ctx.get('page') in ('archive','digest') else (
+        local_items=allcards+weekly_items if ctx.get('page')=='saved' else discoverable if ctx.get('page') in ('archive','digest') else (
             [ctx['story']]+ctx.get('related',[]) if ctx.get('story') else
             feed_news+defaults['culture_latest']+defaults['research_featured'] if ctx.get('page')=='home' else ctx.get('items',[]))
         client=[{k:x.get(k) for k in ('key','headline','path','anchor','kind','date','topic','markets','publisher','deck','daily_rank','display_date','topic_label','market_label','location_label','reading_minutes','creator','creator_origin','content_hash','edition')} for x in local_items]
@@ -715,7 +727,7 @@ def main():
            government_status=government_state(ROOT), explainer=explainer, explainer_path=explainer_path)
     render('culture/index.html','culture.html',page='culture',items=culture)
     render('saved/index.html','collection.html',page='saved',items=allcards)
-    render('archive/index.html','collection.html',page='archive',items=allcards)
+    render('archive/index.html','collection.html',page='archive',items=discoverable)
     archive_guide_path = 'archive/reading-guide/index.html'
     archive_paths = json.loads((ROOT / 'config/archive-guide.json').read_text())
     public_articles = {item['path']: item for item in sitemap_articles(allcards)
@@ -761,7 +773,7 @@ def main():
     for page in ('about','contact','privacy','account','moderation'):
         render(f'{page}/index.html','pages.html',page=page)
     for item in allcards:
-        related=[c for c in allcards if c['key']!=item['key'] and c['topic']==item['topic']
+        related=[c for c in discoverable if c['key']!=item['key'] and c['topic']==item['topic']
                  and (c['kind']!='news' or c['has_editorial'])][:3]
         story_template='government-story.html' if item.get('section')=='governments' else 'culture-story.html' if item['kind']=='culture' else 'story.html'
         render(item['path'],story_template,page='story',story=item,related=related)
@@ -775,7 +787,7 @@ def main():
     by_path={c['path']:c for c in allcards}
     for alias,route in short_routes.items():
         item=by_path[route['article_path']]
-        related=[c for c in allcards if c['key']!=item['key'] and c['topic']==item['topic']
+        related=[c for c in discoverable if c['key']!=item['key'] and c['topic']==item['topic']
                  and (c['kind']!='news' or c['has_editorial'])][:3]
         render(alias,'government-story.html' if item.get('section')=='governments' else 'culture-story.html' if item['kind']=='culture' else 'story.html',page='story',story=item,related=related,canonical_path=item['path'],short_destination=route['destination'])
     data=SITE/'data';data.mkdir()
@@ -832,6 +844,7 @@ def main():
         persist_repaired_research_scopes(ROOT/'data/research/public.json')
         archivepath.parent.mkdir(parents=True,exist_ok=True);archivepath.write_text(json.dumps({'schema_version':'aieo_brief_archive_v1','stories':raw_archive},ensure_ascii=False,indent=2)+'\n')
     summary={'release':release['release_id'],'news':len(news),'editorial_summaries':sum(x['has_editorial'] for x in news),'research':len(research),'historical_pages':len(allcards),'community_connected':bool(config.get('community_enabled')),'preview':preview}
+    summary['research_held']=[{'key':r['key'],'doi':r.get('doi'),'status':r.get('full_text_status'),'retry_after':r.get('full_text_retry_after')} for r in held_research]
     summary['culture']=len(culture)
     summary['weekly_overview_path']=weekly_overview['path']
     summary['weekly_market_word_count']=weekly_overview['markets']['word_count']

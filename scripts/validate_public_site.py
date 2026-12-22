@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import urlsplit,unquote
 from xml.etree import ElementTree
 from editorial_artifacts import DRAFT_MARKER, FIELD_FRAGMENT, LEADING_ARTIFACT
-from research_reading import verified_paper_reading
+from research_reading import ready_for_research_feed, verified_paper_reading
 from news_reading import EFFECT_LABELS, style_problem as box_style_problem, validate_effects
 ROOT=Path(__file__).resolve().parents[1]
 PRIVATE_KEYS={'evidence_text','body_text','private_validation','segment_readings','support','evidence_basis_summary','supabase_secret_key','text_sha256','snapshot_id','evidence_ref','private_key','manage_token_hash','subscription_id','auth_key'}
@@ -55,7 +55,8 @@ class Page(HTMLParser):
   if self.capture:self.script_data.append(data)
 
 class NewsFeed(HTMLParser):
- def __init__(self):
+ def __init__(self,kind="news"):
+  self.kind=kind
   super().__init__(convert_charrefs=True);self.depth=0;self.found=False;self.keys=[];self.cards=[];self.current=None;self.in_title=False
  def handle_starttag(self,tag,attrs):
   values=dict(attrs)
@@ -64,7 +65,7 @@ class NewsFeed(HTMLParser):
    self.found=True;self.depth=1;return
   if self.depth:
    if tag=='div':self.depth+=1
-   if tag=='article' and 'data-story-card' in values and values.get('data-kind')=='news':
+   if tag=='article' and 'data-story-card' in values and values.get('data-kind')==self.kind:
     self.keys.append(values.get('data-key'))
     self.current={'key':values.get('data-key'),'status':values.get('data-editorial-status'),'href':'','hidden':'hidden' in values}
    if tag=='h2' and self.current:self.in_title=True
@@ -132,6 +133,14 @@ def validate_research_reading(item):
   raise ValueError('A published research summary must be based on a verified full-paper reading')
  if not verified_paper_reading(item):
   raise ValueError('Paper summary lacks a completed, identifiable paper reading')
+
+def validate_research_feed(papers,html):
+ parser=NewsFeed('research');parser.feed(html)
+ if not parser.found or parser.keys!=[row['key'] for row in papers]:
+  raise ValueError('Rendered Research list differs from the published papers')
+ for row,card in zip(papers,parser.cards):
+  if not ready_for_research_feed(row) or card['status']!='complete':
+   raise ValueError('Incomplete paper reached Research: '+row['key'])
 
 def validate_weekly_research_window(overview,papers):
  """Use canonical public-paper dates, not the shortened approval record."""
@@ -203,6 +212,7 @@ def validate(site):
       item.get('what_happened') or item.get('why_it_matters') or item.get('body_paragraphs') or
       item.get('reading_minutes')):
    raise ValueError('Unfinished news source contains Brief article prose: '+item.get('key','unknown'))
+ validate_research_feed(papers,(site/'research/index.html').read_text())
  for item in news+papers+culture+governments:
   if not item['sources'] or len(item['sources'])!=item['source_count']:raise ValueError('Missing or inconsistent source list')
   if not (site/item['path']).is_file():raise ValueError('Story page missing')

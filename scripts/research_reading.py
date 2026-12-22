@@ -1,5 +1,9 @@
 """Private, version-bound reading of complete extractable paper text."""
 import hashlib
+import json
+from functools import lru_cache
+from pathlib import Path
+from editorial_corrections import PNAS_READINGS
 import io
 import re
 import unicodedata
@@ -40,11 +44,37 @@ ARXIV_MANUSCRIPT_TITLE_ALIASES = {
 
 
 
+@lru_cache(maxsize=1)
+def reviewed_journal_records():
+    path = Path(__file__).resolve().parents[1] / PNAS_READINGS
+    return {entry['key']: entry for entry in json.loads(path.read_text())['research']}
+
+
+def verified_pnas_html(row):
+    """Match only the reviewed journal version, never a publisher abstract or preprint."""
+    audit = reviewed_journal_records().get(row.get('key'))
+    if not audit:
+        return False
+    doi = row.get('doi', '')
+    return (row.get('source') == 'pnas' and not row.get('arxiv_id')
+            and row.get('original_headline') == audit['original_headline']
+            and row.get('metadata_sha256') == audit['reviewed_metadata_sha256']
+            and row.get('paper_doi') == doi and row.get('url') == 'https://doi.org/' + doi
+            and row.get('paper_source_url') == 'https://www.pnas.org/doi/full/' + doi
+            and [row['paper_source_url']] == audit['source_urls']
+            and all(row.get(field) == audit['after'][field] for field in
+                    ('paper_doi', 'paper_sections', 'paper_text_sha256', 'paper_format')))
+
+
 def verified_paper_reading(row):
     """A stored full-paper label needs the completed reading's source proof."""
-    return (row.get('summary_basis') == 'Summary of the paper'
-            and row.get('full_text_status') == 'read'
-            and ((type(row.get('paper_pages')) is int and row['paper_pages'] >= 1)
+    if (row.get('summary_basis') != 'Summary of the paper'
+            or row.get('full_text_status') != 'read'
+            or not re.fullmatch(r'[0-9a-f]{64}', row.get('paper_text_sha256') or '')):
+        return False
+    if row.get('paper_format') == 'pnas_html':
+        return verified_pnas_html(row)
+    return ((type(row.get('paper_pages')) is int and row['paper_pages'] >= 1)
                  or (type(row.get('paper_sections')) is int and row['paper_sections'] >= 2
                      and row.get('paper_source_url') == 'https://arxiv.org/html/' + str(row.get('arxiv_id', ''))
                      and (not str(row.get('doi', '')).startswith('10.1073/pnas.')
@@ -55,7 +85,6 @@ def verified_paper_reading(row):
                      and row.get('paper_source_url') == 'https://www.ebi.ac.uk/europepmc/webservices/rest/' + str(row.get('paper_pmcid', '')) + '/fullTextXML'
                      and row.get('paper_doi') == row.get('doi')
                      and bool(re.fullmatch(r'10\.1073/pnas\.\d+', str(row.get('doi', ''))))))
-            and bool(re.fullmatch(r'[0-9a-f]{64}', row.get('paper_text_sha256', ''))))
 
 
 def complete_research_article(row):
@@ -64,6 +93,13 @@ def complete_research_article(row):
     return bool(row.get('has_editorial') and isinstance(body, list)
                 and any(isinstance(p, str) and p.strip() for p in body)
                 and verified_paper_reading(row))
+
+
+def ready_for_research_feed(row):
+    """Only publish a complete, verified reading with all reader-facing sections."""
+    return (complete_research_article(row) and row.get('evidence_scope') == 'paper_text'
+            and all(isinstance(row.get(k), str) and row[k].strip()
+                    for k in ('headline', 'deck', 'what_happened', 'why_it_matters', 'limitation')))
 
 
 def restore_reading_scope(row):
@@ -103,6 +139,28 @@ def needs_upgrade(row):
             or (row.get('evidence_scope') != 'paper_text' and str(row.get('doi', '')).startswith('10.1073/pnas.')
                 and row.get('pmc_reader_version', 0) < PMC_READER_VERSION)
             or (row.get('evidence_scope') != 'paper_text' and row.get('full_text_retry_after', '9999') <= date.today().isoformat()))
+
+
+def waiting_for_full_text(paper,prior):
+    # A withheld paper is not a new job on every hourly wake-up. A new
+    # manuscript, locator or reader can still be assessed immediately.
+    # A probe affects scheduling only. The writer must still read and validate
+    # the complete original independently before any summary is accepted.
+    if paper.get('full_text_probe') == 'read':
+        return False
+    if prior.get('has_editorial') or prior.get('full_text_status')!='pdf_unavailable':
+        return False
+    if not prior.get('metadata_sha256') or any((paper.get(k) or '')!=(prior.get(k) or '')
+            for k in ('metadata_sha256','doi','arxiv_id','pdf_url','url')):
+        return False
+    if any(prior.get(k,version)!=version for k,version in (
+            ('pdf_reader_version',PDF_READER_VERSION),('html_reader_version',HTML_READER_VERSION),
+            ('pmc_reader_version',PMC_READER_VERSION if paper.get('source')=='pnas' else 0))):
+        return False
+    try:
+        return date.today()<date.fromisoformat(prior.get('full_text_retry_after',''))
+    except (ValueError,TypeError):
+        return False
 
 
 def allowed_pdf(url):

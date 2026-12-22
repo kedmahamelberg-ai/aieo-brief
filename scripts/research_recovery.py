@@ -12,7 +12,7 @@ from urllib.parse import quote
 
 import requests
 from research_pdf import read_pdf_abstract
-from research_reading import needs_upgrade, publisher_pdf_urls, PNAS_ARXIV_MANUSCRIPTS
+from research_reading import needs_upgrade, ready_for_research_feed, restore_reading_scope, publisher_pdf_urls, PNAS_ARXIV_MANUSCRIPTS
 
 
 class AbstractPage(HTMLParser):
@@ -52,7 +52,7 @@ def unfinished(root):
             for row in json.loads(file.read_text()).get(field, []):
                 if row.get('kind') == 'research' or row.get('key', '').startswith('paper:'):
                     records[row['key']] = row
-    return [r for r in records.values() if needs_upgrade(r) or (r.get('source') == 'pnas' and not r.get('pdf_url'))]
+    return [r for r in records.values() if needs_upgrade(r) or (r.get('full_text_status') == 'read' and not ready_for_research_feed(restore_reading_scope(r))) or (r.get('source') == 'pnas' and not r.get('pdf_url'))]
 
 
 def recover(paper, get):
