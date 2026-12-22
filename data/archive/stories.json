@@ -7420,6 +7420,67 @@
       "url_slug_version": 1
     },
     {
+      "key": "event:9f4bb187-cfd7-4bd9-b2a3-834504e1c572",
+      "event_id": "9f4bb187-cfd7-4bd9-b2a3-834504e1c572",
+      "kind": "news",
+      "slug": "quebec-researchers-report-ai-linked-vocabulary-shifts-graduate-theses",
+      "path": "story/quebec-researchers-report-ai-linked-vocabulary-shifts-graduate-theses/index.html",
+      "headline": "Quebec researchers report AI-linked vocabulary shifts in graduate theses",
+      "original_headline": "Generative AI Used in Most Quebec Theses Changes Vocabulary",
+      "deck": "Their analysis covered 50,122 theses and master’s papers from six Quebec universities, submitted between 2015 and 2026.",
+      "what_happened": "Three TÉLUQ University researchers analyzed theses and master’s papers submitted to six Quebec universities from 2015 to 2026. They found that certain words became more common from 2023 and linked the shift to wider use of generative artificial intelligence (AI) in writing.",
+      "why_it_matters": "The researchers’ reported measure for words in the main text rose from 24% in 2024 to 68% in 2026. That figure is a measure of vocabulary change, not the share of documents written by AI.",
+      "body_paragraphs": [
+        "The researchers reported their main-text measure at 24% in 2024, 49% in 2025 and 68% in 2026. The 2026 data covered an incomplete year and included 4,126 documents collected at the time.",
+        "When summaries and acknowledgments were included, the researchers said at least 72% of documents collected in 2026 had a change in one or more parts. The article notes that editing and translation tools could also help explain shifts in word use."
+      ],
+      "for_humans": "The findings concern wording in graduate work; the source describes no effect on students.",
+      "for_ai": "AI-associated vocabulary became more common in thesis text, which the researchers link to wider use of generative AI in writing.",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "evidence_complete": true,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "Next.ink",
+          "headline": "Generative AI Used in Most Quebec Theses Changes Vocabulary",
+          "url": "https://next.ink/274344/lia-generative-utilisee-dans-une-majorite-de-theses-quebecoises-change-le-vocabulaire",
+          "date": "2026-12-17",
+          "language": "fr"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "Next.ink",
+      "date": "2026-12-17",
+      "display_date": "17 Dec 2026",
+      "markets": [
+        "CA",
+        "FR"
+      ],
+      "market_label": "Canada · France",
+      "topic": "everyday",
+      "topic_label": "Everyday life",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "study",
+      "limitation": "The article does not explain precisely what the researchers’ percentage measure represents. They do not conclude that AI directly generated the documents; their technical report had not been reviewed by other researchers.",
+      "has_editorial": true,
+      "access_recovery_validated": true,
+      "edition": "2026-W51",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-20",
+      "box_effects": {
+        "ai": "none",
+        "human": "none"
+      },
+      "legacy_paths": [
+        "story/development-9f4bb187-cfd7-4bd9-b2a3-834504e1c572/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "book_title": "Tao Te Ching",
       "content_fingerprint": "2f14389db70babd3797068a268413b0b8a9145ada3b02cb7728d807006f5785b",
       "creator": "Laozi (traditional attribution)",
