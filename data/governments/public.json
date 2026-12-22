@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-21T14:00:00+00:00",
-  "last_checked_at": "2026-12-21T15:08:32.863180+00:00",
+  "monitor_as_of": "2026-12-22T08:00:00+00:00",
+  "last_checked_at": "2026-12-22T08:23:30.971903+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6974,6 +6974,19 @@
       "ai_announcement_evidence_quote": "Plans include developing 26 new varieties and hybrids of grain crops using biotechnology and artificial intelligence, as well as designing an agrotechnology hub model that brings together science, education, and production.",
       "body_paragraphs": [],
       "input_fingerprint": "170f66b52de8e162409e6563a8083ccfa96bd6649ebf5dcd60bd231b1cc8070b"
+    },
+    "e215ffea2dd50b7b99c5": {
+      "id": "e215ffea2dd50b7b99c5",
+      "country": "Malta",
+      "country_code": "MT",
+      "url": "https://departmentofinformation.gov.mt/press-release/2026/pr262208",
+      "date": "2026-12-21",
+      "headline": "Malta farmers use AI platform to guide crop irrigation",
+      "page_headline": "Malta farmers use AI platform to guide crop irrigation",
+      "summary": "More than 30 farmers in Malta and Gozo are using IRRIGOPTIMAL®, which applies artificial intelligence to recommend crop watering needs. The government-led project also provides pest and disease warnings and tracks nutrient levels.",
+      "ai_announcement_evidence_quote": "PR262208 More than 30 farmers in Malta and Gozo are using IRRIGOPTIMAL®, a Maltese technology that uses artificial intelligence to recommend how much water crops need over a number of days.",
+      "body_paragraphs": [],
+      "input_fingerprint": "bd2d7385cd4b5a20d6d3a3924351822483c091da4c29aa1206e13b8e47380731"
     }
   },
   "checked": {
@@ -7510,7 +7523,8 @@
     "bf31c33eded162c1d31f": "84b5649ae7f21cda7145663a97da8380a814bc92cedc7e3aa0cf8b561b37e69c",
     "311670d372a24205dda9": "5d06de6a8abb1274c948df3ea62ce3cd44b4d304920f20b8a5f59cce236424be",
     "6f65bf6129f7d744a691": "63e8f05836e4bd54f55eb2816ce96df7dc390cc5e1b74ad85de29166f6a3103a",
-    "6b7954ffc5f773541415": "170f66b52de8e162409e6563a8083ccfa96bd6649ebf5dcd60bd231b1cc8070b"
+    "6b7954ffc5f773541415": "170f66b52de8e162409e6563a8083ccfa96bd6649ebf5dcd60bd231b1cc8070b",
+    "e215ffea2dd50b7b99c5": "bd2d7385cd4b5a20d6d3a3924351822483c091da4c29aa1206e13b8e47380731"
   },
   "retry": {},
   "pending": 0,
