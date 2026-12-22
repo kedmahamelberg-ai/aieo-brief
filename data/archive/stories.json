@@ -2,6 +2,393 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Capricho_%C3%A1rabe_F_Tarrega_Agust%C3%ADn_Barrios_2475e_17-04-28_Ode%C3%B3n_202-A_%28ySZzZPVtSVo%29.ogg",
+      "creator": "Agustín Barrios",
+      "creator_origin": "Paraguayan",
+      "creator_role": "Performer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A guitar performance by Agustín Barrios. 3 minutes to listen.",
+      "duration_seconds": 215,
+      "headline": "Capricho árabe F Tarrega Agustín Barrios 2475e 17-04-28 Odeón 202-A (ySZzZPVtSVo)",
+      "key": "culture:fa43b59d87093c2d583e4e46",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Capricho_%C3%A1rabe_F_Tarrega_Agust%C3%ADn_Barrios_2475e_17-04-28_Ode%C3%B3n_202-A_%28ySZzZPVtSVo%29.ogg",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Agust%C3%ADn_Barrios",
+      "original_recording_title": "Capricho árabe F Tarrega Agustín Barrios 2475e 17-04-28 Odeón 202-A (ySZzZPVtSVo)",
+      "provenance_id": "commons:195151022",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Agustín Pío Barrios / Francisco Tárrega",
+      "recording_description": "Capricho árabe de F Tarrega, ejecutado por Agustín Barrios, Disco Nacional Odeón Nº 202, Lado A, Matriz Nº 2475e",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Agustín Pío Barrios / Francisco Tárrega",
+        "label": "Public domain (source-declared)",
+        "source_credit": "Capricho árabe F Tarrega Agustín Barrios 2475e 17-04-28 Odeón 202-A",
+        "url": "https://commons.wikimedia.org/wiki/File:Capricho_%C3%A1rabe_F_Tarrega_Agust%C3%ADn_Barrios_2475e_17-04-28_Ode%C3%B3n_202-A_(ySZzZPVtSVo).ogg"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Capricho_%C3%A1rabe_F_Tarrega_Agust%C3%ADn_Barrios_2475e_17-04-28_Ode%C3%B3n_202-A_(ySZzZPVtSVo).ogg",
+      "work_date": "1928-04-17",
+      "date": "2026-12-23",
+      "selected_on": "2026-12-23",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-fa43b59d87093c2d583e4e46",
+      "path": "culture/culture-fa43b59d87093c2d583e4e46/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Capricho árabe F Tarrega Agustín Barrios 2475e 17-04-28 Odeón 202-A (ySZzZPVtSVo)",
+          "url": "https://commons.wikimedia.org/wiki/File:Capricho_%C3%A1rabe_F_Tarrega_Agust%C3%ADn_Barrios_2475e_17-04-28_Ode%C3%B3n_202-A_(ySZzZPVtSVo).ogg",
+          "date": "1928-04-17",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "23 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-23",
+      "summary_basis": "Selected 23 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "The Prophet",
+      "content_fingerprint": "1b15a36a5d83106f982f51a296f55919a0b2c64548f2ea691f345f15dd6581ea",
+      "creator": "Kahlil Gibran",
+      "creator_origin": "Lebanese–American",
+      "culture_type": "quote",
+      "deck": "From The Prophet.",
+      "excerpt": "Deep is your longing for the land of your memories and the dwelling place of your greater desires; and our love would not bind you nor our needs hold you.",
+      "headline": "Deep is your longing for the land of your memories and the dwelling place of your greater desires; and our love would not bind you nor our needs hold you.",
+      "key": "culture:d490d07a7b58ee5bdf415e4b",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:58585:quote:1b15a36a5d83106f982f51a296f55919a0b2c64548f2ea691f345f15dd6581ea",
+      "publisher": "Project Gutenberg",
+      "quote_context": "Deep is your longing for the land of your memories and the dwelling place of your greater desires; and our love would not bind you nor our needs hold you.",
+      "rights": {
+        "basis": "Author died 1931. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/58585"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "e4c7f1820ffbfa4d6e2186a1a9f649f3a3b15df2478c7373a24560574af3bcfc",
+      "source_locator": "Almustafa, the chosen and the; paragraph 70 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/58585",
+      "translator": "",
+      "work_date": "1923",
+      "date": "2026-12-23",
+      "selected_on": "2026-12-23",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-d490d07a7b58ee5bdf415e4b",
+      "path": "culture/culture-d490d07a7b58ee5bdf415e4b/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Deep is your longing for the land of your memories and the dwelling place of your greater desires; and our love would not bind you nor our needs hold you.",
+          "url": "https://www.gutenberg.org/ebooks/58585",
+          "date": "1923",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "23 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-23",
+      "summary_basis": "Selected 23 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Deep is your longing for the land of your memories and the dwelling place of your greater desires; and our love would not bind you nor our needs hold you.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "Deep is your longing for the land of your memories and the dwelling place of your greater desires; and our love would not bind you nor our needs hold you.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Alvan Clark",
+      "art_type": "Painting",
+      "balance_origin": "United States",
+      "creator": "Artist unknown",
+      "creator_origin": "United States",
+      "culture_type": "illustration",
+      "deck": "Alvan Clark. oil on canvas.",
+      "headline": "Alvan Clark",
+      "image_path": "assets/culture/bb84f9a09d2077d2b2233ba1.jpg",
+      "key": "culture:bb84f9a09d2077d2b2233ba1",
+      "media_url": "https://openaccess-cdn.clevelandart.org/1925.126/1925.126_web.jpg",
+      "medium": "oil on canvas",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/1925.126",
+      "provenance_id": "cma:107283",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Gift of Francis H. Bigelow in memory of Lawrence Park",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/1925.126",
+      "work_date": "1870s",
+      "date": "2026-12-23",
+      "selected_on": "2026-12-23",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-bb84f9a09d2077d2b2233ba1",
+      "path": "culture/culture-bb84f9a09d2077d2b2233ba1/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Alvan Clark",
+          "url": "https://clevelandart.org/art/1925.126",
+          "date": "1870s",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "23 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-23",
+      "summary_basis": "Selected 23 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "In Love With the Czarina",
+      "content_fingerprint": "9ac86f9e690684de796d26c2804eb3240805f898cede6a0183212ade78ba76f1",
+      "creator": "Mór Jókai",
+      "creator_origin": "Hungarian",
+      "culture_type": "text",
+      "deck": "A passage from In Love With the Czarina. Translated by Louis Felbermann.",
+      "excerpt": "Valdivia promised the Cazcique that they would remain faithful brethren, and as a proof of eternal friendship they both drank water from the river Matocko out of a pumpkin-shell. They then broke the shell and divided its pieces as a token of the sealed friendship, the idea being that just as the pumpkin-shell could not be put together without mutual consent, so they themselves could not be happy the one without the other. They finally smoked the pipe of peace and parted company. Valdivia mounted his horse and his followers went away, leaving behind them a cask filled with the \"drink of wisdom\"--the phrase by which the Spaniards designated brandy when speaking of it to the Indians.",
+      "headline": "In Love With the Czarina · a short reading",
+      "key": "culture:b2f53ec1c4e6407f2887a200",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:34574:passage:9ac86f9e690684de796d26c2804eb3240805f898cede6a0183212ade78ba76f1",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 1904. Translator: Louis Felbermann, died 1937. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/34574"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "2dce2a32dc7503291c66c84c4c4c30f2274b5d713fee023419da2d15ea47403c",
+      "source_locator": "IN LOVE WITH THE CZARINA; paragraph 340 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/34574",
+      "translator": "Louis Felbermann",
+      "work_date": "1894 translation",
+      "date": "2026-12-23",
+      "selected_on": "2026-12-23",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-b2f53ec1c4e6407f2887a200",
+      "path": "culture/culture-b2f53ec1c4e6407f2887a200/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "In Love With the Czarina · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/34574",
+          "date": "1894 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "23 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-23",
+      "summary_basis": "Selected 23 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Valdivia promised the Cazcique that they would remain faithful brethren, and as a proof of eternal friendship they both drank water from the river Matocko out of a pumpkin-shell. They then broke the shell and divided its pieces as a token of the sealed friendship, the idea being that just as the pumpkin-shell could not be put together without mutual consent, so they themselves could not be happy the one without the other. They finally smoked the pipe of peace and parted company. Valdivia mounted his horse and his followers went away, leaving behind them a cask filled with the \"drink of wisdom\"--the phrase by which the Spaniards designated brandy when speaking of it to the Indians.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "b20ee9f6ec30929a7e187e14d0079ff89faee457a878dd93f602859ad04fcf4b",
+      "creator": "Rabindranath Tagore",
+      "creator_origin": "Indian · Bengali",
+      "culture_type": "poetry",
+      "deck": "The Gardener · 13, by Rabindranath Tagore. Translated by Rabindranath Tagore.",
+      "excerpt": "I asked nothing, only stood at the edge of the wood behind the\n   tree.\n Languor was still upon the eyes of the dawn, and the dew in the\n   air.\n The lazy smell of the damp grass hung in the thin mist above the\n   earth.\n Under the banyan tree you were milking the cow with your hands,\n   tender and fresh as butter.\n And I was standing still.\n\n I did not say a word.  It was the bird that sang unseen from the\n   thicket.\n The mango tree was shedding its flowers upon the village road,\n   and the bees came humming one by one.\n On the side of the pond the gate of _Shiva's_ temple was\n   opened and the worshipper had begun his chants.\n With the vessel on your lap you were milking the cow.\n I stood with my empty can.\n\n I did not come near you.\n The sky woke with the sound of the gong at the temple.\n The dust was raised in the road from the hoofs of the driven\n   cattle.\n With the gurgling pitchers at their hips, women came from the\n   river.\n Your bracelets were jingling, and foam brimming over the jar.\n The morning wore on and I did not come near you.",
+      "headline": "The Gardener · 13",
+      "key": "culture:78598e82677ee636e695a0c2",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "I asked nothing, only stood at the edge of the wood behind the",
+        "   tree.",
+        " Languor was still upon the eyes of the dawn, and the dew in the",
+        "   air.",
+        " The lazy smell of the damp grass hung in the thin mist above the",
+        "   earth.",
+        " Under the banyan tree you were milking the cow with your hands,",
+        "   tender and fresh as butter.",
+        " And I was standing still.",
+        "",
+        " I did not say a word.  It was the bird that sang unseen from the",
+        "   thicket.",
+        " The mango tree was shedding its flowers upon the village road,",
+        "   and the bees came humming one by one.",
+        " On the side of the pond the gate of _Shiva's_ temple was",
+        "   opened and the worshipper had begun his chants.",
+        " With the vessel on your lap you were milking the cow.",
+        " I stood with my empty can.",
+        "",
+        " I did not come near you.",
+        " The sky woke with the sound of the gong at the temple.",
+        " The dust was raised in the road from the hoofs of the driven",
+        "   cattle.",
+        " With the gurgling pitchers at their hips, women came from the",
+        "   river.",
+        " Your bracelets were jingling, and foam brimming over the jar.",
+        " The morning wore on and I did not come near you."
+      ],
+      "provenance_id": "pg:6686:poem:4e77903fa9e74416c0f1240c5b8908f887903c11332640b527c74d96d777dc4a",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 1941. Translator: Rabindranath Tagore, died 1941. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/6686"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "5d2c7d33b91b4c8c1459dfa94db44c71d961159c8c8fd0cfcc617252a6e52c75",
+      "source_locator": "13",
+      "source_url": "https://www.gutenberg.org/ebooks/6686",
+      "translator": "Rabindranath Tagore",
+      "work_date": "1913",
+      "date": "2026-12-23",
+      "selected_on": "2026-12-23",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-78598e82677ee636e695a0c2",
+      "path": "culture/culture-78598e82677ee636e695a0c2/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "The Gardener · 13",
+          "url": "https://www.gutenberg.org/ebooks/6686",
+          "date": "1913",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "23 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-23",
+      "summary_basis": "Selected 23 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "I asked nothing, only stood at the edge of the wood behind the\n   tree.\n Languor was still upon the eyes of the dawn, and the dew in the\n   air.\n The lazy smell of the damp grass hung in the thin mist above the\n   earth.\n Under the banyan tree you were milking the cow with your hands,\n   tender and fresh as butter.\n And I was standing still.\n\n I did not say a word.  It was the bird that sang unseen from the\n   thicket.\n The mango tree was shedding its flowers upon the village road,\n   and the bees came humming one by one.\n On the side of the pond the gate of ",
+          "emphasis": false
+        },
+        {
+          "text": "Shiva's",
+          "emphasis": true
+        },
+        {
+          "text": " temple was\n   opened and the worshipper had begun his chants.\n With the vessel on your lap you were milking the cow.\n I stood with my empty can.\n\n I did not come near you.\n The sky woke with the sound of the gong at the temple.\n The dust was raised in the road from the hoofs of the driven\n   cattle.\n With the gurgling pitchers at their hips, women came from the\n   river.\n Your bracelets were jingling, and foam brimming over the jar.\n The morning wore on and I did not come near you.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "alt": "The Guitarist",
       "art_type": "Drawing",
       "balance_origin": "France",
