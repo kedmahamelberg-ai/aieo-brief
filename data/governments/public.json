@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-22T08:00:00+00:00",
-  "last_checked_at": "2026-12-22T08:23:30.971903+00:00",
+  "monitor_as_of": "2026-12-22T14:00:00+00:00",
+  "last_checked_at": "2026-12-22T14:38:23.439505+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -6987,6 +6987,97 @@
       "ai_announcement_evidence_quote": "PR262208 More than 30 farmers in Malta and Gozo are using IRRIGOPTIMAL®, a Maltese technology that uses artificial intelligence to recommend how much water crops need over a number of days.",
       "body_paragraphs": [],
       "input_fingerprint": "bd2d7385cd4b5a20d6d3a3924351822483c091da4c29aa1206e13b8e47380731"
+    },
+    "af0a1298761b8707cfba": {
+      "id": "af0a1298761b8707cfba",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "url": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december",
+      "date": "2026-12-22",
+      "headline": "Ministers discuss delivery of AI security measures and the government’s wider AI approach",
+      "page_headline": "Ministers discuss delivery of AI security measures and the government’s wider AI approach",
+      "summary": "At the first Cabinet Committee on Artificial Intelligence meeting, ministers discussed delivery of previously announced AI security and cyber defence measures and the government’s wider approach to using AI safely.",
+      "ai_announcement_evidence_quote": "Ministers then discussed delivery of the AI security and cyber defence measures announced at the Budget and in the Hope for Britain, and the government’s wider approach to harnessing the benefits of AI while keeping people safe.",
+      "body_paragraphs": [],
+      "input_fingerprint": "fedbe39a2df014d2665f5d0006ac83e27590c5fecd9a8248a51a53712719478a"
+    },
+    "0fd42714d4e111ab15ad": {
+      "id": "0fd42714d4e111ab15ad",
+      "country": "Portugal",
+      "country_code": "PT",
+      "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/aprovados-dominios-estrategicos-e-orcamento-da-ai-para-2027-2031",
+      "date": "2026-12-22",
+      "headline": "Portugal Sets Artificial Intelligence as a Focus of Its Industrial and Digital Transformation Priorities",
+      "page_headline": "Portugal Sets Artificial Intelligence as a Focus of Its Industrial and Digital Transformation Priorities",
+      "summary": "Portugal’s Council of Ministers approved research and innovation priorities for 2027–2031, including a strategic domain that prioritizes artificial intelligence in technological and industrial transformation. The resolution also sets funding principles for the Agency for Research and Innovation.",
+      "ai_announcement_evidence_quote": "Acelerar – Industrial and Digital Transformation: drive technological and industrial transformation, with a particular focus on artificial intelligence, robotics, quantum technologies, advanced materials, cybersecurity and technology transfer to businesses and public administration;",
+      "body_paragraphs": [],
+      "input_fingerprint": "1ec452fb4ff000dbced390ba3edc76c660fe44a3a27205ea72a173af51a2b859"
+    },
+    "3137984cb87f5187e536": {
+      "id": "3137984cb87f5187e536",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/konteynerlik-poyyzdy-rasimdeu-uakyty-ush-sagattan-30-minutka-deyin-kyskardy-32246",
+      "date": "2026-12-22",
+      "headline": "Kazakhstan Uses Three AI Tools in Customs and Border Inspections",
+      "page_headline": "Kazakhstan Uses Three AI Tools in Customs and Border Inspections",
+      "summary": "Kazakhstan’s finance minister said three AI tools are in use: goods-code selection from descriptions, an “Object Detector” model and algorithms embedded in inspection systems.",
+      "ai_announcement_evidence_quote": "Three artificial intelligence tools are in use: selecting a goods code based on its description; the “Object Detector” model; and embedded algorithms in inspection systems.",
+      "body_paragraphs": [],
+      "input_fingerprint": "9b3bf0e5e00ee46401b1feb97f9500c853492a3b719ad82170c78d57a77b6538"
+    },
+    "92357235f7e8f59d4cc9": {
+      "id": "92357235f7e8f59d4cc9",
+      "country": "Iceland",
+      "country_code": "IS",
+      "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-22-nyju-gagnaradi-aetlad-ad-efla-samstarf-um-opinber-gogn",
+      "date": "2026-12-22",
+      "headline": "Iceland Appoints Data Council to Support Responsible Public-Sector AI Use",
+      "page_headline": "Iceland Appoints Data Council to Support Responsible Public-Sector AI Use",
+      "summary": "Iceland’s newly appointed Data Council will coordinate public-data work and advise on shared standards and priorities. The ministry says reliable, consistent data provide a foundation for responsible artificial intelligence use in the public sector.",
+      "ai_announcement_evidence_quote": "Reliable, consistent data also provide a foundation for the responsible use of artificial intelligence in the public sector.",
+      "body_paragraphs": [],
+      "input_fingerprint": "86e7a1fe4dade520a311f7581f088b3e251822d4bb95b443db0790acc5a548ae"
+    },
+    "f92dc01dbb75fcaa1779": {
+      "id": "f92dc01dbb75fcaa1779",
+      "country": "United States",
+      "country_code": "US",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
+      "date": "2026-12-21",
+      "headline": "First Lady Melania Trump Highlights AI Literacy Licenses Donated to North Carolina Students",
+      "page_headline": "First Lady Melania Trump Highlights AI Literacy Licenses Donated to North Carolina Students",
+      "summary": "The White House year-end review says Fostering the Future, NVIDIA and StudyFetch donated 1,500 AI literacy licenses to children in a North Carolina school district. It also reports a separate donation of 100 robotics kits.",
+      "ai_announcement_evidence_quote": "BE BEST Fostering the Future, NVIDIA and StudyFetch donated 1,500 AI literacy licenses and 100 robotics kits powered by Jetson Nano to children in the school district.",
+      "body_paragraphs": [],
+      "input_fingerprint": "5d9e8310b8e3053ad04d4a317eda771f1294247ac791cd67e1f1e29af1f796da"
+    },
+    "1b6d3e031e9e21822946": {
+      "id": "1b6d3e031e9e21822946",
+      "country": "Netherlands",
+      "country_code": "NL",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/21/samen-werken-aan-het-verbeteren-van-de-sociale-veiligheid-in-het-ov",
+      "date": "2026-12-21",
+      "headline": "Public transport covenant includes smarter AI use in camera surveillance",
+      "page_headline": "Public transport covenant includes smarter AI use in camera surveillance",
+      "summary": "The government and public transport parties agreed to a covenant that includes using AI more effectively in camera surveillance to improve social safety. The agreement also covers cooperation, information sharing and other measures.",
+      "ai_announcement_evidence_quote": "For example, the parties have agreed to improve camera surveillance through smarter use of AI.",
+      "body_paragraphs": [],
+      "input_fingerprint": "a3684336d3e073ce2f4fdbd81e7283f6338cf933bf062548e04e9d84514c0e50"
+    },
+    "f06b3b0e8849f672829a": {
+      "id": "f06b3b0e8849f672829a",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/translation-bureau/news/2026/12/statement-on-the-current-situation-at-the-translation-bureau.html",
+      "date": "2026-12-21",
+      "headline": "Translation Bureau promotes GCtranslate as a secure AI translation tool for public servants",
+      "page_headline": "Translation Bureau promotes GCtranslate as a secure AI translation tool for public servants",
+      "summary": "The Translation Bureau says GCtranslate is a Government of Canada AI translation tool that meets information security requirements and helps public servants translate routine material more quickly. It complements professional language services and requires users to review translations.",
+      "ai_announcement_evidence_quote": "As more federal public servants turn to commercial AI translation tools, the Bureau is proud to offer a unique Government of Canada solution that meets information security requirements and helps them address their day-to-day translation needs more quickly.",
+      "body_paragraphs": [],
+      "input_fingerprint": "32ed8bef73c90c486f62e17a6604237fdedc914cd2e5cba68fdafb04abcb653f"
     }
   },
   "checked": {
@@ -7524,7 +7615,14 @@
     "311670d372a24205dda9": "5d06de6a8abb1274c948df3ea62ce3cd44b4d304920f20b8a5f59cce236424be",
     "6f65bf6129f7d744a691": "63e8f05836e4bd54f55eb2816ce96df7dc390cc5e1b74ad85de29166f6a3103a",
     "6b7954ffc5f773541415": "170f66b52de8e162409e6563a8083ccfa96bd6649ebf5dcd60bd231b1cc8070b",
-    "e215ffea2dd50b7b99c5": "bd2d7385cd4b5a20d6d3a3924351822483c091da4c29aa1206e13b8e47380731"
+    "e215ffea2dd50b7b99c5": "bd2d7385cd4b5a20d6d3a3924351822483c091da4c29aa1206e13b8e47380731",
+    "af0a1298761b8707cfba": "fedbe39a2df014d2665f5d0006ac83e27590c5fecd9a8248a51a53712719478a",
+    "0fd42714d4e111ab15ad": "1ec452fb4ff000dbced390ba3edc76c660fe44a3a27205ea72a173af51a2b859",
+    "3137984cb87f5187e536": "9b3bf0e5e00ee46401b1feb97f9500c853492a3b719ad82170c78d57a77b6538",
+    "92357235f7e8f59d4cc9": "86e7a1fe4dade520a311f7581f088b3e251822d4bb95b443db0790acc5a548ae",
+    "f92dc01dbb75fcaa1779": "5d9e8310b8e3053ad04d4a317eda771f1294247ac791cd67e1f1e29af1f796da",
+    "1b6d3e031e9e21822946": "a3684336d3e073ce2f4fdbd81e7283f6338cf933bf062548e04e9d84514c0e50",
+    "f06b3b0e8849f672829a": "32ed8bef73c90c486f62e17a6604237fdedc914cd2e5cba68fdafb04abcb653f"
   },
   "retry": {},
   "pending": 0,
