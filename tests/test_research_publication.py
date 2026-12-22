@@ -55,3 +55,33 @@ class ResearchPublication(unittest.TestCase):
         probe_held_papers([self.paper], {self.paper['key']:self.complete}, reader)
         probe_held_papers([dict(self.paper, pdf_url='https://pnas.org/new')], {self.paper['key']:self.prior}, reader)
         reader.assert_not_called()
+
+    def test_journal_reviews_bind_full_text_and_metadata_without_expiring_with_feed(self):
+        import json
+        from research_reading import style_problem
+        from editorial_corrections import apply_corrections, is_locked, PNAS_READINGS
+        root = Path(__file__).resolve().parents[1]
+        audit = json.loads((root / PNAS_READINGS).read_text())['research']
+        self.assertEqual(len(audit), 2)
+        current = {row['key']:row for row in json.loads((root/'data/research/public.json').read_text())['papers']}
+        for review in audit:
+            doi = review['after']['paper_doi']
+            row = dict(key=review['key'], source='pnas', doi=doi, url='https://doi.org/'+doi,
+                       original_headline=review['original_headline'], metadata_sha256=review['reviewed_metadata_sha256'])
+            apply_corrections([row])
+            self.assertTrue(is_locked(row['key']))
+            self.assertTrue(ready_for_research_feed(row))
+            self.assertFalse(style_problem(row))
+            if row['key'] in current:
+                saved = current[row['key']]
+                self.assertTrue(ready_for_research_feed(saved))
+                self.assertNotIn('full_text_retry_after', saved)
+                for field, value in review['after'].items():
+                    self.assertEqual(saved[field], value)
+            for change in (dict(doi='10.1073/pnas.1'), dict(paper_sections=0),
+                           dict(paper_source_url='https://www.pnas.org/doi/abs/'+doi),
+                           dict(paper_text_sha256='0'*64), dict(original_headline='Changed'),
+                           dict(arxiv_id='2508.04301v1'), dict(metadata_sha256='0'*64)):
+                self.assertFalse(ready_for_research_feed(dict(row, **change)))
+            with self.assertRaisesRegex(ValueError, 'source changed'):
+                apply_corrections([dict(row, metadata_sha256='0'*64)])
