@@ -69,6 +69,7 @@ test('GA counts a visible cached navigation once and excludes preview restores',
  for (const preview of [false, true]) {
   const {ctx} = page({}, false, false, {preview});
   const views = () => ctx.dataLayer.filter(call => call[0] === 'event' && call[1] === 'page_view').length;
+  ctx.emit('pagehide');
   ctx.document.visibilityState = 'hidden';
   ctx.emit('pageshow', {persisted: false});
   ctx.emit('pageshow', {persisted: true});
@@ -76,12 +77,14 @@ test('GA counts a visible cached navigation once and excludes preview restores',
   ctx.document.visibilityState = 'visible';
   ctx.emit('visibilitychange');
   ctx.emit('visibilitychange');
+  ctx.emit('pagehide');
   assert.equal(views(), preview ? 0 : 2);
  }
 });
 
 test('GA4 attributes an extensionless index to its article', () => {
  const p = page({}, false, false, {path: '/story/example/index'});
+ p.ctx.emit('pagehide');
  const view = p.ctx.dataLayer.find(call => call[0] === 'event' && call[1] === 'page_view');
  assert.equal(view[2].page_location, 'https://brief.hamelberg-ai.com/story/example/');
 });
@@ -93,6 +96,7 @@ test('offline GA4 initialization and cached returns wait for reconnection', () =
  ctx.navigator.onLine = true;
  ctx.emit('online');
  ctx.emit('online');
+ ctx.emit('pagehide');
  assert.equal(views(), 1);
  ctx.navigator.onLine = false;
  ctx.emit('pageshow', {persisted:true});
@@ -100,5 +104,7 @@ test('offline GA4 initialization and cached returns wait for reconnection', () =
  ctx.navigator.onLine = true;
  ctx.emit('online');
  ctx.emit('visibilitychange');
+ ctx.emit('pagehide');
  assert.equal(views(), 2);
 });
+

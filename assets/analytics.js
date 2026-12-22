@@ -1,7 +1,7 @@
 (function(){'use strict';
  const config=JSON.parse(document.getElementById('brief-config').textContent),C=window.BriefCore,consentKey='aieo-brief-consent-v2';let consent=null,loaded=false,adsLoaded=false;
   // Google Analytics choice is independent of private reading or research consent.
-  const googleChoice = (config.is_preview || config.is_redirect) ? { isGranted: () => false, listen: () => {} } : (() => {
+  const googleChoice = (config.is_preview || config.is_redirect) ? { isGranted: () => false, hasChoice: () => false, listen: () => {} } : (() => {
     const key = 'aieo-google-analytics-choice-v1';
     let choice = null;
     try { const saved = localStorage.getItem(key); if (saved === 'granted' || saved === 'denied') choice = saved; } catch (_) {}
@@ -38,7 +38,7 @@
     settings.type = 'button'; settings.className = 'aieo-ga-settings'; settings.textContent = 'Google Analytics choice';
     settings.addEventListener('click', () => { panel.hidden = false; panel.querySelector('button').focus(); });
     (document.querySelector('footer nav') || document.querySelector('footer') || document.body).appendChild(settings);
-    return { isGranted: () => choice === 'granted', listen: fn => { onChange = fn; } };
+    return { isGranted: () => choice === 'granted', hasChoice: () => choice !== null, listen: fn => { onChange = fn; } };
   })();
 
  window.AIEOGoogleChoice = googleChoice;
@@ -50,7 +50,9 @@
  gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});if(googleChoice.isGranted()&&!config.is_preview&&!config.is_redirect)gtag('consent','update',{analytics_storage:'granted'});gtag('set','ads_data_redaction',true);
  function analyticsAllowed(){return !!(config.ga4_measurement_id&&!config.is_preview&&!config.is_redirect);}
  function privateAllowed(){return !!(consent?.analytics&&!config.is_preview);}
- function loadGA(){if(navigator.onLine===false||document.visibilityState==='hidden'||!analyticsAllowed()||!config.ga4_measurement_id||loaded)return;loaded=true;const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(config.ga4_measurement_id);document.head.appendChild(script);gtag('js',new Date());gtag('config',config.ga4_measurement_id,{page_location:pageLocation,page_referrer:'',send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});event('page_view',{});}
+ let pageViewPending=false;
+ function flushPageView(){if(pageViewPending&&loaded){pageViewPending=false;event('page_view',{});}}
+ function loadGA(){if(navigator.onLine===false||document.visibilityState==='hidden'||!analyticsAllowed()||!config.ga4_measurement_id||loaded)return;loaded=true;const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(config.ga4_measurement_id);document.head.appendChild(script);gtag('js',new Date());gtag('config',config.ga4_measurement_id,{page_location:pageLocation,page_referrer:'',send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});pageViewPending=true;if(googleChoice.hasChoice())flushPageView();}
  function event(name,props={}){if(name!=='page_view')window.BriefAggregate?.event(name);if(!['page_view','active_reading','qualified_read'].includes(name))window.BriefUX?.track(name,props);if(!analyticsAllowed()||!loaded)return;const allowed={};for(const key of ['story_key','channel','kind','seconds','progress','market','sort','placement'])if(['string','number','boolean'].includes(typeof props[key]))allowed[key]=String(props[key]).slice(0,150);gtag('event',name,{...allowed,page_location:pageLocation,page_referrer:'',page_title:document.title});}
  function clearAnalyticsStorage(){try{if(!googleChoice.isGranted())for(const name of document.cookie.split(';').map(x=>x.trim().split('=')[0]).filter(x=>/^_ga(?:_|$)|^_gid$|^_gat/.test(x))){document.cookie=name+'=;Max-Age=0;path=/;SameSite=Lax';const domain=location.hostname.split('.');while(domain.length>1){document.cookie=name+'=;Max-Age=0;path=/;domain=.'+domain.join('.')+';SameSite=Lax';domain.shift();}}localStorage.removeItem('aieo-brief-reading-session');}catch{}}
  function choose(allow,research=false){consent={version:1,analytics:allow===true,research:research===true,at:Date.now()};window.BriefUX?.start(consent.analytics,consent.research);try{localStorage.setItem(consentKey,JSON.stringify(consent));}catch{};document.getElementById('analytics-consent').checked=consent.analytics;if(document.getElementById('research-consent'))document.getElementById('research-consent').checked=consent.research;clearAnalyticsStorage();loadGA();window.dispatchEvent(new CustomEvent('brief-consent',{detail:{analytics:allow===true}}));}
@@ -83,7 +85,8 @@
  const screen=window.matchMedia('(min-width:901px)');screen.addEventListener?.('change',()=>{if(adsLoaded)renderAdUnits();});
  const button=document.querySelector('[data-action="ad-privacy"]');if(button)button.hidden=false;
  }
- googleChoice.listen(value=>{gtag('consent','update',{analytics_storage:value});if(value==='granted'&&loaded)event('page_view',{});});
+ googleChoice.listen(value=>{gtag('consent','update',{analytics_storage:value});flushPageView();});
+ window.addEventListener('pagehide',flushPageView);
  document.addEventListener('click',e=>{const link=e.target.closest?.('[data-support-link]');if(link)event('support_link',{kind:'reader_support',placement:link.dataset.supportLink});});
  document.getElementById('analytics-consent').checked=!!consent?.analytics;
  if(document.getElementById('research-consent'))document.getElementById('research-consent').checked=!!consent?.research;
@@ -98,7 +101,8 @@
      loadGA();
    } else if (restoredViewPending) {
      restoredViewPending = false;
-     event('page_view', {});
+     pageViewPending=true;
+     if(googleChoice.hasChoice())flushPageView();
    }
  }
  window.addEventListener('pageshow', event => {
@@ -110,3 +114,4 @@
  window.addEventListener('online', recordVisibleView);
  recordVisibleView();initAds();window.BriefAnalytics={allowed:analyticsAllowed,privateAllowed,choose,event,adPrivacy:()=>{if(window.googlefc?.showRevocationMessage){window.googlefc.callbackQueue=window.googlefc.callbackQueue||[];window.googlefc.callbackQueue.push(()=>window.googlefc.showRevocationMessage());}else window.dispatchEvent(new CustomEvent('brief-toast',{detail:'Open the advertising privacy message supplied by Google on this page.'}));}};
 })();
+
