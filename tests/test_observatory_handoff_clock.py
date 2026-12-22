@@ -11,6 +11,14 @@ def job(text,name):
     return re.search(r'(?ms)^  '+re.escape(name)+r':\n(.*?)(?=^  [a-z][a-z_-]*:|\Z)',text).group(1)
 
 class ObservatoryHandoffClock(unittest.TestCase):
+    def test_skipped_handoffs_cannot_displace_a_pending_publication(self):
+        build = workflow('build-brief-preview.yml')
+        queue = build.split('concurrency:', 1)[1].split('jobs:', 1)[0]
+        self.assertIn("github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'skipped'", queue)
+        self.assertIn("&& format('brief-skipped-{0}', github.run_id) || 'brief-publication'", queue)
+        self.assertIn('cancel-in-progress: false', queue)
+        self.assertIn("github.event.workflow_run.conclusion != 'skipped'", job(build, 'build'))
+
     def test_seed_only_pushes_wait_for_editorial_publication(self):
         build = workflow('build-brief-preview.yml')
         paths = re.search(r"(?m)^    paths: (.+)$", build).group(1)

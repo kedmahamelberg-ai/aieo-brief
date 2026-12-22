@@ -28,7 +28,9 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: brief-publication
+  # GitHub assigns concurrency before evaluating the build job condition.
+  # A skipped research refresh must not evict a real pending Pages build.
+  group: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'skipped' && format('brief-skipped-{0}', github.run_id) || 'brief-publication' }}
   cancel-in-progress: false
 jobs:
   build:
