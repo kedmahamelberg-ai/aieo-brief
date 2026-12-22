@@ -66,6 +66,13 @@ def complete_research_article(row):
                 and verified_paper_reading(row))
 
 
+def ready_for_research_feed(row):
+    """Only publish a complete, verified reading with all reader-facing sections."""
+    return (complete_research_article(row) and row.get('evidence_scope') == 'paper_text'
+            and all(isinstance(row.get(k), str) and row[k].strip()
+                    for k in ('headline', 'deck', 'what_happened', 'why_it_matters', 'limitation')))
+
+
 def restore_reading_scope(row):
     """Repair a collector-scope overwrite only when full-paper proof survives."""
     if row.get('evidence_scope') != 'paper_text' and verified_paper_reading(row):
@@ -103,6 +110,28 @@ def needs_upgrade(row):
             or (row.get('evidence_scope') != 'paper_text' and str(row.get('doi', '')).startswith('10.1073/pnas.')
                 and row.get('pmc_reader_version', 0) < PMC_READER_VERSION)
             or (row.get('evidence_scope') != 'paper_text' and row.get('full_text_retry_after', '9999') <= date.today().isoformat()))
+
+
+def waiting_for_full_text(paper,prior):
+    # A withheld paper is not a new job on every hourly wake-up. A new
+    # manuscript, locator or reader can still be assessed immediately.
+    # A probe affects scheduling only. The writer must still read and validate
+    # the complete original independently before any summary is accepted.
+    if paper.get('full_text_probe') == 'read':
+        return False
+    if prior.get('has_editorial') or prior.get('full_text_status')!='pdf_unavailable':
+        return False
+    if not prior.get('metadata_sha256') or any((paper.get(k) or '')!=(prior.get(k) or '')
+            for k in ('metadata_sha256','doi','arxiv_id','pdf_url','url')):
+        return False
+    if any(prior.get(k,version)!=version for k,version in (
+            ('pdf_reader_version',PDF_READER_VERSION),('html_reader_version',HTML_READER_VERSION),
+            ('pmc_reader_version',PMC_READER_VERSION if paper.get('source')=='pnas' else 0))):
+        return False
+    try:
+        return date.today()<date.fromisoformat(prior.get('full_text_retry_after',''))
+    except (ValueError,TypeError):
+        return False
 
 
 def allowed_pdf(url):

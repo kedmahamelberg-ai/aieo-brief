@@ -5,6 +5,7 @@ This check reads only original paper files. It never dispatches a model or
 turns an unverified draft into public copy.
 """
 import json
+import os
 from pathlib import Path
 from research_reading import complete_research_article, read_paper
 
@@ -24,7 +25,14 @@ def source_ready_stubs(papers, reader=read_paper):
 
 def main():
     papers = json.loads((ROOT / 'data/research/public.json').read_text())['papers']
-    failures = source_ready_stubs(papers)
+    # The collector already tested held papers in this checkout. Only skip
+    # identical inaccessible records. New or reopened papers still get audited.
+    inputs = ROOT / 'data/research/private/inputs.json'
+    probes = json.loads(inputs.read_text())['papers'] if os.getenv('GITHUB_ACTIONS') == 'true' and inputs.exists() else []
+    unavailable = {(p['key'],p.get('metadata_sha256'),p.get('pdf_url')) for p in probes
+                   if p.get('full_text_probe') and p['full_text_probe'] != 'read'}
+    failures = source_ready_stubs(p for p in papers
+                                  if (p['key'],p.get('metadata_sha256'),p.get('pdf_url')) not in unavailable)
     for item in failures:
         print(f"::error::Full original paper is accessible, but {item['key']} remains a title-only page: {item['source']}")
     if failures:

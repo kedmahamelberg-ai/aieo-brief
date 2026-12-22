@@ -11,7 +11,7 @@ from urllib.parse import quote
 import requests
 from research_affiliations import enrich_affiliations, prefer_primary_affiliations
 from research_recovery import recover_unfinished
-from research_reading import publisher_pdf_urls, PNAS_ARXIV_MANUSCRIPTS
+from research_reading import waiting_for_full_text, read_paper, with_pmc_pdf, publisher_pdf_urls, PNAS_ARXIV_MANUSCRIPTS
 ROOT=Path(__file__).resolve().parents[1]
 AI=re.compile(r'artificial intelligence|machine learning|large language model|generative ai|deep learning|\bllms?\b|\bchatgpt\b|\bchatbots?\b|\bai\b',re.I)
 N={'a':'http://www.w3.org/2005/Atom','ar':'http://arxiv.org/schemas/atom'}
@@ -61,6 +61,19 @@ def crossref(source,start,end,limit):
   if len(out)>=limit:break
  return out
 
+def probe_held_papers(rows, previous, reader=read_paper):
+ """Check access before scheduling instead of discovering recovery after writing."""
+ counts={'read':0,'unavailable':0}
+ for row in rows:
+  candidate=with_pmc_pdf(row)
+  if not waiting_for_full_text(candidate,previous.get(row['key'],{})):
+   continue
+  status=reader(candidate)['status']
+  # Only a scheduling hint goes into the private inputs, never the source text.
+  row['full_text_probe']=status
+  counts['read' if status=='read' else 'unavailable']+=1
+ return counts
+
 def main():
  p=argparse.ArgumentParser();p.add_argument('--start');p.add_argument('--end');p.add_argument('--limit-per-source',type=int,default=6);args=p.parse_args()
  today=datetime.now(timezone.utc).date()
@@ -90,8 +103,9 @@ def main():
  published=json.loads(published_path.read_text()) if published_path.exists() else {'papers':[]}
  previous={paper['key']:paper for paper in published.get('papers',[])}
  unique={key:prefer_primary_affiliations(previous.get(key,{}),paper) for key,paper in unique.items()}
+ probes=probe_held_papers(unique.values(),previous)
  affiliation_status=enrich_affiliations(list(unique.values()),contact=os.environ.get('RESEARCH_CONTACT_EMAIL',''))
- payload={'schema_version':'aieo_research_inputs_v1','period_start':start,'period_end':end,'providers':status,'affiliation_enrichment':affiliation_status,'recovery':recovery_status,'papers':list(unique.values())}
+ payload={'schema_version':'aieo_research_inputs_v1','period_start':start,'period_end':end,'providers':status,'affiliation_enrichment':affiliation_status,'recovery':recovery_status,'held_full_text_checks':probes,'papers':list(unique.values())}
  (private/'inputs.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n')
  (ROOT/'data/research/collection-status.json').write_text(json.dumps({k:v for k,v in payload.items() if k!='papers'},indent=2)+'\n')
  print(json.dumps({'period_start':start,'period_end':end,'papers':len(unique),'providers':status},indent=2))

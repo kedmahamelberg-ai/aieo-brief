@@ -6,7 +6,7 @@ from __future__ import annotations
 import argparse,json,os,time
 import ai_runtime
 from editorial_corrections import is_locked
-from research_reading import with_pmc_pdf, complete_research_article, read_paper, needs_upgrade, restore_reading_scope, withhold_abstract_summary, verified_paper_reading, READING_VERSION, PDF_READER_VERSION, HTML_READER_VERSION, PMC_READER_VERSION
+from research_reading import ready_for_research_feed, waiting_for_full_text, with_pmc_pdf, complete_research_article, read_paper, needs_upgrade, restore_reading_scope, withhold_abstract_summary, verified_paper_reading, READING_VERSION, PDF_READER_VERSION, HTML_READER_VERSION, PMC_READER_VERSION
 from collections import Counter
 from datetime import datetime,timezone,timedelta,date
 from pathlib import Path
@@ -27,26 +27,8 @@ def load():
     old = {}
     for row in public['papers']:
         row = withhold_abstract_summary(restore_reading_scope(row))
-        old[row['key']] = row if complete_research_article(row) else {**row, 'has_editorial': False}
+        old[row['key']] = row if ready_for_research_feed(row) else {**row, 'has_editorial': False}
     return data, old
-
-def waiting_for_full_text(paper,prior):
-    # A withheld paper is not a new job on every hourly wake-up. A new
-    # manuscript, locator or reader can still be assessed immediately.
-    if prior.get('has_editorial') or prior.get('full_text_status')!='pdf_unavailable':
-        return False
-    if not prior.get('metadata_sha256') or any((paper.get(k) or '')!=(prior.get(k) or '')
-            for k in ('metadata_sha256','doi','arxiv_id','pdf_url','url')):
-        return False
-    if any(prior.get(k,version)!=version for k,version in (
-            ('pdf_reader_version',PDF_READER_VERSION),('html_reader_version',HTML_READER_VERSION),
-            ('pmc_reader_version',PMC_READER_VERSION if paper.get('source')=='pnas' else 0))):
-        return False
-    try:
-        return date.today()<date.fromisoformat(prior.get('full_text_retry_after',''))
-    except (ValueError,TypeError):
-        return False
-
 
 def pending(data,old):
     # A model change alone does not invalidate an already source-checked paper.
@@ -221,7 +203,8 @@ def main():
         retry_path.write_text(json.dumps(retry,indent=2)+'\n')
     priority_file=ROOT/'data/research/reading-priority.json'
     priority=json.loads(priority_file.read_text()) if priority_file.exists() else []
-    work=research_work_order(data['papers'],old,retry,set(priority) | reviewed_repairs(todo,retry,seeds))
+    reopened={p['key'] for p in todo if p.get('full_text_probe')=='read'}
+    work=research_work_order(data['papers'],old,retry,set(priority) | reopened | reviewed_repairs(todo,retry,seeds))
     for n,p in enumerate(work):
         if not safe_url(p.get('url')):continue
         prior=old.get(p['key'],{})
