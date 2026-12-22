@@ -20,6 +20,20 @@ from check_observatory_update import brief_url
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def live_checkpoint(session, path, stamp):
+    """Retry only transient public reads, never a build or model operation."""
+    url = brief_url() + path
+    for attempt in range(3):
+        response = session.get(url, params={'checkpoint_check': stamp},
+                               headers={'Cache-Control': 'no-cache'}, timeout=30)
+        if response.status_code not in (502, 503, 504) or attempt == 2:
+            response.raise_for_status()
+            return response
+        print(f'Checkpoint GET {path} returned {response.status_code}. Retrying read.')
+        response.close()
+        time.sleep(2 ** attempt)
+
+
 def newly_available(current, published):
     live = {item['event_id']: item for item in published.get('stories', [])}
     return [item['event_id'] for item in current
@@ -96,10 +110,7 @@ def government_recovery_due(session, runs, jobs, state, now):
     if any(run['name'] == 'Update Brief Government AI Announcements'
            and run['status'] != 'completed' for run in runs):
         return False
-    response = session.get(brief_url() + '/governments-say/',
-                           params={'checkpoint_check': int(now.timestamp())},
-                           headers={'Cache-Control': 'no-cache'}, timeout=30)
-    response.raise_for_status()
+    response = live_checkpoint(session, '/governments-say/', int(now.timestamp()))
     if not saved_government_behind(state, response.text, now):
         return False
     # Hold a prior checkpoint publication attempt for investigation. Never
@@ -148,10 +159,7 @@ def main():
             display = [english.apply(item) for item in current]
             blocked = [item['event_id'] for item, public in zip(current, display)
                        if item.get('has_editorial') and not public.get('has_editorial')]
-            result = session.get(brief_url() + '/data/current.json',
-                                 params={'checkpoint_check': int(time.time())},
-                                 headers={'Cache-Control': 'no-cache'}, timeout=30)
-            result.raise_for_status()
+            result = live_checkpoint(session, '/data/current.json', int(time.time()))
             published = result.json()
             pending = newly_available(display, published)
             from editorial_corrections import W51_IMPACT

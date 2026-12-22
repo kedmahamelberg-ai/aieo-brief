@@ -9,6 +9,30 @@ from check_saved_news import newly_available, publication_busy, POLICY, governme
 
 
 class SavedNews(unittest.TestCase):
+    @patch('check_saved_news.time.sleep')
+    def test_transient_live_checkpoint(self, sleep):
+        from check_saved_news import live_checkpoint
+        import requests
+        for path in ('/data/current.json', '/governments-say/'):
+            session = Mock()
+            bad = Mock(status_code=503)
+            good = Mock(status_code=200)
+            session.get.side_effect = [bad, good]
+            self.assertIs(live_checkpoint(session, path, 123), good)
+            self.assertEqual(session.get.call_count, 2)
+            self.assertEqual(session.get.call_args_list[0], session.get.call_args_list[1])
+            bad.close.assert_called_once()
+            good.raise_for_status.assert_called_once()
+        for code, count in ((403, 1), (404, 1), (503, 3)):
+            session = Mock()
+            response = session.get.return_value
+            response.status_code = code
+            response.raise_for_status.side_effect = requests.HTTPError()
+            with self.assertRaises(requests.HTTPError):
+                live_checkpoint(session, '/data/current.json', 123)
+            self.assertEqual(session.get.call_count, count)
+        self.assertEqual(sleep.call_count, 4)
+
     def test_exact_reviewed_boxes_only_and_no_replay(self):
         from check_saved_news import reviewed_box_updates, attempted_checkpoint
         old = dict(event_id='a', key='event:a', edition='w', has_editorial=True,
