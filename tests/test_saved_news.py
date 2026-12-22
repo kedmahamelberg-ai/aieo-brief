@@ -33,6 +33,19 @@ class SavedNews(unittest.TestCase):
             self.assertEqual(session.get.call_count, count)
         self.assertEqual(sleep.call_count, 4)
 
+    @patch('check_saved_news.time.sleep')
+    def test_gateway_errors_do_not_mask_access_denial(self, sleep):
+        import requests
+        from check_saved_news import live_checkpoint
+        session = Mock()
+        responses = [Mock(status_code=code) for code in (502, 504, 403)]
+        responses[-1].raise_for_status.side_effect = requests.HTTPError('denied')
+        session.get.side_effect = responses
+        with self.assertRaisesRegex(requests.HTTPError, 'denied'):
+            live_checkpoint(session, '/governments-say/', 123)
+        self.assertEqual([c.args for c in sleep.call_args_list], [(1,), (2,)])
+        self.assertEqual(session.get.call_count, 3)
+
     def test_exact_reviewed_boxes_only_and_no_replay(self):
         from check_saved_news import reviewed_box_updates, attempted_checkpoint
         old = dict(event_id='a', key='event:a', edition='w', has_editorial=True,
