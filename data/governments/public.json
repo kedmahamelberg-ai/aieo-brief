@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-22T14:00:00+00:00",
-  "last_checked_at": "2026-12-22T15:08:52.627521+00:00",
+  "monitor_as_of": "2026-12-23T08:00:00+00:00",
+  "last_checked_at": "2026-12-23T08:23:30.906077+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7078,6 +7078,45 @@
       "ai_announcement_evidence_quote": "As more federal public servants turn to commercial AI translation tools, the Bureau is proud to offer a unique Government of Canada solution that meets information security requirements and helps them address their day-to-day translation needs more quickly.",
       "body_paragraphs": [],
       "input_fingerprint": "32ed8bef73c90c486f62e17a6604237fdedc914cd2e5cba68fdafb04abcb653f"
+    },
+    "246f781b44bfa49a4bc9": {
+      "id": "246f781b44bfa49a4bc9",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/zan-zhanetartip-olzhas-bektenov-nashakorlyktyn-aldyn-alu-zhumystaryn-kusheytudi-zhane-esirtkinin-zansyz-aynalymyna-karsy-kures-boyynsha-kosymsha-sharalar-kabyldaudy-tapsyrdy-32251",
+      "date": "2026-12-23",
+      "headline": "Kazakhstan proposes AI shipment tracking to combat drug trafficking",
+      "page_headline": "Kazakhstan proposes AI shipment tracking to combat drug trafficking",
+      "summary": "Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev reported on digital efforts to prevent drug addiction and combat drug crime. The ministry proposed using AI to track shipments and analyse chemical examination results.",
+      "ai_announcement_evidence_quote": "The Ministry of Artificial Intelligence and Digital Development proposed introducing digital marking of chemical components; using AI to track shipments and analyse chemical examination results; and expanding the use of digital maps to identify areas at high risk of drug distribution.",
+      "body_paragraphs": [],
+      "input_fingerprint": "9a408823ae6687e43dfae07dceb4e65dbdc2eb2d4592dd9cecacc924c78b5002"
+    },
+    "497f35457f7b49cda9c6": {
+      "id": "497f35457f7b49cda9c6",
+      "country": "Portugal",
+      "country_code": "PT",
+      "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/reuniao-do-conselho-superior-de-seguranca-do-ciberespaco",
+      "date": "2026-12-22",
+      "headline": "Portugal’s cybersecurity council warns AI tools are accelerating vulnerability exploitation",
+      "page_headline": "Portugal’s cybersecurity council warns AI tools are accelerating vulnerability exploitation",
+      "summary": "Portugal’s Higher Council for Cyberspace Security said the spread and increasing use of AI tools for offensive purposes is accelerating vulnerability detection and exploitation faster than defensive responses. The council discussed preparedness priorities and activated its Crisis Office in Alert Mode.",
+      "ai_announcement_evidence_quote": "The phenomenon is essentially linked to technological factors and their malicious exploitation, with the spread and increasing use of artificial intelligence tools for offensive purposes.",
+      "body_paragraphs": [],
+      "input_fingerprint": "3a8d47038eb2e108d680e03ffb28a765a1d7a30ae4fc36f40473bb6571ea30af"
+    },
+    "db4bb016df33591a7fb4": {
+      "id": "db4bb016df33591a7fb4",
+      "country": "Poland",
+      "country_code": "PL",
+      "url": "https://www.gov.pl/web/premier/latwiejszy-dostep-do-napraw-i-wieksza-ochrona-konsumentow",
+      "date": "2026-12-22",
+      "headline": "Government spokesperson warns that AI-generated statements were falsely attributed to a minister",
+      "page_headline": "Government spokesperson warns that AI-generated statements were falsely attributed to a minister",
+      "summary": "Government spokesperson Adam Szłapka warned that statements generated entirely by AI were falsely attributed to Education Minister Barbara Nowacka, urging people to verify information before sharing deepfakes.",
+      "ai_announcement_evidence_quote": "Online materials circulated in which statements generated entirely by artificial intelligence were falsely attributed to the minister.",
+      "body_paragraphs": [],
+      "input_fingerprint": "3ee42aaf24e6b166f5d567c7e161a74319bab65bdb62783229b69629695b9f2b"
     }
   },
   "checked": {
@@ -7622,7 +7661,10 @@
     "92357235f7e8f59d4cc9": "86e7a1fe4dade520a311f7581f088b3e251822d4bb95b443db0790acc5a548ae",
     "f92dc01dbb75fcaa1779": "5d9e8310b8e3053ad04d4a317eda771f1294247ac791cd67e1f1e29af1f796da",
     "1b6d3e031e9e21822946": "a3684336d3e073ce2f4fdbd81e7283f6338cf933bf062548e04e9d84514c0e50",
-    "f06b3b0e8849f672829a": "32ed8bef73c90c486f62e17a6604237fdedc914cd2e5cba68fdafb04abcb653f"
+    "f06b3b0e8849f672829a": "32ed8bef73c90c486f62e17a6604237fdedc914cd2e5cba68fdafb04abcb653f",
+    "246f781b44bfa49a4bc9": "9a408823ae6687e43dfae07dceb4e65dbdc2eb2d4592dd9cecacc924c78b5002",
+    "497f35457f7b49cda9c6": "3a8d47038eb2e108d680e03ffb28a765a1d7a30ae4fc36f40473bb6571ea30af",
+    "db4bb016df33591a7fb4": "3ee42aaf24e6b166f5d567c7e161a74319bab65bdb62783229b69629695b9f2b"
   },
   "retry": {},
   "pending": 0,
