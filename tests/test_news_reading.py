@@ -18,6 +18,17 @@ from validate_public_site import validate_news_layout, validate_news_boxes
 
 
 class NewsReading(unittest.TestCase):
+    def test_impact_boxes_distinguish_missing_evidence_from_measured_results(self):
+        for field in ('for_humans', 'for_ai'):
+            for wording in ('The source describes no effect on students.',
+                            'The story identifies no specific effect on AI tools.',
+                            'The source gives no specific change for readers.',
+                            'For AI tools, the source states none.'):
+                self.assertIn(field, news_reading.style_problem({field: wording}))
+            for wording in ('', 'Researchers measured no change in test scores.',
+                            'The trial found no effect on reading speed.'):
+                self.assertFalse(news_reading.style_problem({field: wording}))
+
     def test_multisource_population_scope(self):
         draft, sources = fixture()
         sources.append(dict(sources[0], source_number=2,

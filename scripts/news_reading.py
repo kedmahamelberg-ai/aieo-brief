@@ -93,6 +93,10 @@ def style_problem(draft):
         text = str(draft.get(field) or '').strip()
         if not text:
             continue
+        if re.search(r'\b(?:source|story|article|report)\s+(?:describes|states|identifies|gives|reports)\s+'
+                     r'(?:none\b|no\s+(?:(?:direct|specific)\s+)?(?:effect|impact|change)s?\b)', text, re.I):
+            return (f'News plain English: in {field}, describe what people or AI providers face '
+                    'or leave the field empty if unsupported. Avoid commentary about missing evidence.')
         if BOX_JARGON.search(text):
             return f'News plain English: explain or replace specialist wording in {field}: {BOX_JARGON.search(text).group()}'
         if META_COPY.search(text):
