@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-23T08:00:00+00:00",
-  "last_checked_at": "2026-12-23T08:23:30.906077+00:00",
+  "monitor_as_of": "2026-12-23T08:20:54+00:00",
+  "last_checked_at": "2026-12-23T08:38:23.381087+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7117,6 +7117,19 @@
       "ai_announcement_evidence_quote": "Online materials circulated in which statements generated entirely by artificial intelligence were falsely attributed to the minister.",
       "body_paragraphs": [],
       "input_fingerprint": "3ee42aaf24e6b166f5d567c7e161a74319bab65bdb62783229b69629695b9f2b"
+    },
+    "2e5f05d14e05e81fb8e5": {
+      "id": "2e5f05d14e05e81fb8e5",
+      "country": "Kosovo",
+      "country_code": "XK",
+      "url": "https://kryeministri.rks-gov.net/news/kryeministri-kurti-prezantoi-te-arriturat-ne-100-diteshin-e-pare-te-qeverise/",
+      "date": "2026-12-22",
+      "headline": "Kosovo’s Digital Library adds an artificial intelligence assistant",
+      "page_headline": "Kosovo’s Digital Library adds an artificial intelligence assistant",
+      "summary": "Prime Minister Albin Kurti said the Digital Library now contains three million scans and an artificial intelligence assistant, reporting an existing feature in his account of the government’s first 100 days.",
+      "ai_announcement_evidence_quote": "The Digital Library now contains three million scans and an artificial intelligence assistant.",
+      "body_paragraphs": [],
+      "input_fingerprint": "51945c19bfa761be37ee52814733c458503cef8a24eeb2be3c39f6f01e7dde81"
     }
   },
   "checked": {
@@ -7664,7 +7677,8 @@
     "f06b3b0e8849f672829a": "32ed8bef73c90c486f62e17a6604237fdedc914cd2e5cba68fdafb04abcb653f",
     "246f781b44bfa49a4bc9": "9a408823ae6687e43dfae07dceb4e65dbdc2eb2d4592dd9cecacc924c78b5002",
     "497f35457f7b49cda9c6": "3a8d47038eb2e108d680e03ffb28a765a1d7a30ae4fc36f40473bb6571ea30af",
-    "db4bb016df33591a7fb4": "3ee42aaf24e6b166f5d567c7e161a74319bab65bdb62783229b69629695b9f2b"
+    "db4bb016df33591a7fb4": "3ee42aaf24e6b166f5d567c7e161a74319bab65bdb62783229b69629695b9f2b",
+    "2e5f05d14e05e81fb8e5": "51945c19bfa761be37ee52814733c458503cef8a24eeb2be3c39f6f01e7dde81"
   },
   "retry": {},
   "pending": 0,
