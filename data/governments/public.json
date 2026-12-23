@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-23T08:20:54+00:00",
-  "last_checked_at": "2026-12-23T08:38:23.381087+00:00",
+  "monitor_as_of": "2026-12-23T14:00:00+00:00",
+  "last_checked_at": "2026-12-23T14:23:26.991749+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7130,6 +7130,19 @@
       "ai_announcement_evidence_quote": "The Digital Library now contains three million scans and an artificial intelligence assistant.",
       "body_paragraphs": [],
       "input_fingerprint": "51945c19bfa761be37ee52814733c458503cef8a24eeb2be3c39f6f01e7dde81"
+    },
+    "e80b81f50d38c2d6810d": {
+      "id": "e80b81f50d38c2d6810d",
+      "country": "Monaco",
+      "country_code": "MC",
+      "url": "https://www.gouv.mc/actualites/monaco-renforce-ses-liens-avec-l-unesco-lors-de-sa-reception-de-fin-d-annee",
+      "date": "2026-12-23",
+      "headline": "UNESCO to Address AI-Related Risks for Young People in 2026–2027",
+      "page_headline": "UNESCO to Address AI-Related Risks for Young People in 2026–2027",
+      "summary": "UNESCO will address young people’s place in the digital world amid artificial intelligence, including risks such as AI-generated disinformation, algorithmic bubbles and cyberbullying, and helping youth create digital technologies.",
+      "ai_announcement_evidence_quote": "For the 2026–2027 period, UNESCO will address, among other issues, the place of young people in the digital world in the age of artificial intelligence—a topic of particular interest to the Principality—from two perspectives: protecting young people from information-related risks such as AI-generated disinformation, algorithmic bubbles and cyberbullying; and equipping them to be actors and",
+      "body_paragraphs": [],
+      "input_fingerprint": "72e12eb18635ce8f8bf7c3d569dc207288ea735d87ea3f474245ce1ebc2624af"
     }
   },
   "checked": {
@@ -7678,7 +7691,8 @@
     "246f781b44bfa49a4bc9": "9a408823ae6687e43dfae07dceb4e65dbdc2eb2d4592dd9cecacc924c78b5002",
     "497f35457f7b49cda9c6": "3a8d47038eb2e108d680e03ffb28a765a1d7a30ae4fc36f40473bb6571ea30af",
     "db4bb016df33591a7fb4": "3ee42aaf24e6b166f5d567c7e161a74319bab65bdb62783229b69629695b9f2b",
-    "2e5f05d14e05e81fb8e5": "51945c19bfa761be37ee52814733c458503cef8a24eeb2be3c39f6f01e7dde81"
+    "2e5f05d14e05e81fb8e5": "51945c19bfa761be37ee52814733c458503cef8a24eeb2be3c39f6f01e7dde81",
+    "e80b81f50d38c2d6810d": "72e12eb18635ce8f8bf7c3d569dc207288ea735d87ea3f474245ce1ebc2624af"
   },
   "retry": {},
   "pending": 0,
