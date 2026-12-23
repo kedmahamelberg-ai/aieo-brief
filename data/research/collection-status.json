@@ -1,7 +1,7 @@
 {
   "schema_version": "aieo_research_inputs_v1",
-  "period_start": "2026-12-16",
-  "period_end": "2026-12-22",
+  "period_start": "2026-12-17",
+  "period_end": "2026-12-23",
   "providers": [
     {
       "source": "arxiv",
@@ -21,40 +21,46 @@
   ],
   "affiliation_enrichment": [
     {
-      "key": "paper:4ada577952e8656a735f3489",
+      "key": "paper:17924257144c3876467b0d74",
       "status": "arxiv_authors",
       "source_verified": true,
       "institutions": 1
     },
     {
-      "key": "paper:bfe9b31fe110b99235d83929",
+      "key": "paper:e7538a221e64ceed86a2a37d",
       "status": "arxiv_authors",
       "source_verified": true,
-      "institutions": 1
+      "institutions": 2
     },
     {
-      "key": "paper:1f0ad2a0d5f6dfe9479e5444",
+      "key": "paper:9ffeba7bf7fe4b4d8f4aad9c",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 2
+    },
+    {
+      "key": "paper:eef772d15ce6c0e1bc3d4244",
+      "status": "arxiv_authors",
+      "source_verified": true,
+      "institutions": 5
+    },
+    {
+      "key": "paper:b48924a2175abd8b4685825f",
+      "status": "not_matched",
+      "source_verified": true,
+      "institutions": 0
+    },
+    {
+      "key": "paper:95b99d15b8ddd95df5db8184",
       "status": "not_matched",
       "source_verified": true,
       "institutions": 0
     },
     {
       "key": "paper:0d309ea45ac3cfbc8a291b71",
-      "status": "matched",
+      "status": "cached",
       "source_verified": true,
       "institutions": 1
-    },
-    {
-      "key": "paper:561fbd56f97e31901b571b4c",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 1
-    },
-    {
-      "key": "paper:320adfa62930569500edd118",
-      "status": "arxiv_authors",
-      "source_verified": true,
-      "institutions": 3
     },
     {
       "key": "paper:d5c89b3070353457efa8c3a8",
@@ -100,7 +106,7 @@
     }
   ],
   "recovery": {
-    "recovered": 7,
+    "recovered": 8,
     "unavailable": 0
   },
   "held_full_text_checks": {
