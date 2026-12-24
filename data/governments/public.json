@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-23T14:00:00+00:00",
-  "last_checked_at": "2026-12-23T15:08:31.693801+00:00",
+  "monitor_as_of": "2026-12-24T08:20:16+00:00",
+  "last_checked_at": "2026-12-24T08:38:21.168838+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7143,6 +7143,19 @@
       "ai_announcement_evidence_quote": "For the 2026–2027 period, UNESCO will address, among other issues, the place of young people in the digital world in the age of artificial intelligence—a topic of particular interest to the Principality—from two perspectives: protecting young people from information-related risks such as AI-generated disinformation, algorithmic bubbles and cyberbullying; and equipping them to be actors and",
       "body_paragraphs": [],
       "input_fingerprint": "72e12eb18635ce8f8bf7c3d569dc207288ea735d87ea3f474245ce1ebc2624af"
+    },
+    "39226cb1df16c6887f2c": {
+      "id": "39226cb1df16c6887f2c",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/pacific-economic-development/news/2026/12/pacifican-invests-over-389-million-in-2026-to-strengthen-bc-businesses-and-communities.html",
+      "date": "2026-12-23",
+      "headline": "PacifiCan funds B.C. company’s drone and AI-powered bridge services expansion",
+      "page_headline": "PacifiCan funds B.C. company’s drone and AI-powered bridge services expansion",
+      "summary": "PacifiCan provided Marcon Metalfab $900,000 to expand into bridge inspection and maintenance using drones and artificial intelligence. The company expects the expansion to diversify revenue and create 12 jobs.",
+      "ai_announcement_evidence_quote": "With $900,000 in support from PacifiCan, the company is expanding to offer bridge inspection and maintenance services using drone and artificial intelligence technologies.",
+      "body_paragraphs": [],
+      "input_fingerprint": "fbe4e6f9727835c6946a2e381966bd3257acfb05299c1e78128ac760831e992e"
     }
   },
   "checked": {
@@ -7692,7 +7705,8 @@
     "497f35457f7b49cda9c6": "3a8d47038eb2e108d680e03ffb28a765a1d7a30ae4fc36f40473bb6571ea30af",
     "db4bb016df33591a7fb4": "3ee42aaf24e6b166f5d567c7e161a74319bab65bdb62783229b69629695b9f2b",
     "2e5f05d14e05e81fb8e5": "51945c19bfa761be37ee52814733c458503cef8a24eeb2be3c39f6f01e7dde81",
-    "e80b81f50d38c2d6810d": "72e12eb18635ce8f8bf7c3d569dc207288ea735d87ea3f474245ce1ebc2624af"
+    "e80b81f50d38c2d6810d": "72e12eb18635ce8f8bf7c3d569dc207288ea735d87ea3f474245ce1ebc2624af",
+    "39226cb1df16c6887f2c": "fbe4e6f9727835c6946a2e381966bd3257acfb05299c1e78128ac760831e992e"
   },
   "retry": {},
   "pending": 0,
