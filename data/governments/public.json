@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-24T08:20:16+00:00",
-  "last_checked_at": "2026-12-24T08:38:21.168838+00:00",
+  "monitor_as_of": "2026-12-24T14:00:00+00:00",
+  "last_checked_at": "2026-12-24T14:23:21.998929+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7156,6 +7156,19 @@
       "ai_announcement_evidence_quote": "With $900,000 in support from PacifiCan, the company is expanding to offer bridge inspection and maintenance services using drone and artificial intelligence technologies.",
       "body_paragraphs": [],
       "input_fingerprint": "fbe4e6f9727835c6946a2e381966bd3257acfb05299c1e78128ac760831e992e"
+    },
+    "2465092879f8abdc1ee0": {
+      "id": "2465092879f8abdc1ee0",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/konstituciyalyk-reformalar-zhane-azamattardyn-kukyktaryn-korgau-galymzhan-koyshybaev-adilet-ministrliginin-alka-otyrysyna-katysty-32257",
+      "date": "2026-12-24",
+      "headline": "Kazakhstan Justice Ministry tasked with proposals for AI tools in forensic system",
+      "page_headline": "Kazakhstan Justice Ministry tasked with proposals for AI tools in forensic system",
+      "summary": "At a Ministry of Justice board meeting, instructions included developing proposals to introduce artificial intelligence tools into the E-Forensics 2.0 information system as part of forensic services development.",
+      "ai_announcement_evidence_quote": "As part of developing forensic services, instructions were given to modernize the material and technical infrastructure, compile experience in using virtual autopsy methods, and develop proposals for introducing artificial intelligence tools into the E-Forensics 2.0 information system.",
+      "body_paragraphs": [],
+      "input_fingerprint": "0fec5c850fb07c4f4c7d9a94d6040c47d09205718a33ca127a9f0ed575a72e1c"
     }
   },
   "checked": {
@@ -7706,7 +7719,8 @@
     "db4bb016df33591a7fb4": "3ee42aaf24e6b166f5d567c7e161a74319bab65bdb62783229b69629695b9f2b",
     "2e5f05d14e05e81fb8e5": "51945c19bfa761be37ee52814733c458503cef8a24eeb2be3c39f6f01e7dde81",
     "e80b81f50d38c2d6810d": "72e12eb18635ce8f8bf7c3d569dc207288ea735d87ea3f474245ce1ebc2624af",
-    "39226cb1df16c6887f2c": "fbe4e6f9727835c6946a2e381966bd3257acfb05299c1e78128ac760831e992e"
+    "39226cb1df16c6887f2c": "fbe4e6f9727835c6946a2e381966bd3257acfb05299c1e78128ac760831e992e",
+    "2465092879f8abdc1ee0": "0fec5c850fb07c4f4c7d9a94d6040c47d09205718a33ca127a9f0ed575a72e1c"
   },
   "retry": {},
   "pending": 0,
