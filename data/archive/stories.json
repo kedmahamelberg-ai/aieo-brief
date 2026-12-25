@@ -2,6 +2,366 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "book_title": "Dhammapada",
+      "content_fingerprint": "03261647d1c38dd59f9625e0f831dc70f727f4ad67fd7cd6a8d26092bb6c3a3c",
+      "creator": "Traditional Buddhist verse",
+      "creator_origin": "South Asian · early Buddhist tradition",
+      "culture_type": "text",
+      "deck": "A passage from Dhammapada. Translated by F. Max Müller.",
+      "excerpt": "256, 257. A man is not just if he carries a matter by violence; no, he who distinguishes both right and wrong, who is learned and leads others, not by violence, but by law and equity, and who is guarded by the law and intelligent, he is called just.",
+      "headline": "Dhammapada · a short reading",
+      "key": "culture:d063dca60252911f48720467",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:2017:passage:03261647d1c38dd59f9625e0f831dc70f727f4ad67fd7cd6a8d26092bb6c3a3c",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died ancient. Translator: F. Max Müller, died 1900. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/2017"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "f69de0fef89409005a7cfce2557319cc78c91dbcdfee2c110ef7cb7285ef320a",
+      "source_locator": "Chapter I. The Twin-Verses; paragraph 268 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/2017",
+      "translator": "F. Max Müller",
+      "work_date": "1881 translation",
+      "date": "2026-12-26",
+      "selected_on": "2026-12-26",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-d063dca60252911f48720467",
+      "path": "culture/culture-d063dca60252911f48720467/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Dhammapada · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/2017",
+          "date": "1881 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "26 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-26",
+      "summary_basis": "Selected 26 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "256, 257. A man is not just if he carries a matter by violence; no, he who distinguishes both right and wrong, who is learned and leads others, not by violence, but by law and equity, and who is guarded by the law and intelligent, he is called just.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "The Madman",
+      "content_fingerprint": "431a0631140d197e7c0e94239e96e2b5b9a4462a5df1d99e9ca4d414d6fdfb87",
+      "creator": "Kahlil Gibran",
+      "creator_origin": "Lebanese–American",
+      "culture_type": "quote",
+      "deck": "From The Madman.",
+      "excerpt": "All these things, O God, are conceived with forethought, born with determination, nursed with exactness, governed by rules, directed by reason, and then slain and buried after a prescribed method.",
+      "headline": "All these things, O God, are conceived with forethought, born with determination, nursed with exactness, governed by rules, directed by reason, and then slain and buried after a prescribed method.",
+      "key": "culture:77c64752efa3ff0196ddb2a7",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:5616:quote:431a0631140d197e7c0e94239e96e2b5b9a4462a5df1d99e9ca4d414d6fdfb87",
+      "publisher": "Project Gutenberg",
+      "quote_context": "All these things, O God, are conceived with forethought, born with determination, nursed with exactness, governed by rules, directed by reason, and then slain and buried after a prescribed method. And even their silent graves that lie within the human soul are marked and numbered.",
+      "rights": {
+        "basis": "Author died 1931. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/5616"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "1323c30d086bdcffe136e37baecb86d15718c773239ad3a50ef05ef63bbafcbc",
+      "source_locator": "By Kahlil Gibran; paragraph 285 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/5616",
+      "translator": "",
+      "work_date": "1918",
+      "date": "2026-12-26",
+      "selected_on": "2026-12-26",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-77c64752efa3ff0196ddb2a7",
+      "path": "culture/culture-77c64752efa3ff0196ddb2a7/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "All these things, O God, are conceived with forethought, born with determination, nursed with exactness, governed by rules, directed by reason, and then slain and buried after a prescribed method.",
+          "url": "https://www.gutenberg.org/ebooks/5616",
+          "date": "1918",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "26 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-26",
+      "summary_basis": "Selected 26 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "All these things, O God, are conceived with forethought, born with determination, nursed with exactness, governed by rules, directed by reason, and then slain and buried after a prescribed method.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "All these things, O God, are conceived with forethought, born with determination, nursed with exactness, governed by rules, directed by reason, and then slain and buried after a prescribed method. And even their silent graves that lie within the human soul are marked and numbered.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "459970ca927856bb9a5a74e018aa9d6bfac383ace2b489753e067677909a479f",
+      "creator": "Kabir",
+      "creator_origin": "Indian · North Indian poetic tradition",
+      "culture_type": "poetry",
+      "deck": "Songs of Kabir · XCIX, by Kabir. Translated by Rabindranath Tagore.",
+      "excerpt": "Oh Narad!  I know that my Lover cannot be far:\n  When my Lover wakes, I wake; when He sleeps, I sleep.\n  He is destroyed at the root who gives pain to my Beloved.\n  Where they sing His praise, there I live;\n  When He moves, I walk before Him: my heart yearns for my Beloved.\n  The infinite pilgrimage lies at His feet, a million devotees are\n    seated there.\n  Kabîr says: \"The Lover Himself reveals the glory of true love.\"",
+      "headline": "Songs of Kabir · XCIX",
+      "key": "culture:4d41a71b9a1052bc515397f7",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "Oh Narad!  I know that my Lover cannot be far:",
+        "  When my Lover wakes, I wake; when He sleeps, I sleep.",
+        "  He is destroyed at the root who gives pain to my Beloved.",
+        "  Where they sing His praise, there I live;",
+        "  When He moves, I walk before Him: my heart yearns for my Beloved.",
+        "  The infinite pilgrimage lies at His feet, a million devotees are",
+        "    seated there.",
+        "  Kabîr says: \"The Lover Himself reveals the glory of true love.\""
+      ],
+      "provenance_id": "pg:6519:poem:c83ca570246aa812df267fac1feaeb54c11cda0a1d0410d0f5b9785dffff1ebe",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 15th century. Translator: Rabindranath Tagore, died 1941. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/6519"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "2ecd0d98ffffe86fa795c6885a9caf8f8f5805607003f91b311cede5dc63c4f9",
+      "source_locator": "XCIX",
+      "source_url": "https://www.gutenberg.org/ebooks/6519",
+      "translator": "Rabindranath Tagore",
+      "work_date": "1915 translation",
+      "date": "2026-12-26",
+      "selected_on": "2026-12-26",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-4d41a71b9a1052bc515397f7",
+      "path": "culture/culture-4d41a71b9a1052bc515397f7/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Songs of Kabir · XCIX",
+          "url": "https://www.gutenberg.org/ebooks/6519",
+          "date": "1915 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "26 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-26",
+      "summary_basis": "Selected 26 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Oh Narad!  I know that my Lover cannot be far:\n  When my Lover wakes, I wake; when He sleeps, I sleep.\n  He is destroyed at the root who gives pain to my Beloved.\n  Where they sing His praise, there I live;\n  When He moves, I walk before Him: my heart yearns for my Beloved.\n  The infinite pilgrimage lies at His feet, a million devotees are\n    seated there.\n  Kabîr says: \"The Lover Himself reveals the glory of true love.\"",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Nikolai_Rimsky-Korsakov_-_Bumblebee.ogg",
+      "creator": "Nikolai Rimsky-Korsakov",
+      "creator_origin": "Russian",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Nikolai Rimsky-Korsakov. 1 minutes to listen.",
+      "duration_seconds": 67,
+      "headline": "Nikolai Rimsky-Korsakov - Bumblebee",
+      "key": "culture:1ceaac85ccece702b0f1e8b7",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Nikolai_Rimsky-Korsakov_-_Bumblebee.ogg",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Nikolai_Rimsky-Korsakov",
+      "original_recording_title": "Nikolai Rimsky-Korsakov - Bumblebee",
+      "provenance_id": "commons:1063936",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Pianists: Neal and Nancy O'Doan",
+      "recording_description": "\"Flight of the Bumblebee\" by Nikolai Rimsky-Korsakov, arranged for two pianos by Russel Warner.",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Pianists: Neal and Nancy O'Doan",
+        "label": "CC BY-SA 2.0 (source-declared)",
+        "source_credit": "The Al Goldstein collection in the Pandora Music repository at ibiblio.org.",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nikolai_Rimsky-Korsakov_-_Bumblebee.ogg",
+      "work_date": "Unknown date",
+      "date": "2026-12-26",
+      "selected_on": "2026-12-26",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-1ceaac85ccece702b0f1e8b7",
+      "path": "culture/culture-1ceaac85ccece702b0f1e8b7/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Nikolai Rimsky-Korsakov - Bumblebee",
+          "url": "https://commons.wikimedia.org/wiki/File:Nikolai_Rimsky-Korsakov_-_Bumblebee.ogg",
+          "date": "Unknown date",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "26 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-26",
+      "summary_basis": "Selected 26 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Study of a Tulip (Wit en root boode)",
+      "art_type": "Drawing",
+      "balance_origin": "Netherlands",
+      "creator": "Pieter Holsteyn II (Dutch, c.1612–1673)",
+      "creator_origin": "Netherlands",
+      "culture_type": "illustration",
+      "deck": "Study of a Tulip (Wit en root boode). Point of brush and transparent and opaque watercolors with traces of graphite and gum glazing on antique laid paper.",
+      "headline": "Study of a Tulip (Wit en root boode)",
+      "image_path": "assets/culture/1620d585744da1a088fc329a.jpg",
+      "key": "culture:1620d585744da1a088fc329a",
+      "media_url": "https://openaccess-cdn.clevelandart.org/2020.130/2020.130_web.jpg",
+      "medium": "Point of brush and transparent and opaque watercolors with traces of graphite and gum glazing on antique laid paper",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/2020.130",
+      "provenance_id": "cma:80646",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Nancy F. and Joseph P. Keithley Collection Gift",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/2020.130",
+      "work_date": "c. 1645",
+      "date": "2026-12-26",
+      "selected_on": "2026-12-26",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-1620d585744da1a088fc329a",
+      "path": "culture/culture-1620d585744da1a088fc329a/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Study of a Tulip (Wit en root boode)",
+          "url": "https://clevelandart.org/art/2020.130",
+          "date": "c. 1645",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "26 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-26",
+      "summary_basis": "Selected 26 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "alt": "Still Life with Rayfish",
       "art_type": "Painting",
       "balance_origin": "Russia (worked in France)",
