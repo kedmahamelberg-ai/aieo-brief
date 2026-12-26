@@ -36,6 +36,177 @@
         "html_reader_version": 1,
         "review_origin": "source_reviewed_agent"
       }
+    },
+    {
+      "key": "paper:048474ba7c749e4f91942271",
+      "source_urls": [
+        "https://arxiv.org/pdf/2612.39768v1"
+      ],
+      "reviewed_metadata_sha256": "b01fe29e052032b07917663af18594f7441f711428ab0b5991efc7911635b44a",
+      "pdf_sha256": "f53278ce0c34c98df819ec0a56d7e2cc73eaae0007e40fd9d248292bd7df7d94",
+      "reason": "Figures 1 and 8, Table I, sections III–VI and appendix E. Keep simulated coverage separate from physical demonstrations.",
+      "after": {
+        "headline": "A simulated humanoid tracked 129,514 motions after 15 minutes of training",
+        "deck": "MimicNow gave the robot extra practice on the parts of a movement it was most likely to miss.",
+        "what_happened": "In ten training runs on a single consumer graphics card, MimicNow learned to follow every clip in a library of 129,514 movements in simulation. Each run took 15 minutes.",
+        "why_it_matters": "With thousands of movements to learn, finding the few that still cause trouble can take up much of the training time. Predicting where to look left more time to practise those movements.",
+        "body_paragraphs": [
+          "The researchers trained a model to predict how the simulated robot would move. It flagged difficult stretches of a clip, and the robot practised those stretches in a physics simulator.",
+          "The team also showed a physical Unitree robot standing up, dancing and performing a flip. Those demonstrations covered selected movements from the project."
+        ],
+        "limitation": "A simulated movement passed if the robot stayed within limits for height and pelvic tilt. Small errors could still pass, and the full library was tested only in simulation.",
+        "has_editorial": true,
+        "summary_status": "ready",
+        "summary_basis": "Summary of the paper",
+        "claim_status": "study",
+        "reading_minutes": 1,
+        "evidence_scope": "paper_text",
+        "full_text_status": "read",
+        "paper_source_url": "https://arxiv.org/pdf/2612.39768v1",
+        "paper_text_sha256": "ffa969e476ba3714a9a97327d17406c1164e333db1ef0542b748f696c1fc842a",
+        "paper_pages": 19,
+        "research_reading_version": "paper-practitioner-v1",
+        "pdf_reader_version": 2,
+        "html_reader_version": 1,
+        "review_origin": "source_reviewed_agent"
+      }
+    },
+    {
+      "key": "paper:075673425c2e497a57e9836d",
+      "source_urls": [
+        "https://arxiv.org/pdf/2612.41437v1"
+      ],
+      "reviewed_metadata_sha256": "2f9e91a84231cd29fea8d884077d8f710e798ecddf82367dc93d5b4fbc5c3749",
+      "pdf_sha256": "8f2a10e32e39cb53c369fd96137c1d2a2c78d05879715ddcc5839f556e8a44b7",
+      "reason": "Table 1, section 5.6, Figure 11 and section 8. Separate ten trials per task from the three timing runs. Page 2 font correction verified in PR 409.",
+      "after": {
+        "headline": "After virtual training, a robot nested cups in all ten trials",
+        "deck": "The same system opened a drawer in eight of ten attempts after training across seven simulators.",
+        "what_happened": "Researchers trained a robot controller by rewarding successful actions in seven simulated environments. They then tested it on four physical robot setups without giving it demonstrations from the real machines.",
+        "why_it_matters": "The tests show which skills carried over from virtual practice to a real tabletop. Even when the controller handled every cup placement, opening a drawer still proved difficult.",
+        "body_paragraphs": [
+          "The researchers started with a model that could interpret images and instructions. They gave it a common set of controls for inspecting a scene, moving an arm and operating a gripper.",
+          "The original model nested one cup inside another twice in ten tries and opened the top drawer three times in ten. After training, the controller succeeded ten and eight times respectively."
+        ],
+        "limitation": "The team ran just ten trials per system for each of these tasks. The robots used arm grippers, leaving open how well the method would work with multi-fingered hands.",
+        "has_editorial": true,
+        "summary_status": "ready",
+        "summary_basis": "Summary of the paper",
+        "claim_status": "study",
+        "reading_minutes": 1,
+        "evidence_scope": "paper_text",
+        "full_text_status": "read",
+        "paper_source_url": "https://arxiv.org/pdf/2612.41437v1",
+        "paper_text_sha256": "c133b0e56d565bc45bd4f0a616cb991e190eef3bc5f2fd3a56a247676308143b",
+        "paper_pages": 45,
+        "research_reading_version": "paper-practitioner-v1",
+        "pdf_reader_version": 2,
+        "html_reader_version": 1,
+        "review_origin": "source_reviewed_agent"
+      }
+    },
+    {
+      "key": "paper:95b99d15b8ddd95df5db8184",
+      "source_urls": [
+        "https://arxiv.org/pdf/2612.37709v1"
+      ],
+      "reviewed_metadata_sha256": "0f6a10a88456f4ce146dc26a4e29876cba75502e7f8517d05554e28f8915f3d0",
+      "pdf_sha256": "24c4f6e69d12531e270badb0ccc3d337025f70f2d02be3e4ebd61cffed5f4d75",
+      "reason": "Sections on parallel drafting and verification, Table 6a and limitations. Cite DSpark, throughput and the single-request setup. No quality or output-equivalence claim.",
+      "after": {
+        "headline": "FuseSpec generated text 30% to 51% faster than DSpark in tests",
+        "deck": "The model starts drafting the next stretch of text while it checks the current one.",
+        "what_happened": "Researchers compared two ways of speeding up text generation on four language models. Across 15 test conditions per model, FuseSpec produced 30% to 51% more units of text per second on average than DSpark, depending on the model.",
+        "why_it_matters": "Starting the next draft early can save time. The challenge is choosing where to start while the model is still deciding how much of the previous draft to keep.",
+        "body_paragraphs": [
+          "FuseSpec uses clues such as the model’s confidence to predict how much of a draft will survive. The main model still checks the proposed text and decides which pieces to accept.",
+          "On the 14-billion-parameter Qwen3 model, the average rose from 541 to 818 tokens per second. A token can be a whole word or part of one."
+        ],
+        "limitation": "The researchers tested one request at a time on a single graphics processor. A service handling many simultaneous requests could see different gains.",
+        "has_editorial": true,
+        "summary_status": "ready",
+        "summary_basis": "Summary of the paper",
+        "claim_status": "study",
+        "reading_minutes": 1,
+        "evidence_scope": "paper_text",
+        "full_text_status": "read",
+        "paper_source_url": "https://arxiv.org/pdf/2612.37709v1",
+        "paper_text_sha256": "abbf5237a8222df44a73739144fe66ae16acb52e3919fa8b948826cb643e691f",
+        "paper_pages": 26,
+        "research_reading_version": "paper-practitioner-v1",
+        "pdf_reader_version": 2,
+        "html_reader_version": 1,
+        "review_origin": "source_reviewed_agent"
+      }
+    },
+    {
+      "key": "paper:17924257144c3876467b0d74",
+      "source_urls": [
+        "https://arxiv.org/pdf/2612.37744v1"
+      ],
+      "reviewed_metadata_sha256": "c9e94e18bdad246a130c71ffef670347108ba7f40facf33ca1a3f04c55b220d4",
+      "pdf_sha256": "5874c806b2275830129680b1c988709b0f3ca2a22da70fe8509474d37fba10d8",
+      "reason": "Section 4.3, Figure 1, Appendix E and limitations. Scores are nine-task averages and memory covers stored weights only.",
+      "after": {
+        "headline": "A smaller Qwen model kept 97% of its score with less memory",
+        "deck": "The smaller version used 45.9% less memory to store the values it learned during training.",
+        "what_happened": "Researchers adapted a single trained AI model to eight memory budgets. A version of Qwen3.5 with half the selectable components in each layer scored 70.97 on average across nine tests. The original scored 73.11.",
+        "why_it_matters": "The results give developers a way to compare how much performance they give up when fitting a model onto a device with less memory.",
+        "body_paragraphs": [
+          "The team ranked groups of model components, then trained versions of different sizes together. Each larger version included the components kept by the smaller ones.",
+          "For the 35-billion-parameter Qwen3.5 model, the memory needed to store its learned numerical values fell from 65.4 to 35.4 gibibytes. The smaller version retained 97.1% of the original average score."
+        ],
+        "limitation": "The memory figures cover the model’s stored values. They exclude the extra working memory needed to run it.",
+        "has_editorial": true,
+        "summary_status": "ready",
+        "summary_basis": "Summary of the paper",
+        "claim_status": "study",
+        "reading_minutes": 1,
+        "evidence_scope": "paper_text",
+        "full_text_status": "read",
+        "paper_source_url": "https://arxiv.org/pdf/2612.37744v1",
+        "paper_text_sha256": "f0bc8c46a88a6d8262460f46acfc0c5ecbece3451a0592b2d40b51ab4af5488d",
+        "paper_pages": 45,
+        "research_reading_version": "paper-practitioner-v1",
+        "pdf_reader_version": 2,
+        "html_reader_version": 1,
+        "review_origin": "source_reviewed_agent"
+      }
+    },
+    {
+      "key": "paper:b48924a2175abd8b4685825f",
+      "source_urls": [
+        "https://arxiv.org/pdf/2612.37718v1"
+      ],
+      "reviewed_metadata_sha256": "b0369f56134d573e80e571f0f799a46e10aa924ebd5c6060c9fa4eeea551ace3",
+      "pdf_sha256": "82f205c2969553b09d355b69ec2c15a0c14f460081de231b78a3ac5999f8763b",
+      "reason": "Sections 6–7, Table 3 and supplement S5.1–S5.5. Distinguish the baseline-only comparison from the latest-marker comparison. Rounded mean discrimination, not accuracy or clinical benefit.",
+      "after": {
+        "headline": "Recent blood tests matched a more complex approach to ranking disease risk",
+        "deck": "In a study of 573 people, estimating infection timing from earlier blood tests added little once the latest results were available.",
+        "what_happened": "Researchers studied how to predict who would develop acquired immunodeficiency syndrome when the exact date of infection was unknown. Two approaches scored almost identically at ranking people by risk when both included their latest immune cell measurements.",
+        "why_it_matters": "The choice of comparison changed the conclusion. A model using detailed medical histories looked much better than a basic model until the researchers gave the basic model the latest blood test results too.",
+        "body_paragraphs": [
+          "The researchers studied 573 people whose tests for the human immunodeficiency virus changed from negative to positive. They compared each person’s earlier blood measurements with patterns in the wider group to estimate time since infection.",
+          "On a scale where 0.5 represents chance and 1 represents perfect ranking, the basic model averaged 0.519. Adding recent measurements raised its score to 0.746, matching the more complex method to three decimal places."
+        ],
+        "limitation": "The study used a selected group with repeated blood tests. The actual infection dates remained unknown, so the researchers could not verify the individual timing estimates directly.",
+        "has_editorial": true,
+        "summary_status": "ready",
+        "summary_basis": "Summary of the paper",
+        "claim_status": "study",
+        "reading_minutes": 1,
+        "evidence_scope": "paper_text",
+        "full_text_status": "read",
+        "paper_source_url": "https://arxiv.org/pdf/2612.37718v1",
+        "paper_text_sha256": "f04c7ebcb30f36b165da9db418f5e29221075ce0792214a6b09ac0271b450c3c",
+        "paper_pages": 76,
+        "research_reading_version": "paper-practitioner-v1",
+        "pdf_reader_version": 2,
+        "html_reader_version": 1,
+        "review_origin": "source_reviewed_agent"
+      }
     }
-  ]
+  ],
+  "updated_at": "2026-12-26T19:49:00Z"
 }
