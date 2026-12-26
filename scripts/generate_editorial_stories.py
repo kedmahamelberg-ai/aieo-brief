@@ -173,6 +173,129 @@ def candidates(release,sym,maps,force=False):
     selected.sort(key=lambda x:(x['public_current'],state.get(x['fp'],{}).get('attempts',0),bool(x['latest']),not x['reuse']))
     return selected,counts,state
 
+# W51 corrections apply to exact eligible source sets, including multi-source events.
+# These are writing instructions only. No draft or approval is supplied.
+W51_REWRITES = {
+    "7f22f14e-e8f3-447b-b59b-b9318b0998ce": {
+        "hashes": [
+            "cd50e01983f38169746442ba766f40571de23233f3e5585f51e1dc02107ae93a"
+        ],
+        "note": "Keep the warning attributed to Carney. Separate the risk he describes from any concrete training offer. Do not predict how participants will act."
+    },
+    "7a69d208-4c78-40a4-959d-68fe3255a763": {
+        "hashes": [
+            "5ec7324780dfd255a8777c33d9071bc5bd4ff22618cf0db2214631a0a2a11e4e"
+        ],
+        "note": "Identify who called for rules, which rules and in what setting. A request for regulation does not show that regulators acted."
+    },
+    "5c107bb2-954d-4139-a349-4f24d6790328": {
+        "hashes": [
+            "2858195eb4269663f39bf0df59a171561670258130f783714619a8f01f1f9868"
+        ],
+        "note": "Describe the author’s criticism of how journals handle research. Use an actual publishing step, not the typewriter analogy or predicted savings."
+    },
+    "c82b0013-3f8b-43a1-9486-a75dfdba9fd0": {
+        "hashes": [
+            "c87cae40fdb88185f26f7b5dbccb7b88edf453ea623e3a71fbba16bb95330267"
+        ],
+        "note": "Explain which contests ended in Hefei and what entrants built. Replace slogans with one example. Keep the final and awards distinct."
+    },
+    "50742f12-0147-416a-a5c4-75a5a4c9a3d6": {
+        "hashes": [
+            "97eb7955b60101e30fd16a86ed58866bd9b4a60be2c435269b689e7400483183"
+        ],
+        "note": "Report what participants did at the camp. Attribute any objectives to the organisers. Omit claims of improved skills or smarter cities."
+    },
+    "017e6693-90fa-4e11-89ea-3bd547e253fc": {
+        "hashes": [
+            "75bc86aa66d52de1c0a99bde9884d5e263eefd09b62e7bb757fcfbd1ad01e0bd"
+        ],
+        "note": "Explain who formed the group in Hangzhou and what the group says it plans to do. State any first-of-its-kind claim with its exact scope."
+    },
+    "1fcf3af5-c372-4ba1-b033-e1efb7125fd3": {
+        "hashes": [
+            "2e7dd15e7642303416b802f0599a07d4f72c060b6f43c046b07b5de071303dc1",
+            "c2cb0e3997006aa6c6c7861fb59dea521039f5f5fc75f260ee0df54bbf66657f"
+        ],
+        "note": "Check both accounts. Distinguish the meeting chair from Wang Yi and identify which representatives actually attended. Attribute statements individually."
+    },
+    "f39b486a-9e0a-4662-a17b-f8541d5bad78": {
+        "hashes": [
+            "2ceb01472c60131f69b2e9db87073c54764ee1fe8afd0179ca79b5b72a302ff9"
+        ],
+        "note": "Report the award and the scholar’s own study plans. Verify the scholarship year and separately support each affiliation. Do not conflate past roles with future study."
+    },
+    "537265dd-fc73-43c7-bc79-ce87be42473a": {
+        "hashes": [
+            "a793cc227d0f8bc6fcf39b4f0bf7600581305e83278360897e9c0001a0d43659"
+        ],
+        "note": "Explain what the panel weighed. Use a witness’s actual example. Keep the hearing distinct from legislation and avoid predicted effects."
+    },
+    "34c3092c-b2fa-4f21-8e44-fda1ca56a6d9": {
+        "hashes": [
+            "6bd57fc50ba8ee3c959cf5c89ac0a638a6bb8aeeccff537407e91b17526d65b8"
+        ],
+        "note": "Use one specific task an AI agent can perform. Explain what work the software does in ordinary verbs instead of market slogans."
+    },
+    "f1af7a01-3e6d-4708-beca-4ce9e119ff50": {
+        "hashes": [
+            "c9267f56170c17db0b7c00c3b555e213cee63b971a8915590eb8c9c18eb8ab81"
+        ],
+        "note": "Isolate the article about encryption from unrelated page links. Define encryption in context. Attribute each question and omit unreported security outcomes."
+    },
+    "efce3b09-b385-4c3c-a533-4925e79cadb6": {
+        "hashes": [
+            "2cfb8869a0263af5f23a39e8050d2fab83e9859ec89810fad0f5cd88992453f5"
+        ],
+        "note": "Attribute the launch and capabilities to their sources. Explain the intended user and task in everyday words. Avoid unsupported performance comparisons."
+    },
+    "e24a1f4a-7865-4c7d-a63c-79a8dab0e738": {
+        "hashes": [
+            "ab9090d2186283482f7944e3000bf15a4eb3abdc74d9146bad476a5bfba9b277"
+        ],
+        "note": "Use the training host, subject and participants explicitly named in the body. Do not turn the course aim into an educational result."
+    },
+    "cb2ea035-391d-471f-b0f4-bf665384ce69": {
+        "hashes": [
+            "552e6ac62ef9232544b0a555a37e3fa41b2a75709e8cf2c57a407115763ab02e"
+        ],
+        "note": "Describe the doctors’ task in familiar words and keep the comparison with airline pilots separate from any actual study findings."
+    },
+    "38285398-2555-49eb-8e76-309686d78d44": {
+        "hashes": [
+            "2aa363941c02b1e486b04a4dd85244e4742688f85b61a8d0846639c6310d6358"
+        ],
+        "note": "Make the report release the event. Give one attributed factory example only if the report supplies it. Avoid promises of productivity gains."
+    },
+    "9f21ed9f-1178-4e2e-b3aa-465a646bfa46": {
+        "hashes": [
+            "6d11704e6dd3ecce6c679aae9079a5cd2714eeae8d17f0ce82e405f264e2c1f1"
+        ],
+        "note": "Name the exact reporting tool and what its users can see. Explain any search terms in everyday language. Omit speculative marketing benefits."
+    },
+    "6f82e614-1884-4d8b-ac84-8b8a3f434c57": {
+        "hashes": [
+            "b5133f69b42c8731f1d9e5558ef3780e5fef0d62bc127e639266934faf2eb10a"
+        ],
+        "note": "Describe a single factory task and what the machine needs to sense. Replace abstract descriptions of physical intelligence with that example."
+    },
+    "ea4e83b4-2f4b-4cdd-b297-337cf180547a": {
+        "hashes": [
+            "141455e5f231971a192a4f387ba3734872a9734881db3622ae833ab93e921bb5"
+        ],
+        "note": "Name which participants disagreed over AI, what each said and what was decided. Keep unrelated trade and climate discussions out."
+    }
+}
+
+def correction_for(item):
+    plan = W51_REWRITES.get(item['eid'])
+    if not plan or item.get('latest') or item.get('reuse') or item.get('public_current'):
+        return None
+    hashes = sorted((s.get('quality') or {}).get('body_sha256') or '' for s in item.get('sources', []))
+    if hashes != plan['hashes']:
+        return None
+    return plan['note']
+
 def recover_reviewed_feedback(items,state,client):
     """Permit one source-bound correction for an exact saved verifier rejection.
 
@@ -182,7 +305,8 @@ def recover_reviewed_feedback(items,state,client):
     """
     eligible=[item for item in items if item.get('blocked')
               and state.get(item['fp'],{}).get('last_code') in FEEDBACK_REPAIR_CODES
-              and not state.get(item['fp'],{}).get('feedback_retry_attempted')]
+              and not state[item['fp']].get('w51_correction_attempted')
+              and (not state[item['fp']].get('feedback_retry_attempted') or correction_for(item))]
     if not eligible:return 0
     rows=client.table('brief_editorial_provenance').select('input_sha256,proof').in_(
         'input_sha256',[item['fp'] for item in eligible]).execute().data or []
@@ -198,6 +322,12 @@ def recover_reviewed_feedback(items,state,client):
         if (proof.get('rejected') is not True or proof.get('event_id')!=item['eid']
                 or diagnostic.get('code')!=state[item['fp']]['last_code']
                 or not isinstance(feedback,str) or not feedback.strip()):continue
+        note=correction_for(item)
+        if note:
+            item['w51_correction']=True
+            feedback=(note+' Keep each sentence to one source-supported point. '
+                      'Use the specific problem in the article as the reason it matters. '
+                      'Leave unsupported optional effects empty. Verifier feedback follows. '+feedback)
         item['event']={**item['event'],'prior_review_feedback':feedback[:3000]}
         item['blocked']=False
         item['feedback_retry']=True
@@ -298,6 +428,8 @@ def main():
             counts['failed']+=1;state[item['fp']]={'attempts':state.get(item['fp'],{}).get('attempts',0)+1,'last_attempt':datetime.now(timezone.utc).isoformat(),'last_code':diagnostic['code'],'stage':stage}
             if item.get('feedback_retry') and diagnostic['code'] in SOURCE_REJECTIONS:
                 state[item['fp']]['feedback_retry_attempted']=True
+            if item.get('w51_correction') and stage=='generation':
+                state[item['fp']]['w51_correction_attempted']=True
             if stage=='generation':
                 try:retain_rejection(client,item,e)
                 except Exception:print('Private rejection diagnostic could not be retained.',flush=True)

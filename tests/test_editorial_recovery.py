@@ -131,6 +131,28 @@ class EditorialRecovery(unittest.TestCase):
                     forced,_,_=news.candidates(release,sym,({}, {},{},{}),force=True)
                     self.assertFalse(forced[0]['blocked'])
 
+    def test_w51_correction_requires_exact_failed_proof_and_all_bodies(self):
+        eid, plan = next((k,v) for k,v in news.W51_REWRITES.items() if len(v['hashes'])==2)
+        sources = [{'quality':{'body_sha256':h}} for h in reversed(plan['hashes'])]
+        base = dict(eid=eid, event={}, blocked=True, sources=sources)
+        code = 'source_scope_review_failed'
+        cases = dict(match={}, partial={'sources':sources[:1]}, older={'latest':{'id':1}},
+                     live={'public_current':True}, missing={}, wrong={}, unrelated={'eid':'other'},
+                     spent={}, budget={}, changed={'sources':sources+[{'quality':{}}]})
+        items = [{**base, 'fp':k, **changes} for k,changes in cases.items()]
+        state = {k:dict(last_code=code,feedback_retry_attempted=True) for k in cases}
+        state['spent']['w51_correction_attempted']=True
+        state['budget']['last_code']='evidence_reading_budget_exceeded'
+        client=Mock()
+        client.table.return_value.select.return_value.in_.return_value.execute.return_value.data=[
+            dict(input_sha256=k, proof=dict(rejected=True, event_id='other' if k=='wrong' else eid,
+                 diagnostic=dict(code=state[k]['last_code']), private_retry_feedback='Check wording.'))
+            for k in cases if k!='missing']
+        self.assertEqual(news.recover_reviewed_feedback(items,state,client),1)
+        self.assertTrue(items[0]['w51_correction'])
+        self.assertIn(plan['note'],items[0]['event']['prior_review_feedback'])
+        self.assertTrue(all(i['blocked'] for i in items[1:]))
+
     def test_exact_private_review_feedback_allows_one_bounded_repair(self):
         eid='00000000-0000-0000-0000-000000000001'
         def item(fp,code):
