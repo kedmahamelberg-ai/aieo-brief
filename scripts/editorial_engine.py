@@ -374,6 +374,10 @@ RESEARCH_BUDGET = (
  'effects or a trade-off from timing and accuracy comparisons. '
  'Target 90 words combined for what_happened, why_it_matters and limitation (maximum 110 words). '
  'Target 150 words with both body paragraphs included (maximum 200 words). '
+ 'Before returning, check the headline names the comparison that supports any advantage. '
+ 'Describe what a setting changes in ordinary words. For example, replace sampling temperature '
+ 'with how randomly the model chooses words. Never assign a component an unstated function. '
+ 'Count the overview and full brief separately. Cut secondary examples first if over budget. '
  'When explaining jargon, replace it instead of appending definitions. Preserve evidence and scope. '
 )
 
