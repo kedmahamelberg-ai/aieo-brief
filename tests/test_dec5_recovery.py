@@ -23,7 +23,19 @@ class RecoveryTests(unittest.TestCase):
 
     def test_research_completion_is_locked_and_bound_to_reviewed_metadata(self):
         key = 'paper:937da7647762c2141f895c03'
-        item = next(x for x in json.loads((ROOT / 'data/research/public.json').read_text())['papers'] if x['key'] == key)
+        # Reconstruct the approved reading even after the 28-day feed rotates.
+        manifest = json.loads((ROOT / 'data/editorial/research-completion-2026-12-05.json').read_text())
+        reviewed = next(x for x in manifest['research'] if x['key'] == key)
+        item = dict(key=key, metadata_sha256=reviewed['reviewed_metadata_sha256'])
+        apply_corrections([item])
+        self.assertEqual(item['paper_source_url'], reviewed['source_urls'][0])
+        papers = json.loads((ROOT / 'data/research/public.json').read_text())['papers']
+        for current in papers:
+            if current['key'] == key:
+                self.assertEqual(current['metadata_sha256'], item['metadata_sha256'])
+                self.assertTrue(verified_paper_reading(current))
+                self.assertEqual(current['paper_pages'], 19)
+                self.assertIn('without improving accuracy', ' '.join(current['body_paragraphs']))
         self.assertTrue(is_locked(key))
         self.assertTrue(verified_paper_reading(item))
         self.assertEqual(item['paper_pages'], 19)
@@ -31,3 +43,4 @@ class RecoveryTests(unittest.TestCase):
         changed = dict(item, metadata_sha256='different-source')
         with self.assertRaisesRegex(ValueError, 'source changed'):
             apply_corrections([changed])
+
