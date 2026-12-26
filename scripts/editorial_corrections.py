@@ -26,7 +26,8 @@ SOURCE_AUDITS = ('data/editorial/source-audit-corrections-2026-11-02.json',
                  'data/editorial/research-source-corrections-2026-11-26.json')
 SOURCE_AUDITS += ('data/editorial/w48-source-corrections-2026-11-30.json',)
 PNAS_READINGS = 'data/editorial/research-completion-2026-12-22.json'
-RESEARCH_READINGS = ('data/editorial/research-completion-2026-12-05.json', PNAS_READINGS)
+RESEARCH_READINGS = ('data/editorial/research-completion-2026-12-05.json', PNAS_READINGS,
+                     'data/editorial/research-completion-2026-12-26.json')
 SOURCE_AUDITS += RESEARCH_READINGS
 SOURCE_AUDITS += ('data/editorial/w50-impact-corrections-2026-12-14.json',)
 SOURCE_AUDITS += ('data/editorial/w50-impact-followup-2026-12-14.json',)
