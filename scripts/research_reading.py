@@ -185,6 +185,18 @@ def publisher_pdf_urls(doi, links):
     return urls
 
 
+def checked_pdf_unicode(pages, pdf_hash):
+    """Repair only visually verified broken font mappings. Never drop glyphs."""
+    # RUA-R1 v1, Figure 1 on page 2. CambriaMath maps both tau and A to
+    # a lone high surrogate. Bind the transcription to bytes and exact context.
+    if pdf_hash == '8f2a10e32e39cb53c369fd96137c1d2a2c78d05879715ddcc5839f556e8a44b7' and len(pages) == 45:
+        broken = 'Credit Assignment\n\ud8351 \ud8351\n\ud8352 \ud8352\n\ud8353 \ud8353\nTwo-Stage Curriculum'
+        if pages[1].count(broken) == 1:
+            pages[1] = pages[1].replace(broken, 'Credit Assignment\nτ1 A1\nτ2 A2\nτ3 A3\nTwo-Stage Curriculum')
+    if any(re.search(r'[\ud800-\udfff]', page) for page in pages):
+        raise ValueError('pdf_invalid_unicode')
+
+
 def extract_paper(content, title):
     from pypdf import PdfReader
     if not content.startswith(b'%PDF-'):
@@ -193,6 +205,7 @@ def extract_paper(content, title):
     if reader.is_encrypted or not 2 <= len(reader.pages) <= 200:
         raise ValueError('unsupported_pdf')
     pages = [re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', unicodedata.normalize('NFKC', p.extract_text() or '')) for p in reader.pages]
+    checked_pdf_unicode(pages, hashlib.sha256(content).hexdigest())
     def title_words(value):
         value = value.replace(r'\ell', 'ℓ').replace(r'\infty', '∞').replace('_', '')
         return re.findall(r'\w+|∞', unicodedata.normalize('NFKC', value).casefold())
@@ -428,9 +441,12 @@ def read_pdf(paper):
                     if pin and paper['doi'].lower() not in result['text'].split('[PDF page 2]')[0].lower():
                         return {'status': 'paper_identity_mismatch'}
                     return {**result, 'status': 'read', 'url': url, 'format': 'pdf'}
-                except Exception:
+                except Exception as error:
                     if paper.get('arxiv_id'):
-                        return read_arxiv_html(paper)
+                        alternate = read_arxiv_html(paper)
+                        if str(error) == 'pdf_invalid_unicode' and alternate.get('status') != 'read':
+                            return {'status': 'pdf_invalid_unicode', 'html_status': alternate.get('status')}
+                        return alternate
                     raise
         return read_arxiv_html(paper) if paper.get('arxiv_id') else {'status': 'pdf_redirect_limit'}
     except requests.RequestException:
