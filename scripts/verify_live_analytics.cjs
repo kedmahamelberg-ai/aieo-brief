@@ -18,6 +18,7 @@ async function verifySite(browser, [host, path, measurement, counter]) {
   try {
     const views = [];
     const counts = [];
+    const navigationTypes = [];
     await context.route('**/*', async route => {
       const request = route.request();
       const url = new URL(request.url());
@@ -25,7 +26,10 @@ async function verifySite(browser, [host, path, measurement, counter]) {
         for (const line of (request.postData() || '').split('\n').filter((v, i) => v || i === 0)) {
           const parameters = new URLSearchParams(url.search);
           for (const [key, value] of new URLSearchParams(line)) parameters.set(key, value);
-          if (parameters.get('en') === 'page_view') views.push([parameters.get('tid'), parameters.get('dl')]);
+          if (parameters.get('en') === 'page_view') {
+            views.push([parameters.get('tid'), parameters.get('dl')]);
+            navigationTypes.push(parameters.get('ep.navigation_type') === 'back_forward_cache' ? 'bfcache' : 'other');
+          }
         }
         return route.fulfill({status: 204});
       }
@@ -49,9 +53,14 @@ async function verifySite(browser, [host, path, measurement, counter]) {
     assert.equal(response.status(), 200, 'public article alias must load');
     // GA batches collection requests. Allow the same observation window after
     // both navigations so a delayed second page_view is visible to the check.
-    const check = async () => {
+    const check = async phase => {
       await page.waitForTimeout(12000);
-      assert.deepEqual(views, [[measurement, canonical]], 'expected one GA4 view at the canonical URL');
+      const manual = await page.evaluate(() => (window.dataLayer || []).filter(
+        entry => entry?.[0] === 'event' && entry[1] === 'page_view'
+      ).length);
+      // Log counts and bounded event types only. Never print cookies or client IDs.
+      const detail = phase + ': document manual commands=' + manual + ', observed navigation types=' + navigationTypes.join(',');
+      assert.deepEqual(views, [[measurement, canonical]], detail + '; expected one GA4 view at the canonical URL');
       if (counter) assert.deepEqual(counts, [path], 'expected one first-party page view at the canonical URL');
     };
     // The personal site loads GA only after a visitor explicitly opts in.
@@ -61,14 +70,15 @@ async function verifySite(browser, [host, path, measurement, counter]) {
       assert.deepEqual(views, [], 'personal site must not send a GA4 page view before consent');
       await page.getByRole('button', {name: 'Allow analytics cookies'}).click();
     }
-    await check();
+    await check('first load');
     await page.goto(origin + '/', {waitUntil: 'domcontentloaded'});
     await page.waitForTimeout(12000);
     views.length = 0;
     counts.length = 0;
+    navigationTypes.length = 0;
     await page.evaluate(() => history.back());
     await page.waitForFunction(() => window.wasRestoredFromCache === true, null, {timeout: 15000});
-    await check();
+    await check('cached return');
     console.log(host + ' passed on first load and cached return');
   } catch (error) {
     throw new Error(host + ': ' + error.message);
