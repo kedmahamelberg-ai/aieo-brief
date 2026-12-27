@@ -1,1 +1,110 @@
-{}
+{
+  "83a6d1c8ab5feb52b8a42a6779a39de191108b398aa2a947b182008dffb5d8a4": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:15:42.012415+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "2a11fcaa04781bcacbc55685b16a0ddc644c26f1d4d9dcd7321ffa9a128d90ff": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:17:16.192132+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "02dce08525932d03cc5a0eaa0d9073571b78b0b3bb59956916fcd65f4af9cf86": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:18:20.551128+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "be5a494b76035dabd1ca4e0937a9fcf7b6d94a3dbfdb8174e67598ea500e0dff": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:21:43.000485+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "ed1f860cbfaf159756c22d45e9ecc60cbc4c8b9b2c21999ad46802850c82be9a": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:25:32.392157+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "4e1c90fa57ee9a33297323c2fe4e6f6cbb9ee31a776de57dc9fe7e2fcbc2b15c": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:26:42.959336+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "1e305fe2b3aa8ceaf38dc7a31e48c70b462179a506054673853ade291b34a250": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:27:43.102401+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "51ce47e5676729131df93f7b850e94270601f3271d5d80a5965f110fe3eb1aa1": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:32:06.991136+00:00",
+    "last_code": "claim_grounding_failed",
+    "stage": "generation"
+  },
+  "fb5cced55a1a019930ea913f1094b483b41f2b379c36abe7c0b4953c47a537b7": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:40:15.755593+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "ac7bcbec6ef716b44e353ff5a8c8eb4d98b05428aea4a255dffffd0ffceedb25": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:41:50.107571+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "b31d69c3b81ebc36e279376fd8699d07278fcc2fc7dba2625e7ace3dfed1ccca": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:43:28.530352+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "3a54c5cf59ce2757b00efc52850575939979a1d48029541442ad120391101680": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:48:21.146395+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "4ff498e083acfeed6ede450cf2159c12599983b993d0618699dadcfe59fb878e": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:50:30.946573+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "20e0dccda0270d98d693bf64f21404b1a53f3fdafb86b9d966c0d0e564c93b90": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:51:36.258560+00:00",
+    "last_code": "news_reading_level",
+    "stage": "generation"
+  },
+  "4ab98909a169c195313e7735230d793642cfe25b5cd9e7ee82fab98f3790cfae": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:52:54.132752+00:00",
+    "last_code": "claim_grounding_failed",
+    "stage": "generation"
+  },
+  "2cce987034aa5fd693b7ef3ba71a0810ae5ddb573a3ac709cb7139633aebd5f9": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:55:17.880683+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  },
+  "0f01767f0192d85e035f68185abb2ac8e762e0c9a30cce88e4e3638e4dc662b7": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T20:58:01.330487+00:00",
+    "last_code": "claim_grounding_failed",
+    "stage": "generation"
+  },
+  "7b9c356f9e3901eb2f1a46fdd14f838276ad3671bd44be2024ecadfe5bcbc5ad": {
+    "attempts": 1,
+    "last_attempt": "2026-12-27T21:04:01.428980+00:00",
+    "last_code": "source_scope_review_failed",
+    "stage": "generation"
+  }
+}
