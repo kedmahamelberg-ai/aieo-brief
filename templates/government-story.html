@@ -16,6 +16,10 @@
 <p><a class="read-link" href="{{ story.url }}" target="_blank" rel="noopener noreferrer" data-source-link>Read the official announcement ↗</a></p>
 {% if story.withdrawn %}<p class="small-copy">This item is awaiting a renewed content check and is not included in the current government feed.</p>{% endif %}
 </div>{{ conversation(story,minimal=true) }}</article>
-<aside class="article-rail"><section class="rail-section"><span class="eyebrow">GOVERNMENTS & AI</span><h2>More from {{ story.country }}.</h2><a class="text-link" href="{{ local('governments-say/index.html') }}?view=country&amp;country={{ story.country_code }}">Browse this country →</a></section><section class="rail-section"><h2>What else are governments saying?</h2><a class="text-link" href="{{ local('governments-say/index.html') }}">See the day overview →</a></section></aside>
+<aside class="article-rail">
+{% if country_stories %}<section class="rail-section"><span class="eyebrow">GOVERNMENTS & AI</span><h2>More from {{ story.country }}</h2>
+{% for other in country_stories %}<p><a class="text-link" href="{{ local(other.path) }}">{{ other.headline }}</a></p>{% endfor %}
+</section>{% endif %}
+<section class="rail-section"><h2>What else are governments saying?</h2><a class="text-link" href="{{ local('governments-say/index.html') }}">See all announcements →</a></section></aside>
 </div></main>
 {% endblock %}
