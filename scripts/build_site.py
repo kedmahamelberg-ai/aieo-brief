@@ -678,6 +678,10 @@ def main():
     photos=photo_registry(ROOT)
     def render(path,template,**ctx):
         article=ctx.get('story')
+        if template == 'government-story.html':
+            ctx['country_stories'] = [other for other in governments
+                if other['country_code'] == article['country_code'] and other['key'] != article['key']
+                and not other.get('withdrawn')][:3]
         if article and article.get('kind')=='news':
             photo=story_photo(article,photos)
             if photo:
@@ -690,7 +694,15 @@ def main():
         local_items=allcards+weekly_items if ctx.get('page')=='saved' else discoverable if ctx.get('page') in ('archive','digest') else (
             [ctx['story']]+ctx.get('related',[]) if ctx.get('story') else
             feed_news+defaults['culture_latest']+defaults['research_featured'] if ctx.get('page')=='home' else ctx.get('items',[]))
-        client=[{k:x.get(k) for k in ('key','headline','path','anchor','kind','date','topic','markets','publisher','deck','daily_rank','display_date','topic_label','market_label','location_label','reading_minutes','creator','creator_origin','content_hash','edition')} for x in local_items]
+        fields = ('key','headline','path','anchor','kind','date','topic','markets','publisher','deck','daily_rank','display_date','topic_label','market_label','location_label','reading_minutes','creator','creator_origin','content_hash','edition')
+        # Preserve link tracking and saves without repeating unused article copy.
+        if ctx.get('page') in ('archive', 'saved', 'digest', 'governments'):
+            fields = ('key', 'path', 'kind', 'content_hash', 'edition')
+            if ctx['page'] != 'archive':
+                fields += ('headline', 'anchor', 'date')
+            if ctx['page'] in ('saved', 'digest'):
+                fields += ('deck',)
+        client=[{k:x.get(k) for k in fields} for x in local_items]
         page_defaults={**defaults, 'ads_eligible':advertising_eligible(ctx.get('page'),ctx.get('story'),featured_news)}
         page_defaults['public_config']={**public_config,'is_redirect':bool(ctx.get('short_destination')),'adsense':{**public_config['adsense'],'page_eligible':page_defaults['ads_eligible']}}
         canonical=(baseurl+'/'+ctx.pop('canonical_path',path).removesuffix('index.html') if baseurl else '')

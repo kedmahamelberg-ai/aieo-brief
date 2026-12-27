@@ -4,6 +4,17 @@
   const feed = document.getElementById('government-feed');
   if (!feed) return;
   const cards = [...feed.querySelectorAll('[data-story-card]')];
+  // Keep the text and source links in HTML. Share one copy of the
+  // interactive controls, bound to each story before app.js runs.
+  const actions = document.getElementById('government-actions');
+  if (actions) for (const card of cards) {
+    const fragment = actions.content.cloneNode(true);
+    for (const attr of ['data-key', 'data-public-metrics', 'data-like-count', 'data-dislike-count', 'data-comment-count']) {
+      for (const node of fragment.querySelectorAll('[' + attr + ']')) node.setAttribute(attr, card.dataset.key);
+    }
+    fragment.querySelector('.comment-link').href = card.querySelector('h3 a').href + '#conversation';
+    card.append(fragment);
+  }
   const buttons = [...document.querySelectorAll('[data-government-view]')];
   const query = new URLSearchParams(location.search);
   const parts = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Amsterdam',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
@@ -72,7 +83,14 @@
     const latest = checkedToday ? (todayCount ? `${todayCount} today` : 'None today') : 'Not checked today';
     const browsing = selected.length ? `${selected.length} ${view === 'day' ? 'in the last 7 days' : 'older announcements'}` : view === 'day' ? 'None in the last 7 days · Select Older for earlier announcements' : 'No older announcements';
     document.getElementById('government-status').textContent = `${latest} · ${browsing}`;
-    history.replaceState(null, '', location.pathname + '?' + new URLSearchParams({view}).toString() + location.hash);
+    if (measure) {
+      const params = new URLSearchParams(location.search);
+      params.delete('country');
+      if (view === 'older') params.set('view', view);
+      else params.delete('view');
+      const search = params.toString();
+      history.replaceState(null, '', location.pathname + (search ? '?' + search : '') + location.hash);
+    }
     if (measure) window.BriefAnalytics?.event('feed_filter', {kind:'government', market:'all', sort:view});
   }
   buttons.forEach(button => button.addEventListener('click', () => { view = button.dataset.governmentView; render(true); }));
