@@ -487,6 +487,9 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
         'Prefer evocative landscapes, everyday scenes or patterns over sensational violent imagery. '
         'For photographs, connect the subject to an idea in the prose through metaphor or analogy. '
         'Do not choose an unrelated event merely because it concerns AI or shares the edition week. '
+        'Anchor the analogy in a concrete noun copied from the supplied artwork title or alt text. '
+        'Separate that literal subject from the idea it suggests. Do not infer motion, mood or action. '
+        'For example, a river in a title does not establish a current in the picture. '
         'Do not describe unseen visual details beyond the catalog. '
         + ('Last week used a reader question. This week, use no question in the title or prose. '
            if recent_style['question_used_last_week'] else '') + '\n'
@@ -575,6 +578,9 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
             + ', '.join(failed) + '. '
             + ('Rewrite each flagged phrase in context. Replace the jargon itself with who acts and what happens. Keep legal conditions and uncertainty. Check linked text too. '
                if 'clear_high_school_language' in failed else '')
+            + ('Remove the unsupported visual detail entirely. Use one literal subject from the title '
+               'or alt text and say what idea it suggests. Do not replace it with a synonym for the rejected detail. '
+               if 'image_metaphor_supported' in failed else '')
             + 'Keep every source key exactly once and stay strictly '
             'within the supplied evidence. Preserve study limits and attribution. '
             'Use no contractions in the title, prose, or artwork reason. '
