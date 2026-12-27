@@ -17,6 +17,7 @@ from urllib.parse import urljoin, urlsplit
 import requests
 from bs4 import BeautifulSoup
 
+from government_brief_schedule import MAX_SNAPSHOT_BYTES
 from government_briefs import FEED, POLICY, candidate, clean, fingerprint, monitor_record, page_headline, published_day
 
 from publication_status import deferred_verification
@@ -25,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BRIEF = (os.environ.get('BRIEF_SITE_URL') or
          json.loads((ROOT / 'config/site.json').read_text()).get('site_url') or
          'https://brief.hamelberg-ai.com').rstrip('/') + '/'
-MAX_SNAPSHOT_BYTES = 25_000_000
+
 HELD_ISSUE_TITLE = 'Government AI labels held for source review'
 # An AI-specific guard can withhold the label and remove AI from its saved copy.
 # Keep that unresolved stage visible without making it an inclusion decision.
@@ -197,7 +198,7 @@ def get(session, url, *, max_bytes=None):
                            headers={'Cache-Control': 'no-cache'}, timeout=(10, 45))
     response.raise_for_status()
     if max_bytes and len(response.content) > max_bytes:
-        raise ValueError('Monitor government snapshot exceeds 25 MB')
+        raise ValueError(f'Monitor government snapshot exceeds {max_bytes} bytes')
     return response
 
 

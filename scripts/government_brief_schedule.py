@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 from government_briefs import FEED, POLICY, candidate, fingerprint, monitor_record
 
 AMSTERDAM = ZoneInfo("Europe/Amsterdam")
-MAX_SNAPSHOT_BYTES = 25_000_000
+MAX_SNAPSHOT_BYTES = 64_000_000
 SUMMER_CHECKS = {'15 8 * * *', '45 14 * * *'}
 WINTER_CHECKS = {'15 9 * * *', '45 15 * * *'}
 
@@ -68,7 +68,7 @@ def read_live_feed():
                 raise
         sleep(2 ** (attempt + 1))
     if len(payload) > MAX_SNAPSHOT_BYTES:
-        raise ValueError("Monitor government snapshot exceeds 25 MB")
+        raise ValueError(f"Monitor government snapshot exceeds {MAX_SNAPSHOT_BYTES} bytes")
     return json.loads(payload)
 
 
