@@ -106,7 +106,7 @@ def produce(folder, output, plan, *, items=None, verify_destinations=True):
         else:
             render.append(topic)
     social.render(render, photos, output)
-    monday = date.fromisoformat(min(topic['date'] for topic in topics))
+    monday = date.fromisoformat(plan['publication_week'] + '-1')
     batch = social.build(topics, photos, output, plan['source_edition'], monday-timedelta(days=7), monday-timedelta(days=1), monday)
     batch['review_revision'] = plan['revision']
     batch['supersedes_batch_sha256'] = plan['baseline_batch_sha256']
