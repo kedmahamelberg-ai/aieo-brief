@@ -30,9 +30,27 @@ def load():
         old[row['key']] = row if ready_for_research_feed(row) else {**row, 'has_editorial': False}
     return data, old
 
-def pending(data,old):
+def archive_hold(paper, status):
+    """Keep the seven-day reader cooldown even after public feed expiry."""
+    if status != 'pdf_unavailable' or not paper.get('metadata_sha256'):
+        return {}
+    return {**{k: paper.get(k) for k in ('metadata_sha256','doi','arxiv_id','pdf_url','url')},
+            'full_text_status': status,
+            'full_text_retry_after': (date.today()+timedelta(days=7)).isoformat(),
+            'pdf_reader_version': PDF_READER_VERSION,
+            'html_reader_version': HTML_READER_VERSION,
+            'pmc_reader_version': PMC_READER_VERSION if paper.get('source')=='pnas' else 0}
+
+
+def held_for_reading(paper, old, retry):
+    key = paper['key']
+    prior = old.get(key) or retry.get(key, {}).get('archive_hold') or {}
+    return waiting_for_full_text(paper, prior)
+
+
+def pending(data,old,retry=None):
     # A model change alone does not invalidate an already source-checked paper.
-    return [p for p in data['papers'] if not is_locked(p['key'],ROOT) and not waiting_for_full_text(p,old.get(p['key'],{})) and (p.get('abstract') or p.get('pdf_url') or p.get('arxiv_id')) and not (old.get(p['key'],{}).get('metadata_sha256')==p['metadata_sha256'] and old[p['key']].get('prompt_version')==PROMPT_VERSION and old[p['key']].get('has_editorial') and old[p['key']].get('editorial_engine_version')==ENGINE_VERSION and not needs_upgrade(old[p['key']]) and not (p.get('pdf_url') and p.get('pdf_url') != old[p['key']].get('pdf_url')))]
+    return [p for p in data['papers'] if not is_locked(p['key'],ROOT) and not held_for_reading(p,old,retry or {}) and (p.get('abstract') or p.get('pdf_url') or p.get('arxiv_id')) and not (old.get(p['key'],{}).get('metadata_sha256')==p['metadata_sha256'] and old[p['key']].get('prompt_version')==PROMPT_VERSION and old[p['key']].get('has_editorial') and old[p['key']].get('editorial_engine_version')==ENGINE_VERSION and not needs_upgrade(old[p['key']]) and not (p.get('pdf_url') and p.get('pdf_url') != old[p['key']].get('pdf_url')))]
 
 def version_bound_paper_seed(seed, paper, reading):
     """Use a reviewed draft only for its immutable, title-checked full manuscript."""
@@ -188,7 +206,7 @@ def main():
     retry=json.loads(retry_path.read_text()) if retry_path.exists() else {}
     seed_path=ROOT/'data/research/editorial-seeds.json'
     seeds=json.loads(seed_path.read_text()) if seed_path.exists() else {}
-    todo=actionable(pending(data,old),retry,seeds);todo_keys={p['key'] for p in todo}
+    todo=actionable(pending(data,old,retry),retry,seeds);todo_keys={p['key'] for p in todo}
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write(f'pending={len(todo)}\nneeds_model={str(bool(todo)).lower()}\n')
     if args.dry_run:print(json.dumps({'pending':len(todo),'records':len(data['papers'])}));return
@@ -208,8 +226,11 @@ def main():
     for n,p in enumerate(work):
         if not safe_url(p.get('url')):continue
         prior=old.get(p['key'],{})
-        if waiting_for_full_text(p,prior):
+        if held_for_reading(p,old,retry):
             counts['deferred']+=1
+            if not prior:
+                # The hold belongs to the archive. Never emit a placeholder.
+                continue
             selected.append({**prior,'research_label':p.get('research_label') or prior.get('research_label')})
             continue
         reviewed_affiliations = apply_reviewed_affiliations(p)
@@ -250,6 +271,9 @@ def main():
             if not full and prior.get('evidence_scope')=='paper_text' and prior.get('metadata_sha256')==p['metadata_sha256']:
                 counts['deferred']+=1;selected.append(prior);checkpoint();continue
             if not full:
+                hold = archive_hold(p, reading['status'])
+                if hold:
+                    retry[p['key']]['archive_hold'] = hold
                 counts['metadata_only']+=1
                 selected.append({**base,'summary_status':'full_text_required',
                                  'full_text_status':reading['status'],
