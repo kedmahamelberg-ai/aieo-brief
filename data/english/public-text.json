@@ -9221,6 +9221,25 @@
       },
       "output_sha256": "67be6dc2e28406a6626dd371ad57eca7fa2c4079b65a4c6095af905bc128a99e",
       "policy": "brief-english-display-v1"
+    },
+    "611691dd21de7bc5472330d43e30715311aa22fffcd609db7cd650c62b9757f7": {
+      "english": {
+        "0": "Ministry of Foreign Affairs of the People's Republic of China",
+        "1": "Ministry of Foreign Affairs of the People's Republic of China"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "ca982d489f3e44229c03b3474cd7e11b89eb7f2b3d5faff7ff394557540d40c3",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
