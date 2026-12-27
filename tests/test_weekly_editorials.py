@@ -361,6 +361,26 @@ class WeeklyEditorialTests(unittest.TestCase):
         self.assertEqual(stages.count('weekly_review_shape_repair'), 2)
         self.assertEqual(stages.count('weekly_review_repeat'), 2)
 
+    def test_artwork_repair_names_literal_subject_and_rechecks(self):
+        stages = []
+        def revise(prompt, **kwargs):
+            stage = kwargs['stage']
+            stages.append(stage)
+            if stage == 'weekly_review':
+                return {**dict.fromkeys(CHECKS, True), 'image_metaphor_supported': False,
+                        'revision_note': 'The catalog names a river without describing a current.'}
+            if stage == 'weekly_review_repeat':
+                return dict.fromkeys(CHECKS, True)
+            if stage == 'weekly_draft':
+                self.assertIn('Do not infer motion', prompt)
+            if stage == 'weekly_review_repair':
+                self.assertIn('Remove the unsupported visual detail entirely', prompt)
+                self.assertIn('without describing a current', prompt)
+            return self.call(prompt, **kwargs)
+        self.assertEqual(self.generate(call=revise)['editorial_status'], 'ready')
+        self.assertEqual(stages, ['weekly_draft', 'weekly_review', 'weekly_review_repair',
+                                  'weekly_review_repeat'] * 2)
+
     def test_revision_keeps_plain_language_feedback_during_length_repair(self):
         from weekly_editorials import revision_budget
         self.assertIn('Cut at least 51 words', revision_budget('weekly_length: 186 words'))
