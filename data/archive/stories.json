@@ -2,6 +2,373 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "alt": "Chrysanthemums by a Stream",
+      "art_type": "Painting",
+      "balance_origin": "Japan",
+      "creator": "possibly by Ogata Kōrin (Japanese, 1658–1716)",
+      "creator_origin": "Japan, Edo period (1615–1868)",
+      "culture_type": "illustration",
+      "deck": "Chrysanthemums by a Stream. One of a pair of six-panel folding screens; ink and color on gilded paper.",
+      "headline": "Chrysanthemums by a Stream",
+      "image_path": "assets/culture/e6b734955f193f230725826f.jpg",
+      "key": "culture:e6b734955f193f230725826f",
+      "media_url": "https://openaccess-cdn.clevelandart.org/1958.206.1/1958.206.1_web.jpg",
+      "medium": "One of a pair of six-panel folding screens; ink and color on gilded paper",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/1958.206.1",
+      "provenance_id": "cma:135181",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Gift of the Hanna Fund",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/1958.206.1",
+      "work_date": "c. 1715–30 or later",
+      "date": "2026-12-28",
+      "selected_on": "2026-12-28",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-e6b734955f193f230725826f",
+      "path": "culture/culture-e6b734955f193f230725826f/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Chrysanthemums by a Stream",
+          "url": "https://clevelandart.org/art/1958.206.1",
+          "date": "c. 1715–30 or later",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "28 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-28",
+      "summary_basis": "Selected 28 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Hungarian_Rhapsody_No._6_-_United_States_Marine_Band.mp3",
+      "creator": "Franz Liszt",
+      "creator_origin": "Hungarian",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Franz Liszt. 11 minutes to listen.",
+      "duration_seconds": 714,
+      "headline": "Hungarian Rhapsody No. 6 - United States Marine Band",
+      "key": "culture:b8628197ecd622b565cfdf8b",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Hungarian_Rhapsody_No._6_-_United_States_Marine_Band.mp3",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Franz_Liszt",
+      "original_recording_title": "Hungarian Rhapsody No. 6 - United States Marine Band",
+      "provenance_id": "commons:107036752",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Franz Liszt",
+      "recording_description": "Franz Liszt's Hungarian Rhapsody No. 6 in D-flat major (arranged for wind band) performed by \"The President's Own\" United States Marine Band. Performed by the Marine Band on Jan. 5, 2014, at George Mason University's Center for the Arts Concert Hall. Col Michael J. Colburn, conducting.",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Franz Liszt",
+        "label": "Public domain (source-declared)",
+        "source_credit": "https://web.archive.org/web/20150727005312/http://www.marineband.marines.mil/Portals/175/Docs/Audio/Web_Exclusives/201404_web_exclusives/Hungarian_Rhapsody_No_6.mp3 (via https://web.archive.org/web/20140812020859/http://www.marineband.marines.mil/AudioResources/WebExclusives.aspx )",
+        "url": "https://commons.wikimedia.org/wiki/File:Hungarian_Rhapsody_No._6_-_United_States_Marine_Band.mp3"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hungarian_Rhapsody_No._6_-_United_States_Marine_Band.mp3",
+      "work_date": "1853; 2014-01-05",
+      "date": "2026-12-28",
+      "selected_on": "2026-12-28",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-b8628197ecd622b565cfdf8b",
+      "path": "culture/culture-b8628197ecd622b565cfdf8b/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Hungarian Rhapsody No. 6 - United States Marine Band",
+          "url": "https://commons.wikimedia.org/wiki/File:Hungarian_Rhapsody_No._6_-_United_States_Marine_Band.mp3",
+          "date": "1853; 2014-01-05",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "28 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-28",
+      "summary_basis": "Selected 28 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Essays",
+      "content_fingerprint": "205806010627f5bb46c0dea3deab7eeb13a93f8de33b65bc9b6b89b697fb9163",
+      "creator": "Michel de Montaigne",
+      "creator_origin": "French",
+      "culture_type": "quote",
+      "deck": "From Essays. Translation by Charles Cotton.",
+      "excerpt": "Is it not the principal and most reputed knowledge of our later ages to understand the learned?",
+      "headline": "Is it not the principal and most reputed knowledge of our later ages to understand the learned?",
+      "key": "culture:a2c777588b594b01c701aa8a",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:3600:quote:205806010627f5bb46c0dea3deab7eeb13a93f8de33b65bc9b6b89b697fb9163",
+      "publisher": "Project Gutenberg",
+      "quote_context": "There is more ado to interpret interpretations than to interpret things, and more books upon books than upon any other subject; we do nothing but comment upon one another. Every place swarms with commentaries; of authors there is great scarcity. Is it not the principal and most reputed knowledge of our later ages to understand the learned? Is it not the common and final end of all studies? Our opinions are grafted upon one another; the first serves as a stock to the second, the second to the third, and so forth; thus step by step we climb the ladder; whence it comes to pass that he who is mounted highest has often more honour than merit, for he is got up but an inch upon the shoulders of the last, but one.",
+      "rights": {
+        "basis": "Author died 1592. Translator: Charles Cotton, died 1687. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/3600"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "3bf0e2438123e1e2750d35ef37d3a13211bfd4e434315b1c78afc8cbd3d75931",
+      "source_locator": "CHAPTER I; paragraph 5045 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/3600",
+      "translator": "Charles Cotton",
+      "work_date": "1685–1686 translation",
+      "date": "2026-12-28",
+      "selected_on": "2026-12-28",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-a2c777588b594b01c701aa8a",
+      "path": "culture/culture-a2c777588b594b01c701aa8a/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Is it not the principal and most reputed knowledge of our later ages to understand the learned?",
+          "url": "https://www.gutenberg.org/ebooks/3600",
+          "date": "1685–1686 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "28 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-28",
+      "summary_basis": "Selected 28 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Is it not the principal and most reputed knowledge of our later ages to understand the learned?",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "There is more ado to interpret interpretations than to interpret things, and more books upon books than upon any other subject; we do nothing but comment upon one another. Every place swarms with commentaries; of authors there is great scarcity. Is it not the principal and most reputed knowledge of our later ages to understand the learned? Is it not the common and final end of all studies? Our opinions are grafted upon one another; the first serves as a stock to the second, the second to the third, and so forth; thus step by step we climb the ladder; whence it comes to pass that he who is mounted highest has often more honour than merit, for he is got up but an inch upon the shoulders of the last, but one.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "The Enchiridion",
+      "content_fingerprint": "50369a8952aca71c97b97af93157845e71022352b25a29cfbee6dc6a2b2320b4",
+      "creator": "Epictetus",
+      "creator_origin": "Greek · Roman-era philosopher",
+      "culture_type": "text",
+      "deck": "A passage from The Enchiridion. Translated by Thomas Wentworth Higginson.",
+      "excerpt": "Now the things within our power are by nature free, unrestricted, unhindered; but those beyond our power are weak, dependent, restricted, alien. Remember, then, that if you attribute freedom to things by nature dependent and take what belongs to others for your own, you will be hindered, you will lament, you will be disturbed, you will find fault both with gods and men. But if you take for your own only that which is your own and view what belongs to others just as it really is, then no one will ever compel you, no one will restrict you; you will find fault with no one, you will accuse no one, you will do nothing against your will; no one will hurt you, you will not have an enemy, nor will you suffer any harm.",
+      "headline": "The Enchiridion · a short reading",
+      "key": "culture:86a83f16048084feb99d9817",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:45109:passage:50369a8952aca71c97b97af93157845e71022352b25a29cfbee6dc6a2b2320b4",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 135. Translator: Thomas Wentworth Higginson, died 1911. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/45109"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "881297baad06ca8a5bbcdf58e2012b7af544e5ba1bccf16a81ad34ab51f4e0b8",
+      "source_locator": "THE ENCHIRIDION; paragraph 4 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/45109",
+      "translator": "Thomas Wentworth Higginson",
+      "work_date": "1865 translation",
+      "date": "2026-12-28",
+      "selected_on": "2026-12-28",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-86a83f16048084feb99d9817",
+      "path": "culture/culture-86a83f16048084feb99d9817/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "The Enchiridion · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/45109",
+          "date": "1865 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "28 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-28",
+      "summary_basis": "Selected 28 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Now the things within our power are by nature free, unrestricted, unhindered; but those beyond our power are weak, dependent, restricted, alien. Remember, then, that if you attribute freedom to things by nature dependent and take what belongs to others for your own, you will be hindered, you will lament, you will be disturbed, you will find fault both with gods and men. But if you take for your own only that which is your own and view what belongs to others just as it really is, then no one will ever compel you, no one will restrict you; you will find fault with no one, you will accuse no one, you will do nothing against your will; no one will hurt you, you will not have an enemy, nor will you suffer any harm.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "3584cff8c69c9373d0a428771dffba3ad5233011ac1570036ef342195dfc0f4a",
+      "creator": "Sarojini Naidu",
+      "creator_origin": "Indian",
+      "culture_type": "poetry",
+      "deck": "Song Of A Dream, by Sarojini Naidu.",
+      "excerpt": "Once in the dream of a night I stood\n  Lone in the light of a magical wood,\n  Soul-deep in visions that poppy-like sprang;\n  And spirits of Truth were the birds that sang,\n  And spirits of Love were the stars that glowed,\n  And spirits of Peace were the streams that flowed\n  In that magical wood in the land of sleep.\n\n  Lone in the light of that magical grove,\n  I felt the stars of the spirits of Love\n  Gather and gleam round my delicate youth,\n  And I heard the song of the spirits of Truth;\n  To quench my longing I bent me low\n  By the streams of the spirits of Peace that flow\n  In that magical wood in the land of sleep.",
+      "headline": "Song Of A Dream",
+      "key": "culture:6c7ebaa0b9bd7742933190db",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "Once in the dream of a night I stood",
+        "  Lone in the light of a magical wood,",
+        "  Soul-deep in visions that poppy-like sprang;",
+        "  And spirits of Truth were the birds that sang,",
+        "  And spirits of Love were the stars that glowed,",
+        "  And spirits of Peace were the streams that flowed",
+        "  In that magical wood in the land of sleep.",
+        "",
+        "  Lone in the light of that magical grove,",
+        "  I felt the stars of the spirits of Love",
+        "  Gather and gleam round my delicate youth,",
+        "  And I heard the song of the spirits of Truth;",
+        "  To quench my longing I bent me low",
+        "  By the streams of the spirits of Peace that flow",
+        "  In that magical wood in the land of sleep."
+      ],
+      "provenance_id": "pg:680:poem:168d64d86e1790c2f62019f7c6e931c27c77e8b46ee746ed5e9ced79085293fc",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 1949. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/680"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "43b66624f43d0564b45974d76131a5058bd18909e6d49c12683dc8ec6216238d",
+      "source_locator": "SONG OF A DREAM",
+      "source_url": "https://www.gutenberg.org/ebooks/680",
+      "translator": "",
+      "work_date": "1905",
+      "date": "2026-12-28",
+      "selected_on": "2026-12-28",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-6c7ebaa0b9bd7742933190db",
+      "path": "culture/culture-6c7ebaa0b9bd7742933190db/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Song Of A Dream",
+          "url": "https://www.gutenberg.org/ebooks/680",
+          "date": "1905",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "28 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-28",
+      "summary_basis": "Selected 28 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Once in the dream of a night I stood\n  Lone in the light of a magical wood,\n  Soul-deep in visions that poppy-like sprang;\n  And spirits of Truth were the birds that sang,\n  And spirits of Love were the stars that glowed,\n  And spirits of Peace were the streams that flowed\n  In that magical wood in the land of sleep.\n\n  Lone in the light of that magical grove,\n  I felt the stars of the spirits of Love\n  Gather and gleam round my delicate youth,\n  And I heard the song of the spirits of Truth;\n  To quench my longing I bent me low\n  By the streams of the spirits of Peace that flow\n  In that magical wood in the land of sleep.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "book_title": "Meditations",
       "content_fingerprint": "4efd382db2558b0956da1381a2f3d744badf23d280e72192fe807785328d3c55",
       "creator": "Marcus Aurelius",
@@ -1816,14 +2183,17 @@
       "kind": "news",
       "slug": "amblin-man-i-artificial-intelligence",
       "path": "story/amblin-man-i-artificial-intelligence/index.html",
-      "headline": "Amblin’ Man: A.I.: Artificial Intelligence",
+      "headline": "Reviewer reads Spielberg’s A.I. as a film about memory and impermanence",
       "original_headline": "Amblin’ Man: A.I.: Artificial Intelligence",
-      "deck": "Original reporting at Midwest Film Journal. No checked Brief article is available yet.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
-      "for_humans": "",
-      "for_ai": "",
+      "deck": "The review sees David, a robot boy, as a record of human life for aliens to study.",
+      "what_happened": "A Midwest Film Journal reviewer reads Steven Spielberg’s *A.I.: Artificial Intelligence* as more than a story about artificial intelligence (AI). The reviewer sees David, a robot boy, as a record that helps aliens understand human culture and lives.",
+      "why_it_matters": "The reviewer says the film’s ending highlights moments that cannot be saved or returned. He sees this as a counterpoint to the story’s interest in what can be captured and remembered.",
+      "body_paragraphs": [
+        "The reviewer says the film shifted his attention from whether AI might replace people to who could one day watch and understand what humans leave behind.",
+        "In the ending, David gets one last day with his mother. The reviewer sees that limit as part of the film’s reflection on how some moments cannot be revisited."
+      ],
+      "for_humans": "The reviewer recalls urging friends not to treat ChatGPT as a person.",
+      "for_ai": "The review discusses claims about AI chatbots while examining a fictional robot boy’s search to become human.",
       "human_direction": "none",
       "ai_direction": "none",
       "human_label": "Context",
@@ -1851,15 +2221,19 @@
       "market_label": "Canada · United Kingdom · United States",
       "topic": "everyday",
       "topic_label": "Everyday life",
-      "reading_minutes": 0,
-      "summary_basis": "Publisher headline",
-      "claim_status": "reporting",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
+      "claim_status": "opinion",
       "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
+      "has_editorial": true,
+      "access_recovery_validated": true,
       "edition": "2026-W52",
       "period_start": "2026-12-21",
       "period_end": "2026-12-27",
+      "box_effects": {
+        "ai": "none",
+        "human": "none"
+      },
       "legacy_paths": [
         "story/development-df253955-4524-47d5-8d16-9428d3bf59f2/index.html"
       ],
@@ -1991,16 +2365,19 @@
       "kind": "news",
       "slug": "china-ai-law-heads-lawmakers-generative-other-statutes",
       "path": "story/china-ai-law-heads-lawmakers-generative-other-statutes/index.html",
-      "headline": "China AI Law Heads to Lawmakers: Generative AI Penalties Still Lean on Other Statutes",
+      "headline": "China’s lawmakers schedule review of a proposal for a national AI law",
       "original_headline": "China AI Law Heads to Lawmakers: Generative AI Penalties Still Lean on Other Statutes",
-      "deck": "Original reporting at Tech Times. No checked Brief article is available yet.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
-      "for_humans": "",
-      "for_ai": "",
+      "deck": "The proposal could change penalties for AI that generates content, but lawmakers have not published its draft text.",
+      "what_happened": "China’s National People’s Congress Standing Committee is scheduled to review a State Council proposal for a draft national artificial intelligence (AI) law at its Dec. 28–31 session, Tech Times reports. No draft text had been published as of Dec. 24.",
+      "why_it_matters": "Current rules for AI that generates content send violations to other laws for punishment. Where those laws do not cover an issue, the rules allow warnings, orders to correct the problem and, in serious cases, service suspension. Whether the proposed law would add penalties is unknown.",
+      "body_paragraphs": [
+        "The existing rules have been in force since Aug. 15, 2023. They send violations to laws on cybersecurity, data, personal information and science and technology for punishment. NPC Observer expects the bill to put some existing requirements into law and give other AI rules a firmer legal basis; whether it would add penalties is not known.",
+        "The scheduled review is an early step, not a vote to pass the law. NPC Observer forecasts further readings and public consultations, with passage possibly by late 2027; this is not an official schedule. Until then, businesses active in China remain subject to their current obligations."
+      ],
+      "for_humans": "The proposal concerns rules for AI services in China; no specific effect on people is identified.",
+      "for_ai": "AI companies in China could face different duties or penalties if the proposal becomes law; its draft provisions are unknown.",
       "human_direction": "none",
-      "ai_direction": "none",
+      "ai_direction": "unresolved",
       "human_label": "Context",
       "ai_label": "Context",
       "evidence_complete": true,
@@ -2024,15 +2401,19 @@
       "market_label": "United States",
       "topic": "policy",
       "topic_label": "Rules & rights",
-      "reading_minutes": 0,
-      "summary_basis": "Publisher headline",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
       "claim_status": "reporting",
-      "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
+      "limitation": "The proposal’s draft text had not been published as of Dec. 24, so its specific requirements and penalties are unknown.",
+      "has_editorial": true,
+      "access_recovery_validated": true,
       "edition": "2026-W52",
       "period_start": "2026-12-21",
       "period_end": "2026-12-27",
+      "box_effects": {
+        "ai": "unresolved",
+        "human": "none"
+      },
       "legacy_paths": [
         "story/development-86997c06-30da-4c62-8699-fd7a09007599/index.html"
       ],
@@ -2167,18 +2548,21 @@
       "kind": "news",
       "slug": "zhongzhi-garden-launched-beijing-haidian-district-development-zone",
       "path": "story/zhongzhi-garden-launched-beijing-haidian-district-development-zone/index.html",
-      "headline": "Zhongzhi Garden launched! Beijing Haidian District establishes an autonomous artificial intelligence development zone.",
+      "headline": "Beijing Launches Zhongzhi Garden to Support AI Research and Industry",
       "original_headline": "Zhongzhi Garden launched! Beijing Haidian District establishes an autonomous artificial intelligence development zone.",
-      "deck": "Original reporting at 中国科技网. No checked Brief article is available yet.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
-      "for_humans": "",
-      "for_ai": "",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
+      "deck": "Several AI companies have signed to move in, and three platforms were announced for research, computing and international cooperation.",
+      "what_happened": "China Science and Technology Network reported that Beijing’s Haidian District officially launched Zhongzhi Garden on December 24. The artificial intelligence (AI) park includes three platforms intended to support joint technology research, computing facilities and international cooperation. Several AI companies signed agreements to move in.",
+      "why_it_matters": "The park is meant to link original technology research, computing facilities, AI uses in industry and international cooperation. Haidian’s plan also calls for local road improvements and facilities to test ideas and prepare them for production.",
+      "body_paragraphs": [
+        "The park covers 237,500 square meters and uses former factory and vehicle-testing buildings. The National Natural Science Foundation of China has moved into one building, while Zhongguancun’s two academies signed for another.",
+        "The three announced platforms are intended to support joint work on shared technologies, coordination between Chinese software and hardware, and links with international research resources. Haidian’s plan also includes staff housing, education, health care and shops."
+      ],
+      "for_humans": "Haidian plans staff housing, education, health care and shops; the source names no specific effect on people.",
+      "for_ai": "Several AI companies have signed to move into a park designed to support research, computing facilities and AI uses in industry.",
+      "human_direction": "gain",
+      "ai_direction": "gain",
+      "human_label": "Benefits",
+      "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -2200,15 +2584,19 @@
       "market_label": "China",
       "topic": "business",
       "topic_label": "Business & investment",
-      "reading_minutes": 0,
-      "summary_basis": "Publisher headline",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
       "claim_status": "reporting",
       "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
+      "has_editorial": true,
+      "access_recovery_validated": true,
       "edition": "2026-W52",
       "period_start": "2026-12-21",
       "period_end": "2026-12-27",
+      "box_effects": {
+        "ai": "gain",
+        "human": "gain"
+      },
       "legacy_paths": [
         "story/development-38751e46-7762-4ab7-a206-8ed02b5692c0/index.html"
       ],
@@ -3646,20 +4034,23 @@
       "key": "event:b9dbe5f7-1ad2-4694-a6f1-4d435fe641a1",
       "event_id": "b9dbe5f7-1ad2-4694-a6f1-4d435fe641a1",
       "kind": "news",
-      "slug": "development-b9dbe5f7-1ad2-4694-a6f1-4d435fe641a1",
-      "path": "story/development-b9dbe5f7-1ad2-4694-a6f1-4d435fe641a1/index.html",
-      "headline": "The 100-year-old Jingzhang Artificial Intelligence Innovation Park is set to open soon,this technology park will launch soon.",
+      "slug": "beijing-ai-park-nears-opening-15-already-recruited",
+      "path": "story/beijing-ai-park-nears-opening-15-already-recruited/index.html",
+      "headline": "Beijing AI Park Nears Opening with 15 Companies Already Recruited",
       "original_headline": "The 100-year-old Jingzhang Artificial Intelligence Innovation Park is set to open soon,this technology park will launch soon.",
-      "deck": "Original reporting at 国际科技创新中心. No checked Brief article is available yet.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
-      "for_humans": "",
-      "for_ai": "",
-      "human_direction": "none",
-      "ai_direction": "none",
-      "human_label": "Context",
-      "ai_label": "Context",
+      "deck": "The park also plans a 5,000-square-metre exhibition space for artificial intelligence (AI) and related public services.",
+      "what_happened": "Zhongzhiyuan, a planned artificial intelligence (AI) innovation park in Beijing, is preparing to open, according to a report by International Science and Technology Innovation Center. It has brought in 15 companies, while more than 10 others are in talks to join.",
+      "why_it_matters": "The park plans to attract companies working on large AI models, scientific uses of AI, ways of overseeing AI safety and applications using smart hardware. A planned Beijing AI exhibition space would also host displays, public services and industry events.",
+      "body_paragraphs": [
+        "The five-building site will include research offices, exhibition and meeting spaces, and shops and other services. Its planned exhibition space is about 5,000 square metres.",
+        "The report says the park's parking lot and restaurant are already in use. One company that has moved in focuses on optical links between chips for computing systems that need very high processing power."
+      ],
+      "for_humans": "Nearby residents are meant to have access to shops, food, leisure and social spaces at the park.",
+      "for_ai": "The park plans to bring in companies focused on large AI models, scientific uses of AI, overseeing AI safety and applications using smart hardware.",
+      "human_direction": "gain",
+      "ai_direction": "gain",
+      "human_label": "Benefits",
+      "ai_label": "Benefits",
       "evidence_complete": true,
       "display_scope": "",
       "sources": [
@@ -3681,15 +4072,23 @@
       "market_label": "China",
       "topic": "business",
       "topic_label": "Business & investment",
-      "reading_minutes": 0,
-      "summary_basis": "Publisher headline",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
       "claim_status": "reporting",
       "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
+      "has_editorial": true,
+      "access_recovery_validated": true,
       "edition": "2026-W52",
       "period_start": "2026-12-21",
-      "period_end": "2026-12-27"
+      "period_end": "2026-12-27",
+      "box_effects": {
+        "ai": "gain",
+        "human": "gain"
+      },
+      "legacy_paths": [
+        "story/development-b9dbe5f7-1ad2-4694-a6f1-4d435fe641a1/index.html"
+      ],
+      "url_slug_version": 1
     },
     {
       "key": "event:ad6d7adc-7cb0-43b7-a5e2-646b9cf30d17",
@@ -8858,12 +9257,15 @@
       "kind": "news",
       "slug": "chen-jie-served-first-secretary-general-world-21-2026",
       "path": "story/chen-jie-served-first-secretary-general-world-21-2026/index.html",
-      "headline": "Chen Jie served as the first Secretary-General of the World Artificial Intelligence Cooperation Organization (December 21, 2026).",
+      "headline": "China Says Council Names Chen Jie First Secretary-General of AI Cooperation Organization",
       "original_headline": "Chen Jie served as the first Secretary-General of the World Artificial Intelligence Cooperation Organization (December 21, 2026).",
-      "deck": "Original reporting at 中华人民共和国外交部. No checked Brief article is available yet.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
+      "deck": "The Foreign Ministry says member states broadly supported China’s nomination and the council approved it by agreement.",
+      "what_happened": "China’s Foreign Ministry spokesperson Guo Jiakun said the council appointed Chen Jie as the first secretary-general of the World Artificial Intelligence (AI) Cooperation Organization. He said China nominated Chen, member states broadly supported him, and the council approved the appointment by agreement.",
+      "why_it_matters": "The organization’s office handles its ongoing administration, and the secretary-general is responsible for it. The ministry expects the office to make a positive contribution under Chen’s leadership.",
+      "body_paragraphs": [
+        "The ministry said Chen is a member of the Chinese Academy of Engineering. It said he has held roles including president of Tongji University, vice-minister of education and vice-president of the academy.",
+        "The ministry also said Chen has long conducted AI research and is familiar with AI development and its management."
+      ],
       "for_humans": "",
       "for_ai": "",
       "human_direction": "none",
@@ -8898,15 +9300,19 @@
       "market_label": "China",
       "topic": "policy",
       "topic_label": "Rules & rights",
-      "reading_minutes": 0,
-      "summary_basis": "Publisher headline",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
       "claim_status": "reporting",
       "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
+      "has_editorial": true,
+      "access_recovery_validated": true,
       "edition": "2026-W52",
       "period_start": "2026-12-21",
       "period_end": "2026-12-27",
+      "box_effects": {
+        "ai": "none",
+        "human": "none"
+      },
       "legacy_paths": [
         "story/development-ab2d8d38-4a65-4832-8090-55db511e13dd/index.html"
       ],
