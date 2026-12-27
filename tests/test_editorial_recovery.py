@@ -131,6 +131,28 @@ class EditorialRecovery(unittest.TestCase):
                     forced,_,_=news.candidates(release,sym,({}, {},{},{}),force=True)
                     self.assertFalse(forced[0]['blocked'])
 
+    def test_only_confirmed_overlength_boxes_can_resume_once(self):
+        item={'eid':'story','fp':'same','event':{},'blocked':True}
+        retry={'same':{'last_code':'news_reading_level'}}
+        proof={'event_id':'story','rejected':True,
+               'diagnostic':{'code':'news_reading_level','stage':'draft_validation'},
+               'private_retry_feedback':'News plain English: keep for_ai within one sentence and 25 words.',
+               'private_rejected_draft':{'for_ai':'word '*25}}
+        class Query:
+            def table(self,*_):return self
+            def select(self,*_):return self
+            def in_(self,*_):return self
+            def execute(self):
+                self.data=[{'input_sha256':'same','proof':proof}]
+                return self
+        client=Query()
+        self.assertEqual(news.recover_reviewed_feedback([item],retry,client),0)
+        proof['private_rejected_draft']['for_ai']+='extra'
+        self.assertEqual(news.recover_reviewed_feedback([item],retry,client),1)
+        self.assertIn('12 to 16 words',item['event']['prior_review_feedback'])
+        retry['same']['feedback_retry_attempted']=True
+        self.assertEqual(news.recover_reviewed_feedback([dict(item,blocked=True)],retry,client),0)
+
     def test_exact_private_review_feedback_allows_one_bounded_repair(self):
         eid='00000000-0000-0000-0000-000000000001'
         def item(fp,code):

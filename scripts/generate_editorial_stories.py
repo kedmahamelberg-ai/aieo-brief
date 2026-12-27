@@ -24,7 +24,7 @@ MODEL_REVISION=ai_runtime.identity()['revision'] if ai_runtime.uses_openai() els
 SOURCE_REJECTIONS={'source_scope_review_failed','claim_grounding_failed','draft_quote_unsupported',
                    'unsupported_number','source_wording_copied','evidence_reading_budget_exceeded',
                    'model_context_budget_exceeded','grounding_context_budget'}
-FEEDBACK_REPAIR_CODES={'source_scope_review_failed','claim_grounding_failed'}
+FEEDBACK_REPAIR_CODES={'source_scope_review_failed','claim_grounding_failed','news_reading_level'}
 # A focused correction may end in a different deterministic validation error.
 # Keep that same input held instead of reopening it because its code changed.
 SOURCE_REJECTIONS |= set(VALIDATION_CODES.values())
@@ -198,6 +198,15 @@ def recover_reviewed_feedback(items,state,client):
         if (proof.get('rejected') is not True or proof.get('event_id')!=item['eid']
                 or diagnostic.get('code')!=state[item['fp']]['last_code']
                 or not isinstance(feedback,str) or not feedback.strip()):continue
+        if diagnostic['code']=='news_reading_level':
+            # Only a verified oversize box gets one wording repair. Other
+            # readability holds and source-reading limits remain untouched.
+            draft=proof.get('private_rejected_draft')
+            if not isinstance(draft,dict) or diagnostic.get('stage')!='draft_validation':continue
+            if not any(feedback==f'News plain English: keep {field} within one sentence and 25 words.'
+                       and isinstance(draft.get(field),str) and len(draft[field].split())>25
+                       for field in ('for_ai','for_humans')):continue
+            feedback+=' Aim for 12 to 16 words. Keep one attributed action and omit secondary details.'
         item['event']={**item['event'],'prior_review_feedback':feedback[:3000]}
         item['blocked']=False
         item['feedback_retry']=True
