@@ -182,6 +182,8 @@ def recover_reviewed_feedback(items,state,client):
     """
     eligible=[item for item in items if item.get('blocked')
               and state.get(item['fp'],{}).get('last_code') in FEEDBACK_REPAIR_CODES
+              and (state[item['fp']]['last_code']!='news_reading_level'
+                   or state[item['fp']].get('attempts')==1)
               and not state.get(item['fp'],{}).get('feedback_retry_attempted')]
     if not eligible:return 0
     rows=client.table('brief_editorial_provenance').select('input_sha256,proof').in_(

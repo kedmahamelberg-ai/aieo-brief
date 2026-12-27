@@ -133,7 +133,7 @@ class EditorialRecovery(unittest.TestCase):
 
     def test_only_confirmed_overlength_boxes_can_resume_once(self):
         item={'eid':'story','fp':'same','event':{},'blocked':True}
-        retry={'same':{'last_code':'news_reading_level'}}
+        retry={'same':{'last_code':'news_reading_level','attempts':1}}
         proof={'event_id':'story','rejected':True,
                'diagnostic':{'code':'news_reading_level','stage':'draft_validation'},
                'private_retry_feedback':'News plain English: keep for_ai within one sentence and 25 words.',
