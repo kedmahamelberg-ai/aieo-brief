@@ -197,6 +197,16 @@ def checked_pdf_unicode(pages, pdf_hash):
         raise ValueError('pdf_invalid_unicode')
 
 
+def verified_pdf_title(title, digest):
+    # The v1 arXiv record adds a project name absent from the printed title.
+    # Do not strip arbitrary prefixes or accept another version of this PDF.
+    printed = 'Evolving Procedural Memory from User Traffic for Agentic Graphic Design'
+    if (title == 'Designer-RSI: ' + printed and
+            digest == '8c4451a78d690135d431282505bbfc40f6e9f0934fec89c4af598c061fcb71d0'):
+        return printed
+    return title
+
+
 def extract_paper(content, title):
     from pypdf import PdfReader
     if not content.startswith(b'%PDF-'):
@@ -210,7 +220,7 @@ def extract_paper(content, title):
         value = value.replace(r'\ell', 'ℓ').replace(r'\infty', '∞').replace('_', '')
         return re.findall(r'\w+|∞', unicodedata.normalize('NFKC', value).casefold())
 
-    expected = title_words(title)
+    expected = title_words(verified_pdf_title(title, hashlib.sha256(content).hexdigest()))
     actual = title_words(pages[0][:500])
     exact = ''.join(expected) in ''.join(actual)
     # Publisher metadata sometimes omits a year or article in the PDF title.
