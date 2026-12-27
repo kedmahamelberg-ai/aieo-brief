@@ -55,12 +55,12 @@
             "name": "United Kingdom",
             "count": 15,
             "topic": "Everyday Use",
-            "sentence": "United Kingdom: the discovery stream centred most often on everyday use, including “Matthew Parish argues AI could help Britain coordinate public transport.”",
+            "sentence": "United Kingdom: the discovery stream centred most often on everyday use, including “The Guardian argues Dune’s AI warning is about thought and control.”",
             "story": {
-              "headline": "Matthew Parish argues AI could help Britain coordinate public transport",
-              "path": "story/matthew-parish-argues-ai-could-help-public-transport/index.html",
-              "publisher": "www.lvivherald.com",
-              "source_url": "https://www.lvivherald.com/post/the-intelligent-railway-how-artificial-intelligence-could-reconstruct-britain-s-public-transport-sy"
+              "headline": "The Guardian argues Dune’s AI warning is about thought and control",
+              "path": "story/dune-warning-about-dangers-artificial-intelligence-pay-attention/index.html",
+              "publisher": "The Guardian",
+              "source_url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention"
             }
           },
           {
@@ -81,12 +81,12 @@
             "name": "Canada",
             "count": 17,
             "topic": "Business And Investment",
-            "sentence": "Canada: the discovery stream centred most often on business and investment, including “Le Temps warns paid AI services could widen access gaps.”",
+            "sentence": "Canada: the discovery stream centred most often on business and investment, including “BBC: Four years after ChatGPT, AI reaches work and daily life.”",
             "story": {
-              "headline": "Le Temps warns paid AI services could widen access gaps",
-              "path": "story/le-temps-warns-paid-ai-services-access-gaps/index.html",
-              "publisher": "Le Temps",
-              "source_url": "https://www.letemps.ch/opinions/editoriaux/autour-de-l-intelligence-artificielle-le-risque-d-une-gigantesque-fracture-numerique-se-dessine"
+              "headline": "BBC: Four years after ChatGPT, AI reaches work and daily life",
+              "path": "story/how-has-world-changed-since-launch-chatgpt/index.html",
+              "publisher": "BBC",
+              "source_url": "https://www.bbc.com/afrique/articles/cm2klk97ly3eo"
             }
           }
         ],
@@ -96,7 +96,7 @@
         "prose": [],
         "papers": [],
         "pending_reason": "generation_pending",
-        "input_hash": "1993412b8ae65538dc39ac04e30aa13cefe5121432693b250b351d50f5da740d",
+        "input_hash": "4b989b6d78e20d055c002e82f3f351ca3d4de0ade8fcfd290b9b8a76b53fbaf9",
         "attempts": 0
       },
       "research": {
@@ -126,7 +126,7 @@
       },
       "editorial_version": "kedma-weekly-v10",
       "editorial_status": "pending",
-      "content_sha256": "f8f3c39832b77259c2471392d032e2e611dbc49a3e2c655b873a018a40770db7"
+      "content_sha256": "5c3f79b0c13330670068c8da5376285865ad54ffabc54b1ec64af18bfe68aca6"
     },
     {
       "schema_version": "aieo_weekly_overview_v1",
