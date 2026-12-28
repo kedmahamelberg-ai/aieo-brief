@@ -115,6 +115,11 @@ def reviewed_context():
         return {}
     rows = json.loads(path.read_text())
     for ident, row in rows.items():
+        paragraphs = row.get('body_paragraphs')
+        if not (isinstance(paragraphs, list) and len(paragraphs) >= 2
+                and all(isinstance(p, str) and clean(p) for p in paragraphs)
+                and len(set(map(clean, paragraphs))) == len(paragraphs)):
+            raise ValueError(f'Expected an overview and distinct supporting text for {ident}')
         if not (clean(row['headline']) and clean(row['summary']) and within_brief_limits(row)
                 and re.fullmatch(r'[0-9a-f]{64}', row['input_fingerprint'])
                 and row['source_url'].startswith('https://')):
@@ -133,6 +138,7 @@ def monitor_record(item, sha):
     source_headline = (clean(ai.get('headline') if ai.get('status') == 'included'
                              else item.get('ticker_message'))
                        or re.split(r'(?<=[.!?])\s+', full_summary, maxsplit=1)[0])
+    body = []
     correction = CONTEXT.get(str(item['id']))
     if (correction and ai.get('status') == 'included'
             and not item.get('source_revision_pending')
@@ -140,6 +146,9 @@ def monitor_record(item, sha):
             and correction['input_fingerprint'] == sha == fingerprint(item)):
         source_headline = correction['headline']
         full_summary = correction['summary']
+        # The list card stays short. The article opens with the wider
+        # announcement and follows it with the reviewed examples.
+        body = [clean(p) for p in correction.get('body_paragraphs', [])]
     summary = brief_length(full_summary, 45)
     return {'id': str(item['id']), 'country': clean(item['country']),
             'country_code': item['country_code'], 'url': item['url'],
@@ -148,7 +157,7 @@ def monitor_record(item, sha):
             'summary': summary,
             'ai_announcement_evidence_quote': (clean(ai.get('evidence_quote'))
                                                if ai.get('status') == 'included' else ''),
-            'body_paragraphs': [full_summary] if summary != full_summary else [],
+            'body_paragraphs': body or ([full_summary] if summary != full_summary else []),
             'input_fingerprint': sha}
 
 

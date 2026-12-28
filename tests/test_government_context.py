@@ -15,16 +15,24 @@ class GovernmentScopeTests(unittest.TestCase):
                                          summary='One project', evidence_quote='AI project'))
         sha = gov.fingerprint(item)
         review = dict(input_fingerprint=sha, source_url=item['url'],
-                      headline='Overall programme and AI example', summary='Reviewed scope')
+                      headline='Overall programme and AI example', summary='Reviewed scope',
+                      body_paragraphs=['Wider scope', 'Smaller example'])
         with patch.dict(gov.CONTEXT, {'sample': review}):
             self.assertEqual(gov.monitor_record(item, sha)['summary'], 'Reviewed scope')
+            self.assertEqual(gov.monitor_record(item, sha)['body_paragraphs'],
+                             review['body_paragraphs'])
             for change in (dict(url='https://example.org/b'), dict(source_revision_pending=True),
                            dict(ai_announcement={**item['ai_announcement'], 'evidence_quote':'Changed AI project'})):
                 changed = dict(item, **change)
                 self.assertEqual(gov.monitor_record(changed, sha)['summary'], 'One project')
+                self.assertEqual(gov.monitor_record(changed, sha)['body_paragraphs'], [])
             snap = dict(items=[item], as_of='2026-12-24')
             state = gov.refresh(snap, {})
-            self.assertEqual(gov.refresh(snap, state)['records'], state['records'])
+            state['records']['sample']['body_paragraphs'] = []
+            refreshed = gov.refresh(snap, state)
+            self.assertEqual(refreshed['records']['sample']['body_paragraphs'],
+                             review['body_paragraphs'])
+            self.assertEqual(gov.refresh(snap, refreshed)['records'], refreshed['records'])
             item['ai_announcement']['status'] = 'excluded'
             self.assertFalse(gov.refresh(snap, state)['records'])
 
@@ -42,3 +50,21 @@ class GovernmentScopeTests(unittest.TestCase):
         self.assertIn('must revise high-impact', s)
         self.assertIn('1,500 AI literacy licenses and 100 robotics kits',
                       gov.CONTEXT['f92dc01dbb75fcaa1779']['summary'])
+
+    def test_featured_announcements_keep_card_and_full_article_separate(self):
+        for ident, review in gov.CONTEXT.items():
+            with self.subTest(ident=ident):
+                paragraphs = review['body_paragraphs']
+                self.assertGreaterEqual(len(paragraphs), 2)
+                self.assertNotEqual(review['summary'], paragraphs[0])
+                self.assertTrue(gov.within_brief_limits(review))
+
+    def test_canada_examples_follow_portfolio_estimate(self):
+        body = gov.CONTEXT['39226cb1df16c6887f2c']['body_paragraphs']
+        self.assertIn('C$389.5 million', body[0])
+        self.assertIn('support more than 9,900 jobs', body[0])
+        self.assertNotIn('12 jobs', body[0])
+        examples = ' '.join(body[1:])
+        for term in ('C$272.7 million', 'Marcon Metalfab', '12 jobs',
+                     'COTA Aviation', 'Port of Stewart'):
+            self.assertIn(term, examples)
