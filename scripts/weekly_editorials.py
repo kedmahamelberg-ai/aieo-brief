@@ -323,7 +323,7 @@ def validate_draft(draft, selected, pictures, recent_openings=(), recent_titles=
     if enforce_style:
         problems = []
         if re.search(r'\bpreprints?\b', text, re.I) and not re.search(
-                r'\bpreprints?\b.{0,125}\b(?:peer[- ]review\w*|other experts (?:formally )?(?:review|check)\w*)\b',
+                r'\bpreprints?\b.{0,125}\b(?:peer[- ]review\w*|other experts (?:may not yet have |formally )?(?:review|check)\w*)\b',
                 text, re.I):
             problems.append('Explain preprint on first use as a paper shared before peer review.')
         if re.search(r'\brobot[- ]controllers?\b', text, re.I) and not re.search(

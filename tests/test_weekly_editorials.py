@@ -407,7 +407,7 @@ class WeeklyEditorialTests(unittest.TestCase):
             draft = self.call(prompt, **kwargs)
             if stage in ('weekly_draft', 'weekly_repair'):
                 intro = ('One preprint describes a test. ' if stage == 'weekly_draft'
-                         else 'A preprint is a paper shared before other experts formally review it. ')
+                         else 'Preprints are early versions of papers that other experts may not yet have checked. ')
                 draft['paragraphs'][0][0]['text'] = intro + draft['paragraphs'][0][0]['text']
             return draft
         self.assertEqual(self.generate(call=revise)['editorial_status'], 'ready')
