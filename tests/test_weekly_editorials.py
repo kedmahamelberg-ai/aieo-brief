@@ -83,7 +83,7 @@ class WeeklyEditorialTests(unittest.TestCase):
             parts.append({'text': 'shows why careful testing matters.', 'source_key': ''})
         return {'title': 'Careful checks before trust' if later_week else 'A closer look at the answers',
                 'paragraphs': [parts, [
-            {'text': ('The findings remain limited to the tasks tested. That gives us a useful reason to ask how an answer was checked.' if later_week else
+            {'text': ('The findings remain limited to the tasks tested. How would we know if the same answer held up when people tried the method outside the original test?' if later_week else
                       'The findings remain limited to the tasks tested. Before we trust a confident answer in daily life, what would help us see where it might still go wrong?'), 'source_key': ''}]],
             'image_key': payload['artworks'][0]['key'], 'image_reason': 'A bridge suggests the careful steps between a promising finding and everyday trust.'}
 
@@ -196,13 +196,34 @@ class WeeklyEditorialTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'weekly_too_many_questions'):
             validate_draft({**draft, 'title': 'How do we check an answer?'},
                            self.news, [{'key': section['image_key']}], enforce_style=True)
-        # The owner can approve the exact questions in their supplied copy.
-        validate_draft({**draft, 'title': 'How do we check an answer?'},
-                       self.news, [{'key': section['image_key']}], enforce_style=True,
-                       owner_question_override=True)
-        with self.assertRaisesRegex(ValueError, 'weekly_question_repeated_next_week'):
-            validate_draft(draft, self.news, [{'key': section['image_key']}],
-                           enforce_style=True, questions_allowed=False)
+        missing = copy.deepcopy(draft)
+        for paragraph in missing['paragraphs']:
+            for part in paragraph:
+                part['text'] = part['text'].replace('?', '.')
+        with self.assertRaisesRegex(ValueError, 'weekly_missing_question'):
+            validate_draft(missing, self.news, [{'key': section['image_key']}], enforce_style=True)
+        validate_draft({**missing, 'title': 'How do we check an answer?'},
+                       self.news, [{'key': section['image_key']}], enforce_style=True)
+
+    def test_questionless_drafts_are_repaired_before_review_even_after_question_week(self):
+        def omit(prompt, **kwargs):
+            if kwargs['stage'] == 'weekly_draft':
+                self.assertIn('exactly one thought-provoking rhetorical question', prompt)
+                self.assertNotIn('use no question', prompt)
+            draft = self.call(prompt, **kwargs)
+            if kwargs['stage'] == 'weekly_draft':
+                for paragraph in draft['paragraphs']:
+                    for part in paragraph:
+                        part['text'] = part['text'].replace('?', '.')
+            return draft
+        previous = dict(release_id='2026-W40', period_end='2026-10-04')
+        for kind in ('markets', 'research'):
+            previous[kind] = dict(status='ready', title='What did we miss?', summary='',
+                                  prose=[[{'text': 'A different opening from last week.'}]])
+        result = self.generate(history=[previous], call=omit)
+        self.assertEqual(self.calls, ['weekly_draft', 'weekly_repair', 'weekly_review'] * 2)
+        for kind in ('markets', 'research'):
+            self.assertEqual((result[kind]['title'] + result[kind]['summary']).count('?'), 1)
 
     def test_old_checked_weekly_prose_remains_valid_after_style_change(self):
         old = json.loads((Path(__file__).resolve().parents[1] /

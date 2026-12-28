@@ -32,6 +32,21 @@ class WeeklyReviewDeliveryTests(unittest.TestCase):
         self.reviews = [{'state': 'approved', 'user': {'login': 'kedmahamelberg-ai', 'id': 209744145},
                          'environments': [{'name': 'weekly-editorial'}]}]
 
+    def test_new_email_requires_a_question_per_section_not_two_across_the_pair(self):
+        from weekly_review_delivery import require_reviewable, send_email
+        draft = copy.deepcopy(self.draft)
+        draft['release_id'] = draft['overview']['release_id'] = '2026-W52'
+        with patch('weekly_review_delivery.requests.post') as send:
+            with self.assertRaisesRegex(ValueError, 'question in research'):
+                send_email(draft, '123')
+            send.assert_not_called()
+        with patch('weekly_review_delivery.validate_section'):
+            draft['overview']['research']['title'] = 'What did the experiment leave out?'
+            require_reviewable(draft)
+            draft['overview']['markets']['title'] = 'Who gains?'
+            with self.assertRaisesRegex(ValueError, 'question in markets'):
+                require_reviewable(draft)
+
     def test_send_both_sections_without_html_or_images(self):
         from weekly_review_delivery import send_email
         env = dict(WEEKLY_REVIEW_TO_EMAIL="kedma@hamelberg-ai.com",
