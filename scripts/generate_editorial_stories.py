@@ -151,12 +151,12 @@ def candidates(release,sym,maps,force=False):
                 sources.append({'source_number':len(sources)+1,'publisher':supplement['publisher'],
                                 'headline':supplement['headline'],'evidence_basis':'official_transcript' if supplement.get('evidence_text') else 'verified_copy',
                                 'evidence':body,'source_url':supplement['source_url'],'quality':quality})
+        if not latest and seed.get('reviewed_un_intro') and bound:
+            sources=reviewed_un_intro(sources,seed,event['sources'],fingerprints)
         if not sources or not relation['axes'].get('evidence_complete'):counts['source_not_ready']+=1;continue
         seed=seeds.get(eid,{})
         if not latest and seed.get('reviewed_sidebar'):
             sources=reviewed_article_only(sources,seed)
-        if not latest and seed.get('reviewed_un_intro'):
-            sources=reviewed_un_intro(sources,seed)
         if seed and [s.get('quality',{}).get('body_sha256') for s in sources]==seed.get('evidence_sha256'):
             event={**event,'draft_seed':seed['draft']}
         fp=fingerprint(event,relation['axes'],sources)

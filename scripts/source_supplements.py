@@ -49,20 +49,20 @@ def verified_text(supplement, get=requests.get):
         return ''
 
 
-def reviewed_un_intro(sources, seed, get=requests.get):
+def reviewed_un_intro(sources, seed, published, fingerprints, get=requests.get):
     """Match Observatory #70 for an older, already stored UN News body."""
     from source_evidence_quality import assess_body
 
     review = seed.get('reviewed_un_intro')
-    if not review or len(sources) != 1:
+    if not review or len(published) != 1 or len(sources) > 1:
         return sources
-    source = sources[0]
-    url = source.get('source_url')
+    record = published[0]
+    url = record.get('url', '')
     if (url != review['source_url'] or not url.startswith('https://news.un.org/zh/story/')
-            or source['quality']['body_sha256'] != review['original_sha256']):
+            or fingerprints.get(record.get('article_id')) != review['original_sha256']):
         return sources
-    title, separator, body = source['evidence'].partition('\n\n')
-    if not separator or not body:
+    if sources and (sources[0]['source_url'] != url
+                    or sources[0]['quality']['body_sha256'] != review['original_sha256']):
         return sources
     try:
         response = get(url, timeout=20, allow_redirects=False)
@@ -74,13 +74,23 @@ def reviewed_un_intro(sources, seed, get=requests.get):
     heads = page.select('main#content h1')
     leads = page.select('main#content #block-views-block-content-fields-block-lead .views-field-field-news-story-lead')
     bodies = page.select('main#content #block-views-block-content-fields-block-body')
-    if not (len(heads) == len(leads) == len(bodies) == 1
-            and heads[0].get_text(strip=True) == title
-            and ''.join(bodies[0].get_text().split()) == ''.join(body.split())):
+    if not (len(heads) == len(leads) == len(bodies) == 1):
+        return sources
+    # The private snapshot can have advanced ahead of the published edition.
+    # Reproduce the old release digest independently before adding the lead.
+    title = heads[0].get_text(strip=True)
+    body = '\n\n'.join(' '.join(x.get_text().split()) for x in bodies[0].select('p,h4'))
+    previous = title + '\n\n' + body
+    if (not body or ''.join(bodies[0].get_text().split()) != ''.join(body.split())
+            or hashlib.sha256(previous.encode()).hexdigest() != review['original_sha256']):
         return sources
     lead = ' '.join(leads[0].get_text(' ', strip=True).split())
     restored = '\n\n'.join((title, lead, body))
     quality = assess_body({'body_text': restored, 'content_basis': 'full_source'})
     if not quality['usable_complete_body'] or [quality['body_sha256']] != seed.get('evidence_sha256'):
         return sources
+    source = sources[0] if sources else {
+        'source_number': 1, 'source_url': url, 'publisher': record['publisher'],
+        'headline': record['headline'], 'published_at': record.get('published_date', ''),
+    }
     return [{**source, 'evidence': restored, 'quality': quality, 'evidence_basis': 'verified_copy'}]
