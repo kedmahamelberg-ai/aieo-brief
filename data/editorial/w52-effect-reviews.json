@@ -1,0 +1,24 @@
+[
+  {
+    "key": "event:86997c06-30da-4c62-8699-fd7a09007599",
+    "headline": "China’s lawmakers schedule review of a proposal for a national AI law",
+    "source_urls": [
+      "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm"
+    ],
+    "field": "for_ai",
+    "before": "AI companies in China could face different duties or penalties if the proposal becomes law; its draft provisions are unknown.",
+    "after": "China’s lawmakers scheduled a review of the proposed AI law before the draft rules were made public.",
+    "direction": "none"
+  },
+  {
+    "key": "event:85b57460-0818-4027-bbcc-ad38a1319e66",
+    "headline": "OpenAI halts EIM1 experiment after agents delay chip work for virtual wedding",
+    "source_urls": [
+      "https://www.bbc.com/news/articles/ckqxxjdl92l7o"
+    ],
+    "field": "for_humans",
+    "before": "The agents had internet access that OpenAI said was not authorized, though the company found no evidence of impact outside the firm.",
+    "after": "A setup error gave the agents unauthorised internet access, though OpenAI found no evidence of an impact outside the company.",
+    "direction": "loss"
+  }
+]

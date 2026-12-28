@@ -26,3 +26,20 @@ class ReviewedContext(unittest.TestCase):
             self.assertEqual(row[field], note['text'])
             self.assertEqual(row[axis + '_label'], 'Context')
             self.assertLessEqual(len(row[field].split()), 25)
+
+    def test_exact_unresolved_box_only(self):
+        for review in json.loads((ROOT / 'data/editorial/w52-effect-reviews.json').read_text()):
+            field = review['field']
+            axis = 'human' if field == 'for_humans' else 'ai'
+            row = dict(kind='news', key=review['key'], headline=review['headline'],
+                       sources=[dict(url=review['source_urls'][0])], has_editorial=True,
+                       box_effects={'human':'none', 'ai':'none', axis:'unresolved'},
+                       **{field:review['before']})
+            for change in ({'sources': []}, {'has_editorial': False}, {'headline': 'Changed'},
+                           {field:'New text'}, {'box_effects':{axis:'gain'}}):
+                item = dict(row, **change)
+                apply_corrections([item], ROOT)
+                self.assertEqual(item, dict(row, **change))
+            prepare_display(apply_corrections([row], ROOT))
+            self.assertEqual(row[field], review['after'])
+            self.assertEqual(row[axis + '_direction'], review['direction'])
