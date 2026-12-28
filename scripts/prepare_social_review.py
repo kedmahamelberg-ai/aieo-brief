@@ -17,7 +17,7 @@ from pathlib import Path
 from urllib.parse import urlencode, urlparse
 from zoneinfo import ZoneInfo
 from social_completion import locked_week as completed_week, require_unfinished
-from social_policy import four_daily, news_count, news_slots, publication_week, POLICY_VERSION, DAILY_TIMES
+from social_policy import roundup_time, four_daily, news_count, news_slots, publication_week, POLICY_VERSION, DAILY_TIMES
 from social_linkedin import mentions_for
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -522,7 +522,7 @@ def build(topics, photos, output, release, start, end, monday):
     research = next(t for t in topics if t['kind'] == 'Research')
     if research not in roundup:
         roundup.append(research)
-    post={'status':STATUS,'proposed_at':datetime.combine(monday,datetime.min.time(),tzinfo=ZONE).replace(hour=12).isoformat(),'title':'This week in The Brief','body':'This edition follows source-linked reporting on AI and its effects on people and institutions. Start with these stories and the research selection.\n\n'+'\n\n'.join(t['hook']+'\n'+BASE+t['path'] for t in roundup),'destination':BASE+'?'+urlencode(dict(utm_source='substack_post',utm_medium='organic_social',utm_campaign=campaign))}
+    post={'status':STATUS,'proposed_at':roundup_time(monday, release).isoformat(),'title':'This week in The Brief','body':'This edition follows source-linked reporting on AI and its effects on people and institutions. Start with these stories and the research selection.\n\n'+'\n\n'.join(t['hook']+'\n'+BASE+t['path'] for t in roundup),'destination':BASE+'?'+urlencode(dict(utm_source='substack_post',utm_medium='organic_social',utm_campaign=campaign))}
     return dict(cadence_policy=POLICY_VERSION if four_daily(release) else 'legacy', daily_times=list(DAILY_TIMES) if four_daily(release) else [], schema_version='aieo_social_batch_v4',source_edition=release,source_dates=f'{start} to {end}',publishing_week=week,timezone='Europe/Amsterdam',status=STATUS,approval_phrase='APPROVE SOCIAL WEEK '+week,topics=topics,items=items,substack_post=post,editorial_review_required=True)
 
 

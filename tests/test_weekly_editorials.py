@@ -361,6 +361,22 @@ class WeeklyEditorialTests(unittest.TestCase):
         self.assertEqual(stages.count('weekly_review_shape_repair'), 2)
         self.assertEqual(stages.count('weekly_review_repeat'), 2)
 
+    def test_combined_robot_and_inferred_root_feedback(self):
+        stages = []
+        def revise(prompt, **kwargs):
+            stage = kwargs['stage']
+            stages.append(stage)
+            if stage == 'weekly_repair':
+                self.assertIn('Explain what the system makes the robot do', prompt)
+                self.assertIn('Remove inferred roots', prompt)
+            draft = self.call(prompt, **kwargs)
+            if stage == 'weekly_draft':
+                draft['title'] = 'A better robot controller'
+                draft['image_reason'] = 'The bamboo is rooted in a particular place.'
+            return draft
+        self.assertEqual(self.generate(call=revise)['editorial_status'], 'ready')
+        self.assertEqual(stages, ['weekly_draft', 'weekly_repair', 'weekly_review'] * 2)
+
     def test_artwork_repair_names_literal_subject_and_rechecks(self):
         stages = []
         def revise(prompt, **kwargs):
