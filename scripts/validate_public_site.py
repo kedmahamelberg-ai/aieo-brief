@@ -150,6 +150,22 @@ def validate_weekly_research_window(overview,papers):
   if not paper or not overview['period_start']<=paper.get('date','')<=overview['period_end']:
    raise ValueError('Weekly paper is outside the edition week')
 
+def validate_government_detail(item):
+ """Only exact, source-bound editorial reviews can expand the standard detail."""
+ from government_briefs import CONTEXT, clean
+ body=item.get('body_paragraphs',[])
+ review=CONTEXT.get(item.get('id'))
+ if (review and item.get('url')==review['source_url']
+     and item.get('input_fingerprint')==review['input_fingerprint']):
+  expected=[clean(p) for p in review['body_paragraphs']]
+  if (body!=expected or item.get('announcement_paragraphs')!=expected
+      or item.get('headline')!=clean(review['headline'])
+      or item.get('deck')!=clean(review['summary']) or item.get('summary')!=item['deck']):
+   raise ValueError('Government article differs from reviewed overview or examples')
+  return
+ if len(body)>2 or sum(len(p.split()) for p in body)>90:
+  raise ValueError('Government article exceeds its concise detail limit')
+
 def validate(site):
  if not site.exists():raise ValueError('No built website')
  payload=json.loads((site/'data/current.json').read_text());inspect_json(payload)
@@ -165,7 +181,7 @@ def validate(site):
  feed_photo_hashes_by_date={}
  for item in governments:
   if item.get('section')!='governments' or not re.fullmatch(r'[A-Z]{2}',item.get('country_code','')) or not item.get('country') or len(item.get('deck','').split())>45 or len(item.get('headline','').split())>16:raise ValueError('Government brief lacks country or exceeds brief limits')
-  if len(item.get('body_paragraphs',[]))>2 or sum(len(p.split()) for p in item.get('body_paragraphs',[]))>90:raise ValueError('Government article exceeds its concise detail limit')
+  validate_government_detail(item)
   photo=item.get('government_photo')
   if photo:
    story_html=(site/item['path']).read_text()
