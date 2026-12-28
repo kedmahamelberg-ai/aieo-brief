@@ -1,0 +1,39 @@
+name: Apply weekly owner feedback
+on:
+  workflow_run:
+    workflows: ['Prepare Weekly Brief Review']
+    types: [completed]
+    branches: [main]
+permissions: {}
+jobs:
+  verify:
+    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.run_attempt == 1 && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      revise: ${{ steps.review.outputs.revise }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - id: review
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REJECTED_RUN: ${{ github.event.workflow_run.id }}
+        run: python3 scripts/weekly_feedback.py
+  revise:
+    needs: verify
+    if: needs.verify.outputs.revise == 'true'
+    # The existing publication job still requires a new environment approval.
+    permissions:
+      actions: read
+      contents: write
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/prepare-weekly-review.yml
+    with:
+      rejected_run: ${{ format('{0}', github.event.workflow_run.id) }}
+    secrets: inherit

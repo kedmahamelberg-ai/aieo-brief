@@ -162,6 +162,8 @@ def email_content(draft: dict, run_url: str, *, root: Path = ROOT,
     overview = draft["overview"]
     ready = overview["editorial_status"] == "ready"
     status_label = "Ready for your approval" if ready else "Checks still pending"
+    if draft.get("revision_of") and ready:
+        status_label = "Revised after your feedback · Ready for your approval"
     images = review_images(overview, root)
     attachments = []
     body = [

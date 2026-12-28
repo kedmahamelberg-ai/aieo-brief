@@ -161,6 +161,33 @@ class WeeklyEditorialTests(unittest.TestCase):
         self.assertIn('Source A describes a proposal', withheld['markets']['last_error'])
         self.assertTrue(all(withheld[k]['status'] == 'pending' for k in ('markets','research')))
 
+    def test_owner_feedback_preserves_evidence_and_checks_a_changed_draft(self):
+        from weekly_feedback import correct_overview
+        old = self.generate()
+        path = self.root / 'data/weekly-overviews/history.json'
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text('{"overviews": []}')
+        args = (old, 'Make the question about accuracy', self.news, self.papers, self.release, self.root)
+        with self.assertRaisesRegex(ValueError, 'unchanged rejected'):
+            correct_overview(*args, self.call)
+        self.calls.clear()
+        def rewrite(prompt, **kwargs):
+            self.assertIn('Make the question about accuracy', prompt)
+            draft = self.call(prompt, **kwargs)
+            if kwargs['stage'] == 'weekly_draft':
+                draft['title'] = 'Checking the accuracy of the answers'
+            return draft
+        result = correct_overview(*args, rewrite)
+        self.assertEqual(self.calls, ['weekly_draft', 'weekly_review'] * 2)
+        for k in ('markets', 'research'):
+            self.assertNotEqual(result[k]['title'], old[k]['title'])
+            self.assertEqual(result[k]['source_hashes'], old[k]['source_hashes'])
+            self.assertEqual(result[k]['image_key'], old[k]['image_key'])
+            self.assertFalse(result[k].get('human_approved'))
+        self.news[0]['deck'] = 'A different source.'
+        with self.assertRaisesRegex(ValueError, 'evidence changed'):
+            correct_overview(*args, rewrite)
+
     def test_cached_prose_does_not_change_on_daily_rebuild(self):
         first = self.generate()
         self.news.reverse()
