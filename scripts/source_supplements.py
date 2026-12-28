@@ -47,3 +47,40 @@ def verified_text(supplement, get=requests.get):
         return text
     except (requests.RequestException, ValueError):
         return ''
+
+
+def reviewed_un_intro(sources, seed, get=requests.get):
+    """Match Observatory #70 for an older, already stored UN News body."""
+    from source_evidence_quality import assess_body
+
+    review = seed.get('reviewed_un_intro')
+    if not review or len(sources) != 1:
+        return sources
+    source = sources[0]
+    url = source.get('source_url')
+    if (url != review['source_url'] or not url.startswith('https://news.un.org/zh/story/')
+            or source['quality']['body_sha256'] != review['original_sha256']):
+        return sources
+    title, separator, body = source['evidence'].partition('\n\n')
+    if not separator or not body:
+        return sources
+    try:
+        response = get(url, timeout=20, allow_redirects=False)
+        if response.status_code != 200:
+            return sources
+        page = BeautifulSoup(response.content, 'html.parser', from_encoding='utf-8')
+    except requests.RequestException:
+        return sources
+    heads = page.select('main#content h1')
+    leads = page.select('main#content #block-views-block-content-fields-block-lead .views-field-field-news-story-lead')
+    bodies = page.select('main#content #block-views-block-content-fields-block-body')
+    if not (len(heads) == len(leads) == len(bodies) == 1
+            and heads[0].get_text(strip=True) == title
+            and ''.join(bodies[0].get_text().split()) == ''.join(body.split())):
+        return sources
+    lead = ' '.join(leads[0].get_text(' ', strip=True).split())
+    restored = '\n\n'.join((title, lead, body))
+    quality = assess_body({'body_text': restored, 'content_basis': 'full_source'})
+    if not quality['usable_complete_body'] or [quality['body_sha256']] != seed.get('evidence_sha256'):
+        return sources
+    return [{**source, 'evidence': restored, 'quality': quality, 'evidence_basis': 'verified_copy'}]

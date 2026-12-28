@@ -16,7 +16,7 @@ from brief_database import current_maps
 from build_site import inputs,version_valid
 from editorial_engine import write_story,failure_diagnostic,EditorialError,ENGINE_VERSION,VALIDATION_CODES
 from source_evidence_quality import assess_body
-from source_supplements import verified_text
+from source_supplements import verified_text, reviewed_un_intro
 from source_chronology import older_source_year
 ROOT=Path(__file__).resolve().parents[1]
 MODEL=ai_runtime.identity()['model'] if ai_runtime.uses_openai() else os.environ.get('BRIEF_EDITORIAL_MODEL','Qwen3-4B-Q4_K_M')
@@ -155,6 +155,8 @@ def candidates(release,sym,maps,force=False):
         seed=seeds.get(eid,{})
         if not latest and seed.get('reviewed_sidebar'):
             sources=reviewed_article_only(sources,seed)
+        if not latest and seed.get('reviewed_un_intro'):
+            sources=reviewed_un_intro(sources,seed)
         if seed and [s.get('quality',{}).get('body_sha256') for s in sources]==seed.get('evidence_sha256'):
             event={**event,'draft_seed':seed['draft']}
         fp=fingerprint(event,relation['axes'],sources)
