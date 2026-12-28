@@ -11,12 +11,15 @@ from urllib.parse import urlparse, parse_qs
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from social_policy import schedule_errors
+from social_scope import topic_scope_errors
 from social_linkedin import mention_errors
 
 
 def validate(batch, audit=None, since=None, platform=None):
     topics = {x['id']: x for x in batch['topics']}
     errors = schedule_errors(batch)
+    for topic in topics.values():
+        errors.extend(topic['id'] + ': ' + issue for issue in topic_scope_errors(topic))
     seen = set()
     audit_items = (audit or {}).get('items', [])
     records = audit_items if isinstance(audit_items, dict) else {x['id']: x for x in audit_items}

@@ -109,14 +109,37 @@ def within_brief_limits(record):
             and len(clean(record.get('summary')).split()) <= 45)
 
 
+def reviewed_context():
+    path = ROOT / 'data/governments/announcement-context.json'
+    if not path.exists():
+        return {}
+    rows = json.loads(path.read_text())
+    for ident, row in rows.items():
+        if not (clean(row['headline']) and clean(row['summary']) and within_brief_limits(row)
+                and re.fullmatch(r'[0-9a-f]{64}', row['input_fingerprint'])
+                and row['source_url'].startswith('https://')):
+            raise ValueError(f'Invalid government source review for {ident}')
+    return rows
+
+
+CONTEXT = reviewed_context()
+
+
 def monitor_record(item, sha):
-    """Reuse Monitor wording and retain any full summary shortened on a card."""
+    """Use the Monitor decision. Apply editorial context only to the exact reviewed input."""
     ai = item.get('ai_announcement') or {}
     full_summary = clean(ai.get('summary') if ai.get('status') == 'included'
                          else item['english_summary'])
     source_headline = (clean(ai.get('headline') if ai.get('status') == 'included'
                              else item.get('ticker_message'))
                        or re.split(r'(?<=[.!?])\s+', full_summary, maxsplit=1)[0])
+    correction = CONTEXT.get(str(item['id']))
+    if (correction and ai.get('status') == 'included'
+            and not item.get('source_revision_pending')
+            and correction['source_url'] == item['url']
+            and correction['input_fingerprint'] == sha == fingerprint(item)):
+        source_headline = correction['headline']
+        full_summary = correction['summary']
     summary = brief_length(full_summary, 45)
     return {'id': str(item['id']), 'country': clean(item['country']),
             'country_code': item['country_code'], 'url': item['url'],
