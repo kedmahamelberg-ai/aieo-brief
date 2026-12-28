@@ -2,6 +2,396 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "book_title": "The Enchiridion",
+      "content_fingerprint": "d7b9721d127f65e0b55086a5af61077570d63fffbeaf842f4ce96a88190a2753",
+      "creator": "Epictetus",
+      "creator_origin": "Greek · Roman-era philosopher",
+      "culture_type": "quote",
+      "deck": "From The Enchiridion. Translation by Thomas Wentworth Higginson.",
+      "excerpt": "The will of nature may be learned from things upon which we are all agreed.",
+      "headline": "The will of nature may be learned from things upon which we are all agreed.",
+      "key": "culture:897e4f6ef7c9c9c786298aa6",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:45109:quote:d7b9721d127f65e0b55086a5af61077570d63fffbeaf842f4ce96a88190a2753",
+      "publisher": "Project Gutenberg",
+      "quote_context": "The will of nature may be learned from things upon which we are all agreed. As when our neighbor’s boy has broken a cup, or the like, we are ready at once to say, “These are casualties that will happen”; be assured, then, that when your own cup is likewise broken, you ought to be affected just as when another’s cup was broken. Now apply this to greater things. Is the child or wife of another dead? There is no one who would not say, “This is an accident of mortality.” But if anyone’s own child happens to die, it is immediately, “Alas! how wretched am I!” It should be always remembered how we are affected on hearing the same thing concerning others.",
+      "rights": {
+        "basis": "Author died 135. Translator: Thomas Wentworth Higginson, died 1911. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/45109"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "881297baad06ca8a5bbcdf58e2012b7af544e5ba1bccf16a81ad34ab51f4e0b8",
+      "source_locator": "THE ENCHIRIDION; paragraph 57 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/45109",
+      "translator": "Thomas Wentworth Higginson",
+      "work_date": "1865 translation",
+      "date": "2026-12-29",
+      "selected_on": "2026-12-29",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-897e4f6ef7c9c9c786298aa6",
+      "path": "culture/culture-897e4f6ef7c9c9c786298aa6/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "The will of nature may be learned from things upon which we are all agreed.",
+          "url": "https://www.gutenberg.org/ebooks/45109",
+          "date": "1865 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "29 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-29",
+      "summary_basis": "Selected 29 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "The will of nature may be learned from things upon which we are all agreed.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "The will of nature may be learned from things upon which we are all agreed. As when our neighbor’s boy has broken a cup, or the like, we are ready at once to say, “These are casualties that will happen”; be assured, then, that when your own cup is likewise broken, you ought to be affected just as when another’s cup was broken. Now apply this to greater things. Is the child or wife of another dead? There is no one who would not say, “This is an accident of mortality.” But if anyone’s own child happens to die, it is immediately, “Alas! how wretched am I!” It should be always remembered how we are affected on hearing the same thing concerning others.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Prajnaparamita flanked by a white female figure and a white bodhisattva, folio 90 (recto), from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+      "art_type": "Painting",
+      "balance_origin": "Eastern India",
+      "creator": "Artist unknown",
+      "creator_origin": "Eastern India, Bihar, Vikramashila Monastery. Painting: Nepal, Kathmandu",
+      "culture_type": "illustration",
+      "deck": "Prajnaparamita flanked by a white female figure and a white bodhisattva, folio 90 (recto), from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra). gum tempera and ink on palm leaf.",
+      "headline": "Prajnaparamita flanked by a white female figure and a white bodhisattva, folio 90 (recto), from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+      "image_path": "assets/culture/67dd01c16e988c47f6ad17f0.jpg",
+      "key": "culture:67dd01c16e988c47f6ad17f0",
+      "media_url": "https://openaccess-cdn.clevelandart.org/1938.301.90.a/1938.301.90.a_web.jpg",
+      "medium": "gum tempera and ink on palm leaf",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/1938.301.90.a",
+      "provenance_id": "cma:117663",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Purchase from the J. H. Wade Fund",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/1938.301.90.a",
+      "work_date": "Sunday, September 14, 1119 (year 239 of the Newar Samvat in the month of Ashvina)",
+      "date": "2026-12-29",
+      "selected_on": "2026-12-29",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-67dd01c16e988c47f6ad17f0",
+      "path": "culture/culture-67dd01c16e988c47f6ad17f0/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Prajnaparamita flanked by a white female figure and a white bodhisattva, folio 90 (recto), from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+          "url": "https://clevelandart.org/art/1938.301.90.a",
+          "date": "Sunday, September 14, 1119 (year 239 of the Newar Samvat in the month of Ashvina)",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "29 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-29",
+      "summary_basis": "Selected 29 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Carl_Nielsen_-_Wind_Quintet_-_1._Allegro_ben_moderato.ogg",
+      "creator": "Carl Nielsen",
+      "creator_origin": "Danish",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Carl Nielsen. 8 minutes to listen.",
+      "duration_seconds": 539,
+      "headline": "Carl Nielsen - Wind Quintet - 1. Allegro ben moderato",
+      "key": "culture:66aebd5d4ed2d1e26073bb14",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Carl_Nielsen_-_Wind_Quintet_-_1._Allegro_ben_moderato.ogg",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Carl_Nielsen",
+      "original_recording_title": "Carl Nielsen - Wind Quintet - 1. Allegro ben moderato",
+      "provenance_id": "commons:1066332",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Sir James Galway playing with the Carion quintet",
+      "recording_description": "Wind Quintet Op. 43 - 1. Allegro ben moderato This recording of Sir James Galway playing with the Carion quintet is a live performance made in the Concertsal of Danish Radio, November 11, 2005 at 8PM.",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Sir James Galway playing with the Carion quintet",
+        "label": "CC BY-SA 2.0 (source-declared)",
+        "source_credit": "The Al Goldstein collection in the Pandora Music repository at ibiblio.org.",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Nielsen_-_Wind_Quintet_-_1._Allegro_ben_moderato.ogg",
+      "work_date": "Date not stated in source",
+      "date": "2026-12-29",
+      "selected_on": "2026-12-29",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-66aebd5d4ed2d1e26073bb14",
+      "path": "culture/culture-66aebd5d4ed2d1e26073bb14/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Carl Nielsen - Wind Quintet - 1. Allegro ben moderato",
+          "url": "https://commons.wikimedia.org/wiki/File:Carl_Nielsen_-_Wind_Quintet_-_1._Allegro_ben_moderato.ogg",
+          "date": "Date not stated in source",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "29 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-29",
+      "summary_basis": "Selected 29 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Meditations",
+      "content_fingerprint": "f1306014276d330f7d7459955ef2d1e1f0839fe386b70bc20a9cbd2bba6cae47",
+      "creator": "Marcus Aurelius",
+      "creator_origin": "Roman",
+      "culture_type": "text",
+      "deck": "A passage from Meditations. Translated by Méric Casaubon.",
+      "excerpt": "XXIX. Stir up thy mind, and recall thy wits again from thy natural dreams, and visions, and when thou art perfectly awoken, and canst perceive that they were but dreams that troubled thee, as one newly awakened out of another kind of sleep look upon these worldly things with the same mind as thou didst upon those, that thou sawest in thy sleep.",
+      "headline": "Meditations · a short reading",
+      "key": "culture:5993082cc55cecf3d2374cdf",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:2680:passage:f1306014276d330f7d7459955ef2d1e1f0839fe386b70bc20a9cbd2bba6cae47",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died 180. Translator: Méric Casaubon, died 1671. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/2680"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "6f411fea24a4196dbc2bf3f918054c87c847e77bb873109bc36218407f6e259a",
+      "source_locator": "THE FIRST BOOK; paragraph 158 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/2680",
+      "translator": "Méric Casaubon",
+      "work_date": "1634 translation",
+      "date": "2026-12-29",
+      "selected_on": "2026-12-29",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-5993082cc55cecf3d2374cdf",
+      "path": "culture/culture-5993082cc55cecf3d2374cdf/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Meditations · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/2680",
+          "date": "1634 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "29 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-29",
+      "summary_basis": "Selected 29 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "XXIX. Stir up thy mind, and recall thy wits again from thy natural dreams, and visions, and when thou art perfectly awoken, and canst perceive that they were but dreams that troubled thee, as one newly awakened out of another kind of sleep look upon these worldly things with the same mind as thou didst upon those, that thou sawest in thy sleep.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "672f47925a366e6de441ffe5dafae096e584c8a8e41430e8cd0fbc4a4fc83dd0",
+      "creator": "Robert Burns",
+      "creator_origin": "Scottish",
+      "culture_type": "poetry",
+      "deck": "A poem by Robert Burns.",
+      "excerpt": "THE GLOOMY night is gath’ring fast,\nLoud roars the wild, inconstant blast,\nYon murky cloud is foul with rain,\nI see it driving o’er the plain;\nThe hunter now has left the moor.\nThe scatt’red coveys meet secure;\nWhile here I wander, prest with care,\nAlong the lonely banks of Ayr.\n\n\nThe Autumn mourns her rip’ning corn\nBy early Winter’s ravage torn;\nAcross her placid, azure sky,\nShe sees the scowling tempest fly:\nChill runs my blood to hear it rave;\nI think upon the stormy wave,\nWhere many a danger I must dare,\nFar from the bonie banks of Ayr.\n\n\n’Tis not the surging billow’s roar,\n’Tis not that fatal, deadly shore;\nTho’ death in ev’ry shape appear,\nThe wretched have no more to fear:\nBut round my heart the ties are bound,\nThat heart transpierc’d with many a wound;\nThese bleed afresh, those ties I tear,\nTo leave the bonie banks of Ayr.\n\n\nFarewell, old Coila’s hills and dales,\nHer healthy moors and winding vales;\nThe scenes where wretched Fancy roves,\nPursuing past, unhappy loves!\nFarewell, my friends! farewell, my foes!\nMy peace with these, my love with those:\nThe bursting tears my heart declare—\nFarewell, the bonie banks of Ayr!",
+      "headline": "137. Song—Farewell to the Banks of Ayr",
+      "key": "culture:364829b3f782192437414fd6",
+      "language": "Scots",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "THE GLOOMY night is gath’ring fast,",
+        "Loud roars the wild, inconstant blast,",
+        "Yon murky cloud is foul with rain,",
+        "I see it driving o’er the plain;",
+        "The hunter now has left the moor.",
+        "The scatt’red coveys meet secure;",
+        "While here I wander, prest with care,",
+        "Along the lonely banks of Ayr.",
+        "",
+        "",
+        "The Autumn mourns her rip’ning corn",
+        "By early Winter’s ravage torn;",
+        "Across her placid, azure sky,",
+        "She sees the scowling tempest fly:",
+        "Chill runs my blood to hear it rave;",
+        "I think upon the stormy wave,",
+        "Where many a danger I must dare,",
+        "Far from the bonie banks of Ayr.",
+        "",
+        "",
+        "’Tis not the surging billow’s roar,",
+        "’Tis not that fatal, deadly shore;",
+        "Tho’ death in ev’ry shape appear,",
+        "The wretched have no more to fear:",
+        "But round my heart the ties are bound,",
+        "That heart transpierc’d with many a wound;",
+        "These bleed afresh, those ties I tear,",
+        "To leave the bonie banks of Ayr.",
+        "",
+        "",
+        "Farewell, old Coila’s hills and dales,",
+        "Her healthy moors and winding vales;",
+        "The scenes where wretched Fancy roves,",
+        "Pursuing past, unhappy loves!",
+        "Farewell, my friends! farewell, my foes!",
+        "My peace with these, my love with those:",
+        "The bursting tears my heart declare—",
+        "Farewell, the bonie banks of Ayr!"
+      ],
+      "provenance_id": "poetrydb:Robert Burns:137. Song—Farewell to the Banks of Ayr",
+      "publisher": "PoetryDB",
+      "rights": {
+        "basis": "Original poem; author died 1796.",
+        "changes": "Verse and line breaks retained.",
+        "label": "Historical public-domain poem",
+        "url": "https://poetrydb.org/index.html"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "e22b9419c4aca91bef722cfbb8d81e6afaca821470225e173eae81db79634ebb",
+      "source_locator": "137. Song—Farewell to the Banks of Ayr",
+      "source_url": "https://poetrydb.org/title/137.%20Song%E2%80%94Farewell%20to%20the%20Banks%20of%20Ayr:abs/lines.text",
+      "translator": "",
+      "work_date": "Before 1796",
+      "date": "2026-12-29",
+      "selected_on": "2026-12-29",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-364829b3f782192437414fd6",
+      "path": "culture/culture-364829b3f782192437414fd6/index.html",
+      "sources": [
+        {
+          "publisher": "PoetryDB",
+          "headline": "137. Song—Farewell to the Banks of Ayr",
+          "url": "https://poetrydb.org/title/137.%20Song%E2%80%94Farewell%20to%20the%20Banks%20of%20Ayr:abs/lines.text",
+          "date": "Before 1796",
+          "language": "Scots"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "29 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-29",
+      "summary_basis": "Selected 29 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "THE GLOOMY night is gath’ring fast,\nLoud roars the wild, inconstant blast,\nYon murky cloud is foul with rain,\nI see it driving o’er the plain;\nThe hunter now has left the moor.\nThe scatt’red coveys meet secure;\nWhile here I wander, prest with care,\nAlong the lonely banks of Ayr.\n\n\nThe Autumn mourns her rip’ning corn\nBy early Winter’s ravage torn;\nAcross her placid, azure sky,\nShe sees the scowling tempest fly:\nChill runs my blood to hear it rave;\nI think upon the stormy wave,\nWhere many a danger I must dare,\nFar from the bonie banks of Ayr.\n\n\n’Tis not the surging billow’s roar,\n’Tis not that fatal, deadly shore;\nTho’ death in ev’ry shape appear,\nThe wretched have no more to fear:\nBut round my heart the ties are bound,\nThat heart transpierc’d with many a wound;\nThese bleed afresh, those ties I tear,\nTo leave the bonie banks of Ayr.\n\n\nFarewell, old Coila’s hills and dales,\nHer healthy moors and winding vales;\nThe scenes where wretched Fancy roves,\nPursuing past, unhappy loves!\nFarewell, my friends! farewell, my foes!\nMy peace with these, my love with those:\nThe bursting tears my heart declare—\nFarewell, the bonie banks of Ayr!",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "alt": "Chrysanthemums by a Stream",
       "art_type": "Painting",
       "balance_origin": "Japan",
