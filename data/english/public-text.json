@@ -9279,6 +9279,26 @@
       },
       "output_sha256": "28cdacd90ed2cfb0be714818a9a8fcee7f19082d5d6d3566fbd3906b927b4c0d",
       "policy": "brief-english-display-v1"
+    },
+    "909594a5f2590f91a677c852857e9091e203a69fa9137e72d1ce64129a12b939": {
+      "english": {
+        "0": "137. Song—Farewell to the Banks of Ayr",
+        "1": "A poem by Robert Burns.",
+        "2": "THE GLOOMY night is gath’ring fast,\nLoud roars the wild, inconstant blast,\nYon murky cloud is foul with rain,\nI see it driving o’er the plain;\nThe hunter now has left the moor.\nThe scatt’red coveys meet secure;\nWhile here I wander, prest with care,\nAlong the lonely banks of Ayr.\n\n\nThe Autumn mourns her rip’ning corn\nBy early Winter’s ravage torn;\nAcross her placid, azure sky,\nShe sees the scowling tempest fly:\nChill runs my blood to hear it rave;\nI think upon the stormy wave,\nWhere many a danger I must dare,\nFar from the bonie banks of Ayr.\n\n\n’Tis not the surging billow’s roar,\n’Tis not that fatal, deadly shore;\nTho’ death in ev’ry shape appear,\nThe wretched have no more to fear:\nBut round my heart the ties are bound,\nThat heart transpierc’d with many a wound;\nThese bleed afresh, those ties I tear,\nTo leave the bonie banks of Ayr.\n\n\nFarewell, old Coila’s hills and dales,\nHer healthy moors and winding vales;\nThe scenes where wretched Fancy roves,\nPursuing past, unhappy loves!\nFarewell, my friends! farewell, my foes!\nMy peace with these, my love with those:\nThe bursting tears my heart declare—\nFarewell, the bonie banks of Ayr!"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "af1d22efac54f25cdef637f55dd77ef7573126da6daadb67f6c9d24d24e1fec3",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
