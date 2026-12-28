@@ -4802,6 +4802,150 @@
           }
         ]
       }
+    },
+    "17e9f5ac-d631-44ab-a697-6a993cb06402": {
+      "evidence_sha256": [
+        "e0e1c210008fde939c9d5431531e55e5ae46e07b9b5c04760ece57c1e64bcc1b"
+      ],
+      "draft": {
+        "editorial_headline": "Tsinghua and Kuang-Chi open a centre for AI in the physical world",
+        "editorial_deck": "The partners plan to combine university research with data and computing power from industry.",
+        "what_happened": "Tsinghua University’s statistics department and Kuang-Chi Technologies opened a joint research centre on December 20. It will study how artificial intelligence (AI) can work in the physical world.",
+        "why_it_matters": "The partners want researchers to take ideas from statistics and engineering into industrial use. Kuang-Chi offered data, computing resources and places to test those ideas.",
+        "body_paragraphs": [
+          "Speakers at the opening discussed how manufacturers might use AI and how it could help scientists study materials.",
+          "Tsinghua vice president Li Zhihua called for students to learn through research at every stage of the work."
+        ],
+        "for_humans": "Students could train alongside researchers working on industrial problems.",
+        "for_ai": "Kuang-Chi plans to give the centre access to its data and computers for AI research.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "光启技术物理人工智能联合研究中心成立仪式在吕大龙楼举行"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "12月20日，物理人工智能协同创新论坛"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "充分发挥产业场景、数据资源与算力平台优势"
+          }
+        ]
+      }
+    },
+    "e0fcf340-fb80-4fb6-b87c-3579d0f67ad4": {
+      "evidence_sha256": [
+        "27b575bcca1f60a0763d8b3beaead657fea9b4299ad2b0186271f28960b84ba0"
+      ],
+      "draft": {
+        "editorial_headline": "Chengdu symposium launches English edition of ten questions on AI rules",
+        "editorial_deck": "More than 100 experts attended talks on how AI could change academic work and how the law should treat it.",
+        "what_happened": "Organisers of a Chengdu symposium on artificial intelligence (AI), ethics and law launched an English edition of a publication on ten questions about how countries should govern advanced AI.",
+        "why_it_matters": "The meeting brought legal scholars and technology researchers together to ask what status AI should have under the law and how it changes academic work.",
+        "body_paragraphs": [
+          "More than 100 experts from China and abroad attended. The organisers included the University of Macau’s law faculty and two research institutes at the University of Electronic Science and Technology of China.",
+          "The programme included a forum for graduate students. Other sessions examined how people design AI systems and use them to produce knowledge."
+        ],
+        "for_humans": "Graduate students had a forum of their own at the meeting on AI ethics and law.",
+        "for_ai": "The discussions covered how the law should treat AI systems and how ethics should guide their design.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "《前沿人工智能国际治理十个问题》英文版发布会"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "人工智能伦理与法律国际研讨会在成都举行"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "人工智能的道德地位与法律规制"
+          }
+        ]
+      }
+    },
+    "1b2fd922-1334-4cf4-accf-bf91fb694b31": {
+      "evidence_sha256": [
+        "f6a21fd15e2d52cc591c0335396084896306f4e05e21b974173f5308c124cbad"
+      ],
+      "draft": {
+        "editorial_headline": "Coding led the gains in a Chinese research institute’s AI tests",
+        "editorial_deck": "The institute reported a 48% improvement in coding and a 32% improvement in reasoning through complex problems.",
+        "what_happened": "The China Academy of Information and Communications Technology reported that the artificial intelligence (AI) models it tested improved by more than 30% overall in 2026. Coding showed the largest gain among the skills it listed.",
+        "why_it_matters": "Wei Kai, who leads AI research at the academy, said stronger coding and reasoning skills let models build more complex software and control robots.",
+        "body_paragraphs": [
+          "The tests also measured how well models could act as agents, carrying out tasks. Those skills improved by 41%.",
+          "Wei also pointed to more complex three-dimensional animations as an example of what models can now produce."
+        ],
+        "for_humans": "Wei said models can now help people create more complex animations.",
+        "for_ai": "The models improved more at coding than at reasoning through complex problems in these tests.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "复杂学科推理、代码编程和智能体相关能力分别提升32%、48%和41%"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "2026年基础大模型能力综合提升超过30%"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "基础大模型可以开发更复杂的软件、生成复杂的3D动画模型，甚至操作机器人"
+          }
+        ]
+      }
+    },
+    "7e667322-d919-487e-afee-a4e21886a26a": {
+      "evidence_sha256": [
+        "fdafe924619e6709e1ad8cc0f199d206950ca7f57ca7da003b79e0c8199e6cc5"
+      ],
+      "draft": {
+        "editorial_headline": "Shenzhen opens nearly 300 settings for testing AI across the city",
+        "editorial_deck": "A hospital uses medical records to flag risks to patients, while a district uses street images to spot vendors blocking roads.",
+        "what_happened": "Shenzhen has opened nearly 300 settings in five rounds for organisations to try artificial intelligence (AI). The projects span health care, manufacturing, public services and emergency response.",
+        "why_it_matters": "The city gives companies access to computing power and data as well as places to try their systems. It has made 5,023 industry datasets available.",
+        "body_paragraphs": [
+          "At Bao’an District People’s Hospital, an AI system brings together a patient’s medical records to warn staff when the patient may become critically ill.",
+          "In Longgang district, software examines street images. When it flags a vendor blocking a road, a robot dog goes to the spot to speak to the vendor."
+        ],
+        "for_humans": "Hospital staff can get early warnings when a patient risks becoming critically ill.",
+        "for_ai": "Companies can use city vouchers to help pay for computing power to train AI models.",
+        "claim_status": "reporting",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "深圳分5批累计开放近300个“城市+人工智能”场景"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "政务、医疗、制造、应急等领域场景遍地开花"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "累计开放5023套行业数据集"
+          }
+        ]
+      }
     }
   }
 }
