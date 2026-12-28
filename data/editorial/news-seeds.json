@@ -4808,16 +4808,16 @@
         "e0e1c210008fde939c9d5431531e55e5ae46e07b9b5c04760ece57c1e64bcc1b"
       ],
       "draft": {
-        "editorial_headline": "Tsinghua and Kuang-Chi open a research centre for physical AI",
-        "editorial_deck": "Speakers at the launch discussed how manufacturers and materials scientists could use AI.",
-        "what_happened": "Tsinghua University said its statistics department and Kuang-Chi Technologies opened a joint research centre on December 20. Its focus is artificial intelligence (AI) in the physical world.",
-        "why_it_matters": "Kuang-Chi chairman Liu Ruopeng said the company would support the centre with industrial settings, data and computing power.",
+        "editorial_headline": "Tsinghua University and Kuang-Chi Technologies open a joint AI research centre",
+        "editorial_deck": "At the opening, speakers discussed AI in manufacturing and materials science.",
+        "what_happened": "Tsinghua University announced that its statistics department and Kuang-Chi Technologies opened a joint centre for research on physical artificial intelligence (AI) on December 20.",
+        "why_it_matters": "The partners plan to bring together research, training and the use of AI in industry.",
         "body_paragraphs": [
-          "At the opening, Tsinghua vice president Li Zhihua called for training to be part of every stage of research.",
-          "A roundtable examined the opportunities and challenges of using AI in manufacturing and materials science."
+          "Tsinghua vice president Li Zhihua called for training at every stage of research. Kuang-Chi chairman Liu Ruopeng pledged support for the centre.",
+          "At a roundtable, participants discussed how to use AI in materials science and manufacturing."
         ],
-        "for_humans": "Li Zhihua called for training throughout the research process.",
-        "for_ai": "Liu Ruopeng said Kuang-Chi would support the research centre with data and computing power.",
+        "for_humans": "Li Zhihua called for training at every stage of research.",
+        "for_ai": "The partners plan to study how AI can work in the physical world.",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
@@ -4834,7 +4834,7 @@
           {
             "field": "why_it_matters",
             "source_number": 1,
-            "quote": "充分发挥产业场景、数据资源与算力平台优势"
+            "quote": "推动基础研究、产业应用与人才培养深度融合"
           }
         ]
       }
@@ -4844,23 +4844,22 @@
         "27b575bcca1f60a0763d8b3beaead657fea9b4299ad2b0186271f28960b84ba0"
       ],
       "draft": {
-        "editorial_headline": "Chengdu symposium presents ten questions about international AI rules",
-        "editorial_deck": "The organisers presented an English edition of a text on governing advanced AI.",
-        "what_happened": "More than 100 experts attended a symposium in Chengdu on the ethics and law of artificial intelligence (AI), China Education News reported.",
-        "why_it_matters": "The meeting put two questions on the agenda. What moral standing should AI have, and how should the law regulate it?",
+        "editorial_headline": "Chengdu hosts an international meeting on AI ethics and law",
+        "editorial_deck": "More than 100 experts from China and abroad attended the meeting.",
+        "what_happened": "An international meeting in Chengdu brought together more than 100 experts to discuss artificial intelligence (AI), ethics and law.",
+        "why_it_matters": "The discussions covered how the law should regulate AI and how AI could change academic work.",
         "body_paragraphs": [
-          "The organisers presented the English edition of a publication on ten questions about international rules for advanced AI. The programme also included a graduate student forum.",
-          "Speakers discussed the future of academic work. Other sessions focused on the design of AI systems and the ethical questions it raises."
+          "The University of Macau’s law faculty helped organise the meeting. The programme included a forum for graduate students and sessions on specific topics."
         ],
-        "for_humans": "The symposium included a forum for graduate students.",
-        "for_ai": "One session examined the moral status of AI and its regulation.",
+        "for_humans": "Graduate students had a forum at the meeting in Chengdu.",
+        "for_ai": "Experts discussed the rules that should apply to AI.",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
           {
             "field": "editorial_headline",
             "source_number": 1,
-            "quote": "《前沿人工智能国际治理十个问题》英文版发布会"
+            "quote": "人工智能伦理与法律国际研讨会在成都举行"
           },
           {
             "field": "what_happened",
@@ -4880,15 +4879,15 @@
         "f6a21fd15e2d52cc591c0335396084896306f4e05e21b974173f5308c124cbad"
       ],
       "draft": {
-        "editorial_headline": "Chinese academy reports a 48% rise in AI coding scores",
-        "editorial_deck": "Wei Kai, the head of the academy’s AI research institute, pointed to software development and robot control.",
-        "what_happened": "The China Academy of Information and Communications Technology reported an overall gain of more than 30% in 2026 for the artificial intelligence (AI) models it tested.",
-        "why_it_matters": "The academy reported a 48% improvement in coding. Scores rose by 41% on tasks for AI agents and by 32% on complex reasoning.",
+        "editorial_headline": "Chinese institute reports gains in AI coding and reasoning tests",
+        "editorial_deck": "The institute put the improvement in coding at 48% and the gain in complex reasoning at 32%.",
+        "what_happened": "The China Academy of Information and Communications Technology said the artificial intelligence (AI) models it tested improved by more than 30% overall in 2026.",
+        "why_it_matters": "The size of the gain varied by skill. The academy reported a 48% improvement in coding and a 32% improvement in solving complex problems.",
         "body_paragraphs": [
-          "Wei Kai said advances in coding and reasoning let models develop more complex software. He also cited three-dimensional animation and robot control."
+          "Wei Kai, who leads AI research at the academy, said advances in coding and reasoning allow models to write more complex software. He said they can also control robots."
         ],
-        "for_humans": "Wei Kai cited software development as one use of the models.",
-        "for_ai": "The academy reported a 48% improvement in coding in its tests.",
+        "for_humans": "Wei Kai pointed to writing complex software as a use for AI.",
+        "for_ai": "The academy reported a 48% gain in coding ability in its tests.",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
@@ -4984,22 +4983,22 @@
     },
     "350ef3c5-ea0e-40d7-b1ef-a02ee3a058d4": {
       "draft": {
-        "editorial_headline": "OpenAI seeks partners to try GPT-Ada before its public release",
-        "editorial_deck": "TechCrunch named AMD, Shopify and Epic Games among the early partners in Voyager.",
-        "what_happened": "OpenAI announced Voyager, a programme for companies and research groups to work with its unreleased artificial intelligence (AI) model GPT-Ada, TechCrunch reported.",
-        "why_it_matters": "OpenAI is looking for projects that teams once considered too expensive or too time-consuming. It would prefer teams with data unique to their work, according to TechCrunch.",
+        "editorial_headline": "OpenAI announces Voyager programme for access to its unreleased GPT-Ada model",
+        "editorial_deck": "AMD, Shopify and Epic Games are among the first partners, according to TechCrunch.",
+        "what_happened": "OpenAI announced a programme called Voyager that lets companies and research groups work with GPT-Ada, an unreleased artificial intelligence (AI) model.",
+        "why_it_matters": "OpenAI wants to work with teams on projects they once considered too costly or too time-consuming.",
         "body_paragraphs": [
-          "TechCrunch listed AMD, Shopify and Epic Games as early partners. OpenAI did not share prices for business customers, and TechCrunch said the terms for intellectual property were unclear."
+          "TechCrunch named AMD, Shopify and Epic Games as early partners. It reported that OpenAI had not disclosed prices for business customers."
         ],
-        "for_humans": "TechCrunch reported that research groups can work with OpenAI on difficult projects.",
-        "for_ai": "TechCrunch identified GPT-Ada as the model that Voyager partners can access.",
+        "for_humans": "Research groups can work with OpenAI through Voyager.",
+        "for_ai": "Voyager gives partners access to GPT-Ada.",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
           {
             "field": "editorial_headline",
             "source_number": 1,
-            "quote": "Voyager, designed to allow clients to access unreleased models"
+            "quote": "OpenAI announced a new program called Voyager"
           },
           {
             "field": "what_happened",
@@ -5055,22 +5054,22 @@
     },
     "7bc4e7a1-8568-4fcf-869c-bea7bbe52891": {
       "draft": {
-        "editorial_headline": "Nunatsiaq News looks back at AI in Nunavut in 2026",
-        "editorial_deck": "The newspaper’s year in review covers a municipal tracking site and a virtual correspondent.",
-        "what_happened": "In its review of 2026, Nunatsiaq News reported that former Iqaluit mayor Kenny Bell built a website that uses artificial intelligence (AI) to track municipal developments.",
-        "why_it_matters": "The newspaper also described how a Hong Kong site called We News repackages stories from other outlets, including Nunatsiaq News itself.",
+        "editorial_headline": "Former Iqaluit mayor builds AI website to follow local government",
+        "editorial_deck": "Nunatsiaq News featured Kenny Bell’s website in its look back at 2026 in Nunavut.",
+        "what_happened": "Former Iqaluit mayor Kenny Bell built a website that uses artificial intelligence (AI) to track local government activity, according to Nunatsiaq News.",
+        "why_it_matters": "The newspaper picked AI as one of its five main stories of 2026 in Nunavut.",
         "body_paragraphs": [
-          "According to the review, We News adds images made with AI to repackaged stories. Nunatsiaq News described Leah Qammaniq as the site’s purported AI correspondent."
+          "The year in review also mentioned AI in event posters and chatbots."
         ],
-        "for_humans": "Nunatsiaq News reported that former mayor Kenny Bell built a site to follow municipal developments.",
-        "for_ai": "Nunatsiaq News said We News adds AI images to repackaged stories.",
+        "for_humans": "Kenny Bell built a website to follow local government activity.",
+        "for_ai": "Bell’s site uses AI to follow developments in local government.",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
           {
             "field": "editorial_headline",
             "source_number": 1,
-            "quote": "A brave new AI-generated world"
+            "quote": "Former Iqaluit mayor Kenny Bell"
           },
           {
             "field": "what_happened",
@@ -5080,7 +5079,7 @@
           {
             "field": "why_it_matters",
             "source_number": 1,
-            "quote": "repackages stories complete with an AI-generated image"
+            "quote": "Nunavut’s 2026: Change on horizon with major projects and artificial intelligence"
           }
         ]
       },
