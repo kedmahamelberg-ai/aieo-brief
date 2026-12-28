@@ -36,6 +36,11 @@ def require_reviewable(draft: dict) -> None:
         if section.get("kind") != kind or section.get("status") != "ready" or not section.get("prose"):
             raise ValueError(f"Weekly review is incomplete for {kind}")
         validate_section(section)
+        # Keep older signed editions valid. Count only text visible to the reader.
+        if draft["release_id"] >= "2026-W52":
+            visible = [section["title"], *(part["text"] for para in section["prose"] for part in para)]
+            if " ".join(visible).count("?") != 1:
+                raise ValueError(f"Expected one rhetorical question in {kind}")
 
 
 def load_draft(path: Path, expected_sha256: str) -> dict:

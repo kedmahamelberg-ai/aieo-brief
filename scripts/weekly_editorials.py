@@ -258,7 +258,7 @@ def opening_words(text):
 
 
 def validate_draft(draft, selected, pictures, recent_openings=(), recent_titles=(), *,
-                   enforce_style=False, questions_allowed=True, owner_question_override=False):
+                   enforce_style=False):
     if set(draft) != {'title', 'paragraphs', 'image_key', 'image_reason'}:
         raise ValueError('weekly_draft_fields')
     if not isinstance(draft['title'], str) or not draft['title'].strip():
@@ -298,10 +298,10 @@ def validate_draft(draft, selected, pictures, recent_openings=(), recent_titles=
                          + ', '.join(repeated_or_unknown or ['none']))
     validate_citation_alignment(paragraphs, selected)
     text = ' '.join([draft['title']] + strings)
-    if enforce_style and not owner_question_override and text.count('?') > 1:
+    if enforce_style and text.count('?') > 1:
         raise ValueError('weekly_too_many_questions')
-    if enforce_style and not owner_question_override and not questions_allowed and '?' in text:
-        raise ValueError('weekly_question_repeated_next_week')
+    if enforce_style and '?' not in text:
+        raise ValueError('weekly_missing_question: include one rhetorical question in the title or prose')
     length = words(text)
     if not 60 <= length <= 180:
         raise ValueError(f'weekly_length: {length} words; title and prose must total 60 to 180 words')
@@ -320,7 +320,7 @@ def validate_draft(draft, selected, pictures, recent_openings=(), recent_titles=
     reason = draft['image_reason']
     if not isinstance(reason, str) or not reason.strip() or words(reason) > 30 or re.search(r'<|https?\b|www\.', reason):
         raise ValueError('weekly_image_reason')
-    if enforce_style and not owner_question_override:
+    if enforce_style:
         problems = []
         if re.search(r'\brobot[- ]controllers?\b', text, re.I) and not re.search(
                 r'\b(?:directs?|controls?|guides?|moves?|tells?|sends?)\b.{0,55}\b(?:robot|arm|gripper|move|movement|commands?)\b',
@@ -436,7 +436,7 @@ def revision_budget(error):
 
 
 def create_section(kind, selected, pictures, base, call, recent_style=None, owner_seed=None):
-    recent_style = recent_style or {'openings': [], 'titles': [], 'question_used_last_week': False}
+    recent_style = recent_style or {'openings': [], 'titles': []}
     # Long opaque database keys are easy for the writer to omit or mistype.
     # Give it short citation markers, then restore the exact saved keys before
     # building links. Both forms must pass exact coverage validation.
@@ -474,11 +474,10 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
            'For each study say what people tested, what happened and where the result may not apply. '
            'Explain what a score means before comparing results. ')
         + 'Use normal, natural punctuation, but no markup or raw URL. '
-        'End in the way that best serves the reading: a clear observation or an honest open question. '
-        'Questions are occasional, not a weekly formula. If one helps, put a single reader question '
-        'in the title, in the middle as a bridge, or at the end, never in all three places. '
-        'Some weeks need no question. For the news overview, prefer a short question title when '
-        'the selected stories naturally share a question; otherwise use a specific statement. '
+        'Include exactly one thought-provoking rhetorical question in this section. '
+        'Prefer a short standalone question as the title. It should connect the sources through '
+        'a specific tension the reader can recognize. Avoid assumptions the evidence cannot support. '
+        'Use a fresh question even if the previous edition also asked one. '
         'The news title must differ from the page heading "The week in AI". '
         'Recent openings and titles in the input show what to avoid repeating; they are not evidence. '
         'Do not address named stakeholder categories. Return two to four paragraphs of parts. '
@@ -507,15 +506,13 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
         'For example, a river in a title does not establish a current in the picture. '
         'A plant name alone does not establish visible roots, rootedness or surroundings. '
         'Do not describe unseen visual details beyond the catalog. '
-        + ('Last week used a reader question. This week, use no question in the title or prose. '
-           if recent_style['question_used_last_week'] else '') + '\n'
+        '\n'
     )
     deadline = time.monotonic() + 240
     payload = json.dumps({'sources': source_payload, 'artworks': picture_payload,
                           'recent_style': recent_style}, ensure_ascii=False)
     recent_openings = recent_style['openings']
     recent_titles = recent_style['titles']
-    questions_allowed = not recent_style['question_used_last_week']
     if owner_seed is None:
         draft = call(brief + payload, schema=DRAFT_SCHEMA, deadline=deadline, stage='weekly_draft')
     else:
@@ -534,8 +531,7 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
     for repair_number in range(2):
         try:
             validate_draft(draft, model_selected, model_pictures, recent_openings, recent_titles,
-                           enforce_style=True, questions_allowed=questions_allowed,
-                           owner_question_override=owner_seed is not None)
+                           enforce_style=True)
             break
         except ValueError as error:
             if owner_seed is not None:
@@ -556,8 +552,7 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
                 schema=DRAFT_SCHEMA, deadline=deadline,
                 stage='weekly_repair' if repair_number == 0 else 'weekly_repair_final')
     validate_draft(draft, model_selected, model_pictures, recent_openings, recent_titles,
-                   enforce_style=True, questions_allowed=questions_allowed,
-                   owner_question_override=owner_seed is not None)
+                   enforce_style=True)
     def check(candidate, stage):
         artwork = next(x for x in model_pictures if x['key'] == candidate['image_key'])
         verdict = call(
@@ -607,7 +602,7 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
             schema=DRAFT_SCHEMA, deadline=deadline, stage='weekly_review_repair')
         try:
             validate_draft(draft, model_selected, model_pictures, recent_openings, recent_titles,
-                           enforce_style=True, questions_allowed=questions_allowed)
+                           enforce_style=True)
         except ValueError as error:
             # The editorial rewrite can drop a citation or break a part even
             # after the original draft passed. Give that revision one precise
@@ -625,7 +620,7 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
                               'failed_checks': failed}, ensure_ascii=False),
                 schema=DRAFT_SCHEMA, deadline=deadline, stage='weekly_review_shape_repair')
             validate_draft(draft, model_selected, model_pictures, recent_openings, recent_titles,
-                           enforce_style=True, questions_allowed=questions_allowed)
+                           enforce_style=True)
         chosen, review, failed, note = check(draft, 'weekly_review_repeat')
     if failed:
         raise ValueError('weekly_independent_review_failed:' + ','.join(failed) + (' | ' + note if note else ''))
@@ -714,7 +709,8 @@ def apply_editorials(current, news, research, root, history, *, allow_model=Fals
                 usage_history.append({kind: current[kind]})
                 continue
         old = previous.get(kind, {})
-        if ready_valid(old, available):
+        if (not supplied and ready_valid(old, available)
+                and (not allow_model or (old['title'] + old['summary']).count('?') == 1)):
             validate_section(old)
             validate_citation_alignment(old['prose'], [available[key] for key in old['source_hashes']])
             current[kind] = copy.deepcopy(old)
@@ -760,8 +756,6 @@ def apply_editorials(current, news, research, root, history, *, allow_model=Fals
                 'openings': [' '.join(part['text'] for part in section['prose'][0])
                              for section in recent],
                 'titles': [section['title'] for section in recent],
-                'question_used_last_week': bool(recent and '?' in
-                    (recent[0]['title'] + ' ' + recent[0]['summary'])),
             }
             current[kind] = create_section(kind, selected, pictures, base, call, recent_style,
                                            owner_seed=supplied[kind] if supplied else None)
