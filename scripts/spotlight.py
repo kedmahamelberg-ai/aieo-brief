@@ -25,7 +25,7 @@ def spotlight_feed(root, stories, baseurl, release_id, generated_at):
         if market not in NAMES:continue
         used.add(photo['sha256'])
         items.append({'id':story['key'],'headline':story['headline'],'summary':story.get('deck',''),
-            'url':urljoin(baseurl+'/',story['path']),'date':story.get('date',''),
+            'url':urljoin(baseurl+'/',story['path'].removesuffix('index.html')),'date':story.get('date',''),
             'market':NAMES[market], 'image':urljoin(baseurl+'/',photo['path']),
             'image_alt':photo['alt'],'image_credit':photo['credit'],'image_source':photo['source_url']})
         if len(items)==8:break

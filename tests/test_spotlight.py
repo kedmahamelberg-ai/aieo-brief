@@ -9,7 +9,7 @@ class SpotlightTests(unittest.TestCase):
                  {'key':'bad','path':'https://untrusted.example/','headline':'Bad','markets':['US']}]
         feed=spotlight_feed(ROOT,stories,'https://brief.hamelberg-ai.com','2026-W38','2026-09-15')
         self.assertEqual(len(feed['items']),1)
-        self.assertEqual(feed['items'][0]['url'],'https://brief.hamelberg-ai.com/story/good/index.html')
+        self.assertEqual(feed['items'][0]['url'],'https://brief.hamelberg-ai.com/story/good/')
         self.assertEqual(feed['items'][0]['headline'],'A <headline>')
         self.assertTrue((ROOT/'assets/spotlight/us.jpg').is_file())
     def test_missing_market_does_not_get_a_misleading_photo(self):

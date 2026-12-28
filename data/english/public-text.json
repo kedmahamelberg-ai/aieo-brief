@@ -9042,6 +9042,243 @@
       },
       "output_sha256": "2c00b11d805679a4111fea60f6f0b32401a4b5a7a54e639dfc1e73881fd782dd",
       "policy": "brief-english-display-v1"
+    },
+    "936f25bc081d3fc6ced8b199e7a6a766b272e1a93d7e591760a849cad14c47a4": {
+      "english": {
+        "0": "Original reporting at China Education News Network. No checked Brief article is available yet.",
+        "1": "China Education News Network",
+        "2": "China Education News Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "6f5253f1a23ec55a80f200d5da1f280567595aee3f0bb72a5b515a5597dc8632",
+      "policy": "brief-english-display-v1"
+    },
+    "a5bdcf33efda0d509e5cbcb2b3f34bfba45945dae0c0675baea54c6d20ff9b29": {
+      "english": {
+        "0": "Mianbi Intelligence says lighter models and models shared for developers to build on could help more people use AI on everyday devices.",
+        "1": "At a Beijing event, Chinese artificial intelligence (AI) company Mianbi Intelligence changed its vision from “AGI for Lives” to “AI for Lives.” The company’s chief scientist said progress should include solving practical problems for more people, as well as tackling harder ones.",
+        "2": "The shift puts wider access at the center of the company’s stated goal. Mianbi Intelligence is developing lighter models for devices such as phones and glasses, and says models developers can build on could help them make apps for local needs.",
+        "3": "OpenBMB, the community involved in the event, said it had attracted more than 190,000 developers from over 190 regions since 2022. It also reported more than 88 million downloads of 148 models that developers can build on.\nAt a test on AMD’s platform, an optimized Mianbi Intelligence model cut the wait for follow-up questions about the same long document by 70.8%. The report also describes the company’s Forge project, which uses AI to test and improve plans for running models on different devices.",
+        "4": "Mianbi Intelligence is making lighter models and testing ways to help them run on different devices.",
+        "5": "China Daily Online",
+        "6": "China Daily Online"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "caba1ee84581a4aca37c5d02a6cfa7d8f338b2b5147360be69d3584a595e85c7",
+      "policy": "brief-english-display-v1"
+    },
+    "7e1a5aae97cab3e3c55506f98c3f8cf7b5ea9358f03b85c02fa4d0d120a7b474": {
+      "english": {
+        "0": "Original reporting at Tsinghua University. No checked Brief article is available yet.",
+        "1": "Tsinghua University",
+        "2": "Tsinghua University"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "3130016fc3ce6a6f6d976a1067267fcb6b1370ac50be73cd200c8f634cd56e65",
+      "policy": "brief-english-display-v1"
+    },
+    "6360d3b708efbe9f39ab8dde7eb5e8e76d2fa88c6623493bef7c677c6b959c30": {
+      "english": {
+        "0": "When Santa Claus is an algorithm",
+        "1": "When Santa Claus is an algorithm"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "e96f13e8839bd9502d868c67e4334587c0430e2dc7a107fe3bcecc5355a758e3",
+      "policy": "brief-english-display-v1"
+    },
+    "37958467acf5b05b0b8da36dd73d0887e699d6fb7476938934a3fa34911e6cf1": {
+      "english": {
+        "0": "The Beijing News",
+        "1": "The Beijing News"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "6d59b8145bee45fc80c30696632ebd9c4099f3652144dc68adcc8095249ef2af",
+      "policy": "brief-english-display-v1"
+    },
+    "2e39629e6c1ba3642281e3dbfae0e8ab9d953c0d3a58bbf9a0de7c067f02d42a": {
+      "english": {
+        "0": "China Agricultural University News Network",
+        "1": "China Agricultural University News Network"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "3a0d5f1ef12753181819e72e0f98d2ccc3f83f72af8381a84a9f9211a14889f0",
+      "policy": "brief-english-display-v1"
+    },
+    "3d4b67e60312120ed6d7c3f363ae4381f0face59abaac5c01b533bd7750f1ca2": {
+      "english": {
+        "0": "Original reporting at Ministry of Foreign Affairs of the People's Republic of China. No checked Brief article is available yet.",
+        "1": "Ministry of Foreign Affairs of the People's Republic of China",
+        "2": "Ministry of Foreign Affairs of the People's Republic of China"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "4d445d0b00df1b80603d24881b97837270c0323dc036d039ab44fe8dc7f5da53",
+      "policy": "brief-english-display-v1"
+    },
+    "9b8a32dc3251a72271efd767ccf1f924978245262497acb899e30dc2a72e31e8": {
+      "english": {
+        "0": "Original reporting at People's Daily—News with Quality. No checked Brief article is available yet.",
+        "1": "People's Daily—News with Quality",
+        "2": "People's Daily—News with Quality"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "a5fd7922484eb96b899b221202b195633f361095212c2ed0dc812b231b297e56",
+      "policy": "brief-english-display-v1"
+    },
+    "d3576f638a903bbd114c2a5995824ef8b75bb96c36681617d0f7a08679cf3994": {
+      "english": {
+        "0": "Grok Imagines a 20,000-Seat Wawa Stadium at Temple"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "67be6dc2e28406a6626dd371ad57eca7fa2c4079b65a4c6095af905bc128a99e",
+      "policy": "brief-english-display-v1"
+    },
+    "611691dd21de7bc5472330d43e30715311aa22fffcd609db7cd650c62b9757f7": {
+      "english": {
+        "0": "Ministry of Foreign Affairs of the People's Republic of China",
+        "1": "Ministry of Foreign Affairs of the People's Republic of China"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "ca982d489f3e44229c03b3474cd7e11b89eb7f2b3d5faff7ff394557540d40c3",
+      "policy": "brief-english-display-v1"
+    },
+    "002aacb44339e7ee36c2b8769d9940ee98cf44c2d2467d2da115c33a2ec1e5bd": {
+      "english": {
+        "0": "People's Daily – Quality News",
+        "1": "People's Daily – Quality News"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "478b8c8ad9e7b0c8d6e0689df7c36f2471899b0ea24af1f8e47dbb76917a72e5",
+      "policy": "brief-english-display-v1"
+    },
+    "7fccbadab5d2eabda623e771c4277913b0a14873b6ebc56d32bd197827e12de7": {
+      "english": {
+        "0": "When Santa Claus is an algorithm",
+        "1": "When Santa Claus is an algorithm",
+        "2": "When Santa Claus is an algorithm"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "28cdacd90ed2cfb0be714818a9a8fcee7f19082d5d6d3566fbd3906b927b4c0d",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {

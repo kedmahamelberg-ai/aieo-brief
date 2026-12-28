@@ -110,6 +110,8 @@ def is_locked(key, root=ROOT):
 
 
 def apply_corrections(rows, root=ROOT):
+    context_path = Path(root) / 'data/editorial/w52-reviewed-context.json'
+    context = {r['key']: r for r in json.loads(context_path.read_text())} if context_path.exists() else {}
     approved = corrections(root)
     impact_path = Path(root) / W51_IMPACT
     impact_urls = ({r['key']: r['source_urls'] for r in json.loads(
@@ -121,6 +123,15 @@ def apply_corrections(rows, root=ROOT):
     citation_guards = ({row['key']: row for row in json.loads(citation_path.read_text()).get('news', [])}
                        if citation_path.exists() else {})
     for row in rows:
+        note = context.get(row.get('key'))
+        if (note and row.get('kind') == 'news' and row.get('has_editorial')
+                and row.get('headline') == note['headline']
+                and [s.get('url') for s in row.get('sources', [])] == note['source_urls']
+                and note['field'] in ('for_humans', 'for_ai')
+                and not (row.get(note['field']) or '').strip()):
+            axis = 'human' if note['field'] == 'for_humans' else 'ai'
+            if (row.get('box_effects') or {}).get(axis, row.get(axis + '_direction')) == 'none':
+                row[note['field']] = note['text']
         if row.get('key') in approved:
             if row['key'] in reviewed_metadata and row.get('metadata_sha256') != reviewed_metadata[row['key']]:
                 raise ValueError(row['key'] + ': research source changed after full-paper review')

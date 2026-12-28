@@ -3,7 +3,8 @@
 {% block description %}Read what governments announce about AI, with dates and links to their official statements. Explore what is planned, being tested or already in use.{% endblock %}
 {% block content %}
 <main id="main-content" class="page-shell government-page">
-<header class="research-intro"><span class="eyebrow">GOVERNMENTS & AI</span><h1>What do governments say?</h1><p>AI announcements from the <a class="text-link" href="https://monitor.hamelberg-ai.com/#government">Monitor’s government coverage</a>.</p></header>
+<header class="research-intro"><span class="eyebrow">GOVERNMENTS & AI</span><h1>What do governments say?</h1><p>AI announcements from the <a class="text-link" href="https://monitor.hamelberg-ai.com/#government">Monitor’s government coverage</a>.</p>
+<p><a class="text-link" href="{{ local(explainer_path) }}">{{ explainer.title }}</a></p></header>
 {% if government_status.last_checked_at %}<p class="small-copy" id="government-sync" data-monitor-as-of="{{ government_status.monitor_as_of }}" data-last-checked="{{ government_status.last_checked_at }}">Last checked <time datetime="{{ government_status.last_checked_at }}">{{ government_status.last_checked_at[:16]|replace('T', ' ') }} UTC</time>.</p>{% endif %}
 <div class="reading-layout">
 <section class="feed-column" aria-label="Government AI announcements">
@@ -11,16 +12,17 @@
 <div class="market-tabs" aria-label="Browse announcements"><button type="button" data-government-view="day" aria-pressed="true">Last 7 days</button><button type="button" data-government-view="older" aria-pressed="false">Older</button></div>
 <p class="filter-status" id="government-status" aria-live="polite"></p>
 </div>
+<template id="government-actions">{{ actions({'key':'', 'kind':'news', 'path':'governments-say/index.html'}) }}</template>
 <div id="government-feed">
 {% for day,group in items|groupby('date')|reverse %}<section class="government-group"><h2 class="government-group-title">{{ group[0].display_date }}</h2>
 {% for item in group %}
-<article class="feed-story government-card" data-story-card data-key="{{ item.key }}" data-kind="news" data-markets="" data-topic="policy" data-direction="none" data-search="{{ (item.headline ~ ' ' ~ item.deck ~ ' ' ~ item.publisher)|lower }}" data-country="{{ item.country_code }}" data-country-name="{{ item.country }}" data-date="{{ item.date }}" data-display-date="{{ item.display_date }}"{% if item.show_feed_photo and item.government_photo %} data-photo-sha="{{ item.government_photo.sha256 }}"{% endif %}>
+<article class="feed-story government-card" data-story-card data-key="{{ item.key }}" data-kind="news" data-markets="" data-topic="policy" data-direction="none" data-country="{{ item.country_code }}" data-country-name="{{ item.country }}" data-date="{{ item.date }}" data-display-date="{{ item.display_date }}"{% if item.show_feed_photo and item.government_photo %} data-photo-sha="{{ item.government_photo.sha256 }}"{% endif %}>
 <div class="story-kicker"><span class="government-country">{{ item.country }}</span><span>GOVERNMENT STATEMENT</span></div>
 <h3><a href="{{ local(item.path) }}">{{ item.headline }}</a></h3>
 {% if item.show_feed_photo and item.government_photo %}{{ document_photo(item.government_photo) }}{% endif %}
 <p class="story-deck">{{ item.deck }}</p>
 <div class="source-line"><time datetime="{{ item.date }}">{{ item.display_date }}</time><a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" data-source-link data-key="{{ item.key }}">Official announcement ↗</a><a class="read-link" href="{{ local(item.path) }}">Read & discuss →</a></div>
-{{ actions(item) }}
+
 </article>
 {% endfor %}</section>{% endfor %}
 </div>
@@ -30,5 +32,5 @@
 <section class="rail-section most-read-rail" aria-labelledby="governments-popular-title"><span class="eyebrow">READERS ARE OPENING</span><h2 id="governments-popular-title">Most viewed</h2><p class="small-copy">Government announcements · last 30 days</p><ol id="governments-popular-list"></ol><p class="small-copy" id="governments-popular-empty">Readership data isn’t available yet.</p></section>
 </aside>
 </div></main>
-<script src="{{ local('assets/government-order.js') }}" defer></script><script src="{{ local('assets/governments.js') }}?v=20261214-visible-photos" defer></script>
+<script src="{{ local('assets/government-order.js') }}" defer></script><script src="{{ local('assets/governments.js') }}?v=20261227-static-links" defer></script>
 {% endblock %}

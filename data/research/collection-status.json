@@ -1,7 +1,7 @@
 {
   "schema_version": "aieo_research_inputs_v1",
-  "period_start": "2026-12-20",
-  "period_end": "2026-12-26",
+  "period_start": "2026-12-21",
+  "period_end": "2026-12-27",
   "providers": [
     {
       "source": "arxiv",
@@ -22,9 +22,9 @@
   "affiliation_enrichment": [
     {
       "key": "paper:d7e1cd1c67bf9bc5f387621e",
-      "status": "matched",
+      "status": "unavailable",
       "source_verified": true,
-      "institutions": 1
+      "institutions": 0
     },
     {
       "key": "paper:2e42e62591e3c1718d2b78ab",
@@ -34,9 +34,9 @@
     },
     {
       "key": "paper:6ce2b54ede562f7345fc1a5b",
-      "status": "matched",
+      "status": "unavailable",
       "source_verified": true,
-      "institutions": 13
+      "institutions": 0
     },
     {
       "key": "paper:6a8caead63ded30c56de7c47",
@@ -46,43 +46,13 @@
     },
     {
       "key": "paper:075673425c2e497a57e9836d",
-      "status": "matched",
+      "status": "unavailable",
       "source_verified": true,
-      "institutions": 7
+      "institutions": 0
     },
     {
       "key": "paper:c2c48eb391dd54f2e4909106",
       "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 1
-    },
-    {
-      "key": "paper:048474ba7c749e4f91942271",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 2
-    },
-    {
-      "key": "paper:b48924a2175abd8b4685825f",
-      "status": "cached",
-      "source_verified": true,
-      "institutions": 0
-    },
-    {
-      "key": "paper:95b99d15b8ddd95df5db8184",
-      "status": "cached",
-      "source_verified": true,
-      "institutions": 0
-    },
-    {
-      "key": "paper:17924257144c3876467b0d74",
-      "status": "primary_paper",
-      "source_verified": true,
-      "institutions": 4
-    },
-    {
-      "key": "paper:0d309ea45ac3cfbc8a291b71",
-      "status": "cached",
       "source_verified": true,
       "institutions": 1
     },
@@ -121,16 +91,10 @@
       "status": "matched",
       "source_verified": false,
       "institutions": 6
-    },
-    {
-      "key": "paper:3ffa2d84b6e20da2db465da1",
-      "status": "matched",
-      "source_verified": true,
-      "institutions": 2
     }
   ],
   "recovery": {
-    "recovered": 12,
+    "recovered": 6,
     "unavailable": 0
   },
   "held_full_text_checks": {

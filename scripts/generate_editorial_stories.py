@@ -16,7 +16,7 @@ from brief_database import current_maps
 from build_site import inputs,version_valid
 from editorial_engine import write_story,failure_diagnostic,EditorialError,ENGINE_VERSION,VALIDATION_CODES
 from source_evidence_quality import assess_body
-from source_supplements import verified_text
+from source_supplements import verified_text, reviewed_un_intro
 from source_chronology import older_source_year
 ROOT=Path(__file__).resolve().parents[1]
 MODEL=ai_runtime.identity()['model'] if ai_runtime.uses_openai() else os.environ.get('BRIEF_EDITORIAL_MODEL','Qwen3-4B-Q4_K_M')
@@ -24,7 +24,7 @@ MODEL_REVISION=ai_runtime.identity()['revision'] if ai_runtime.uses_openai() els
 SOURCE_REJECTIONS={'source_scope_review_failed','claim_grounding_failed','draft_quote_unsupported',
                    'unsupported_number','source_wording_copied','evidence_reading_budget_exceeded',
                    'model_context_budget_exceeded','grounding_context_budget'}
-FEEDBACK_REPAIR_CODES={'source_scope_review_failed','claim_grounding_failed'}
+FEEDBACK_REPAIR_CODES={'source_scope_review_failed','claim_grounding_failed','news_reading_level'}
 # A focused correction may end in a different deterministic validation error.
 # Keep that same input held instead of reopening it because its code changed.
 SOURCE_REJECTIONS |= set(VALIDATION_CODES.values())
@@ -151,6 +151,8 @@ def candidates(release,sym,maps,force=False):
                 sources.append({'source_number':len(sources)+1,'publisher':supplement['publisher'],
                                 'headline':supplement['headline'],'evidence_basis':'official_transcript' if supplement.get('evidence_text') else 'verified_copy',
                                 'evidence':body,'source_url':supplement['source_url'],'quality':quality})
+        if not latest and seed.get('reviewed_un_intro') and bound:
+            sources=reviewed_un_intro(sources,seed,event['sources'],fingerprints)
         if not sources or not relation['axes'].get('evidence_complete'):counts['source_not_ready']+=1;continue
         seed=seeds.get(eid,{})
         if not latest and seed.get('reviewed_sidebar'):
@@ -182,6 +184,8 @@ def recover_reviewed_feedback(items,state,client):
     """
     eligible=[item for item in items if item.get('blocked')
               and state.get(item['fp'],{}).get('last_code') in FEEDBACK_REPAIR_CODES
+              and (state[item['fp']]['last_code']!='news_reading_level'
+                   or state[item['fp']].get('attempts')==1)
               and not state.get(item['fp'],{}).get('feedback_retry_attempted')]
     if not eligible:return 0
     rows=client.table('brief_editorial_provenance').select('input_sha256,proof').in_(
@@ -198,6 +202,15 @@ def recover_reviewed_feedback(items,state,client):
         if (proof.get('rejected') is not True or proof.get('event_id')!=item['eid']
                 or diagnostic.get('code')!=state[item['fp']]['last_code']
                 or not isinstance(feedback,str) or not feedback.strip()):continue
+        if diagnostic['code']=='news_reading_level':
+            # Only a verified oversize box gets one wording repair. Other
+            # readability holds and source-reading limits remain untouched.
+            draft=proof.get('private_rejected_draft')
+            if not isinstance(draft,dict) or diagnostic.get('stage')!='draft_validation':continue
+            if not any(feedback==f'News plain English: keep {field} within one sentence and 25 words.'
+                       and isinstance(draft.get(field),str) and len(draft[field].split())>25
+                       for field in ('for_ai','for_humans')):continue
+            feedback+=' Aim for 12 to 16 words. Keep one attributed action and omit secondary details.'
         item['event']={**item['event'],'prior_review_feedback':feedback[:3000]}
         item['blocked']=False
         item['feedback_retry']=True
