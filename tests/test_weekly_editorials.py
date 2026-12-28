@@ -397,6 +397,22 @@ class WeeklyEditorialTests(unittest.TestCase):
         self.assertEqual(stages.count('weekly_review_shape_repair'), 2)
         self.assertEqual(stages.count('weekly_review_repeat'), 2)
 
+    def test_unexplained_preprint_repaired_before_review(self):
+        stages = []
+        def revise(prompt, **kwargs):
+            stage = kwargs['stage']
+            stages.append(stage)
+            if stage == 'weekly_repair':
+                self.assertIn('Explain preprint on first use', prompt)
+            draft = self.call(prompt, **kwargs)
+            if stage in ('weekly_draft', 'weekly_repair'):
+                intro = ('One preprint describes a test. ' if stage == 'weekly_draft'
+                         else 'A preprint is a paper shared before other experts formally review it. ')
+                draft['paragraphs'][0][0]['text'] = intro + draft['paragraphs'][0][0]['text']
+            return draft
+        self.assertEqual(self.generate(call=revise)['editorial_status'], 'ready')
+        self.assertEqual(stages, ['weekly_draft', 'weekly_repair', 'weekly_review'] * 2)
+
     def test_combined_robot_and_inferred_root_feedback(self):
         stages = []
         def revise(prompt, **kwargs):
