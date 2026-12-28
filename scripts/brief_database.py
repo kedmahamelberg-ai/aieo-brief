@@ -2,21 +2,28 @@ import json,os
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def paged(client, table, columns, page_size=500):
-    start = 0
+    """Read by stable primary key even when writers insert or reorder rows."""
+    key = {
+        "brief_stories": "story_id",
+        "brief_story_versions": "story_version_id",
+        "brief_event_evidence_readiness": "event_id",
+    }[table]
+    after = None
     while True:
-        rows = (
-            client.table(table)
-            .select(columns)
-            .range(start, start + page_size - 1)
-            .execute()
-            .data or []
-        )
+        query = client.table(table).select(columns).order(key).limit(page_size)
+        if after is not None:
+            query = query.gt(key, after)
+        rows = query.execute().data or []
         if not rows:
             break
+        cursor = rows[-1][key]
+        if cursor is None or cursor == after:
+            raise ValueError(f"{table} page did not advance")
         yield from rows
-        if len(rows) < page_size:
-            break
-        start += page_size
+        # The server may apply a smaller cap than requested. Only an empty
+        # result after the cursor proves the end of the available records.
+        after = cursor
+
 
 def dbmaps(mock):
     if mock:
