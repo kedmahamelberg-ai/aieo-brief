@@ -1,13 +1,25 @@
 {
   "story/tencents-ai-office-standard-released-authors-clear-limits/index.html": {
-    "headline": "What the Tencent-backed AI office standard covers",
-    "deck": "The Shenzhen framework sets out how office AI should protect data, record actions in audit trails and make clear who is accountable.",
-    "date_modified": "2026-11-26"
+    "headline": "Who developed the Shenzhen framework for trustworthy office AI agents?",
+    "deck": "A Shenzhen institute led the work, with Tencent contributing office AI examples. The framework covers data access, audit trails and responsibility for an agent’s actions.",
+    "date_modified": "2026-12-28",
+    "what_happened": "On 13 October 2026, Shenzhen’s World Standards Day event introduced a framework for trustworthy office AI agents. According to Xinhua, the TC600 working group on AI governance organised the work. The Shenzhen Institute of Standards and Technology led development with more than 30 participating organisations.",
+    "limitation": "The framework identifies what future standards should measure. Xinhua reported that detailed indicators and pilot applications were still to come. The announcement alone cannot establish that an office product meets those criteria.",
+    "report_link": {
+      "url": "https://www.news.cn/tech/20261014/38c277d6754d4c7091cb36d23ae43ab3/c.html",
+      "label": "Read Xinhua’s report on the framework launch (Chinese)"
+    }
   },
   "story/aviation-ai-moves-toward-automated-impact-real-world-execution/index.html": {
-    "headline": "How AI agents could handle airline bookings and servicing",
-    "deck": "CAPA examines what AI agents could do across flight search, booking and servicing, and where airlines would still need human oversight.",
-    "date_modified": "2026-11-26"
+    "headline": "How could AI agents book and service airline trips?",
+    "deck": "CAPA describes agents that could compare flights, make bookings and handle routine servicing. Airlines would still need reliable data and a way to hand exceptions to staff.",
+    "date_modified": "2026-12-28",
+    "what_happened": "In its October 2026 analysis, CAPA follows an agent through the travel process, from comparing available offers to booking and servicing a trip. Each step depends on the airline’s systems providing reliable information and giving the agent permission to act.",
+    "limitation": "This is an industry analysis of possible workflows. The source does not establish a booking success rate or measured savings across airlines.",
+    "report_link": {
+      "url": "https://centreforaviation.com/analysis/reports/ai-from-artificial-intelligence-to-automated-impact--aviation-enters-the-age-of-the-agent-753904",
+      "label": "Read the original CAPA airline analysis"
+    }
   },
   "story/engineers-will-shape-ais-real-world-use-la-presse/index.html": {
     "headline": "What engineers need to test before AI acts in the real world",

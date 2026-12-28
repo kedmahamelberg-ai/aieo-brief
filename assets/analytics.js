@@ -43,6 +43,29 @@
 
  window.AIEOGoogleChoice = googleChoice;
  try{const saved=JSON.parse(localStorage.getItem(consentKey));if(C.consentValid(saved))consent=saved;}catch{}
+  function campaignFields() {
+    const fields = {};
+    if (!location.search) return fields;
+    const query = new URL(location.origin + '/' + location.search).searchParams;
+    for (const [key, field] of [['utm_source', 'campaign_source'], ['utm_medium', 'campaign_medium'],
+                                ['utm_campaign', 'campaign_name'], ['utm_content', 'campaign_content']]) {
+      const value = query.get(key);
+      if (value && /^[a-z0-9][a-z0-9_.-]{0,79}$/i.test(value)) fields[field] = value;
+    }
+    return fields;
+  }
+  function referrerOrigin() {
+    try {
+      const url = new URL(document.referrer);
+      return /^https?:$/.test(url.protocol) ? url.origin : '';
+    } catch { return ''; }
+  }
+ let restoredArrival = false;
+ function attributionFields() {
+   return googleChoice.isGranted() && !restoredArrival
+     ? {page_referrer:referrerOrigin(), ...campaignFields()}
+     : {page_referrer:''};
+ }
  const pageLocation = location.origin + location.pathname.replace(/\/index(?:\.html)?$/, '/');
  // Private, linked UX history remains off until this reader opts in.
  window['ga-disable-'+config.ga4_measurement_id]=!!(config.is_preview||config.is_redirect);
@@ -51,7 +74,7 @@
  function analyticsAllowed(){return !!(config.ga4_measurement_id&&!config.is_preview&&!config.is_redirect);}
  function privateAllowed(){return !!(consent?.analytics&&!config.is_preview);}
  function loadGA(){if(navigator.onLine===false||document.visibilityState==='hidden'||!analyticsAllowed()||!config.ga4_measurement_id||loaded)return;loaded=true;const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(config.ga4_measurement_id);document.head.appendChild(script);gtag('js',new Date());gtag('config',config.ga4_measurement_id,{page_location:pageLocation,page_referrer:'',send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});event('page_view',{});}
- function event(name,props={}){if(name!=='page_view')window.BriefAggregate?.event(name);if(!['page_view','active_reading','qualified_read'].includes(name))window.BriefUX?.track(name,props);if(!analyticsAllowed()||!loaded)return;const allowed={};for(const key of ['story_key','channel','kind','seconds','progress','market','sort','placement'])if(['string','number','boolean'].includes(typeof props[key]))allowed[key]=String(props[key]).slice(0,150);gtag('event',name,{...allowed,page_location:pageLocation,page_referrer:'',page_title:document.title});}
+ function event(name,props={}){if(name!=='page_view')window.BriefAggregate?.event(name);if(!['page_view','active_reading','qualified_read'].includes(name))window.BriefUX?.track(name,props);if(!analyticsAllowed()||!loaded)return;const allowed={};for(const key of ['story_key','channel','kind','seconds','progress','market','sort','placement'])if(['string','number','boolean'].includes(typeof props[key]))allowed[key]=String(props[key]).slice(0,150);gtag('event',name,{...allowed,page_location:pageLocation,...attributionFields(),page_title:document.title});}
  function clearAnalyticsStorage(){try{if(!googleChoice.isGranted())for(const name of document.cookie.split(';').map(x=>x.trim().split('=')[0]).filter(x=>/^_ga(?:_|$)|^_gid$|^_gat/.test(x))){document.cookie=name+'=;Max-Age=0;path=/;SameSite=Lax';const domain=location.hostname.split('.');while(domain.length>1){document.cookie=name+'=;Max-Age=0;path=/;domain=.'+domain.join('.')+';SameSite=Lax';domain.shift();}}localStorage.removeItem('aieo-brief-reading-session');}catch{}}
  function choose(allow,research=false){consent={version:1,analytics:allow===true,research:research===true,at:Date.now()};window.BriefUX?.start(consent.analytics,consent.research);try{localStorage.setItem(consentKey,JSON.stringify(consent));}catch{};document.getElementById('analytics-consent').checked=consent.analytics;if(document.getElementById('research-consent'))document.getElementById('research-consent').checked=consent.research;clearAnalyticsStorage();loadGA();window.dispatchEvent(new CustomEvent('brief-consent',{detail:{analytics:allow===true}}));}
  function renderAdUnits(){const c=config.adsense;if((c.mode||'auto')!=='placements')return;
@@ -103,6 +126,7 @@
  }
  window.addEventListener('pageshow', event => {
    if (!event.persisted) return;
+   restoredArrival = true;
    restoredViewPending = true;
    recordVisibleView();
  });

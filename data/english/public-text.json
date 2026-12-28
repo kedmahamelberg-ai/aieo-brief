@@ -9259,6 +9259,26 @@
       },
       "output_sha256": "478b8c8ad9e7b0c8d6e0689df7c36f2471899b0ea24af1f8e47dbb76917a72e5",
       "policy": "brief-english-display-v1"
+    },
+    "7fccbadab5d2eabda623e771c4277913b0a14873b6ebc56d32bd197827e12de7": {
+      "english": {
+        "0": "When Santa Claus is an algorithm",
+        "1": "When Santa Claus is an algorithm",
+        "2": "When Santa Claus is an algorithm"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "28cdacd90ed2cfb0be714818a9a8fcee7f19082d5d6d3566fbd3906b927b4c0d",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
