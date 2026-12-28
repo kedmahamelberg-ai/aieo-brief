@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-28T08:00:00+00:00",
-  "last_checked_at": "2026-12-28T08:23:52.039554+00:00",
+  "monitor_as_of": "2026-12-28T10:39:32+00:00",
+  "last_checked_at": "2026-12-28T10:53:57.453515+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7156,6 +7156,19 @@
       "ai_announcement_evidence_quote": "An AI office has opened in Öskemen, where residents can independently access more than 1,300 public services using electronic services and eGov GPT.",
       "body_paragraphs": [],
       "input_fingerprint": "041d3264bba1a50ca0ae62f88353e2e756e7c3a2fa34e5a381c490315dff17d6"
+    },
+    "97b5b255485ff97df1d6": {
+      "id": "97b5b255485ff97df1d6",
+      "country": "Moldova",
+      "country_code": "MD",
+      "url": "https://gov.md/ro/comunicate-de-presa/premierul-vasile-tofan-discutii-cu-omologul-sau-leton-ne-dorim-ca-tratatul-de",
+      "date": "2026-12-09",
+      "headline": "Latvian firm Tilde contributed to Moldova’s Artificial Intelligence Centre",
+      "page_headline": "Latvian firm Tilde contributed to Moldova’s Artificial Intelligence Centre",
+      "summary": "Prime Minister Vasile Tofan said Latvian company Tilde contributed to creating Moldova’s Artificial Intelligence Centre; Tet separately expressed interest in building a data centre.",
+      "ai_announcement_evidence_quote": "Latvian company Tilde contributed to the creation of the Artificial Intelligence Centre in the Republic of Moldova, while company Tet expressed interest in building a data centre in the country.",
+      "body_paragraphs": [],
+      "input_fingerprint": "6fc9931bc38c13c680f97a8b692411898a773af1c6ce0b591ecd7b22791b88a2"
     }
   },
   "checked": {
@@ -7706,7 +7719,8 @@
     "2465092879f8abdc1ee0": "0fec5c850fb07c4f4c7d9a94d6040c47d09205718a33ca127a9f0ed575a72e1c",
     "1b4356f2ffe855c086f7": "99a266306598c20659839cb8f66d45510fcd46ba9f1b217b070641908581057a",
     "f1d2477810367e1a13b0": "9adc7fb5ad007aed2ab55fff8f8de357bd33d704390a664db8f6a7b2d775d62e",
-    "b676c0c18750d8554d4d": "041d3264bba1a50ca0ae62f88353e2e756e7c3a2fa34e5a381c490315dff17d6"
+    "b676c0c18750d8554d4d": "041d3264bba1a50ca0ae62f88353e2e756e7c3a2fa34e5a381c490315dff17d6",
+    "97b5b255485ff97df1d6": "6fc9931bc38c13c680f97a8b692411898a773af1c6ce0b591ecd7b22791b88a2"
   },
   "retry": {},
   "pending": 0,
