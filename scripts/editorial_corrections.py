@@ -112,6 +112,8 @@ def is_locked(key, root=ROOT):
 def apply_corrections(rows, root=ROOT):
     context_path = Path(root) / 'data/editorial/w52-reviewed-context.json'
     context = {r['key']: r for r in json.loads(context_path.read_text())} if context_path.exists() else {}
+    effects_path = Path(root) / 'data/editorial/w52-effect-reviews.json'
+    effects = {r['key']: r for r in json.loads(effects_path.read_text())} if effects_path.exists() else {}
     approved = corrections(root)
     impact_path = Path(root) / W51_IMPACT
     impact_urls = ({r['key']: r['source_urls'] for r in json.loads(
@@ -123,6 +125,15 @@ def apply_corrections(rows, root=ROOT):
     citation_guards = ({row['key']: row for row in json.loads(citation_path.read_text()).get('news', [])}
                        if citation_path.exists() else {})
     for row in rows:
+        review = effects.get(row.get('key'))
+        if (review and row.get('kind') == 'news' and row.get('has_editorial')
+                and row.get('headline') == review['headline']
+                and [s.get('url') for s in row.get('sources', [])] == review['source_urls']
+                and row.get(review['field']) == review['before']):
+            axis = {'for_humans': 'human', 'for_ai': 'ai'}[review['field']]
+            if (row.get('box_effects') or {}).get(axis) == 'unresolved':
+                row[review['field']] = review['after']
+                row['box_effects'] = {**row['box_effects'], axis: review['direction']}
         note = context.get(row.get('key'))
         if (note and row.get('kind') == 'news' and row.get('has_editorial')
                 and row.get('headline') == note['headline']
