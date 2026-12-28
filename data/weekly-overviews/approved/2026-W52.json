@@ -1,0 +1,455 @@
+{
+  "release_id": "2026-W52",
+  "human_approved_at": "2026-12-28T22:50:32.849201+00:00",
+  "approved_by": "kedmahamelberg-ai",
+  "markets": {
+    "kind": "markets",
+    "eyebrow": "THE WEEK FROM ABOVE",
+    "title": "When AI saves a manager time, who does the extra work?",
+    "deck": "FashionNetwork France describes a fashion startup employee who had to simplify the spreadsheets and presentations her manager made with artificial intelligence (AI). The manager could send the file. The employee still had to make sense of it.",
+    "summary": "FashionNetwork France describes a fashion startup employee who had to simplify the spreadsheets and presentations her manager made with artificial intelligence (AI). The manager could send the file. The employee still had to make sense of it. Experts interviewed by Le Devoir described productivity gains for some workers and time lost correcting errors. In a letter to The Guardian, editor Rebecca Rothwell warned that smoother wording can change what a writer meant. The Pentagon reported nearly 376 million prompts on GenAI.mil. A prompt is a request sent to an AI tool. Even with that much use, the effect on work quality remains unclear. At Tsinghua University, Liu Yang described software modelled on individual doctors that would leave decisions with the doctors. I wonder how much of the time saved on a first draft survives the final round of edits.",
+    "scope_note": "Five selected stories from five discovery markets.",
+    "word_count": 158,
+    "reading_minutes": 1,
+    "image_path": "assets/culture/f1b34451095142a9ab80beeb.jpg",
+    "image_alt": "Writing Books under the Pine Trees",
+    "image_caption": "Writing Books under the Pine Trees",
+    "image_credit": "Wang Meng (Chinese, c. 1308–1385) · Cleveland Museum of Art",
+    "image_source_url": "https://clevelandart.org/art/1997.94",
+    "image_rights": "CC0 image",
+    "entries": [
+      {
+        "code": "US",
+        "name": "United States",
+        "topic": "Business & investment",
+        "story": {
+          "path": "story/development-648e9aaf-ce73-40c8-8a73-3c6c0f1d8578/index.html",
+          "headline": "Pentagon reports millions of GenAI.mil prompts, but service gains remain unclear",
+          "publisher": "Military Times"
+        }
+      },
+      {
+        "code": "CA",
+        "name": "Canada",
+        "topic": "Work & skills",
+        "story": {
+          "path": "story/development-8f25ce7e-04ac-44db-aa0e-a584b5869000/index.html",
+          "headline": "Le Devoir reports expert views on AI’s worker gains and wider risks",
+          "publisher": "Le Devoir"
+        }
+      },
+      {
+        "code": "CN",
+        "name": "China",
+        "topic": "Work & skills",
+        "story": {
+          "path": "story/development-a5eec831-565c-4121-aa76-f1902ed8be99/index.html",
+          "headline": "Tsinghua speaker explores software based on doctors’ practices",
+          "publisher": "清华大学"
+        }
+      },
+      {
+        "code": "FR",
+        "name": "France",
+        "topic": "Work & skills",
+        "story": {
+          "path": "story/development-7b51b5b3-0253-46d8-9df0-ef831ea4d8f2/index.html",
+          "headline": "Some Workers Report More Tasks as Managers Bring AI Into Team Messages",
+          "publisher": "FashionNetwork France"
+        }
+      },
+      {
+        "code": "GB",
+        "name": "United Kingdom",
+        "topic": "Culture & creativity",
+        "story": {
+          "path": "story/development-0dfc6370-1744-496a-afc9-a9b88d863e7b/index.html",
+          "headline": "Guardian letter warns fluent AI writing can blur a writer’s meaning",
+          "publisher": "The Guardian"
+        }
+      }
+    ],
+    "active_market_count": 5,
+    "editorial_version": "kedma-weekly-v10",
+    "status": "ready",
+    "author": "Kedma Hamelberg",
+    "prose": [
+      [
+        {
+          "text": "FashionNetwork France describes a fashion startup employee who had to",
+          "source_key": "",
+          "path": ""
+        },
+        {
+          "text": "simplify the spreadsheets and presentations her manager made with artificial intelligence (AI).",
+          "source_key": "event:7b51b5b3-0253-46d8-9df0-ef831ea4d8f2",
+          "path": "story/development-7b51b5b3-0253-46d8-9df0-ef831ea4d8f2/index.html"
+        },
+        {
+          "text": "The manager could send the file. The employee still had to make sense of it.",
+          "source_key": "",
+          "path": ""
+        }
+      ],
+      [
+        {
+          "text": "Experts interviewed by Le Devoir described",
+          "source_key": "",
+          "path": ""
+        },
+        {
+          "text": "productivity gains for some workers and time lost correcting errors.",
+          "source_key": "event:8f25ce7e-04ac-44db-aa0e-a584b5869000",
+          "path": "story/development-8f25ce7e-04ac-44db-aa0e-a584b5869000/index.html"
+        },
+        {
+          "text": "In a letter to The Guardian, editor Rebecca Rothwell warned that",
+          "source_key": "",
+          "path": ""
+        },
+        {
+          "text": "smoother wording can change what a writer meant.",
+          "source_key": "event:0dfc6370-1744-496a-afc9-a9b88d863e7b",
+          "path": "story/development-0dfc6370-1744-496a-afc9-a9b88d863e7b/index.html"
+        }
+      ],
+      [
+        {
+          "text": "The Pentagon reported nearly 376 million prompts on GenAI.mil. A prompt is a request sent to an AI tool. Even with that much use,",
+          "source_key": "",
+          "path": ""
+        },
+        {
+          "text": "the effect on work quality remains unclear.",
+          "source_key": "event:648e9aaf-ce73-40c8-8a73-3c6c0f1d8578",
+          "path": "story/development-648e9aaf-ce73-40c8-8a73-3c6c0f1d8578/index.html"
+        },
+        {
+          "text": "At Tsinghua University, Liu Yang described software modelled on individual doctors that would",
+          "source_key": "",
+          "path": ""
+        },
+        {
+          "text": "leave decisions with the doctors.",
+          "source_key": "event:a5eec831-565c-4121-aa76-f1902ed8be99",
+          "path": "story/development-a5eec831-565c-4121-aa76-f1902ed8be99/index.html"
+        }
+      ],
+      [
+        {
+          "text": "I wonder how much of the time saved on a first draft survives the final round of edits.",
+          "source_key": "",
+          "path": ""
+        }
+      ]
+    ],
+    "source_hashes": {
+      "event:648e9aaf-ce73-40c8-8a73-3c6c0f1d8578": "b662afdf181e4a00fb3905c6824a31f46067acabdb69d1f8b2e6eac5fdb64a07",
+      "event:8f25ce7e-04ac-44db-aa0e-a584b5869000": "4208d9d80e32353ee3f282e8b5bd7e02a93ecc9396b91cda224c10afbf1f4311",
+      "event:a5eec831-565c-4121-aa76-f1902ed8be99": "b467415e9b23e0fea59bf59569cb09b3199f3c2e9d435f5ecaccb2792e1eb925",
+      "event:7b51b5b3-0253-46d8-9df0-ef831ea4d8f2": "8a213aa4eec49847ec625e2f76a28157813987482ef6f196db8cc0db9b2005e1",
+      "event:0dfc6370-1744-496a-afc9-a9b88d863e7b": "7fe10310e7948955ac8078566e90fba8f4091b92e6bdc65ff90a6997137758fe"
+    },
+    "image_key": "culture:f1b34451095142a9ab80beeb",
+    "image_work_key": "0317aa591e1d8633b61e68dc5dcd3fc18df918ce51c7b33a04f63e848ed9559c",
+    "image_reason": "Writing Books under the Pine Trees brings to mind the work between a first draft and a finished page.",
+    "review_checks": {
+      "grounded": true,
+      "clear_high_school_language": true,
+      "coherent_prose": true,
+      "meaningful_connection": true,
+      "source_limits_preserved": true,
+      "no_invented_personal_experience": true,
+      "image_metaphor_supported": true
+    },
+    "image_reason_visible": false,
+    "human_approved": true
+  },
+  "research": {
+    "kind": "research",
+    "eyebrow": "THE RESEARCH COMPASS",
+    "title": "How much can a robot’s test score tell us?",
+    "deck": "Both teams shared their findings as preprints, early versions of papers that other experts may not yet have checked. One team rewarded a robot for successful moves in seven simulated settings. On a real tabletop, the trained system nested one cup inside another in all ten attempts, up from two. It opened a drawer eight times out of ten. Each system had just ten trials per task. The robots used grippers to hold objects. It is unclear how robots with several fingers would perform.",
+    "summary": "Both teams shared their findings as preprints, early versions of papers that other experts may not yet have checked. One team rewarded a robot for successful moves in seven simulated settings. On a real tabletop, the trained system nested one cup inside another in all ten attempts, up from two. It opened a drawer eight times out of ten. Each system had just ten trials per task. The robots used grippers to hold objects. It is unclear how robots with several fingers would perform. The second team compared two systems trained on the same robot demonstrations. The system that learned to predict video frames succeeded more often overall across seven evaluations. Changing the background reversed the ranking in one comparison. These results apply only to the systems and conditions tested. Ten out of ten sounds promising. I am less sure what that score would mean on a busy factory floor.",
+    "scope_note": "",
+    "word_count": 159,
+    "reading_minutes": 1,
+    "image_path": "assets/culture/adf3d66fed07279997905c69.jpg",
+    "image_alt": "Harpist",
+    "image_caption": "Harpist",
+    "image_credit": "Artist unknown · Cleveland Museum of Art",
+    "image_source_url": "https://clevelandart.org/art/1931.450",
+    "image_rights": "CC0 image",
+    "papers": [
+      {
+        "key": "paper:075673425c2e497a57e9836d",
+        "doi": "",
+        "arxiv_id": "2612.41437v1",
+        "original_headline": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+        "url": "https://arxiv.org/abs/2612.41437v1",
+        "date": "2026-12-24",
+        "authors": [
+          "Zhexuan Xu",
+          "Yuchen Yan",
+          "Zuojun Li",
+          "Ke Cheng",
+          "Changwei Peng",
+          "Hao Lin",
+          "Chunyang Zhu",
+          "Zhen Guo",
+          "Zhanpeng Huang",
+          "Ranwen Jia",
+          "Caizimu Shen",
+          "Jialin Zhang",
+          "Xu Fu",
+          "Lei Ke",
+          "Zhijun Chen",
+          "Yanghao Li",
+          "Wenhao Tang",
+          "Wenbo Li",
+          "Yinuo Chen",
+          "Qi Yao",
+          "Ke Yang",
+          "Weiyang Wang",
+          "Shengbang Liu",
+          "Yufan Chen",
+          "Haoyang Yu",
+          "Tianlin Li",
+          "Quanlu Zhang",
+          "Boxun Li",
+          "Feng Gao",
+          "Chao Yu",
+          "Yu Wang"
+        ],
+        "institutions": [
+          "Tsinghua University",
+          "Sichuan University",
+          "Xi'an Jiaotong University",
+          "Nanjing University",
+          "Huazhong University of Science and Technology",
+          "Shandong University",
+          "Peking University"
+        ],
+        "affiliation_source_url": "https://openalex.org/W7254536225",
+        "affiliation_checked_at": "2026-12-26T17:42:22.388377+00:00",
+        "source_verified_at": "2026-12-26T17:42:22.388377+00:00",
+        "publisher": "arXiv",
+        "source": "arxiv",
+        "research_label": "Preprint",
+        "evidence_scope": "paper_text",
+        "access": "Open paper",
+        "journal_reference": "",
+        "metadata_sha256": "2f9e91a84231cd29fea8d884077d8f710e798ecddf82367dc93d5b4fbc5c3749",
+        "pdf_url": "https://arxiv.org/pdf/2612.41437v1",
+        "has_editorial": true,
+        "headline": "After virtual training, a robot nested cups in all ten trials",
+        "deck": "The same system opened a drawer in eight of ten attempts after training across seven simulators.",
+        "what_happened": "Researchers trained a robot controller by rewarding successful actions in seven simulated environments. They then tested it on four physical robot setups without giving it demonstrations from the real machines.",
+        "why_it_matters": "The tests show which skills carried over from virtual practice to a real tabletop. Even when the controller handled every cup placement, opening a drawer still proved difficult.",
+        "body_paragraphs": [
+          "The researchers started with a model that could interpret images and instructions. They gave it a common set of controls for inspecting a scene, moving an arm and operating a gripper.",
+          "The original model nested one cup inside another twice in ten tries and opened the top drawer three times in ten. After training, the controller succeeded ten and eight times respectively."
+        ],
+        "limitation": "The team ran just ten trials per system for each of these tasks. The robots used arm grippers, leaving open how well the method would work with multi-fingered hands.",
+        "summary_basis": "Summary of the paper",
+        "reading_minutes": 1,
+        "pmc_reader_version": 0,
+        "summary_status": "ready",
+        "full_text_status": "read",
+        "full_text_retry_after": "2027-01-02",
+        "claim_status": "study",
+        "paper_source_url": "https://arxiv.org/pdf/2612.41437v1",
+        "paper_text_sha256": "c133b0e56d565bc45bd4f0a616cb991e190eef3bc5f2fd3a56a247676308143b",
+        "paper_pages": 45,
+        "research_reading_version": "paper-practitioner-v1",
+        "pdf_reader_version": 2,
+        "html_reader_version": 1,
+        "review_origin": "source_reviewed_agent",
+        "kind": "research",
+        "slug": "paper-075673425c2e497a57e9836d",
+        "path": "research/paper-075673425c2e497a57e9836d/index.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "publisher": "arXiv",
+            "headline": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+            "url": "https://arxiv.org/abs/2612.41437v1",
+            "date": "2026-12-24",
+            "language": "en"
+          }
+        ],
+        "display_date": "24 Dec 2026",
+        "markets": [],
+        "market_label": "Research",
+        "topic": "research",
+        "topic_label": "Science & research",
+        "human_direction": "unresolved",
+        "ai_direction": "unresolved",
+        "for_humans": "",
+        "for_ai": "",
+        "human_label": "",
+        "ai_label": "",
+        "evidence_complete": false,
+        "display_scope": "",
+        "edition": "2026-12",
+        "label": "Preprint"
+      },
+      {
+        "key": "paper:2e42e62591e3c1718d2b78ab",
+        "doi": "",
+        "arxiv_id": "2612.41454v1",
+        "original_headline": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+        "url": "https://arxiv.org/abs/2612.41454v1",
+        "date": "2026-12-24",
+        "authors": [
+          "Ying Wu",
+          "Boxuan Dong",
+          "Heshuai Li",
+          "Xuanchen Liu",
+          "Yuanhao Guo",
+          "Junyi Hu",
+          "Weijia Wu",
+          "Zhenxiong Tan",
+          "Weihao Yu"
+        ],
+        "institutions": [
+          "Peking University",
+          "Southern University of Science and T echnology",
+          "National University of Singapore"
+        ],
+        "affiliation_source_url": "https://arxiv.org/pdf/2612.41454v1",
+        "affiliation_checked_at": "2026-12-25T18:45:11.754387+00:00",
+        "affiliation_fallback_checked_at": "2026-12-25T18:45:11.754387+00:00",
+        "affiliation_fallback_version": "arxiv-author-v5-latex-addr",
+        "source_verified_at": "2026-12-28T22:30:13.741025+00:00",
+        "publisher": "arXiv",
+        "source": "arxiv",
+        "research_label": "Preprint",
+        "evidence_scope": "paper_text",
+        "access": "Open paper",
+        "journal_reference": "",
+        "metadata_sha256": "9a65cb7cec97f21f1a003a70651471e8c89b978a6f4130f9b805ca27ecc658d1",
+        "pdf_url": "https://arxiv.org/pdf/2612.41454v1",
+        "has_editorial": true,
+        "headline": "Video-trained robot system succeeded more often in seven evaluations",
+        "deck": "Researchers compared two ways of training systems to control robots.",
+        "what_happened": "In a preprint, researchers compared two robot-control systems using the same robot demonstrations and identically designed action-making parts. One learned from video; the other learned to connect images and instructions with actions. The video-trained system had higher success across seven evaluations, including simulated tasks and real-robot trials.",
+        "why_it_matters": "The matched comparison helps researchers assess success in these tests. It supports a finding about the systems studied, not robot control in general.",
+        "body_paragraphs": [
+          "During training, the video-trained system learned to predict upcoming video frames. When tested, it produced actions directly.",
+          "The video-trained system did not rank higher in every condition: changing the background reversed the ranking in one comparison."
+        ],
+        "limitation": "This is a preprint. The results cover the tested systems and conditions; changing the background reversed the ranking in one comparison.",
+        "summary_basis": "Summary of the paper",
+        "reading_minutes": 1,
+        "pmc_reader_version": 0,
+        "claim_status": "study",
+        "summary_status": "ready",
+        "prompt_version": "aieo-brief-editorial-v3-whole-evidence-independent-axes",
+        "model_revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "editorial_engine_version": "aieo-editorial-runtime-v14-source-specific-news",
+        "research_reading_version": "paper-practitioner-v1",
+        "pdf_reader_version": 2,
+        "html_reader_version": 1,
+        "full_text_status": "read",
+        "full_text_retry_after": "2027-01-01",
+        "paper_text_sha256": "64cd9bf46c69ce5e8d3563346f9cc860b558523de5ac0e0eb89ae28c80567746",
+        "paper_pages": 38,
+        "kind": "research",
+        "slug": "paper-2e42e62591e3c1718d2b78ab",
+        "path": "research/paper-2e42e62591e3c1718d2b78ab/index.html",
+        "source_count": 1,
+        "sources": [
+          {
+            "publisher": "arXiv",
+            "headline": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+            "url": "https://arxiv.org/abs/2612.41454v1",
+            "date": "2026-12-24",
+            "language": "en"
+          }
+        ],
+        "display_date": "24 Dec 2026",
+        "markets": [],
+        "market_label": "Research",
+        "topic": "research",
+        "topic_label": "Science & research",
+        "human_direction": "unresolved",
+        "ai_direction": "unresolved",
+        "for_humans": "",
+        "for_ai": "",
+        "human_label": "",
+        "ai_label": "",
+        "evidence_complete": false,
+        "display_scope": "",
+        "edition": "2026-12",
+        "label": "Preprint"
+      }
+    ],
+    "paper_count": 24,
+    "affiliation_verified_count": 19,
+    "editorial_version": "kedma-weekly-v10",
+    "status": "ready",
+    "author": "Kedma Hamelberg",
+    "prose": [
+      [
+        {
+          "text": "Both teams shared their findings as preprints, early versions of papers that other experts may not yet have checked. One team rewarded a robot for successful moves in seven simulated settings. On a real tabletop, the trained system",
+          "source_key": "",
+          "path": ""
+        },
+        {
+          "text": "nested one cup inside another in all ten attempts, up from two.",
+          "source_key": "paper:075673425c2e497a57e9836d",
+          "path": "research/paper-075673425c2e497a57e9836d/index.html"
+        },
+        {
+          "text": "It opened a drawer eight times out of ten. Each system had just ten trials per task. The robots used grippers to hold objects. It is unclear how robots with several fingers would perform.",
+          "source_key": "",
+          "path": ""
+        }
+      ],
+      [
+        {
+          "text": "The second team compared two systems trained on the same robot demonstrations. The system that learned to predict video frames",
+          "source_key": "",
+          "path": ""
+        },
+        {
+          "text": "succeeded more often overall across seven evaluations.",
+          "source_key": "paper:2e42e62591e3c1718d2b78ab",
+          "path": "research/paper-2e42e62591e3c1718d2b78ab/index.html"
+        },
+        {
+          "text": "Changing the background reversed the ranking in one comparison. These results apply only to the systems and conditions tested.",
+          "source_key": "",
+          "path": ""
+        }
+      ],
+      [
+        {
+          "text": "Ten out of ten sounds promising. I am less sure what that score would mean on a busy factory floor.",
+          "source_key": "",
+          "path": ""
+        }
+      ]
+    ],
+    "source_hashes": {
+      "paper:075673425c2e497a57e9836d": "cf6f0c846b8a8dbeaf847fa2c77f49b5e46c3ecda4a2eb3f7683d9d9f65c9901",
+      "paper:2e42e62591e3c1718d2b78ab": "442a1f5e068318b2b2aca7baef10fce898d1eca5731c2e365bcfb01c76539d02"
+    },
+    "image_key": "culture:adf3d66fed07279997905c69",
+    "image_work_key": "7362fd57ad681c903a9ca55db3dd959c0a95f914541f043c0e8e8f999c13205f",
+    "image_reason": "The catalogue title Harpist makes me think of the precision a robot needs to fit one cup inside another.",
+    "review_checks": {
+      "grounded": true,
+      "clear_high_school_language": true,
+      "coherent_prose": true,
+      "meaningful_connection": true,
+      "source_limits_preserved": true,
+      "no_invented_personal_experience": true,
+      "image_metaphor_supported": true
+    },
+    "image_reason_visible": false,
+    "human_approved": true
+  }
+}
