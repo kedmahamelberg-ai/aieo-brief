@@ -1,5 +1,10 @@
 name: Prepare Weekly Brief Review
 on:
+  workflow_call:
+    inputs:
+      rejected_run:
+        type: string
+        required: true
   # The Observatory dispatches Follow Observatory Editions after its weekly
   # release is published. Do not prepare the same weekly review after each
   # daily Brief news update or during hourly handoff checks.
@@ -37,7 +42,7 @@ jobs:
       group: brief-weekly-review-preparation
       cancel-in-progress: false
     # A maintenance build must not start paid generation or send a review.
-    if: (github.event_name == 'push' && !contains(github.event.head_commit.message, '[no-cost-build]')) || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event == 'workflow_dispatch')
+    if: (inputs.rejected_run != '' && github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.head_branch == 'main') || (github.event_name == 'push' && !contains(github.event.head_commit.message, '[no-cost-build]')) || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event == 'workflow_dispatch')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     outputs:
@@ -68,10 +73,20 @@ jobs:
           cache: pip
       - if: steps.gate.outputs.prepare == 'true'
         run: python -m pip install -r requirements.txt
+      - name: Read the original private draft for a verified correction
+        if: steps.gate.outputs.prepare == 'true' && inputs.rejected_run != ''
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.rejected_run }}
+          name: weekly-review-${{ steps.gate.outputs.release_id }}-${{ inputs.rejected_run }}
+          path: rejected
       - name: Prepare review-only weekly overview
         id: review
         if: steps.gate.outputs.prepare == 'true'
         env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REJECTED_RUN: ${{ inputs.rejected_run }}
           EXPECTED_RELEASE_ID: ${{ steps.gate.outputs.release_id }}
         run: python scripts/prepare_weekly_review.py
       - name: Keep the review for human approval

@@ -70,6 +70,11 @@ def active_review_exists(release_id: str, current_run_id: str, token: str) -> bo
     if (not RELEASE_ID.fullmatch(release_id) or not current_run_id.isdigit()
             or not token):
         raise ValueError("Weekly review run identity or GitHub token is missing")
+    return any(workflow_active(name, release_id, current_run_id, token)
+               for name in ("prepare-weekly-review.yml", "weekly-owner-feedback.yml"))
+
+
+def workflow_active(name, release_id, current_run_id, token):
     for status in ACTIVE_RUN_STATUSES:
         # Workflow state can change between the count and list reads.
         # Retry only this read, never the writer, and keep failing closed.
@@ -77,7 +82,7 @@ def active_review_exists(release_id: str, current_run_id: str, token: str) -> bo
             if delay:
                 time.sleep(delay)
             runs = github_json(
-                f"/actions/workflows/prepare-weekly-review.yml/runs?status={status}&per_page=100",
+                f"/actions/workflows/{name}/runs?status={status}&per_page=100",
                 token,
             )
             rows = runs.get("workflow_runs")

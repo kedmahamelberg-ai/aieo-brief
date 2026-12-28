@@ -40,9 +40,16 @@ def main() -> None:
     apply_corrections(research, ROOT)
     # This returns a candidate in memory only.  write_archive=False is the
     # non-negotiable boundary between a review and a public release.
-    overview, _ = prepare_weekly_overviews(
-        news, research, release, ROOT, write_archive=False, allow_model=True
-    )
+    parent = os.getenv("REJECTED_RUN", "")
+    if parent:
+        from weekly_feedback import checked_parent, correct_overview
+        from editorial_engine import call_json
+        previous, note = checked_parent(parent, release_id, Path("rejected/weekly-review-draft.json"))
+        overview = correct_overview(previous, note, news, research, release, ROOT, call_json)
+    else:
+        overview, _ = prepare_weekly_overviews(
+            news, research, release, ROOT, write_archive=False, allow_model=True
+        )
     ready = overview.get("editorial_status") == "ready"
     payload = {
         "schema_version": "aieo_weekly_review_draft_v1",
@@ -55,6 +62,8 @@ def main() -> None:
         "reopen_approved": reopen_requested(),
         "overview": overview,
     }
+    if parent:
+        payload["revision_of"] = parent
     if ready:
         require_reviewable(payload)
     path = Path("weekly-review-draft.json")
