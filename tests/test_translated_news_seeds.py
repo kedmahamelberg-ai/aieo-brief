@@ -33,7 +33,14 @@ class TranslatedNews(unittest.TestCase):
                 self.assertFalse(news_reading.draft_style_problem(draft))
                 self.assertFalse(news_reading.draft_punctuation_problem(draft))
                 for field in ('for_humans', 'for_ai'):
-                    self.assertTrue(draft[field])
+                    # The Chengdu report lists discussion topics without reporting
+                    # effects. The normal source check requires unclaimed effects.
+                    if key == 'e0fcf340-fb80-4fb6-b87c-3579d0f67ad4':
+                        self.assertEqual(draft[field], '')
+                        self.assertIn('100 experts', draft['what_happened'])
+                        self.assertIn('nine forums', ' '.join(draft['body_paragraphs']))
+                    else:
+                        self.assertTrue(draft[field])
                     self.assertLessEqual(len(draft[field].split()), 25)
                 self.assertEqual({q['field'] for q in draft['support']},
                                  {'editorial_headline', 'what_happened', 'why_it_matters'})
