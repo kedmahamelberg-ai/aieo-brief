@@ -135,6 +135,21 @@ class WeeklyEditorialTests(unittest.TestCase):
             self.assertIs(accepted[kind]['image_reason_visible'], False)
         self.assertEqual(accepted['research']['scope_note'], '')
 
+        previous = dict(release_id='2026-W40', period_end='2026-10-04')
+        for kind in ('markets', 'research'):
+            previous[kind] = dict(status='ready', title='How did we get here?', summary='',
+                                  prose=[[{'text': 'A different opening from last week.'}]])
+        prompts = []
+        def review(prompt, **kwargs):
+            prompts.append(prompt)
+            return self.call(prompt, **kwargs)
+        repeated = self.generate(history=[previous], call=review)
+        self.assertEqual(repeated['editorial_status'], 'ready')
+        self.assertEqual(len(prompts), 2)
+        for prompt in prompts:
+            self.assertNotIn('This week, use no question', prompt)
+            self.assertIn('Independently check', prompt)
+
         stages = []
         def reject(prompt, **kwargs):
             stages.append(kwargs['stage'])

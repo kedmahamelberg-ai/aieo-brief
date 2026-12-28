@@ -508,7 +508,7 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
         'A plant name alone does not establish visible roots, rootedness or surroundings. '
         'Do not describe unseen visual details beyond the catalog. '
         + ('Last week used a reader question. This week, use no question in the title or prose. '
-           if recent_style['question_used_last_week'] else '') + '\n'
+           if owner_seed is None and recent_style['question_used_last_week'] else '') + '\n'
     )
     deadline = time.monotonic() + 240
     payload = json.dumps({'sources': source_payload, 'artworks': picture_payload,

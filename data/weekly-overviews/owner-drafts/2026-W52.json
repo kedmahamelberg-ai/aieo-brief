@@ -1,0 +1,118 @@
+{
+  "release_id": "2026-W52",
+  "market_keys": {
+    "US": "event:648e9aaf-ce73-40c8-8a73-3c6c0f1d8578",
+    "CA": "event:8f25ce7e-04ac-44db-aa0e-a584b5869000",
+    "CN": "event:a5eec831-565c-4121-aa76-f1902ed8be99",
+    "FR": "event:7b51b5b3-0253-46d8-9df0-ef831ea4d8f2",
+    "GB": "event:0dfc6370-1744-496a-afc9-a9b88d863e7b"
+  },
+  "paper_keys": [
+    "paper:075673425c2e497a57e9836d",
+    "paper:2e42e62591e3c1718d2b78ab"
+  ],
+  "markets": {
+    "title": "When AI saves a manager time, who does the extra work?",
+    "paragraphs": [
+      [
+        {
+          "text": "FashionNetwork France describes a fashion startup employee who had to",
+          "source_key": ""
+        },
+        {
+          "text": "simplify the spreadsheets and presentations her manager made with artificial intelligence (AI).",
+          "source_key": "event:7b51b5b3-0253-46d8-9df0-ef831ea4d8f2"
+        },
+        {
+          "text": "The manager could send the file. The employee still had to make sense of it.",
+          "source_key": ""
+        }
+      ],
+      [
+        {
+          "text": "Experts interviewed by Le Devoir described",
+          "source_key": ""
+        },
+        {
+          "text": "productivity gains for some workers and time lost correcting errors.",
+          "source_key": "event:8f25ce7e-04ac-44db-aa0e-a584b5869000"
+        },
+        {
+          "text": "In a letter to The Guardian, editor Rebecca Rothwell warned that",
+          "source_key": ""
+        },
+        {
+          "text": "smoother wording can change what a writer meant.",
+          "source_key": "event:0dfc6370-1744-496a-afc9-a9b88d863e7b"
+        }
+      ],
+      [
+        {
+          "text": "The Pentagon reported nearly 376 million prompts on GenAI.mil, yet",
+          "source_key": ""
+        },
+        {
+          "text": "the effect on work quality remains unclear.",
+          "source_key": "event:648e9aaf-ce73-40c8-8a73-3c6c0f1d8578"
+        },
+        {
+          "text": "At Tsinghua University, Liu Yang described software modelled on individual doctors that would",
+          "source_key": ""
+        },
+        {
+          "text": "leave decisions with the doctors.",
+          "source_key": "event:a5eec831-565c-4121-aa76-f1902ed8be99"
+        }
+      ],
+      [
+        {
+          "text": "I would measure the time saved all the way to the person who signs off.",
+          "source_key": ""
+        }
+      ]
+    ],
+    "image_key": "culture:f1b34451095142a9ab80beeb",
+    "image_reason": "Writing Books under the Pine Trees brings to mind the work between a first draft and a finished page."
+  },
+  "research": {
+    "title": "Can a robot repeat the trick when the room changes?",
+    "paragraphs": [
+      [
+        {
+          "text": "A robot managed to put one cup inside another twice in ten tries. After practice in simulations, it",
+          "source_key": ""
+        },
+        {
+          "text": "nested the cups ten times out of ten.",
+          "source_key": "paper:075673425c2e497a57e9836d"
+        },
+        {
+          "text": "The researchers rewarded successful moves in seven virtual settings. Their preprint reports just ten trials per system for this task, all with grippers.",
+          "source_key": ""
+        }
+      ],
+      [
+        {
+          "text": "A second preprint compared two systems trained on the same robot demonstrations. One learned to predict the next frames of a video. It",
+          "source_key": ""
+        },
+        {
+          "text": "succeeded more often overall across seven evaluations.",
+          "source_key": "paper:2e42e62591e3c1718d2b78ab"
+        },
+        {
+          "text": "In one comparison, changing the background reversed which system did better.",
+          "source_key": ""
+        }
+      ],
+      [
+        {
+          "text": "Before trusting a robot on a factory floor, I would ask to see the same task again with a different scene behind it.",
+          "source_key": ""
+        }
+      ]
+    ],
+    "image_key": "culture:adf3d66fed07279997905c69",
+    "image_reason": "The title Harpist suggests the difference between practising a movement and performing it in unfamiliar surroundings."
+  }
+}
