@@ -5,6 +5,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import government_briefs as gov
+from validate_public_site import validate_government_detail
 
 
 class GovernmentScopeTests(unittest.TestCase):
@@ -68,3 +69,27 @@ class GovernmentScopeTests(unittest.TestCase):
         for term in ('C$272.7 million', 'Marcon Metalfab', '12 jobs',
                      'COTA Aviation', 'Port of Stewart'):
             self.assertIn(term, examples)
+
+    def test_public_gate_requires_the_reviewed_card_and_all_examples(self):
+        for ident, review in gov.CONTEXT.items():
+            body = [gov.clean(p) for p in review['body_paragraphs']]
+            item = dict(id=ident, url=review['source_url'], input_fingerprint=review['input_fingerprint'],
+                        headline=review['headline'], deck=review['summary'], summary=review['summary'],
+                        body_paragraphs=body, announcement_paragraphs=body)
+            validate_government_detail(item)
+            for change in (dict(body_paragraphs=body[:1]), dict(announcement_paragraphs=body[::-1]),
+                           dict(deck='One project'), dict(headline='Changed')):
+                with self.subTest(ident=ident, field=next(iter(change))):
+                    with self.assertRaisesRegex(ValueError, 'differs from reviewed'):
+                        validate_government_detail(dict(item, **change))
+
+    def test_unreviewed_or_changed_sources_keep_the_concise_limit(self):
+        ident, review = next(iter(gov.CONTEXT.items()))
+        item = dict(id=ident, url=review['source_url'], input_fingerprint=review['input_fingerprint'])
+        for change in (dict(id='unknown'), dict(url='https://example.org/other'),
+                       dict(input_fingerprint='0' * 64)):
+            source = dict(item, **change)
+            validate_government_detail(dict(source, body_paragraphs=['Short', 'Details']))
+            for body in (['One', 'Two', 'Three'], ['word ' * 91]):
+                with self.assertRaisesRegex(ValueError, 'concise detail limit'):
+                    validate_government_detail(dict(source, body_paragraphs=body))
