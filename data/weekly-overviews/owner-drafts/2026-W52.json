@@ -75,25 +75,25 @@
     "image_reason": "Writing Books under the Pine Trees brings to mind the work between a first draft and a finished page."
   },
   "research": {
-    "title": "Can a robot repeat the trick when the room changes?",
+    "title": "How much can a robot’s test score tell us?",
     "paragraphs": [
       [
         {
-          "text": "A robot managed to put one cup inside another twice in ten tries. After practice in simulations, it",
+          "text": "One preprint describes training a robot by rewarding successful moves in seven simulated settings. On a real tabletop, the trained system",
           "source_key": ""
         },
         {
-          "text": "nested the cups ten times out of ten.",
+          "text": "nested one cup inside another in all ten attempts, up from two.",
           "source_key": "paper:075673425c2e497a57e9836d"
         },
         {
-          "text": "The researchers rewarded successful moves in seven virtual settings. Their preprint reports just ten trials per system for this task, all with grippers.",
+          "text": "It opened a drawer eight times out of ten. Each system had just ten trials per task. The robots used grippers, so performance with multi-fingered hands remains unknown.",
           "source_key": ""
         }
       ],
       [
         {
-          "text": "A second preprint compared two systems trained on the same robot demonstrations. One learned to predict the next frames of a video. It",
+          "text": "A second preprint compared two systems trained on the same robot demonstrations. The system that learned to predict video frames",
           "source_key": ""
         },
         {
@@ -101,13 +101,13 @@
           "source_key": "paper:2e42e62591e3c1718d2b78ab"
         },
         {
-          "text": "In one comparison, changing the background reversed which system did better.",
+          "text": "Changing the background reversed the ranking in one comparison. These results apply only to the systems and conditions tested.",
           "source_key": ""
         }
       ],
       [
         {
-          "text": "Before trusting a robot on a factory floor, I would ask to see the same task again with a different scene behind it.",
+          "text": "Before choosing a robot, I would look for a test that matches the job.",
           "source_key": ""
         }
       ]
