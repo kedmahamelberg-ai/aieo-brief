@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-28T10:39:32+00:00",
-  "last_checked_at": "2026-12-28T10:53:57.453515+00:00",
+  "monitor_as_of": "2026-12-28T14:00:00+00:00",
+  "last_checked_at": "2026-12-28T14:23:55.076828+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7169,6 +7169,45 @@
       "ai_announcement_evidence_quote": "Latvian company Tilde contributed to the creation of the Artificial Intelligence Centre in the Republic of Moldova, while company Tet expressed interest in building a data centre in the country.",
       "body_paragraphs": [],
       "input_fingerprint": "6fc9931bc38c13c680f97a8b692411898a773af1c6ce0b591ecd7b22791b88a2"
+    },
+    "ca3fb2dee5e06f5053b6": {
+      "id": "ca3fb2dee5e06f5053b6",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/28/content_WS6b325dd4c6d00ca5f9a0f1f6.html",
+      "date": "2026-12-28",
+      "headline": "Anutin offers Thai-China cooperation on AI",
+      "page_headline": "Anutin offers Thai-China cooperation on AI",
+      "summary": "Thai Prime Minister Anutin Charnvirakul said Thailand is willing to strengthen cooperation with China in AI, among other fields, during a meeting with Premier Li Qiang.",
+      "ai_announcement_evidence_quote": "Noting the Thailand-China relationship is very close, Anutin said the Thai side is willing to further develop all-round cooperation with China, strengthen cooperation in trade, investment, connectivity, water resources, AI and other fields, jointly combat criminal activities such as online gambling and fraud, and promote continuous progress in Thai-China relations.",
+      "body_paragraphs": [],
+      "input_fingerprint": "774e377144b3458c132960aa11d7006b384f41e3c4966a3b8212f1a39a38842d"
+    },
+    "c15cc4b03b6e1f09c8bb": {
+      "id": "c15cc4b03b6e1f09c8bb",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/28/content_WS6b324a7bc6d00ca5f9a0f1cd.html",
+      "date": "2026-12-28",
+      "headline": "Li Calls for AI Innovation and Industrial Application in Lancang-Mekong Cooperation",
+      "page_headline": "Li Calls for AI Innovation and Industrial Application in Lancang-Mekong Cooperation",
+      "summary": "Chinese Premier Li Qiang called on the six Lancang-Mekong countries to promote AI-related technological innovation and industrial application. The leaders’ meeting also adopted documents covering AI-enabled digital transformation.",
+      "ai_announcement_evidence_quote": "In terms of emerging fields, he called for establishing a Lancang-Mekong digital economy cooperation dialogue mechanism, promoting AI-related technological innovation and industrial application, deepening cooperation in new energy vehicles, aerospace, marine science and technology and other areas, and safeguarding the stability and security of industrial and supply chains.",
+      "body_paragraphs": [],
+      "input_fingerprint": "bf7c4f6c802efcd1d266a2a9da953c2b646400d77d2d98aaacd8c111474db786"
+    },
+    "d3f471a973f8a1a3ced7": {
+      "id": "d3f471a973f8a1a3ced7",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/28/content_WS6b324a47c6d00ca5f9a0f1cc.html",
+      "date": "2026-12-28",
+      "headline": "Lancang-Mekong leaders back AI-enabled digital transformation and regional AI cooperation",
+      "page_headline": "Lancang-Mekong leaders back AI-enabled digital transformation and regional AI cooperation",
+      "summary": "The six countries appreciate the Joint Initiative on AI-Enabled Digital Transformation and support using the China-ASEAN AI Application Cooperation Center to share artificial intelligence achievements. They also agree to enhance regional cooperation in artificial intelligence.",
+      "ai_announcement_evidence_quote": "We appreciate the conclusion of the Joint Initiative on AI-Enabled Digital Transformation in the Lancang-Mekong Region, and support efforts to leverage platforms such as the China-ASEAN Countries Artificial Intelligence (AI) Application Cooperation Center to strengthen the sharing of artificial intelligence achievements.",
+      "body_paragraphs": [],
+      "input_fingerprint": "5beafb5fc1d580e94a33926eaa223d3c5aefa55e306c02038b16fc576bfdb651"
     }
   },
   "checked": {
@@ -7720,7 +7759,10 @@
     "1b4356f2ffe855c086f7": "99a266306598c20659839cb8f66d45510fcd46ba9f1b217b070641908581057a",
     "f1d2477810367e1a13b0": "9adc7fb5ad007aed2ab55fff8f8de357bd33d704390a664db8f6a7b2d775d62e",
     "b676c0c18750d8554d4d": "041d3264bba1a50ca0ae62f88353e2e756e7c3a2fa34e5a381c490315dff17d6",
-    "97b5b255485ff97df1d6": "6fc9931bc38c13c680f97a8b692411898a773af1c6ce0b591ecd7b22791b88a2"
+    "97b5b255485ff97df1d6": "6fc9931bc38c13c680f97a8b692411898a773af1c6ce0b591ecd7b22791b88a2",
+    "ca3fb2dee5e06f5053b6": "774e377144b3458c132960aa11d7006b384f41e3c4966a3b8212f1a39a38842d",
+    "c15cc4b03b6e1f09c8bb": "bf7c4f6c802efcd1d266a2a9da953c2b646400d77d2d98aaacd8c111474db786",
+    "d3f471a973f8a1a3ced7": "5beafb5fc1d580e94a33926eaa223d3c5aefa55e306c02038b16fc576bfdb651"
   },
   "retry": {},
   "pending": 0,
