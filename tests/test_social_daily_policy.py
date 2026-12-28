@@ -47,6 +47,32 @@ class DailySocialPolicy(unittest.TestCase):
             bad['items'][0]['scheduled_at']=bad['items'][4]['scheduled_at']
             self.assertTrue(schedule_errors(bad))
 
+    def test_w53_respects_december_28_extension_and_keeps_wednesday_research(self):
+        monday = date(2026, 12, 28)
+        release, news, items = self.fixtures(monday)
+        with tempfile.TemporaryDirectory() as d, patch.object(social, 'ROOT', Path(d)):
+            self.assertEqual(social.due(items, {}, datetime(2026, 12, 27, 16, tzinfo=ZONE)), (True, '2026-W52'))
+            topics = social.topic_plan(items, monday, news)
+            batch = social.build(topics, {}, Path(d), release, date(2026, 12, 21), date(2026, 12, 27), monday)
+        self.assertEqual(batch['publishing_week'], '2026-W53')
+        self.assertEqual(batch['source_dates'], '2026-12-21 to 2026-12-27')
+        self.assertEqual(batch['substack_post']['proposed_at'], '2026-12-29T12:00:00+01:00')
+        self.assertEqual(schedule_errors(batch), [])
+        self.assertEqual([(t['date'], t['time']) for t in topics if t['kind'] == 'Research'],
+                         [('2026-12-30', '12:00')])
+        days = ['2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04']
+        expected = [f'{day}T{hour}:00+01:00' for day in days for hour in DAILY_TIMES]
+        for platform in ('linkedin', 'facebook', 'instagram', 'substack_note'):
+            posts = [i for i in batch['items'] if i['platform'] == platform]
+            self.assertEqual(sorted(i['scheduled_at'] for i in posts), expected)
+            if platform == 'instagram':
+                self.assertEqual(sorted(i['story']['scheduled_at'] for i in posts), expected)
+        overlap = copy.deepcopy(batch)
+        overlap['topics'][-1]['date'] = '2026-12-28'
+        self.assertTrue(schedule_errors(overlap))
+        batch['substack_post']['proposed_at'] = '2026-12-28T12:00:00+01:00'
+        self.assertTrue(schedule_errors(batch))
+
     def test_private_lookalike_is_not_accepted_and_native_mentions_need_saved_proof(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d);(root/'config').mkdir()
