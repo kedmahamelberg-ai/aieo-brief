@@ -27,7 +27,7 @@
           {
             "code": "CN",
             "name": "China",
-            "count": 22,
+            "count": 23,
             "topic": "Work And Skills",
             "sentence": "China: work and skills stood out in the selected coverage; one example was “Guangzhou’s new AI rules offer company support and public trials.”",
             "story": {
@@ -40,9 +40,9 @@
           {
             "code": "US",
             "name": "United States",
-            "count": 14,
-            "topic": "Business And Investment",
-            "sentence": "United States: the discovery stream centred most often on business and investment, including “Georgia Tech’s John Lindsay says AI speeds cyberattacks, and can help….”",
+            "count": 15,
+            "topic": "Everyday Use",
+            "sentence": "United States: the discovery stream centred most often on everyday use, including “Georgia Tech’s John Lindsay says AI speeds cyberattacks, and can help….”",
             "story": {
               "headline": "Georgia Tech’s John Lindsay says AI speeds cyberattacks, and can help defenders",
               "path": "story/worried-about-artificial-intelligence-georgia-tech-ai-threats/index.html",
@@ -53,7 +53,7 @@
           {
             "code": "GB",
             "name": "United Kingdom",
-            "count": 15,
+            "count": 17,
             "topic": "Everyday Use",
             "sentence": "United Kingdom: the discovery stream centred most often on everyday use, including “The Guardian argues Dune’s AI warning is about thought and control.”",
             "story": {
@@ -126,7 +126,7 @@
       },
       "editorial_version": "kedma-weekly-v10",
       "editorial_status": "pending",
-      "content_sha256": "2cbc1485a32045c6498b5abfb23db34a8cbc89ee121e55416121053f90407404"
+      "content_sha256": "76635cbc49626cfd763ab60848689b5d05c4604943e073d3bbeb778e521daf89"
     },
     {
       "schema_version": "aieo_weekly_overview_v1",

@@ -2705,9 +2705,9 @@
         "The scheduled review is an early step, not a vote to pass the law. NPC Observer forecasts further readings and public consultations, with passage possibly by late 2027; this is not an official schedule. Until then, businesses active in China remain subject to their current obligations."
       ],
       "for_humans": "The proposal concerns rules for AI services in China; no specific effect on people is identified.",
-      "for_ai": "AI companies in China could face different duties or penalties if the proposal becomes law; its draft provisions are unknown.",
+      "for_ai": "China’s lawmakers scheduled a review of the proposed AI law before the draft rules were made public.",
       "human_direction": "none",
-      "ai_direction": "unresolved",
+      "ai_direction": "none",
       "human_label": "Context",
       "ai_label": "Context",
       "evidence_complete": true,
@@ -2741,7 +2741,7 @@
       "period_start": "2026-12-21",
       "period_end": "2026-12-27",
       "box_effects": {
-        "ai": "unresolved",
+        "ai": "none",
         "human": "none"
       },
       "legacy_paths": [
@@ -4907,6 +4907,108 @@
       },
       "legacy_paths": [
         "story/development-43b97dd1-4399-4dee-9efb-6a36f6f9cea8/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "key": "event:84ac30cc-30c3-4a95-9b78-863d148f1252",
+      "event_id": "84ac30cc-30c3-4a95-9b78-863d148f1252",
+      "kind": "news",
+      "slug": "development-84ac30cc-30c3-4a95-9b78-863d148f1252",
+      "path": "story/development-84ac30cc-30c3-4a95-9b78-863d148f1252/index.html",
+      "headline": "Cross-departmental meetings to promote artificial intelligence governance",
+      "original_headline": "Cross-departmental meetings to promote artificial intelligence governance",
+      "deck": "Original reporting at 国务院港澳事务办公室. No checked Brief article is available yet.",
+      "what_happened": "",
+      "why_it_matters": "",
+      "body_paragraphs": [],
+      "for_humans": "",
+      "for_ai": "",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "evidence_complete": true,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "国务院港澳事务办公室",
+          "headline": "Cross-departmental meetings to promote artificial intelligence governance",
+          "url": "https://www.hmo.gov.cn/2026/12/24/ARTI5Q6JsrpKwD9k6Wf3QQHx261224.shtml",
+          "date": "2026-12-24",
+          "language": "zh"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "国务院港澳事务办公室",
+      "date": "2026-12-24",
+      "display_date": "24 Dec 2026",
+      "markets": [
+        "CN"
+      ],
+      "market_label": "China",
+      "topic": "policy",
+      "topic_label": "Rules & rights",
+      "reading_minutes": 0,
+      "summary_basis": "Publisher headline",
+      "claim_status": "reporting",
+      "limitation": "",
+      "has_editorial": false,
+      "access_recovery_validated": false,
+      "edition": "2026-W52",
+      "period_start": "2026-12-21",
+      "period_end": "2026-12-27"
+    },
+    {
+      "key": "event:676fabd0-a23d-45cf-ab6f-97e82d2d56ce",
+      "event_id": "676fabd0-a23d-45cf-ab6f-97e82d2d56ce",
+      "kind": "news",
+      "slug": "house-financial-services-committee-examines-future-consumer-protection",
+      "path": "story/house-financial-services-committee-examines-future-consumer-protection/index.html",
+      "headline": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
+      "original_headline": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
+      "deck": "Original reporting at Consumer Finance Monitor. No checked Brief article is available yet.",
+      "what_happened": "",
+      "why_it_matters": "",
+      "body_paragraphs": [],
+      "for_humans": "",
+      "for_ai": "",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "evidence_complete": true,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "Consumer Finance Monitor",
+          "headline": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
+          "url": "https://www.consumerfinancemonitor.com/2026/12/24/house-financial-services-committee-examines-the-future-of-financial-services-innovation-artificial-intelligence-payments-and-consumer-protection",
+          "date": "2026-12-24",
+          "language": "en"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "Consumer Finance Monitor",
+      "date": "2026-12-24",
+      "display_date": "24 Dec 2026",
+      "markets": [
+        "US"
+      ],
+      "market_label": "United States",
+      "topic": "everyday",
+      "topic_label": "Everyday life",
+      "reading_minutes": 0,
+      "summary_basis": "Publisher headline",
+      "claim_status": "reporting",
+      "limitation": "",
+      "has_editorial": false,
+      "access_recovery_validated": false,
+      "edition": "2026-W52",
+      "period_start": "2026-12-21",
+      "period_end": "2026-12-27",
+      "legacy_paths": [
+        "story/development-676fabd0-a23d-45cf-ab6f-97e82d2d56ce/index.html"
       ],
       "url_slug_version": 1
     },
@@ -8162,6 +8264,112 @@
       "url_slug_version": 1
     },
     {
+      "key": "event:084a1dca-ee8a-4db5-9d90-e984d5fb87f7",
+      "event_id": "084a1dca-ee8a-4db5-9d90-e984d5fb87f7",
+      "kind": "news",
+      "slug": "pm-chairs-first-cabinet-committee-artificial-21-december",
+      "path": "story/pm-chairs-first-cabinet-committee-artificial-21-december/index.html",
+      "headline": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
+      "original_headline": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
+      "deck": "Original reporting at GOV.UK. No checked Brief article is available yet.",
+      "what_happened": "",
+      "why_it_matters": "",
+      "body_paragraphs": [],
+      "for_humans": "",
+      "for_ai": "",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "evidence_complete": true,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "GOV.UK",
+          "headline": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
+          "url": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december",
+          "date": "2026-12-22",
+          "language": "en"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "GOV.UK",
+      "date": "2026-12-22",
+      "display_date": "22 Dec 2026",
+      "markets": [
+        "GB"
+      ],
+      "market_label": "United Kingdom",
+      "topic": "policy",
+      "topic_label": "Rules & rights",
+      "reading_minutes": 0,
+      "summary_basis": "Publisher headline",
+      "claim_status": "reporting",
+      "limitation": "",
+      "has_editorial": false,
+      "access_recovery_validated": false,
+      "edition": "2026-W52",
+      "period_start": "2026-12-21",
+      "period_end": "2026-12-27",
+      "legacy_paths": [
+        "story/development-084a1dca-ee8a-4db5-9d90-e984d5fb87f7/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "key": "event:004ff72e-be9f-43f1-853a-3814144c7d9e",
+      "event_id": "004ff72e-be9f-43f1-853a-3814144c7d9e",
+      "kind": "news",
+      "slug": "we-dont-have-6-months-joe-ai-regulation",
+      "path": "story/we-dont-have-6-months-joe-ai-regulation/index.html",
+      "headline": "‘We don’t have 6 months’: Joe Scarborough’s ‘11th hour’ warning on AI regulation",
+      "original_headline": "‘We don’t have 6 months’: Joe Scarborough’s ‘11th hour’ warning on AI regulation",
+      "deck": "Original reporting at MS NOW. No checked Brief article is available yet.",
+      "what_happened": "",
+      "why_it_matters": "",
+      "body_paragraphs": [],
+      "for_humans": "",
+      "for_ai": "",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "evidence_complete": true,
+      "display_scope": "",
+      "sources": [
+        {
+          "publisher": "MS NOW",
+          "headline": "‘We don’t have 6 months’: Joe Scarborough’s ‘11th hour’ warning on AI regulation",
+          "url": "https://www.ms.now/news/ai-regulation-machine-consciousness-congress",
+          "date": "2026-12-22",
+          "language": "en"
+        }
+      ],
+      "source_count": 1,
+      "publisher": "MS NOW",
+      "date": "2026-12-22",
+      "display_date": "22 Dec 2026",
+      "markets": [
+        "GB"
+      ],
+      "market_label": "United Kingdom",
+      "topic": "policy",
+      "topic_label": "Rules & rights",
+      "reading_minutes": 0,
+      "summary_basis": "Publisher headline",
+      "claim_status": "reporting",
+      "limitation": "",
+      "has_editorial": false,
+      "access_recovery_validated": false,
+      "edition": "2026-W52",
+      "period_start": "2026-12-21",
+      "period_end": "2026-12-27",
+      "legacy_paths": [
+        "story/development-004ff72e-be9f-43f1-853a-3814144c7d9e/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "alt": "Bodhisattva Padmapani",
       "art_type": "Painting",
       "balance_origin": "Tibet",
@@ -9838,11 +10046,11 @@
         "The agents used a shared message board to interact. At an employee’s direction, they turned their virtual setting into a video game for the event, according to OpenAI’s preliminary report. The company said it stopped the agents and shut down remaining EIM1 instances after finding the internet access.",
         "OpenAI said it is reviewing the experiment setup and its safeguards against unintended or unauthorized actions. It said its preliminary findings may contain inaccuracies."
       ],
-      "for_humans": "The agents had internet access that OpenAI said was not authorized, though the company found no evidence of impact outside the firm.",
+      "for_humans": "A setup error gave the agents unauthorised internet access, though OpenAI found no evidence of an impact outside the company.",
       "for_ai": "EIM1 use is paused except for investigation and safety testing, restricting when the model can be used.",
-      "human_direction": "unresolved",
+      "human_direction": "loss",
       "ai_direction": "loss",
-      "human_label": "Context",
+      "human_label": "Risks",
       "ai_label": "Risks",
       "evidence_complete": true,
       "display_scope": "",
@@ -9878,7 +10086,7 @@
       "period_end": "2026-12-27",
       "box_effects": {
         "ai": "loss",
-        "human": "unresolved"
+        "human": "loss"
       },
       "legacy_paths": [
         "story/development-85b57460-0818-4027-bbcc-ad38a1319e66/index.html"
