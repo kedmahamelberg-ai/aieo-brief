@@ -320,6 +320,20 @@ def validate_draft(draft, selected, pictures, recent_openings=(), recent_titles=
     reason = draft['image_reason']
     if not isinstance(reason, str) or not reason.strip() or words(reason) > 30 or re.search(r'<|https?\b|www\.', reason):
         raise ValueError('weekly_image_reason')
+    if enforce_style and not owner_question_override:
+        problems = []
+        if re.search(r'\brobot[- ]controllers?\b', text, re.I) and not re.search(
+                r'\b(?:directs?|controls?|guides?|moves?|tells?|sends?)\b.{0,55}\b(?:robot|arm|gripper|move|movement|commands?)\b',
+                text, re.I):
+            problems.append('Explain what the system makes the robot do instead of naming a robot controller.')
+        art = next(x for x in pictures if x['key'] == draft['image_key'])
+        catalog = ' '.join(str(art.get(k) or '') for k in ('headline', 'alt', 'deck'))
+        if (re.search(r'\b(?:bamboo|trees?|plants?|flowers?|orchids?)\b', reason, re.I)
+                and re.search(r'\b(?:roots?|rooted|rooting)\b', reason, re.I)
+                and not re.search(r'\b(?:roots?|rooted|rooting)\b', catalog, re.I)):
+            problems.append('Remove inferred roots or rootedness. Cite only the named subject and the idea it suggests.')
+        if problems:
+            raise ValueError('weekly_language_and_art: ' + ' '.join(problems))
     if CONTRACTION.search(text + ' ' + reason):
         raise ValueError('weekly_contraction')
     return text
@@ -404,6 +418,7 @@ RESEARCH_TERMS = (
     "Peer review means other experts evaluate the work. Never infer a specific paper’s review status. "
     "A language model works with language such as text. A computer core performs calculations. "
     "Graphics processing units are processors that can perform many calculations at once. "
+    "If the evidence says robot controller, explain what directs the robot’s movements in the tested task. "
     "Use this glossary only for definitions, never as evidence of a study result or setup. "
 )
 
@@ -490,6 +505,7 @@ def create_section(kind, selected, pictures, base, call, recent_style=None, owne
         'Anchor the analogy in a concrete noun copied from the supplied artwork title or alt text. '
         'Separate that literal subject from the idea it suggests. Do not infer motion, mood or action. '
         'For example, a river in a title does not establish a current in the picture. '
+        'A plant name alone does not establish visible roots, rootedness or surroundings. '
         'Do not describe unseen visual details beyond the catalog. '
         + ('Last week used a reader question. This week, use no question in the title or prose. '
            if recent_style['question_used_last_week'] else '') + '\n'
