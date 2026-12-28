@@ -9240,6 +9240,25 @@
       },
       "output_sha256": "ca982d489f3e44229c03b3474cd7e11b89eb7f2b3d5faff7ff394557540d40c3",
       "policy": "brief-english-display-v1"
+    },
+    "002aacb44339e7ee36c2b8769d9940ee98cf44c2d2467d2da115c33a2ec1e5bd": {
+      "english": {
+        "0": "People's Daily – Quality News",
+        "1": "People's Daily – Quality News"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "478b8c8ad9e7b0c8d6e0689df7c36f2471899b0ea24af1f8e47dbb76917a72e5",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
