@@ -2454,12 +2454,14 @@
       "kind": "news",
       "slug": "international-symposium-artificial-intelligence-ethics-law-held",
       "path": "story/international-symposium-artificial-intelligence-ethics-law-held/index.html",
-      "headline": "International Symposium on Artificial Intelligence Ethics and Law Held",
+      "headline": "Experts discuss AI ethics and law at a meeting in Chengdu",
       "original_headline": "International Symposium on Artificial Intelligence Ethics and Law Held",
-      "deck": "Original reporting at 中国教育新闻网. No checked Brief article is available yet.",
-      "what_happened": "",
-      "why_it_matters": "",
-      "body_paragraphs": [],
+      "deck": "The programme included nine forums and a discussion of AI in academic work.",
+      "what_happened": "More than 100 experts from China and abroad met in Chengdu to discuss artificial intelligence (AI), ethics and law. The University of Macau’s law faculty helped organise the meeting.",
+      "why_it_matters": "One topic was how the law should regulate AI. Speakers also discussed the future of academic work.",
+      "body_paragraphs": [
+        "The nine forums covered topics including AI design and ethics. The meeting also marked the release of an English version of a text on ten questions about international rules for advanced AI."
+      ],
       "for_humans": "",
       "for_ai": "",
       "human_direction": "none",
@@ -2487,15 +2489,19 @@
       "market_label": "China",
       "topic": "policy",
       "topic_label": "Rules & rights",
-      "reading_minutes": 0,
-      "summary_basis": "Publisher headline",
+      "reading_minutes": 1,
+      "summary_basis": "AIEO summary",
       "claim_status": "reporting",
       "limitation": "",
-      "has_editorial": false,
-      "access_recovery_validated": false,
+      "has_editorial": true,
+      "access_recovery_validated": true,
       "edition": "2026-W52",
       "period_start": "2026-12-21",
       "period_end": "2026-12-27",
+      "box_effects": {
+        "ai": "none",
+        "human": "none"
+      },
       "legacy_paths": [
         "story/development-e0fcf340-fb80-4fb6-b87c-3579d0f67ad4/index.html"
       ],
