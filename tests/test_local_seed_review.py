@@ -33,3 +33,12 @@ class LocalSeedReview(unittest.TestCase):
             self.assertTrue('generate_editorial_stories.py' in step or 'local-editorial-model' in step)
             self.assertNotIn('unittest', step)
 
+
+    def test_tagged_handoff_owns_publication(self):
+        workflows = ROOT / '.github/workflows'
+        follow = (workflows / 'follow-observatory.yml').read_text()
+        build = (workflows / 'build-brief-preview.yml').read_text()
+        self.assertIn("run: python -m unittest discover -s tests -p 'test_local_seed_review.py'", follow)
+        self.assertIn("inputs.saved_news_only == true ||", build)
+        self.assertIn("!contains(github.event.head_commit.message, '[local-seed-review]')", build)
+        self.assertIn("saved_news_only: " + "$" + "{{ github.event_name == 'push'", follow)
