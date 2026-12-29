@@ -183,8 +183,14 @@ def version_valid(version, row, release, event=None, legacy_proofs=None):
             old=(legacy_content_proofs().get(basis.get('source_release_sha256')) or {}).get(str(row.get('event_id')))
             accepted=([old.get('editorial_source_fingerprint')]+old.get('accepted_version_fingerprints',[])) if old else []
             if (old and basis.get('editorial_source_fingerprint') in accepted
+                    and ('input_fingerprint' not in old or (
+                        content_proof and old['input_fingerprint']==basis.get('input_fingerprint')
+                        and basis.get('access_recovery_validated') is True))
                     and (not content_proof or content_proof in old.get('accepted_content_fingerprints', []))):
                 content_proof=old.get('editorial_content_fingerprint')
+        if (basis.get('access_recovery_validated') is True
+                and basis.get('verified_copy_fingerprint') == current_content):
+            return True
         if content_proof and content_proof==current_content:
             return True
     if basis.get('axes_sha256')!=digest(row.get('axes',{})):
