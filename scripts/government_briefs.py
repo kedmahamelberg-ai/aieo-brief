@@ -323,6 +323,15 @@ def assign_photos(items, registry):
                     if index - last.get(photo['sha256'], -100) > 5:
                         show(item, photo)
                         break
+        # A country view can cover a story with no matched person or topic.
+        # Keep the same cross-date cooldown and never displace a specific image.
+        for item, faces, symbols, fallback in choices:
+            if faces or symbols or not fallback:
+                continue
+            country = fallback[0]
+            if (not country['path'].endswith('/gov-circuit.jpg')
+                    and index - last.get(country['sha256'], -100) > 5):
+                show(item, country)
         if not illustrated and choices:
             # Keep each date illustrated even when every relevant image was
             # seen recently. Prefer unused imagery to yesterday's photograph.
