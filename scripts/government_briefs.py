@@ -254,30 +254,83 @@ def cards(root=ROOT):
                        'edition': 'Governments · ' + row['date'][:7], 'publication_language': 'en',
                        'english_status': 'checked', 'government_photo': None})
     result.sort(key=lambda x: (x['date'], x['country'], x['key']), reverse=True)
-    used_by_date = {}
-    for item in result:
-        used = used_by_date.setdefault(item['date'], set())
-        options = named_photos(item, registry)
-        if item['id'] == '7c371c86683310ec946f':
-            # This archived UK Armed Forces image supplies documentary context
-            # for the 18 November drone announcement, not a scene from it.
-            options = [{**photos['gb'],
-                        'alt': 'British service members march in London on Armistice Day 2025; archival context, not the drone announcement.',
-                        'caption': 'UK Armed Forces in London, 2025 · Archive photograph; not the drone announcement.'}]
-        country_photo = photos.get({'FR':'fr', 'US':'us', 'CA':'quebec', 'CN':'beijing', 'GR':'athens', 'MT':'valletta'}.get(item['country_code']))
-        if country_photo:
-            options = [*options, {**country_photo, 'caption': item['country'] + ' · Archive image for country context.'}]
-        if options:
-            # A different day's use must not hide an approved image in this day
-            # filter. Keep each photo unique within its own publication day.
-            # Prefer a relevant person, then already-approved country context.
-            photo = next((p for p in options if p['sha256'] not in used), None)
-            item['government_photo'] = options[0]
-            item['show_feed_photo'] = photo is not None
-            if photo:
-                item['government_photo'] = photo
-                used.add(photo['sha256'])
+    assign_photos(result, registry)
     return result
+
+
+def assign_photos(items, registry):
+    """Choose faces, then subject imagery. Reserve geography for sparse dates."""
+    catalog = registry.get('government_photos', [])
+    photos = registry['photos']
+    days = {}
+    for item in items:
+        days.setdefault(item['date'], []).append(item)
+    last = {}
+    for index, day in enumerate(sorted(days, reverse=True)):
+        illustrated = False
+        choices = []
+        for item in days[day]:
+            copy = ' '.join([item['headline'], item['deck'], *item['body_paragraphs']])
+            # Only full name matches for additional portraits. Never infer the
+            # speaker from the issuing country, job title or a short surname.
+            faces = named_photos(item, registry)
+            motifs = []
+            for photo in catalog:
+                if photo.get('subjects'):
+                    name = photo['subjects'][0]
+                    if re.search(r'(?<!\w)' + re.escape(name) + r'(?!\w)', copy, re.I):
+                        faces.append(photo)
+                else:
+                    pattern = r'\b(?:' + photo['pattern'] + r')\b'
+                    if re.search(pattern, copy, re.I):
+                        motifs.append((not re.search(pattern, item['headline'], re.I), photo))
+            if item['id'] == '7c371c86683310ec946f':
+                faces = [{**photos['gb'],
+                          'alt': 'British service members march in London on Armistice Day 2025.',
+                          'caption': 'Archive photograph · UK Armed Forces in London, 2025.'}]
+            country = photos.get({'FR':'fr', 'US':'us', 'CA':'quebec', 'CN':'beijing',
+                                  'GR':'athens', 'MT':'valletta'}.get(item['country_code']))
+            fallback = []
+            if country:
+                fallback.append({**country,
+                                 'caption': item['country'] + ' · Archive image for country context.'})
+            # A circuit board can illustrate AI infrastructure on an otherwise
+            # imageless day. Never attach a different country's scene.
+            fallback.extend(p for p in catalog if p['path'].endswith('/gov-circuit.jpg'))
+            symbols = [p for _, p in sorted(motifs, key=lambda pair: pair[0])]
+            options = faces + symbols
+            if options or fallback:
+                # Avoid filling the archive with the same generic fallback.
+                if options or not catalog:
+                    item['government_photo'] = (options or fallback)[0]
+                item['show_feed_photo'] = False
+                choices.append((item, faces, symbols, fallback))
+
+        def show(item, photo):
+            nonlocal illustrated
+            item['government_photo'] = photo
+            item['show_feed_photo'] = True
+            illustrated = True
+            last[photo['sha256']] = index
+
+        # Give single-person stories first pick before multi-person cards.
+        for tier in (1, 2):
+            for entry in sorted(choices, key=lambda row: len(row[tier])):
+                item = entry[0]
+                if item['show_feed_photo']:
+                    continue
+                for photo in entry[tier]:
+                    if index - last.get(photo['sha256'], -100) > 5:
+                        show(item, photo)
+                        break
+        if not illustrated and choices:
+            # Keep each date illustrated even when every relevant image was
+            # seen recently. Prefer unused imagery to yesterday's photograph.
+            candidates = [(index - last.get(p['sha256'], -100) <= 5, tier,
+                           last.get(p['sha256'], -100), row[0], p)
+                          for row in choices for tier in (1, 2, 3) for p in row[tier]]
+            *_, item, photo = min(candidates, key=lambda c: c[:3])
+            show(item, photo)
 
 
 def main():

@@ -189,8 +189,15 @@ def validate(site):
    if min(story_order)<0 or story_order!=tuple(sorted(story_order)):
     raise ValueError('Government story photograph must follow the headline and precede the text')
    path=site/photo['path']
+   # This reviewed EU portrait requires the exact attribution and license link.
+   shen_credit = (photo.get('license') == 'CC BY 4.0'
+                  and photo.get('path') == 'assets/spotlight/gov-shen.jpg'
+                  and photo.get('credit') == 'Aaron Berkovich / © European Union, 2026'
+                  and photo.get('source_url') == 'https://commons.wikimedia.org/wiki/File%3AShen_Yiqin_%282024%29_%28cropped%29.jpg'
+                  and photo.get('license_url') == 'https://creativecommons.org/licenses/by/4.0/'
+                  and photo['credit'] in story_html and photo['license_url'] in story_html)
    if (path.suffix.lower() not in ('.jpg','.jpeg','.png','.webp') or not path.is_file()
-       or not photo.get('license','').startswith(('CC0','Public domain','CC BY-SA 3.0')) or not photo.get('source_url')
+       or not (shen_credit or photo.get('license','').startswith(('CC0','Public domain','CC BY-SA 3.0'))) or not photo.get('source_url')
        or not photo.get('license_url') or not photo.get('credit')):
     raise ValueError('Government photograph lacks its asset or provenance')
    if item.get('show_feed_photo'):

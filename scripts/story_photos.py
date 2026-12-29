@@ -6,7 +6,7 @@ from pathlib import Path
 
 def photo_registry(root):
     data=json.loads((Path(root)/'config/story-photos.json').read_text())
-    for photo in [*data['photos'].values(), *data.get('named_photos', [])]:
+    for photo in [*data['photos'].values(), *data.get('named_photos', []), *data.get('government_photos', [])]:
         if not photo.get('license') or not photo.get('source_url') or not (Path(root)/photo['path']).is_file():
             raise ValueError('A story photograph is missing rights or its local asset')
         photo['sha256']=hashlib.sha256((Path(root)/photo['path']).read_bytes()).hexdigest()
