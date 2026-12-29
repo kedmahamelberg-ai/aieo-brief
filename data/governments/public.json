@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-29T09:45:23+00:00",
-  "last_checked_at": "2026-12-29T09:53:26.124800+00:00",
+  "monitor_as_of": "2026-12-29T14:00:00+00:00",
+  "last_checked_at": "2026-12-29T14:23:28.855118+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7271,6 +7271,58 @@
       "ai_announcement_evidence_quote": "Under this category, 15,000 euros has been awarded to the University of Andorra, for two years, to develop the project Immersive virtual reality with generative AI for Catalan acquisition among Andorra’s newcomers, which will study the use of new technologies to facilitate learning Catalan.",
       "body_paragraphs": [],
       "input_fingerprint": "6f5e454531c29f4387f7bb4e831b056333ac2c56f3352f46567a79e28e691c8b"
+    },
+    "abbca20e0b97ff6212fa": {
+      "id": "abbca20e0b97ff6212fa",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/kazakstan-telekommunikaciyalyk-infrakurylymdy-damytu-boyynsha-uzdik-15-eldin-kataryna-kirdi-32270",
+      "date": "2026-12-29",
+      "headline": "Kazakhstan pilots AI personal assistant platform for civil servants",
+      "page_headline": "Kazakhstan pilots AI personal assistant platform for civil servants",
+      "summary": "Deputy Prime Minister Zhaslan Madiyev said an AI platform designed as a civil servant’s personal assistant is being piloted in the ministries of Artificial Intelligence and Transport, with rollout across the government planned for next year.",
+      "ai_announcement_evidence_quote": "The platform has been introduced on a pilot basis in the ministries of Artificial Intelligence and Transport.",
+      "body_paragraphs": [],
+      "input_fingerprint": "8185ad4d921a9b793a5ee1336bb4230c8bb5467029c1dd082ea076a216f0c8af"
+    },
+    "217cdea17d75cdf80efa": {
+      "id": "217cdea17d75cdf80efa",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/ukimet-cifrlandyru-zhane-zhasandy-intellekt-zhylyn-korytyndylady-32269",
+      "date": "2026-12-29",
+      "headline": "Kazakhstan orders government cybersecurity checks and risk management amid AI development.",
+      "page_headline": "Kazakhstan orders government cybersecurity checks and risk management amid AI development.",
+      "summary": "Kazakhstan’s government reviewed its digitalization year and set 2027 priorities. A presidential decree strengthens cybersecurity amid AI development, while officials were tasked with risk management and advance security checks for government digital facilities.",
+      "ai_announcement_evidence_quote": "",
+      "body_paragraphs": [],
+      "input_fingerprint": "e761f2559d6aad2e07cc36bde9632a2ea5b6fdfa917062f253ecc09865032007"
+    },
+    "a2abe7e6aa0911588497": {
+      "id": "a2abe7e6aa0911588497",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/29/content_WS6b33bc2fc6d00ca5f9a0f272.html",
+      "date": "2026-12-29",
+      "headline": "China Uses Artificial Intelligence to Strengthen Primary-Level Healthcare",
+      "page_headline": "China Uses Artificial Intelligence to Strengthen Primary-Level Healthcare",
+      "summary": "A government report submitted to the National People’s Congress says China is using artificial intelligence to strengthen primary-level healthcare capacity, alongside expanding remote medical services nationwide.",
+      "ai_announcement_evidence_quote": "Remote medical services cover all prefecture-level cities and counties, while artificial intelligence is being used to strengthen primary-level healthcare capacity.",
+      "body_paragraphs": [],
+      "input_fingerprint": "fb819775a0e729352cb23e6eaea8de46da85ad9351d9c2823d4a09cf52f5e94b"
+    },
+    "c35f409d0838475294ca": {
+      "id": "c35f409d0838475294ca",
+      "country": "Spain",
+      "country_code": "ES",
+      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/derechos-sociales-consumo-agenda-2030/Paginas/2025/ley-servicios-atencion-al-cliente.aspx",
+      "date": "2026-12-28",
+      "headline": "Spain’s Customer Service Act prohibits AI-only customer service",
+      "page_headline": "Spain’s Customer Service Act prohibits AI-only customer service",
+      "summary": "Spain’s Customer Service Act prohibits companies from providing customer service exclusively through answering machines or artificial intelligence. Companies must also make people available to handle customer questions and complaints.",
+      "ai_announcement_evidence_quote": "Providing customer service exclusively through answering machines or artificial intelligence is prohibited.",
+      "body_paragraphs": [],
+      "input_fingerprint": "9aabf7c51bd161a50334a405c0d242b241935a4758c49b16e3a2bfe1aafc6273"
     }
   },
   "checked": {
@@ -7827,7 +7879,11 @@
     "c15cc4b03b6e1f09c8bb": "bf7c4f6c802efcd1d266a2a9da953c2b646400d77d2d98aaacd8c111474db786",
     "d3f471a973f8a1a3ced7": "5beafb5fc1d580e94a33926eaa223d3c5aefa55e306c02038b16fc576bfdb651",
     "adb5486b76156cf9fd36": "7291399b9fcf34665825339db1d45fab3d507c569869a3ca77290dd6d96e4795",
-    "a536c3bbdb3f3b9e04bb": "6f5e454531c29f4387f7bb4e831b056333ac2c56f3352f46567a79e28e691c8b"
+    "a536c3bbdb3f3b9e04bb": "6f5e454531c29f4387f7bb4e831b056333ac2c56f3352f46567a79e28e691c8b",
+    "abbca20e0b97ff6212fa": "8185ad4d921a9b793a5ee1336bb4230c8bb5467029c1dd082ea076a216f0c8af",
+    "217cdea17d75cdf80efa": "e761f2559d6aad2e07cc36bde9632a2ea5b6fdfa917062f253ecc09865032007",
+    "a2abe7e6aa0911588497": "fb819775a0e729352cb23e6eaea8de46da85ad9351d9c2823d4a09cf52f5e94b",
+    "c35f409d0838475294ca": "9aabf7c51bd161a50334a405c0d242b241935a4758c49b16e3a2bfe1aafc6273"
   },
   "retry": {},
   "pending": 0,
