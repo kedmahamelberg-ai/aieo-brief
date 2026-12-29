@@ -2,6 +2,9 @@ name: Update Brief News and Research
 on:
   workflow_call:
     inputs:
+      local_seed_review:
+        type: boolean
+        default: false
       news_only:
         type: boolean
         default: false
@@ -59,10 +62,11 @@ jobs:
       OBSERVATORY_BASE_URL: https://observatory.hamelberg-ai.com
       BRIEF_EDITORIAL_MODEL_REVISION: ggml-org/Qwen3-4B-GGUF@2f3b082b1356a6123f7ed71e65aea340da25d53c
       BRIEF_LOCAL_LLM_URL: http://127.0.0.1:8080
-      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      OPENAI_API_KEY: ${{ inputs.local_seed_review != true && secrets.OPENAI_API_KEY || '' }}
+      BRIEF_LOCAL_SEEDS_ONLY: ${{ inputs.local_seed_review == true && '1' || '0' }}
       OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
       RESEARCH_CONTACT_EMAIL: research@hamelberg-ai.com
-      AIEO_AI_PROVIDER: ${{ vars.AIEO_AI_PROVIDER || 'openai' }}
+      AIEO_AI_PROVIDER: ${{ inputs.local_seed_review == true && 'local' || vars.AIEO_AI_PROVIDER || 'openai' }}
       # News retries need stronger source-grounded writing; research keeps its
       # separately configured model and the same bounded job spending cap.
       AIEO_AI_MODEL: ${{ (inputs.news_only || inputs.research_only) && 'gpt-6-luna' || '' }}

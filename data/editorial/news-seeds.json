@@ -5197,6 +5197,80 @@
       "evidence_sha256": [
         "8ff4bb9a6e46dd8ff8f2770f1ddf19e7e5897effbb83d47dce0944bd77012ce8"
       ]
+    },
+    "982cdb0b-e943-4b6e-9027-4bc094ea9515": {
+      "evidence_sha256": [
+        "1efe681e2bedc27b843c4f8e615ca6a0c9ffeb2bea7b672df98e36ddc1b00c58"
+      ],
+      "draft": {
+        "editorial_headline": "RAND report urges governments to look beyond the biggest AI labs",
+        "editorial_deck": "Richard Danzig argues that even a tool that lists options can shape the decisions people make.",
+        "what_happened": "Governments should look at how people use artificial intelligence (AI) in everyday life, Richard Danzig argues in a RAND report. He says rules focused on a few leading labs miss how widely AI tools spread.",
+        "why_it_matters": "A tool can influence a choice before anyone makes a decision. It can frame the question and suggest which options to consider.",
+        "body_paragraphs": [
+          "People already ask AI for advice about their health and careers. Businesses use it to help make decisions, too. Danzig argues that the effects of these exchanges are hard to track because they happen in so many places.",
+          "Software is cheap to copy. Danzig wants officials to consider how different AI tools work together. He also points to ways that insurance, industry standards and competition could shape how companies use AI."
+        ],
+        "for_humans": "AI can shape a personal decision by suggesting which choices to consider.",
+        "for_ai": "Danzig argues that competition and industry standards could influence how companies use AI.",
+        "claim_status": "opinion",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "现有以少数前沿模型和头部研发机构为中心的治理框架难以充分应对这一趋势"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "人工智能，能够以分散化方式嵌入日常决策"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "界定问题、提出选项、确定决策变量本身就在很大程度上塑造结果"
+          }
+        ]
+      },
+      "local_review_only": true
+    },
+    "c4a40bb6-bedd-417d-b6db-6556d7dab780": {
+      "evidence_sha256": [
+        "3da13ad3f0df01df30915995b0ba7c95da8e58dda4f5e808d52cb1f4f02267bc"
+      ],
+      "draft": {
+        "editorial_headline": "Chinese lawmakers plan to review a proposed AI law",
+        "editorial_deck": "Who pays if an AI tool spends more than its user allowed? Researchers in China have raised that question.",
+        "what_happened": "The standing committee of China’s national legislature planned to consider a draft artificial intelligence (AI) law at its December 28–31 meeting. The government had yet to publish the full draft when the analysis appeared on December 22.",
+        "why_it_matters": "An AI tool can book a flight or use a bank account for someone. If it keeps buying things after the user withdraws permission, who is responsible?",
+        "body_paragraphs": [
+          "Researchers at Zhejiang University explored these questions in a separate proposal. The government’s timetable for passing a law was still unclear.",
+          "The analysis argues that uncertainty about the rules can weigh more heavily on small AI companies. Larger firms often have legal teams to help them work out what the rules require."
+        ],
+        "for_humans": "Researchers raised the risk that an AI tool could spend more than a user allows.",
+        "for_ai": "Small AI firms may struggle more than large rivals to work out which rules apply.",
+        "claim_status": "opinion",
+        "limitation": "",
+        "support": [
+          {
+            "field": "editorial_headline",
+            "source_number": 1,
+            "quote": "会议拟审议国务院关于提请审议人工智能法草案的议案"
+          },
+          {
+            "field": "what_happened",
+            "source_number": 1,
+            "quote": "截至12月22日，国务院拟提交审议的人工智能法草案全文尚未公开"
+          },
+          {
+            "field": "why_it_matters",
+            "source_number": 1,
+            "quote": "如果它超出预算，或者在用户撤销授权后仍然执行交易，应该由谁承担责任"
+          }
+        ]
+      },
+      "local_review_only": true
     }
   }
 }
