@@ -11,6 +11,36 @@ from government_brief_schedule import is_due, import_due, feed_has_changes, veri
 from government_briefs import POLICY, fingerprint, monitor_record
 
 class GovernmentBriefScheduleTests(unittest.TestCase):
+    def test_correction_deployed_during_checkpoint(self):
+        from unittest.mock import patch
+        import government_brief_schedule as schedule
+        item = {'id': 'xi', 'country': 'China', 'country_code': 'CN',
+                'url': 'https://example.org/news', 'published_date': '2026-11-15',
+                'translation_complete': True, 'classification_status': 'provisional',
+                'topics': ['artificial_intelligence'], 'english_summary': 'AI policy.',
+                'ticker_message': 'AI policy'}
+        state = {'records': {'xi': monitor_record(item, fingerprint(item))},
+                 'checked': {'xi': fingerprint(item)}}
+        old = {'items': [item], 'as_of': '2026-12-29T22:37:00Z', '_response_etag': 'W/"old"'}
+        withdrawn = dict(item, topics=[], ai_announcement={'status': 'excluded'})
+        for latest, due in ((None, False), (dict(old, items=[withdrawn]), True)):
+            with patch.dict(os.environ, {'GITHUB_EVENT_NAME': 'workflow_run'}), patch.object(
+                    schedule, 'read_live_feed', side_effect=[old, latest]) as read, patch.object(
+                    schedule, 'sleep') as delay:
+                self.assertEqual(schedule.changed_live_feed(state), due)
+                delay.assert_called_once_with(12)
+                read.assert_called_with(previous_etag='W/"old"')
+
+    def test_conditional_read_only_accepts_304_with_validator(self):
+        from unittest.mock import patch
+        import government_brief_schedule as schedule
+        from urllib.error import HTTPError
+        with patch.object(schedule, 'urlopen', side_effect=HTTPError('url', 304, 'unchanged', {}, None)) as get:
+            self.assertIsNone(schedule.read_live_feed(previous_etag='"old"'))
+            self.assertEqual(get.call_args.args[0].get_header('If-none-match'), '"old"')
+            with self.assertRaises(HTTPError):
+                schedule.read_live_feed()
+
     def test_later_monitor_corrections_are_due_once(self):
         item = {'id': 'nl-story', 'country': 'Netherlands', 'country_code': 'NL',
                 'url': 'https://example.nl/release', 'published_date': '2026-11-19',
