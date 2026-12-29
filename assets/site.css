@@ -172,3 +172,6 @@
 
 /* View counters share one monochrome, text-colour eye. */
 .view-icon{display:inline-block;vertical-align:-.2em;flex:none}.view-symbol{display:inline-flex;vertical-align:middle}
+
+/* Keep faces and vertical illustrations fully in frame. */
+.government-photo.named-photo img,.government-photo img[src*="/gov-"]{object-fit:contain;background:#f4f3ef;max-height:360px}

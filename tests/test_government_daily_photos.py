@@ -45,3 +45,43 @@ class GovernmentDailyPhotosTests(unittest.TestCase):
                 self.assertTrue(card['show_feed_photo'])
                 for field in ('path','source_url','license','credit','sha256','alt'):
                     self.assertEqual(card['government_photo'][field],self.photo[field])
+
+    def test_faces_then_symbols_and_recent_date_rotation(self):
+        def picture(key, **data):
+            return dict(self.photo, sha256=key, path=key+'.jpg', **data)
+        self.registry['government_photos'] = [
+            picture('speaker', subjects=['Jane Example']),
+            picture('health', pattern='healthcare'),
+            picture('justice', pattern='courts'),
+        ]
+        rows = [dict(self.row(str(i), '2026-12-0'+str(6-i)),
+                     headline=title) for i,title in enumerate([
+            'Jane Example announces AI for healthcare',
+            'AI for healthcare and courts',
+            'AI for courts',
+            'Example announces a pilot',
+        ])]
+        cards = self.cards(rows)
+        self.assertEqual([x['government_photo']['sha256'] for x in cards],
+                         ['speaker','health','justice','same-approved-photo'])
+        self.assertTrue(all(x['show_feed_photo'] for x in cards))
+
+    def test_same_image_bytes_cannot_repeat_on_adjacent_days_with_an_alternative(self):
+        self.registry['government_photos'] = [
+            dict(self.photo, sha256='portrait', subjects=['Jane Example']),
+            dict(self.photo, sha256='symbol', pattern='privacy')]
+        rows = [dict(self.row(day,day), summary='Jane Example on privacy.')
+                for day in ('2026-12-06','2026-12-05')]
+        self.assertEqual([x['government_photo']['sha256'] for x in self.cards(rows)],
+                         ['portrait','symbol'])
+
+    def test_long_run_of_same_speaker_rotates_when_all_photos_recent(self):
+        self.registry['government_photos'] = [
+            dict(self.photo, sha256='portrait', subjects=['Jane Example']),
+            dict(self.photo, sha256='symbol', pattern='privacy')]
+        rows = [dict(self.row(str(i), '2026-12-0'+str(i)), summary='Jane Example on privacy.')
+                for i in range(1, 9)]
+        shown = [x['government_photo']['sha256'] for x in self.cards(rows)]
+        self.assertEqual(len(shown), 8)
+        for i in range(6):
+            self.assertEqual(len(set(shown[i:i+3])), 3)
