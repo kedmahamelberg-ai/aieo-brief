@@ -38,6 +38,26 @@ class FocusedPaperReadability(unittest.TestCase):
         self.assertEqual(result['editorial_headline'], edited['editorial_headline'])
         self.assertEqual(result['support'], draft['support'])
 
+    def test_long_readability_uses_existing_notes_and_verifies_original(self):
+        draft, sources = fixture()
+        notes = copy.deepcopy(sources)
+        sources[0]['evidence'] += 'x' * 390000 + 'full source end'
+        public = {k: v for k, v in draft.items() if k != 'support'}
+        rejected = engine.EditorialError(
+            'source_scope_review_failed', 'Scope review failed.', stage='scope_review',
+            failed_checks=['plain_english'], feedback='Use everyday words.')
+        with patch.object(engine, 'compile_evidence', return_value=(notes, [{'segment': 1}])), \
+             patch.object(engine, 'call_json', side_effect=[draft, public, public]) as model, \
+             patch.object(engine, 'review_scope', side_effect=[rejected, {'grounding': {}}]) as review:
+            engine.write_story({}, {}, sources, kind='paper')
+        prompt = model.call_args.args[0]
+        self.assertIn('PAPER SEGMENT NOTES', prompt)
+        self.assertIn(notes[0]['evidence'], prompt)
+        self.assertLess(len(prompt.encode()), 384000)
+        self.assertEqual(review.call_count, 2)
+        for call in review.call_args_list:
+            self.assertEqual(call.args[1][0]['evidence'], sources[0]['evidence'])
+
     def test_a_rejected_reviewed_seed_still_stops_without_a_model_rewrite(self):
         draft, sources = fixture()
         rejected = engine.EditorialError(

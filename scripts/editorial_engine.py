@@ -564,6 +564,9 @@ Aim for 8-14 words in the headline, allowing more if attribution or scope requir
     readable_schema['properties'].pop('support')
     readable_schema['required'].remove('support')
     public_draft={k:draft.get(k) for k in readable_schema['required']}
+    # Reuse the complete segment notes already used for long-paper drafting.
+    # Final scope review still receives the unabridged original below.
+    use_notes = kind=='paper' and trace and len(json.dumps(sources,ensure_ascii=False).encode('utf-8'))>350000
     editing_prompt=('Correct the specific readability rejection in this '+('news' if kind=='news' else 'research')+' draft. '
       'Preserve its factual claims, names, numbers, qualifiers, attribution and study limits. '
       'Change only wording needed for the reported problem. Explain necessary terms in everyday '
@@ -574,8 +577,8 @@ Aim for 8-14 words in the headline, allowing more if attribution or scope requir
         RESEARCH_BUDGET+'For a paper, describe the tested task and mathematical assumptions in ordinary words. '
         'Do not turn a proof into an empirical result or practical deployment. Keep study status and a limitation. Preserve the measured group, both sides of any matching rule, and distinctions between averages and exact quantities. Keep what_happened, why_it_matters and limitation within 110 words combined and within 200 words including body paragraphs.')+
       prior_context+'\nREJECTIONS: '+feedback+'\nDRAFT: '
-      +json.dumps(public_draft,ensure_ascii=False)+'\nORIGINAL SOURCES: '
-      +json.dumps(sources,ensure_ascii=False))
+      +json.dumps(public_draft,ensure_ascii=False)+('\nPAPER SEGMENT NOTES: ' if use_notes else '\nORIGINAL SOURCES: ')
+      +json.dumps(compiled if use_notes else sources,ensure_ascii=False))
     edited=call_json(editing_prompt,readable_schema,deadline=deadline,attempt=attempt,
                      stage='reading_level',paper=kind=='paper')
     if any(k not in edited for k in readable_schema['required']):raise ValueError('The draft has an empty required field.')
