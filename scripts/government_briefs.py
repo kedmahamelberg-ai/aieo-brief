@@ -335,8 +335,8 @@ def assign_photos(items, registry):
         if not illustrated and choices:
             # Keep each date illustrated even when every relevant image was
             # seen recently. Prefer unused imagery to yesterday's photograph.
-            candidates = [(index - last.get(p['sha256'], -100) <= 5, tier,
-                           last.get(p['sha256'], -100), row[0], p)
+            candidates = [(index - last.get(p['sha256'], -100) <= 5,
+                           last.get(p['sha256'], -100), tier, row[0], p)
                           for row in choices for tier in (1, 2, 3) for p in row[tier]]
             *_, item, photo = min(candidates, key=lambda c: c[:3])
             show(item, photo)

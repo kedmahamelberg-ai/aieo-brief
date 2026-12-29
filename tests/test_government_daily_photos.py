@@ -74,3 +74,14 @@ class GovernmentDailyPhotosTests(unittest.TestCase):
                 for day in ('2026-12-06','2026-12-05')]
         self.assertEqual([x['government_photo']['sha256'] for x in self.cards(rows)],
                          ['portrait','symbol'])
+
+    def test_long_run_of_same_speaker_rotates_when_all_photos_recent(self):
+        self.registry['government_photos'] = [
+            dict(self.photo, sha256='portrait', subjects=['Jane Example']),
+            dict(self.photo, sha256='symbol', pattern='privacy')]
+        rows = [dict(self.row(str(i), '2026-12-0'+str(i)), summary='Jane Example on privacy.')
+                for i in range(1, 9)]
+        shown = [x['government_photo']['sha256'] for x in self.cards(rows)]
+        self.assertEqual(len(shown), 8)
+        for i in range(6):
+            self.assertEqual(len(set(shown[i:i+3])), 3)
