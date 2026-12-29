@@ -35,12 +35,14 @@ concurrency:
 jobs:
   build:
     if: >-
-      github.event_name != 'workflow_run' ||
+      (github.event_name != 'push' || inputs.saved_news_only == true ||
+       !contains(github.event.head_commit.message, '[local-seed-review]')) &&
+      (github.event_name != 'workflow_run' ||
       (github.event.workflow_run.head_branch == 'main' &&
        github.event.workflow_run.conclusion != 'skipped' &&
        !(github.event.workflow_run.name == 'Refresh Brief Research' &&
          github.event.workflow_run.event == 'push' &&
-         contains(github.event.workflow_run.head_commit.message, '[no-cost-build]')))
+         contains(github.event.workflow_run.head_commit.message, '[no-cost-build]'))))
     runs-on: ubuntu-latest
     timeout-minutes: 35
     outputs:
