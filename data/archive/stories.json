@@ -80724,7 +80724,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-604a555c-9153-5a3c-8e09-942c79aba500/index.html"
       ],
@@ -81101,22 +81101,20 @@
       "country_code": "CN",
       "url": "https://english.www.gov.cn/news/202611/15/content_WS6af97326c6d00ca5f9a0e486.html",
       "date": "2026-11-15",
-      "headline": "Xi Calls for Asia-Pacific Cooperation on Artificial Intelligence",
-      "page_headline": "China — Xi Calls for Asia-Pacific Cooperation on Artificial Intelligence",
-      "summary": "An article compiling Xi Jinping’s remarks from October 2013 to November 2025 says China stands ready to work with other parties on practical Asia-Pacific cooperation, including artificial intelligence; it does not specify a particular AI measure.",
+      "headline": "Government announcement removed from this feed",
+      "page_headline": "Government announcement removed from this feed",
+      "summary": "",
       "ai_announcement_evidence_quote": "advance practical cooperation in areas that include the Free Trade Area of the Asia-Pacific, connectivity, the digital economy and artificial intelligence.",
       "body_paragraphs": [],
       "input_fingerprint": "4c47a3d168dad70baf5a684106642bb682ac9cb540eadf357519a38e002b9f34",
-      "page_description": "An article compiling Xi Jinping’s remarks from October 2013 to November 2025 says China stands ready to work with other parties on practical Asia-Pacific cooperation, including artificial intelligence; it does not specify a particular AI measure.",
-      "announcement_paragraphs": [
-        "An article compiling Xi Jinping’s remarks from October 2013 to November 2025 says China stands ready to work with other parties on practical Asia-Pacific cooperation, including artificial intelligence; it does not specify a particular AI measure."
-      ],
+      "page_description": "This announcement is not included in the current Governments say feed. The official source remains available.",
+      "announcement_paragraphs": [],
       "key": "event:45dd3a27-fdf8-51ef-88f1-c62fc0be3499",
       "kind": "news",
       "section": "governments",
       "slug": "xi-calls-asia-pacific-cooperation-artificial-intelligence",
       "path": "story/xi-calls-asia-pacific-cooperation-artificial-intelligence/index.html",
-      "deck": "An article compiling Xi Jinping’s remarks from October 2013 to November 2025 says China stands ready to work with other parties on practical Asia-Pacific cooperation, including artificial intelligence; it does not specify a particular AI measure.",
+      "deck": "This announcement is not included in the current Governments say feed. The official source remains available.",
       "publisher": "Government of China",
       "source_count": 1,
       "sources": [
@@ -81132,40 +81130,31 @@
       "markets": [],
       "market_label": "China",
       "topic": "policy",
-      "topic_label": "Government & AI",
+      "topic_label": "Government announcement",
       "human_direction": "none",
       "ai_direction": "none",
       "human_label": "Context",
       "ai_label": "Context",
       "for_humans": "",
       "for_ai": "",
-      "has_editorial": true,
+      "has_editorial": false,
       "evidence_complete": false,
-      "summary_basis": "Monitor government narrative · source-checked AI announcement",
-      "reading_minutes": 1,
+      "summary_basis": "Archived government announcement",
+      "reading_minutes": 0,
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": {
-        "subjects": [
-          "Xi Jinping"
-        ],
-        "path": "assets/spotlight/xi.jpg",
-        "width": 166,
-        "height": 227,
-        "alt": "Xi Jinping at the G20 summit in Bali.",
-        "caption": "Archive photograph · Xi Jinping in Bali, November 2022.",
-        "credit": "The White House",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_2022_G20_Bali_Summit_%28cropped%29.jpg",
-        "license": "Public domain",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "sha256": "274bda4e511844bb099c2682a620787a5c9182d2fcf1cddf963a24f09ed46b7f"
-      },
+      "government_photo": null,
       "show_feed_photo": true,
       "legacy_paths": [
         "story/government-45dd3a27-fdf8-51ef-88f1-c62fc0be3499/index.html"
       ],
-      "url_slug_version": 1
+      "url_slug_version": 1,
+      "ticker_message": "",
+      "withdrawn": true,
+      "what_happened": "",
+      "why_it_matters": "",
+      "limitation": ""
     },
     {
       "alt": "Portrait of Juan Maria Osorio",
@@ -85677,7 +85666,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-914544ab-2b15-533d-818e-40414969d822/index.html"
       ],
