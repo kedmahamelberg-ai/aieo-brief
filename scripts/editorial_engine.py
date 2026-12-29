@@ -265,9 +265,17 @@ def source_numeric_aliases(text):
 
 def deadline_check(deadline):
  if deadline and time.monotonic()>deadline-25:raise TimeoutError('Editorial runtime budget reached; resume on the next run.')
+def request_timeout(stage,deadline):
+ # Local CPU review cites every field. Keep the existing batch deadline
+ # and leave all hosted, drafting and ordinary review timeouts alone.
+ local_review=(stage=='scope_review' and os.environ.get('BRIEF_LOCAL_SEEDS_ONLY')=='1'
+               and not ai_runtime.uses_openai())
+ cap=1200 if local_review else 480
+ return min(cap,max(20,deadline-time.monotonic()-10)) if deadline else cap
+
 def call_json(prompt,schema=SCHEMA,deadline=None,attempt=0,stage='draft',paper=False):
  deadline_check(deadline)
- timeout=min(480,max(20,(deadline-time.monotonic()-10))) if deadline else 480
+ timeout=request_timeout(stage,deadline)
  max_tokens={'evidence_reading':1200,'scope_review':6500}.get(stage,1800)
  if ai_runtime.uses_openai():
   # An all-fields review needs both reasoning and a cited verdict for every
