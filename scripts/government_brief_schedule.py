@@ -51,16 +51,22 @@ def feed_has_changes(state, snapshot):
     return bool((set(records) | set(checked)) - seen)
 
 
-def read_live_feed():
+def read_live_feed(*, previous_etag=None):
     request = Request(FEED, headers={"Cache-Control": "no-cache", "User-Agent": "AIEO-Brief-daily-government-sync/1.0"})
+    if previous_etag:
+        request.add_header("If-None-Match", previous_etag)
     # A transient CDN/server outage must not abort the daily check on its first GET.
     # Retry only reads, with a fixed bound; persistent failures remain visible.
     for attempt in range(3):
         try:
             with urlopen(request, timeout=45) as response:
+                etag = response.headers.get("ETag") if hasattr(response, "headers") else None
                 payload = response.read(MAX_SNAPSHOT_BYTES + 1)
             break
         except HTTPError as error:
+            if previous_etag and error.code == 304:
+                error.close()
+                return None
             if error.code not in (429, 500, 502, 503, 504) or attempt == 2:
                 raise
         except (URLError, TimeoutError):
@@ -69,7 +75,10 @@ def read_live_feed():
         sleep(2 ** (attempt + 1))
     if len(payload) > MAX_SNAPSHOT_BYTES:
         raise ValueError(f"Monitor government snapshot exceeds {MAX_SNAPSHOT_BYTES} bytes")
-    return json.loads(payload)
+    snapshot = json.loads(payload)
+    if isinstance(snapshot, dict) and isinstance(etag, str) and etag:
+        snapshot["_response_etag"] = etag
+    return snapshot
 
 
 def changed_live_feed(state, now=None):
@@ -89,6 +98,14 @@ def changed_live_feed(state, now=None):
             print('Monitor still shows the previous collection. Rechecking once in 45 seconds.')
             sleep(45)
             return feed_has_changes(state, read_live_feed())
+    # A correction can deploy while the checkpoint wake-up reads the old
+    # feed. Revalidate once before skipping the import. Keep parity checks
+    # independent and avoid downloading another unchanged snapshot.
+    tag = snapshot.get('_response_etag')
+    if tag and os.environ.get('GITHUB_EVENT_NAME') == 'workflow_run':
+        sleep(12)
+        latest = read_live_feed(previous_etag=tag)
+        return latest is not None and feed_has_changes(state, latest)
     return False
 
 def is_due(state, now):
