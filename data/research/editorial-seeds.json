@@ -961,5 +961,121 @@
     "supersedes_rejected_fingerprint": "7c7d0e8c4ee528bc0c305c4563f441fe71eb1cd7ebe6e50173f2a92420a53fab",
     "verified_arxiv_id": "2612.31361v1",
     "original_headline": "CaRP: Confidence and Reliability in Parsing"
+  },
+  "paper:94be54db7d59f141a74fc3b8": {
+    "metadata_sha256": "4d1ac04ed5e4b04a748e27a37c1307b8977a4a058a5458bfcac973c2fed11bc3",
+    "paper_text_sha256": "302f570ad7344d538c2337eb5269fcb77f3b1f04bb9172b98a21315ae2350ae0",
+    "support_catalog_sha256": "e488f7a86894acb3cbe04229e3d0e239694a1b0d13d9c0a128f6868f33695f74",
+    "verified_arxiv_id": "2612.45385v1",
+    "original_headline": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+    "supersedes_rejected_fingerprint": "67fbde6da834c656146925c94e709467e7ce33b3617f016d9086ace1de4d54ee",
+    "draft": {
+      "editorial_headline": "A larger memory bank improved answers about fictional people in a test",
+      "editorial_deck": "Researchers stored more information in the computer’s main memory while keeping the same number of adjustable settings on the graphics chip.",
+      "what_happened": "In a test on invented biographies, researchers expanded a language model’s lookup table by a factor of 32. Its accuracy on questions about the biographies rose from 26.65% to 88.76%.",
+      "why_it_matters": "The model could learn more facts without needing more adjustable settings on the graphics chip.",
+      "body_paragraphs": [
+        "The model read every biography during training. It also saw practice questions and answers for half the people.",
+        "Researchers tested it on the other half. The model had to recall facts about those people without having trained on their question and answer pairs."
+      ],
+      "limitation": "The preprint leaves open how well this approach works with much larger models.",
+      "for_humans": "",
+      "for_ai": "",
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote_id": 4
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 4
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote_id": 4
+        }
+      ]
+    }
+  },
+  "paper:89262222776968ea30bf2eca": {
+    "metadata_sha256": "4f85d9a32c2bdac2f786e75f8715dced1adc2138e9f622a3e2a173dc16d1a428",
+    "paper_text_sha256": "7286b042d77ca287df43b26efb784aebc7f9c8992d43a3588327dfc4d0854007",
+    "support_catalog_sha256": "37049f3844b1098c1ec854c7cead6b5f594cf755f1edfad3ef0836058b1d12a9",
+    "verified_arxiv_id": "2612.45380v1",
+    "original_headline": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+    "supersedes_rejected_fingerprint": "89346c0e6b3642c6ec0f83e3b358b9089be4b0bf6787b0a7207c2bc131f0a7e4",
+    "draft": {
+      "editorial_headline": "Extra training improved answer formatting more than accuracy in three English tests",
+      "editorial_deck": "In three English tests, software could read more final answers, including many wrong ones.",
+      "what_happened": "Researchers compared 40,500 pairs of responses before and after extra training on worked examples. At the original response limits, the share passing format checks rose by 38.37 percentage points. Accuracy rose by 7.84 points.",
+      "why_it_matters": "A higher score can partly reflect how easily the software finds an answer. The researchers recommend reporting format and accuracy separately.",
+      "body_paragraphs": [
+        "The test software looked for a clearly marked final answer. A response could meet that rule even when the answer was wrong.",
+        "Of the 16,000 responses that newly passed the format check, 9,900 were wrong. Most of those answers had also been wrong before training."
+      ],
+      "limitation": "The preprint’s main comparison reused 300 questions across 15 model versions. The pairs were not independent observations.",
+      "for_humans": "",
+      "for_ai": "",
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote_id": 4
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 4
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote_id": 8
+        }
+      ]
+    }
+  },
+  "paper:6e6cda5f26f6eaefb3d26822": {
+    "metadata_sha256": "6dd81f7c1d93826719626f6b2e4fe108fa230e2adcca71670251e5e1694a1500",
+    "paper_text_sha256": "51605920c67e60fdc9fa94be9d9bb68dd7053d54e18a7b31af8924b0345afa7e",
+    "support_catalog_sha256": "413e817dd726ac4f2b98ca9ef2b8ae4229096da7bd23cae71bff152dc9aaa298",
+    "verified_arxiv_id": "2612.45376v1",
+    "original_headline": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+    "draft": {
+      "editorial_headline": "With a clue, a researcher detected 194 of 200 altered training logs",
+      "editorial_deck": "A test compared two saved copies of a language model to check whether the training record matched what the model learned.",
+      "what_happened": "In one experiment, the researcher changed training records to mark successful responses containing a chosen word as failures. Given the word to check, the test flagged 194 of 200 altered records.",
+      "why_it_matters": "A mismatch can challenge a training record. A match cannot establish that the record is accurate.",
+      "body_paragraphs": [
+        "The researcher compared the model’s internal settings before and after training. The test looked for changes that conflicted with the recorded treatment of the chosen word.",
+        "When the researcher checked 3,324 words against the true record, the test raised 10 false alarms."
+      ],
+      "limitation": "The preprint’s main test used the true record to set up the check. An outside reviewer may lack that record.",
+      "for_humans": "",
+      "for_ai": "",
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote_id": 8
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 8
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote_id": 11
+        }
+      ]
+    }
   }
 }
