@@ -23,3 +23,13 @@ class LocalSeedReview(unittest.TestCase):
         with patch.dict(os.environ, BRIEF_LOCAL_SEEDS_ONLY='1', AIEO_AI_PROVIDER='openai'), patch('ai_runtime.uses_openai', return_value=True):
             with self.assertRaises(ValueError):
                 seed_review_allowed(seed, event)
+
+    def test_batch_filter_scoped_to_model_and_candidate_steps(self):
+        workflow = (ROOT / '.github/workflows/generate-brief-editorial.yml').read_text()
+        self.assertNotIn('BRIEF_LOCAL_SEEDS_ONLY:', workflow.split('    steps:', 1)[0])
+        restricted = [s for s in workflow.split('      - ') if 'BRIEF_LOCAL_SEEDS_ONLY:' in s]
+        self.assertEqual(len(restricted), 3)
+        for step in restricted:
+            self.assertTrue('generate_editorial_stories.py' in step or 'local-editorial-model' in step)
+            self.assertNotIn('unittest', step)
+

@@ -63,7 +63,6 @@ jobs:
       BRIEF_EDITORIAL_MODEL_REVISION: ggml-org/Qwen3-4B-GGUF@2f3b082b1356a6123f7ed71e65aea340da25d53c
       BRIEF_LOCAL_LLM_URL: http://127.0.0.1:8080
       OPENAI_API_KEY: ${{ inputs.local_seed_review != true && secrets.OPENAI_API_KEY || '' }}
-      BRIEF_LOCAL_SEEDS_ONLY: ${{ inputs.local_seed_review == true && '1' || '0' }}
       OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
       RESEARCH_CONTACT_EMAIL: research@hamelberg-ai.com
       AIEO_AI_PROVIDER: ${{ inputs.local_seed_review == true && 'local' || vars.AIEO_AI_PROVIDER || 'openai' }}
@@ -89,6 +88,7 @@ jobs:
         run: |
           python -m compileall -q scripts
           AIEO_AI_PROVIDER=local python -m unittest discover -s tests -p 'test_editorial_recovery.py' -v
+          AIEO_AI_PROVIDER=local python -m unittest discover -s tests -p 'test_local_seed_review.py' -v
           AIEO_AI_PROVIDER=local python -m unittest discover -s tests -p 'test_claim_grounding.py' -v
       - name: Resolve the scheduled AI model
         run: python scripts/ai_runtime.py --export
@@ -97,6 +97,7 @@ jobs:
         if: inputs.research_only != true
         continue-on-error: true
         env:
+          BRIEF_LOCAL_SEEDS_ONLY: ${{ inputs.local_seed_review == true && '1' || '0' }}
           NEWS_EVENT_IDS: ${{ inputs.news_event_ids || '' }}
         run: python scripts/generate_editorial_stories.py --dry-run --event-ids "$NEWS_EVENT_IDS"
       - name: Check research published in the last seven days
@@ -118,6 +119,8 @@ jobs:
       - name: Start the local model only when there is new evidence
         id: model
         if: inputs.dry_run != true && env.AIEO_AI_PROVIDER == 'local' && (steps.news.outputs.needs_model == 'true' || steps.research.outputs.needs_model == 'true')
+        env:
+          BRIEF_LOCAL_SEEDS_ONLY: ${{ inputs.local_seed_review == true && '1' || '0' }}
         uses: ./.github/actions/local-editorial-model
       - name: Write and save news one story at a time
         id: write_news
@@ -126,6 +129,7 @@ jobs:
         env:
           NEWS_MINUTES: ${{ inputs.news_minutes || '105' }}
           NEWS_LIMIT: ${{ inputs.news_limit || '0' }}
+          BRIEF_LOCAL_SEEDS_ONLY: ${{ inputs.local_seed_review == true && '1' || '0' }}
           NEWS_EVENT_IDS: ${{ inputs.news_event_ids || '' }}
           NEWS_STRICT: ${{ github.event_name == 'workflow_dispatch' && inputs.news_only || false }}
         run: |
@@ -183,4 +187,5 @@ jobs:
         run: |
           echo '::error::A source check or draft generation failed. Check the earlier failed step and the draft rejection reasons in the run summary. Saved valid summaries and original source links are preserved.'
           exit 1
+
 
