@@ -12,6 +12,8 @@ class NewsScope(unittest.TestCase):
     def test_reviewed_evidence_and_scope(self):
         seeds = json.loads((ROOT / 'data/editorial/news-seeds.json').read_text())['seeds']
         hashes = {
+            "982cdb0b-e943-4b6e-9027-4bc094ea9515": "1efe681e2bedc27b843c4f8e615ca6a0c9ffeb2bea7b672df98e36ddc1b00c58",
+            "c4a40bb6-bedd-417d-b6db-6556d7dab780": "3da13ad3f0df01df30915995b0ba7c95da8e58dda4f5e808d52cb1f4f02267bc",
             "03914b49-2b1f-403d-802a-91e1228a6a45": "85060f9b455015470e3998c9dbda86653fd4d1db37805cf6e3302106386fd6ed",
             "350ef3c5-ea0e-40d7-b1ef-a02ee3a058d4": "d100175a62b65b4a71f8bfe163d1f9dbc53394f6877320dfe387e9c87b90520f",
             "c57c5f2f-52b0-4fed-ac81-b44d544efdc0": "39a23e5530e11aad9be28e59f1b35268c483f797c9d6d769ba018a182cdf6104",
