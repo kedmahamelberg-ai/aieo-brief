@@ -16,19 +16,5 @@
     "last_attempt": "2026-12-29T11:54:50.471529+00:00",
     "last_code": "source_scope_review_failed",
     "stage": "generation"
-  },
-  "dd67dd725a7fae99738313ec87bce5076230c1a9a30ad441f0ad098215e47857": {
-    "attempts": 1,
-    "last_attempt": "2026-12-29T14:59:51.701191+00:00",
-    "last_code": "model_timeout",
-    "stage": "generation",
-    "local_seed_event": "982cdb0b-e943-4b6e-9027-4bc094ea9515"
-  },
-  "d869372c12795c5b3052d1f255539c4d2d495f852d9f8b317837d514f22aa0c4": {
-    "attempts": 1,
-    "last_attempt": "2026-12-29T15:07:52.313160+00:00",
-    "last_code": "model_timeout",
-    "stage": "generation",
-    "local_seed_event": "c4a40bb6-bedd-417d-b6db-6556d7dab780"
   }
 }
