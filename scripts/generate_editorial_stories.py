@@ -91,6 +91,17 @@ def reviewed_article_only(sources,seed):
     return [{**source,'evidence':cleaned,'quality':quality}]
 
 
+def seed_review_allowed(seed, event):
+    """Do not send local-only drafts to a metered provider or run unrelated work."""
+    local_batch = os.environ.get('BRIEF_LOCAL_SEEDS_ONLY') == '1'
+    restricted = seed.get('local_review_only') is True
+    if local_batch and ai_runtime.uses_openai():
+        raise ValueError('Local seed review requires the local provider.')
+    if restricted:
+        return local_batch and isinstance(event.get('draft_seed'), dict)
+    return not local_batch
+
+
 def candidates(release,sym,maps,force=False):
     stories,readiness,evidence,versions=maps;axis={r['event_id']:r for r in sym['evidence']};selected=[]
     approved=corrections(ROOT)
@@ -159,6 +170,8 @@ def candidates(release,sym,maps,force=False):
             sources=reviewed_article_only(sources,seed)
         if seed and [s.get('quality',{}).get('body_sha256') for s in sources]==seed.get('evidence_sha256'):
             event={**event,'draft_seed':seed['draft']}
+        if not seed_review_allowed(seed, event):
+            continue
         fp=fingerprint(event,relation['axes'],sources)
         reusable=not force and same_input(latest,fp) and latest.get('publication_status') in ('published','preview')
         if reusable and latest['evidence_basis_summary'].get('source_release_sha256')==release['content_sha256']:
@@ -309,6 +322,8 @@ def main():
         except Exception as e:
             diagnostic=failure_diagnostic(e,stage)
             counts['failed']+=1;state[item['fp']]={'attempts':state.get(item['fp'],{}).get('attempts',0)+1,'last_attempt':datetime.now(timezone.utc).isoformat(),'last_code':diagnostic['code'],'stage':stage}
+            if os.environ.get('BRIEF_LOCAL_SEEDS_ONLY') == '1':
+                state[item['fp']]['local_seed_event']=item['eid']
             if item.get('feedback_retry') and diagnostic['code'] in SOURCE_REJECTIONS:
                 state[item['fp']]['feedback_retry_attempted']=True
             if stage=='generation':
@@ -319,7 +334,11 @@ def main():
             print(f'Kept source link for {item["eid"]}; draft withheld: '+json.dumps(diagnostic,sort_keys=True),flush=True)
     path=ROOT/'data/editorial';path.mkdir(parents=True,exist_ok=True)
     # Keep bounded retry metadata only; no bodies, quotes or private errors enter Git.
-    state={k:v for k,v in state.items() if k in active_fingerprints}
+    # A local-only pass cannot retire other inputs. Keep its rejections while
+    # their events remain in the active release, including ordinary refreshes.
+    if os.environ.get('BRIEF_LOCAL_SEEDS_ONLY') != '1':
+        state={k:v for k,v in state.items() if k in active_fingerprints
+               or v.get('local_seed_event') in ids}
     (path/'retry-state.json').write_text(json.dumps(state,indent=2)+'\n')
     failure_counts=dict(Counter(x['code'] for x in failures))
     (path/'status.json').write_text(json.dumps({'release_id':release['release_id'],'engine_version':ENGINE_VERSION,'counts':counts,'failure_counts':failure_counts,'failed_items':failures,'updated_at':datetime.now(timezone.utc).isoformat()},indent=2)+'\n')

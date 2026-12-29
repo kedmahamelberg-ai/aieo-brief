@@ -30,9 +30,11 @@ runs:
             -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF
           cmake --build .llama.cpp/build -j 2 --target llama-server
         fi
+        context=12288
+        if [[ "${BRIEF_LOCAL_SEEDS_ONLY:-0}" == 1 ]]; then context=32768; fi
         nohup .llama.cpp/build/bin/llama-server -m "$model" \
           --alias aieo-editorial --host 127.0.0.1 --port 8080 \
-          --ctx-size 12288 --threads 2 --parallel 1 > llama-server.log 2>&1 &
+          --ctx-size "$context" --threads 2 --parallel 1 > llama-server.log 2>&1 &
         echo $! > llama-server.pid
         for attempt in $(seq 1 90); do
           if curl --silent --fail http://127.0.0.1:8080/health >/dev/null; then exit 0; fi

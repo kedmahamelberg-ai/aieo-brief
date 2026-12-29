@@ -5165,15 +5165,15 @@
       },
       "draft": {
         "editorial_headline": "UN rights chief calls for AI safeguards shaped by children",
-        "editorial_deck": "More than 1,000 children in 49 countries told the UN and its partners what they thought about AI.",
+        "editorial_deck": "Children in 49 countries shared their concerns about fake images, personal data and the effects of AI on their lives.",
         "what_happened": "The United Nations human rights chief called for stronger laws to protect children from harm linked to artificial intelligence (AI). He urged governments to involve children, parents and teachers in making the rules.",
-        "why_it_matters": "Children wanted adults to hear their views before making decisions about their future. Many worried about fake images and misuse of personal data.",
+        "why_it_matters": "His office and its partners asked more than 1,000 children in 49 countries what they thought about AI. Children wanted a say while adults were still making decisions about their future.",
         "body_paragraphs": [
-          "The children also raised concerns about how AI might affect their creativity, mental health and relationships.",
-          "The rights chief called for tests before companies release new technology. He said companies should check how their products might affect human rights and open those checks to independent scrutiny."
+          "Many children worried about people using AI to make fake images or misuse their personal data. They also raised questions about creativity, mental health and relationships.",
+          "The rights chief called for testing before companies release new technology. He also urged companies to let independent experts check the risks openly."
         ],
-        "for_humans": "Children said they worried about people using AI to create fake images and misuse their personal data.",
-        "for_ai": "The UN rights chief called for independent checks on the risks of AI products.",
+        "for_humans": "AI could help more children get an education, but children also voiced fears about misuse of their personal data.",
+        "for_ai": "The rights chief urged developers to test systems before release and let independent experts check the risks.",
         "claim_status": "reporting",
         "limitation": "",
         "support": [
@@ -5190,7 +5190,7 @@
           {
             "field": "why_it_matters",
             "source_number": 1,
-            "quote": "儿童希望在成年人就其未来作出决定之前拥有发言权"
+            "quote": "征询了49个国家1000多名儿童对人工智能的看法"
           }
         ]
       },
@@ -5232,7 +5232,8 @@
             "quote": "界定问题、提出选项、确定决策变量本身就在很大程度上塑造结果"
           }
         ]
-      }
+      },
+      "local_review_only": true
     },
     "c4a40bb6-bedd-417d-b6db-6556d7dab780": {
       "evidence_sha256": [
@@ -5268,7 +5269,8 @@
             "quote": "如果它超出预算，或者在用户撤销授权后仍然执行交易，应该由谁承担责任"
           }
         ]
-      }
+      },
+      "local_review_only": true
     }
   }
 }
