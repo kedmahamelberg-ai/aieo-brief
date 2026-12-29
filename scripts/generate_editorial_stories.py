@@ -233,6 +233,29 @@ def valid_uuid(v):
     try:return str(uuid.UUID(str(v)))
     except (ValueError,TypeError):return None
 
+def verified_copy_fingerprint(item, proof):
+    """Retain the exact complete reading when the upstream export catches up."""
+    sources = item['sources']
+    if len(sources) != 1 or sources[0].get('evidence_basis') != 'verified_copy':
+        return None
+    source = sources[0]
+    event, row = item['event'], item['source_relationship']
+    published = event.get('sources') or []
+    if len(published) != 1 or published[0].get('url') != source.get('source_url'):
+        return None
+    key = published[0].get('article_id')
+    old = row.get('evidence_basis_summary') or {}
+    quality = source.get('quality') or {}
+    sha = hashlib.sha256(source['evidence'].encode()).hexdigest()
+    if (not key or set(old.get('source_fingerprints') or {}) != {key}
+            or set(old.get('source_quality') or {}) != {key}
+            or quality.get('usable_complete_body') is not True
+            or quality.get('body_sha256') != sha or proof.get('source_sha256') != [sha]):
+        return None
+    updated = dict(old, source_fingerprints={key: sha}, source_quality={key: quality})
+    return editorial_content_fingerprint(event, dict(row, evidence_basis_summary=updated))
+
+
 def persist(client,item,release,draft,proof):
     if not item.get('reuse'):
         grounding=(proof.get('scope_review') or {}).get('grounding') or {}
@@ -252,6 +275,9 @@ def persist(client,item,release,draft,proof):
         story=rows[0]
     basis={'prompt_version':PROMPT_VERSION,'source_release_sha256':release['content_sha256'],'release_id':release['release_id'],'axes_sha256':digest(relation['axes']),'axes':relation['axes'],'input_fingerprint':item['fp'],'editorial_source_fingerprint':editorial_source_fingerprint(item['event'],item['source_relationship']),'editorial_content_fingerprint':editorial_content_fingerprint(item['event'],item['source_relationship']),'full_source_count':len(item['sources']),'model':MODEL,'claim_status':draft.get('claim_status','reporting'),'limitation':draft.get('limitation',''),'validation':'source_support_and_original_wording'}
     if not item['reuse']:
+        recovered = verified_copy_fingerprint(item, proof)
+        if recovered:
+            basis['verified_copy_fingerprint'] = recovered
         basis['grounding_version']=claim_grounding.VERSION
         basis['access_recovery_validated']=bool(item['sources']) and all(
             source.get('quality',{}).get('usable_complete_body') is True for source in item['sources'])
