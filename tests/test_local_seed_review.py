@@ -10,6 +10,21 @@ from generate_editorial_stories import seed_review_allowed
 
 
 class LocalSeedReview(unittest.TestCase):
+    def test_cpu_verification_budget(self):
+        import editorial_engine as engine
+        from generate_editorial_stories import local_timeout_hold
+        with patch.dict(os.environ, BRIEF_LOCAL_SEEDS_ONLY='1'), patch.object(engine.time, 'monotonic', return_value=100):
+            with patch.object(engine.ai_runtime, 'uses_openai', return_value=False):
+                self.assertEqual(engine.request_timeout('scope_review', None), 1200)
+                self.assertEqual(engine.request_timeout('scope_review', 200), 90)
+                self.assertEqual(engine.request_timeout('draft', None), 480)
+            with patch.object(engine.ai_runtime, 'uses_openai', return_value=True):
+                self.assertEqual(engine.request_timeout('scope_review', None), 480)
+        retry = dict(local_seed_event='id', last_code='model_timeout')
+        self.assertFalse(local_timeout_hold(retry))
+        retry['local_review_budget_seconds'] = 1200
+        self.assertTrue(local_timeout_hold(retry))
+
     def test_isolate_verified_seeds(self):
         seed = dict(local_review_only=True)
         event = dict(draft_seed={'editorial_headline': 'Test'})

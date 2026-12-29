@@ -91,6 +91,10 @@ def reviewed_article_only(sources,seed):
     return [{**source,'evidence':cleaned,'quality':quality}]
 
 
+def local_timeout_hold(retry):
+    return bool(retry.get('local_seed_event') and retry.get('last_code')=='model_timeout'
+                and retry.get('local_review_budget_seconds')==1200)
+
 def seed_review_allowed(seed, event):
     """Do not send local-only drafts to a metered provider or run unrelated work."""
     local_batch = os.environ.get('BRIEF_LOCAL_SEEDS_ONLY') == '1'
@@ -179,7 +183,7 @@ def candidates(release,sym,maps,force=False):
         key='needs_rebind' if reusable else 'needs_model';counts[key]+=1
         if not story:counts['new_registry']+=1
         retry=state.get(fp,{})
-        blocked=(not force and retry.get('stage')=='generation' and retry.get('last_code') in SOURCE_REJECTIONS)
+        blocked=(not force and retry.get('stage')=='generation' and (retry.get('last_code') in SOURCE_REJECTIONS or local_timeout_hold(retry)))
         if blocked:counts['blocked_rejections']+=1
         selected.append({'event':event,'eid':eid,'relation':relation,'source_relationship':axis[eid],'sources':sources,'fp':fp,'latest':latest,'public_current':public_current,'story':story,'reuse':reusable,'blocked':blocked})
     # Fill missing public stories before revising stories that already have a
@@ -350,6 +354,8 @@ def main():
             counts['failed']+=1;state[item['fp']]={'attempts':state.get(item['fp'],{}).get('attempts',0)+1,'last_attempt':datetime.now(timezone.utc).isoformat(),'last_code':diagnostic['code'],'stage':stage}
             if os.environ.get('BRIEF_LOCAL_SEEDS_ONLY') == '1':
                 state[item['fp']]['local_seed_event']=item['eid']
+                if diagnostic['code']=='model_timeout':
+                    state[item['fp']]['local_review_budget_seconds']=1200
             if item.get('feedback_retry') and diagnostic['code'] in SOURCE_REJECTIONS:
                 state[item['fp']]['feedback_retry_attempted']=True
             if stage=='generation':
