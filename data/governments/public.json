@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-30T05:41:11+00:00",
-  "last_checked_at": "2026-12-30T05:53:18.342788+00:00",
+  "monitor_as_of": "2026-12-30T08:00:00+00:00",
+  "last_checked_at": "2026-12-30T08:23:22.619034+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7297,6 +7297,32 @@
       "ai_announcement_evidence_quote": "Providing customer service exclusively through answering machines or artificial intelligence is prohibited.",
       "body_paragraphs": [],
       "input_fingerprint": "9aabf7c51bd161a50334a405c0d242b241935a4758c49b16e3a2bfe1aafc6273"
+    },
+    "7f94d1bcbcab1d4825ae": {
+      "id": "7f94d1bcbcab1d4825ae",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/elimizde-biryngay-medicinalyk-zhuye-engiziledi-darigerlerge-pacienttin-tolyk-medicinalyk-tarihymen-tanysuga-mumkindik-beredi-32273",
+      "date": "2026-12-29",
+      "headline": "Kazakhstan reports AI tools in medicine and plans wider use in clinical decisions",
+      "page_headline": "Kazakhstan reports AI tools in medicine and plans wider use in clinical decisions",
+      "summary": "Kazakhstan’s health minister reported that the AI-based AI Expert reduced medicine-registration examination time sevenfold and that domestic AI systems are used by more than 1,000 medical organizations. The ministry plans AI use in 80% of clinical decisions by 2028.",
+      "ai_announcement_evidence_quote": "The use of the AI-based ‘AI Expert’ solution reduced the examination period sevenfold.",
+      "body_paragraphs": [],
+      "input_fingerprint": "3993ccfbd46281b12d99d7f77e36882d205d4a074ef65afc4c68a9c2e1eab6a0"
+    },
+    "ef70f090bce8577a7760": {
+      "id": "ef70f090bce8577a7760",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-new-appointees-to-build-canada-homes-board-of-directors.html",
+      "date": "2026-12-29",
+      "headline": "Build Canada Homes board appointee co-founded AI platform for homebuilding",
+      "page_headline": "Build Canada Homes board appointee co-founded AI platform for homebuilding",
+      "summary": "Housing, Infrastructure and Communities Canada’s backgrounder says new Build Canada Homes board director Adil Kodian co-founded BuildBase, an AI-driven platform for the homebuilding industry.",
+      "ai_announcement_evidence_quote": "Adil is also co-founder of BuildBase, a Canadian-built, AI-driven technology platform for the homebuilding industry.",
+      "body_paragraphs": [],
+      "input_fingerprint": "34d789cf99081ed8ba88ea1a8c87b1b95f8f0272717bf6ad072b6beaf2d06a56"
     }
   },
   "checked": {
@@ -7855,7 +7881,9 @@
     "abbca20e0b97ff6212fa": "8185ad4d921a9b793a5ee1336bb4230c8bb5467029c1dd082ea076a216f0c8af",
     "217cdea17d75cdf80efa": "e761f2559d6aad2e07cc36bde9632a2ea5b6fdfa917062f253ecc09865032007",
     "a2abe7e6aa0911588497": "fb819775a0e729352cb23e6eaea8de46da85ad9351d9c2823d4a09cf52f5e94b",
-    "c35f409d0838475294ca": "9aabf7c51bd161a50334a405c0d242b241935a4758c49b16e3a2bfe1aafc6273"
+    "c35f409d0838475294ca": "9aabf7c51bd161a50334a405c0d242b241935a4758c49b16e3a2bfe1aafc6273",
+    "7f94d1bcbcab1d4825ae": "3993ccfbd46281b12d99d7f77e36882d205d4a074ef65afc4c68a9c2e1eab6a0",
+    "ef70f090bce8577a7760": "34d789cf99081ed8ba88ea1a8c87b1b95f8f0272717bf6ad072b6beaf2d06a56"
   },
   "retry": {},
   "pending": 0,
