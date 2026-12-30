@@ -366,6 +366,76 @@
       ]
     },
     {
+      "id": "fd7e5dd97f652c1f948d",
+      "country": "Sweden",
+      "country_code": "SE",
+      "url": "https://www.regeringen.se/pressmeddelanden/2026/12/vid-arsskiftet-bildas-digitaliseringsmyndigheten/",
+      "date": "2026-12-30",
+      "headline": "Sweden’s planned Digitalisation Agency will play a decisive role in digitalisation and AI",
+      "page_headline": "Sweden’s planned Digitalisation Agency will play a decisive role in digitalisation and AI",
+      "summary": "Minister for Enterprise Elisabeth Thand Ringqvist says the agency, formed by merging PTS and Digg in 2027, will play a decisive role for Sweden in digitalisation and AI.",
+      "ai_announcement_evidence_quote": "“The Digitalisation Agency will play a decisive role for Sweden in digitalisation and AI.",
+      "body_paragraphs": [],
+      "input_fingerprint": "1dd72ef269a999f3c3725b5569d815afd24326cc907c576962ded96b177663db",
+      "page_description": "Minister for Enterprise Elisabeth Thand Ringqvist says the agency, formed by merging PTS and Digg in 2027, will play a decisive role for Sweden in digitalisation and AI.",
+      "announcement_paragraphs": [
+        "Minister for Enterprise Elisabeth Thand Ringqvist says the agency, formed by merging PTS and Digg in 2027, will play a decisive role for Sweden in digitalisation and AI."
+      ],
+      "key": "event:f1a825ea-20e5-5a91-9f84-c1799321641f",
+      "kind": "news",
+      "section": "governments",
+      "slug": "swedens-planned-digitalisation-agency-will-play-digitalisation-ai",
+      "path": "story/swedens-planned-digitalisation-agency-will-play-digitalisation-ai/index.html",
+      "deck": "Minister for Enterprise Elisabeth Thand Ringqvist says the agency, formed by merging PTS and Digg in 2027, will play a decisive role for Sweden in digitalisation and AI.",
+      "publisher": "Government of Sweden",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of Sweden",
+          "headline": "Official government announcement",
+          "url": "https://www.regeringen.se/pressmeddelanden/2026/12/vid-arsskiftet-bildas-digitaliseringsmyndigheten/",
+          "date": "2026-12-30",
+          "language": ""
+        }
+      ],
+      "display_date": "30 Dec 2026",
+      "markets": [],
+      "market_label": "Sweden",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · source-checked AI announcement",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-12",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "path": "assets/spotlight/gov-circuit.jpg",
+        "width": 570,
+        "height": 760,
+        "pattern": "hardware|chips?|computing|processors?|infrastructure|data cent(?:re|er)s?|semiconductors?|robotics|digital transformation",
+        "alt": "Tracks and components on a printed circuit board.",
+        "caption": "Illustration · Tracks and components on a printed circuit board.",
+        "credit": "MartinThoma",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACircuit-board-1.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
+      },
+      "show_feed_photo": true,
+      "legacy_paths": [
+        "story/government-f1a825ea-20e5-5a91-9f84-c1799321641f/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "book_title": "The Enchiridion",
       "content_fingerprint": "d7b9721d127f65e0b55086a5af61077570d63fffbeaf842f4ce96a88190a2753",
       "creator": "Epictetus",
@@ -1860,7 +1930,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-79f60a28-e9af-577e-89da-3d2e3551719c/index.html"
       ],
@@ -8962,7 +9032,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "1fe37d0ce0a9e6f186e8472ab39b1871bb3eb975b981fe75566d9a4abe83fd51"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-24263916-40ca-5b81-8877-a99e3047600f/index.html"
       ],
@@ -9032,7 +9102,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-4a751636-0886-5812-ab69-dfd8e1aa8a15/index.html"
       ],
@@ -14779,19 +14849,19 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "path": "assets/spotlight/gov-book.jpg",
-        "width": 760,
-        "height": 506,
-        "pattern": "education|learning|students?|teachers?|libraries|library|schools?|literacy|translation|language|universit(?:y|ies)",
-        "alt": "An open book beside a cup.",
-        "caption": "Illustration · An open book beside a cup.",
-        "credit": "freestocks.org",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3AOpen_book_%2826421751605%29.jpg",
+        "path": "assets/spotlight/gov-lock.jpg",
+        "width": 466,
+        "height": 760,
+        "pattern": "cybersecurity|cyber|ransomware|hacking|privacy|encryption|data protection|cyberattacks?|cybercrime|data security",
+        "alt": "A transparent padlock revealing the mechanism inside.",
+        "caption": "Illustration · A transparent padlock revealing the mechanism inside.",
+        "credit": "Simon Speed",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASeeThruPadlockOpenKey.JPG",
         "license": "CC0",
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
+        "sha256": "1fe37d0ce0a9e6f186e8472ab39b1871bb3eb975b981fe75566d9a4abe83fd51"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-15662123-5e8c-5128-8fe5-91ccb2937423/index.html"
       ],
@@ -17924,7 +17994,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-e23ade15-81cf-5a12-b65b-381ae2cc970f/index.html"
       ],
@@ -20701,7 +20771,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-e57b609f-7f3c-5ecf-b8b9-88ed431d2484/index.html"
       ],
@@ -23009,7 +23079,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-f0fc5ecb-d114-52d8-a881-9747e9535909/index.html"
       ],
@@ -25059,7 +25129,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "1fe37d0ce0a9e6f186e8472ab39b1871bb3eb975b981fe75566d9a4abe83fd51"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-08ea43a9-c66c-516c-9e58-94469a69ac93/index.html"
       ],
@@ -26061,7 +26131,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-e1c9e1c3-7e52-56ad-8b59-41eaf8d68039/index.html"
       ],
@@ -26637,8 +26707,18 @@
       "edition": "Governments · 2026-12",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": null,
-      "show_feed_photo": false,
+      "government_photo": {
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
+      },
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-7661c28f-70cd-527d-8b0d-594418aa4f8a/index.html"
       ],
@@ -27470,7 +27550,7 @@
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "sha256": "274bda4e511844bb099c2682a620787a5c9182d2fcf1cddf963a24f09ed46b7f"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-f3c318b9-d6b3-5e4c-96f6-360e98bab6ef/index.html"
       ],
@@ -27717,20 +27797,8 @@
       "edition": "Governments · 2026-12",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": {
-        "path": "assets/spotlight/gov-circuit.jpg",
-        "width": 570,
-        "height": 760,
-        "pattern": "hardware|chips?|computing|processors?|infrastructure|data cent(?:re|er)s?|semiconductors?|robotics|digital transformation",
-        "alt": "Tracks and components on a printed circuit board.",
-        "caption": "Illustration · Tracks and components on a printed circuit board.",
-        "credit": "MartinThoma",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3ACircuit-board-1.jpg",
-        "license": "CC0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
-      },
-      "show_feed_photo": true,
+      "government_photo": null,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-c0806bc6-7a4c-5a6a-857e-321d9b456ee2/index.html"
       ],
@@ -32465,7 +32533,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "1fe37d0ce0a9e6f186e8472ab39b1871bb3eb975b981fe75566d9a4abe83fd51"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-daaa7d5b-a962-5a06-8417-64704e2991a9/index.html"
       ],
@@ -35473,7 +35541,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-e2dad0c9-6c35-5695-80bd-126fc2eb2404/index.html"
       ],
@@ -38350,19 +38418,15 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "subjects": [
-          "Xi Jinping"
-        ],
-        "path": "assets/spotlight/xi.jpg",
-        "width": 166,
-        "height": 227,
-        "alt": "Xi Jinping at the G20 summit in Bali.",
-        "caption": "Archive photograph · Xi Jinping in Bali, November 2022.",
-        "credit": "The White House",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_2022_G20_Bali_Summit_%28cropped%29.jpg",
-        "license": "Public domain",
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "sha256": "274bda4e511844bb099c2682a620787a5c9182d2fcf1cddf963a24f09ed46b7f"
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
       },
       "show_feed_photo": true,
       "legacy_paths": [
@@ -39639,7 +39703,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-b093fe56-14fc-5bc7-9874-2d2d32b36326/index.html"
       ],
@@ -39984,7 +40048,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "ef4d181e80eeca1432ed90fe4c7bd97fa99c4f5610e035d20ce75a4999896d15"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-b0cca0b9-3e96-500e-9239-3b4f5a09df28/index.html"
       ],
@@ -45543,7 +45607,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "ef4d181e80eeca1432ed90fe4c7bd97fa99c4f5610e035d20ce75a4999896d15"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-2bb7987b-fba8-5f0c-8f3d-752b4eeab56e/index.html"
       ],
@@ -49266,7 +49330,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-46183c08-bf48-5745-9c99-c2576bbab134/index.html"
       ],
@@ -50828,7 +50892,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "ef4d181e80eeca1432ed90fe4c7bd97fa99c4f5610e035d20ce75a4999896d15"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-c7acec3d-3428-540b-93a6-536ea1eadd05/index.html"
       ],
@@ -50898,7 +50962,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-ded59094-ac11-5296-a266-0e3125fad38f/index.html"
       ],
@@ -58401,7 +58465,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "ef4d181e80eeca1432ed90fe4c7bd97fa99c4f5610e035d20ce75a4999896d15"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-be4ebc1d-8bac-50e3-91cf-4cd60392659f/index.html"
       ],
@@ -61216,7 +61280,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-4e64e6b4-c020-54f0-bb85-3e6eccbe2b04/index.html"
       ],
@@ -63457,7 +63521,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-c8cc9b85-f8ff-5b8c-9501-121bfaed81cb/index.html"
       ],
