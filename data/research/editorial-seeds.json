@@ -1007,17 +1007,17 @@
     "support_catalog_sha256": "37049f3844b1098c1ec854c7cead6b5f594cf755f1edfad3ef0836058b1d12a9",
     "verified_arxiv_id": "2612.45380v1",
     "original_headline": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-    "supersedes_rejected_fingerprint": "89346c0e6b3642c6ec0f83e3b358b9089be4b0bf6787b0a7207c2bc131f0a7e4",
+    "supersedes_rejected_fingerprint": "2b3c23d2a77ce32efac3cbb599bb541320bc25bb17f8b1d0795c009be92070a7",
     "draft": {
-      "editorial_headline": "Extra training improved answer formatting more than accuracy in three English tests",
-      "editorial_deck": "In three English tests, software could read more final answers, including many wrong ones.",
-      "what_happened": "Researchers compared 40,500 pairs of responses before and after extra training on worked examples. At the original response limits, the share passing format checks rose by 38.37 percentage points. Accuracy rose by 7.84 points.",
-      "why_it_matters": "A higher score can partly reflect how easily the software finds an answer. The researchers recommend reporting format and accuracy separately.",
+      "editorial_headline": "After extra training, acceptance rose more than accuracy on three English tests",
+      "editorial_deck": "Researchers tracked which answers a test accepted and which ones were correct.",
+      "what_happened": "The team tested 15 language model versions on three English tests. After extra training, the share of responses the evaluator accepted rose by 38.37 percentage points. Accuracy rose by 7.84 points.",
+      "why_it_matters": "The authors recommend reporting acceptance and accuracy separately and showing how each answer changed.",
       "body_paragraphs": [
-        "The test software looked for a clearly marked final answer. A response could meet that rule even when the answer was wrong.",
-        "Of the 16,000 responses that newly passed the format check, 9,900 were wrong. Most of those answers had also been wrong before training."
+        "A response could pass the evaluator’s acceptance rules and still contain a wrong answer. The share of all responses that passed those rules but were wrong rose by 23.17 percentage points.",
+        "Some answers that were correct before training became wrong afterward. The overall accuracy gain hid those losses."
       ],
-      "limitation": "The preprint’s main comparison reused 300 questions across 15 model versions. The pairs were not independent observations.",
+      "limitation": "The main comparison used 300 questions. The researchers ran each training setup once, so they could not measure variation across training runs.",
       "for_humans": "",
       "for_ai": "",
       "claim_status": "study",
@@ -1036,6 +1036,11 @@
           "field": "why_it_matters",
           "source_number": 1,
           "quote_id": 8
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 5
         }
       ]
     }
@@ -1074,6 +1079,138 @@
           "field": "why_it_matters",
           "source_number": 1,
           "quote_id": 11
+        }
+      ]
+    }
+  },
+  "paper:d61afa2eb92085433463aba8": {
+    "metadata_sha256": "1b0a61c2f9a6cf43b57b01811c59ee07d0295c08b14bc2151ed9157b5359ce46",
+    "paper_text_sha256": "39c53f12a4faf85735dbad38743ab1decd7a7fcc1faf1eea82d3461d403008a6",
+    "support_catalog_sha256": "a7ca6074261610375e3b6a39b49df5a3778b45044fdac3a4c07b1e20594785d6",
+    "verified_arxiv_id": "2612.47167v1",
+    "original_headline": "Poisson Limits of Bernoulli Bandits",
+    "supersedes_rejected_fingerprint": "f0f08e353c4cff299e5114affd47ce5f4aef5fd7d5411a6d6b5c1f7fee0e6f20",
+    "draft": {
+      "editorial_headline": "A shortcut cut computing time for testing decisions when success is rare",
+      "editorial_deck": "Researchers tested a shortcut for choosing among options that almost always fail.",
+      "what_happened": "Researchers simulated repeated choices where success was rare. They estimated how changing a decision rule would affect its results. Tracking success times instead of simulating each trial cut computing time and the variation in those estimates by a factor of 40.",
+      "why_it_matters": "The simpler simulation let researchers tune a rule offline before applying it to the original sequence of trials.",
+      "body_paragraphs": [
+        "Each trial ends in success or failure. The person choosing has to learn which option succeeds most often while trying to collect as many successes as possible.",
+        "The shortcut tracks when successes arrive. Between successes, it calculates how effort shifts across the options."
+      ],
+      "limitation": "The mathematical result assumes that success becomes rare for every option. As the chance of success halves, the number of trials doubles.",
+      "for_humans": "",
+      "for_ai": "",
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote_id": 14
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 14
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote_id": 10
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 2
+        }
+      ]
+    }
+  },
+  "paper:7837c31ec30d408d70aed0fb": {
+    "metadata_sha256": "6db28f37f4249b37e92e4a2f877f303f2ec09ae22b67730c96672e3c3ac31670",
+    "paper_text_sha256": "1aae8270b75dcb6fef792fe8f83b70f27e6b4a184aeaa14d6e200722deb13fd8",
+    "support_catalog_sha256": "7733c3474384c2468e9a000c45c11554086540625cca821bb12b132ee3cf33d0",
+    "verified_arxiv_id": "2612.47169v1",
+    "original_headline": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+    "supersedes_rejected_fingerprint": "0278eb0cfa971e8cb96585da3fe068dc306285daa80551b6ae6a7b5694be770c",
+    "draft": {
+      "editorial_headline": "A model chosen for one task can lose its lead on another",
+      "editorial_deck": "Researchers tested how well models reuse what they learn from sequences of events.",
+      "what_happened": "The team compared seven training methods across 12 datasets in four fields. A version of a model chosen for one task did not consistently perform best on other tasks.",
+      "why_it_matters": "Combining the best scores from different versions can exaggerate how much a single model can do.",
+      "body_paragraphs": [
+        "The researchers saved versions of each model during training. They tested whether the training score could tell them which version would perform best on a later task.",
+        "Neither that score nor the other measures tested without task answers reliably identified the best version."
+      ],
+      "limitation": "The team measured variation in repeated tests of the same learned patterns. They did not repeat the initial training to measure how much it varied.",
+      "for_humans": "",
+      "for_ai": "",
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote_id": 7
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 3
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote_id": 7
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 6
+        }
+      ]
+    }
+  },
+  "paper:0f4a297e53e233c89ae5941f": {
+    "metadata_sha256": "16a4cd040831ae4498f47611cd8de80c44ba12d15692d90491b800be4d192cee",
+    "paper_text_sha256": "43c7530ccbfea91a1fc5fc23824d45bfa0b3242cc0426070fd783e518d11d4a8",
+    "support_catalog_sha256": "e05105abeda1a1e2daa43d86162e93d815e430257abfc1cf2521fc587a192dd5",
+    "verified_arxiv_id": "2612.47173v1",
+    "original_headline": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+    "supersedes_rejected_fingerprint": "184d0cf1dcb7c9ba9267c582f60e26d3cabffac3dfa4c0a9c25652ce109edc6b",
+    "draft": {
+      "editorial_headline": "Combining two rules can change how often a generator repeats training examples",
+      "editorial_deck": "A mathematical study asks when a generator can produce a result outside its training set.",
+      "what_happened": "Researchers studied a mathematical model that moves a starting point toward an output. Each of two rules gave every training example positive weight. Combining the rules in fixed proportions still led to a training example with probability one.",
+      "why_it_matters": "Changing the mix could change how often each example appeared. The result alone cannot explain why a trained system might copy less.",
+      "body_paragraphs": [
+        "Each rule tells the model which direction to move. The researchers also studied a combination that averages two directions and subtracts a third.",
+        "With fixed weights and every example still represented in each rule, reaching a new result required at least three rules and subtracting at least one."
+      ],
+      "limitation": "The proof concerns the exact mathematical model. Whether systems in use reach blends of examples remains open.",
+      "for_humans": "",
+      "for_ai": "",
+      "claim_status": "study",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote_id": 3
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 3
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote_id": 3
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote_id": 4
         }
       ]
     }
