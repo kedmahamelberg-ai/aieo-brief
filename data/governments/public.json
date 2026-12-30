@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-30T12:47:57+00:00",
-  "last_checked_at": "2026-12-30T12:53:25.648840+00:00",
+  "monitor_as_of": "2026-12-30T14:00:00+00:00",
+  "last_checked_at": "2026-12-30T14:23:31.247273+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7297,6 +7297,19 @@
       "ai_announcement_evidence_quote": "The use of the AI-based ‘AI Expert’ solution reduced the examination period sevenfold.",
       "body_paragraphs": [],
       "input_fingerprint": "3993ccfbd46281b12d99d7f77e36882d205d4a074ef65afc4c68a9c2e1eab6a0"
+    },
+    "fd7e5dd97f652c1f948d": {
+      "id": "fd7e5dd97f652c1f948d",
+      "country": "Sweden",
+      "country_code": "SE",
+      "url": "https://www.regeringen.se/pressmeddelanden/2026/12/vid-arsskiftet-bildas-digitaliseringsmyndigheten/",
+      "date": "2026-12-30",
+      "headline": "Sweden’s planned Digitalisation Agency will play a decisive role in digitalisation and AI",
+      "page_headline": "Sweden’s planned Digitalisation Agency will play a decisive role in digitalisation and AI",
+      "summary": "Minister for Enterprise Elisabeth Thand Ringqvist says the agency, formed by merging PTS and Digg in 2027, will play a decisive role for Sweden in digitalisation and AI.",
+      "ai_announcement_evidence_quote": "“The Digitalisation Agency will play a decisive role for Sweden in digitalisation and AI.",
+      "body_paragraphs": [],
+      "input_fingerprint": "1dd72ef269a999f3c3725b5569d815afd24326cc907c576962ded96b177663db"
     }
   },
   "checked": {
@@ -7855,7 +7868,8 @@
     "217cdea17d75cdf80efa": "e761f2559d6aad2e07cc36bde9632a2ea5b6fdfa917062f253ecc09865032007",
     "a2abe7e6aa0911588497": "fb819775a0e729352cb23e6eaea8de46da85ad9351d9c2823d4a09cf52f5e94b",
     "c35f409d0838475294ca": "9aabf7c51bd161a50334a405c0d242b241935a4758c49b16e3a2bfe1aafc6273",
-    "7f94d1bcbcab1d4825ae": "3993ccfbd46281b12d99d7f77e36882d205d4a074ef65afc4c68a9c2e1eab6a0"
+    "7f94d1bcbcab1d4825ae": "3993ccfbd46281b12d99d7f77e36882d205d4a074ef65afc4c68a9c2e1eab6a0",
+    "fd7e5dd97f652c1f948d": "1dd72ef269a999f3c3725b5569d815afd24326cc907c576962ded96b177663db"
   },
   "retry": {},
   "pending": 0,
