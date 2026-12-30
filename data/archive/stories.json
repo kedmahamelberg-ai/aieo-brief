@@ -3,6 +3,369 @@
   "stories": [
     {
       "book_title": "Thus Spake Zarathustra",
+      "content_fingerprint": "783bbf1c0cdff620cddf339cc57a72ecfd1f6a81d5783ed6fe3eb233a6bf872a",
+      "creator": "Friedrich Nietzsche",
+      "creator_origin": "German",
+      "culture_type": "quote",
+      "deck": "From Thus Spake Zarathustra. Translation by Thomas Common.",
+      "excerpt": "My best-loved wickedness and art is it, that my silence hath learned not to betray itself by silence.",
+      "headline": "My best-loved wickedness and art is it, that my silence hath learned not to betray itself by silence.",
+      "key": "culture:d269ec7306cbdb77ccfa02c3",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:1998:quote:783bbf1c0cdff620cddf339cc57a72ecfd1f6a81d5783ed6fe3eb233a6bf872a",
+      "publisher": "Project Gutenberg",
+      "quote_context": "My best-loved wickedness and art is it, that my silence hath learned not to betray itself by silence.",
+      "rights": {
+        "basis": "Author died 1900. Translator: Thomas Common, died 1919. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/1998"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "af4ee52328bba7e2a6adbe51b22fb93b2cdfbbd7628ae711438310517c35f13c",
+      "source_locator": "ZARATHUSTRA’S PROLOGUE.; paragraph 2170 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/1998",
+      "translator": "Thomas Common",
+      "work_date": "1909 translation",
+      "date": "2026-12-31",
+      "selected_on": "2026-12-31",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-d269ec7306cbdb77ccfa02c3",
+      "path": "culture/culture-d269ec7306cbdb77ccfa02c3/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "My best-loved wickedness and art is it, that my silence hath learned not to betray itself by silence.",
+          "url": "https://www.gutenberg.org/ebooks/1998",
+          "date": "1909 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "31 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-31",
+      "summary_basis": "Selected 31 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "My best-loved wickedness and art is it, that my silence hath learned not to betray itself by silence.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "My best-loved wickedness and art is it, that my silence hath learned not to betray itself by silence.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "c509b8cab0fb9197a9b384de2da8f80231e86a75457038dfa1691148f5a7eb0b",
+      "creator": "Walt Whitman",
+      "creator_origin": "American",
+      "culture_type": "poetry",
+      "deck": "A poem by Walt Whitman.",
+      "excerpt": "WEAVE in! weave in, my hardy life!\nWeave yet a soldier strong and full, for great campaigns to come;\nWeave in red blood! weave sinews in, like ropes! the senses, sight weave in!\nWeave lasting sure! weave day and night the weft, the warp, incessant weave! tire not!\n(We know not what the use, O life! nor know the aim, the end—nor really aught we\n    know;\nBut know the work, the need goes on, and shall go on—the death-envelop’d march\n    of\n  peace as well as war goes on;)\nFor great campaigns of peace the same, the wiry threads to weave;\nWe know not why or what, yet weave, forever weave.",
+      "headline": "Weave in, Weave in, My Hardy Life.",
+      "key": "culture:c9d08bfc8344dbcf383ddfd1",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "WEAVE in! weave in, my hardy life!",
+        "Weave yet a soldier strong and full, for great campaigns to come;",
+        "Weave in red blood! weave sinews in, like ropes! the senses, sight weave in!",
+        "Weave lasting sure! weave day and night the weft, the warp, incessant weave! tire not!",
+        "(We know not what the use, O life! nor know the aim, the end—nor really aught we",
+        "    know;",
+        "But know the work, the need goes on, and shall go on—the death-envelop’d march",
+        "    of",
+        "  peace as well as war goes on;)",
+        "For great campaigns of peace the same, the wiry threads to weave;",
+        "We know not why or what, yet weave, forever weave."
+      ],
+      "provenance_id": "poetrydb:Walt Whitman:Weave in, Weave in, My Hardy Life.",
+      "publisher": "PoetryDB",
+      "rights": {
+        "basis": "Original poem; author died 1892.",
+        "changes": "Verse and line breaks retained.",
+        "label": "Historical public-domain poem",
+        "url": "https://poetrydb.org/index.html"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "845ec2f24c732a8ba0edbfc2669272ea769a1b05a2bf0e3d7bd672bc854c1188",
+      "source_locator": "Weave in, Weave in, My Hardy Life.",
+      "source_url": "https://poetrydb.org/title/Weave%20in%2C%20Weave%20in%2C%20My%20Hardy%20Life.:abs/lines.text",
+      "translator": "",
+      "work_date": "Before 1892",
+      "date": "2026-12-31",
+      "selected_on": "2026-12-31",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-c9d08bfc8344dbcf383ddfd1",
+      "path": "culture/culture-c9d08bfc8344dbcf383ddfd1/index.html",
+      "sources": [
+        {
+          "publisher": "PoetryDB",
+          "headline": "Weave in, Weave in, My Hardy Life.",
+          "url": "https://poetrydb.org/title/Weave%20in%2C%20Weave%20in%2C%20My%20Hardy%20Life.:abs/lines.text",
+          "date": "Before 1892",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "31 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-31",
+      "summary_basis": "Selected 31 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "WEAVE in! weave in, my hardy life!\nWeave yet a soldier strong and full, for great campaigns to come;\nWeave in red blood! weave sinews in, like ropes! the senses, sight weave in!\nWeave lasting sure! weave day and night the weft, the warp, incessant weave! tire not!\n(We know not what the use, O life! nor know the aim, the end—nor really aught we\n    know;\nBut know the work, the need goes on, and shall go on—the death-envelop’d march\n    of\n  peace as well as war goes on;)\nFor great campaigns of peace the same, the wiry threads to weave;\nWe know not why or what, yet weave, forever weave.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Dvorak_String_Serenade_III_Scherzo_Vivace.ogg",
+      "creator": "Antonín Dvořák",
+      "creator_origin": "Czech",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Antonín Dvořák. 6 minutes to listen.",
+      "duration_seconds": 363,
+      "headline": "Dvorak String Serenade III Scherzo Vivace",
+      "key": "culture:b1d42dec3f7d63a4a3d386f8",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Dvorak_String_Serenade_III_Scherzo_Vivace.ogg",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k",
+      "original_recording_title": "Dvorak String Serenade III Scherzo Vivace",
+      "provenance_id": "commons:36219518",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Antonín Dvořák",
+      "recording_description": "The third movement of Antonín Dvořák's Serenade for Strings, op.22, in a rendition by Virtual Philharmonic Orchestra (Reinhold Behringer).",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Antonín Dvořák",
+        "label": "CC BY-SA 4.0 (source-declared)",
+        "source_credit": "Own work",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dvorak_String_Serenade_III_Scherzo_Vivace.ogg",
+      "work_date": "2014-10-18 00:03:08",
+      "date": "2026-12-31",
+      "selected_on": "2026-12-31",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-b1d42dec3f7d63a4a3d386f8",
+      "path": "culture/culture-b1d42dec3f7d63a4a3d386f8/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Dvorak String Serenade III Scherzo Vivace",
+          "url": "https://commons.wikimedia.org/wiki/File:Dvorak_String_Serenade_III_Scherzo_Vivace.ogg",
+          "date": "2014-10-18 00:03:08",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "31 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-31",
+      "summary_basis": "Selected 31 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Bowl",
+      "art_type": "Ceramic",
+      "balance_origin": "Fatimid Egypt",
+      "creator": "Artist unknown",
+      "creator_origin": "Fatimid Egypt, Fustat",
+      "culture_type": "illustration",
+      "deck": "Bowl. earthenware with luster-painted design.",
+      "headline": "Bowl",
+      "image_path": "assets/culture/2369fce79c55a1d0599cf59e.jpg",
+      "key": "culture:2369fce79c55a1d0599cf59e",
+      "media_url": "https://openaccess-cdn.clevelandart.org/1915.642/1915.642_web.jpg",
+      "medium": "earthenware with luster-painted design",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/1915.642",
+      "provenance_id": "cma:95120",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Gift of the John Huntington Art and Polytechnic Trust",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/1915.642",
+      "work_date": "1000s",
+      "date": "2026-12-31",
+      "selected_on": "2026-12-31",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-2369fce79c55a1d0599cf59e",
+      "path": "culture/culture-2369fce79c55a1d0599cf59e/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Bowl",
+          "url": "https://clevelandart.org/art/1915.642",
+          "date": "1000s",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "31 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-31",
+      "summary_basis": "Selected 31 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Timaeus",
+      "content_fingerprint": "6a1ef5feb2d9e729f84728ccbfc80be8923f1ede599cd9f67ed9f333bcb9a873",
+      "creator": "Plato",
+      "creator_origin": "Greek",
+      "culture_type": "text",
+      "deck": "A passage from Timaeus. Translated by Benjamin Jowett.",
+      "excerpt": "SOCRATES: And do you also remember how, with a view of securing as far as we could the best breed, we said that the chief magistrates, male and female, should contrive secretly, by the use of certain lots, so to arrange the nuptial meeting, that the bad of either sex and the good of either sex might pair with their like; and there was to be no quarrelling on this account, for they would imagine that the union was a mere accident, and was to be attributed to the lot?",
+      "headline": "Timaeus · a short reading",
+      "key": "culture:1f586714e344eb7b032a13b4",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:1572:passage:6a1ef5feb2d9e729f84728ccbfc80be8923f1ede599cd9f67ed9f333bcb9a873",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died -348. Translator: Benjamin Jowett, died 1893. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/1572"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "af8576f807a2d709ec13daf55fba8d0285af1ba15dcdb466bc50ae1d5080f7ad",
+      "source_locator": "PERSONS OF THE DIALOGUE: Socrates, Critias, Timaeus, Hermocrates.; paragraph 23 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/1572",
+      "translator": "Benjamin Jowett",
+      "work_date": "1892 translation",
+      "date": "2026-12-31",
+      "selected_on": "2026-12-31",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-1f586714e344eb7b032a13b4",
+      "path": "culture/culture-1f586714e344eb7b032a13b4/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Timaeus · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/1572",
+          "date": "1892 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "31 Dec 2026",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2026-12-31",
+      "summary_basis": "Selected 31 Dec 2026",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "SOCRATES: And do you also remember how, with a view of securing as far as we could the best breed, we said that the chief magistrates, male and female, should contrive secretly, by the use of certain lots, so to arrange the nuptial meeting, that the bad of either sex and the good of either sex might pair with their like; and there was to be no quarrelling on this account, for they would imagine that the union was a mere accident, and was to be attributed to the lot?",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Thus Spake Zarathustra",
       "content_fingerprint": "69d1fc29a2c6835cc8fe2a6a61f0446b63351e0d6fa69cc529b5fcc635a51222",
       "creator": "Friedrich Nietzsche",
       "creator_origin": "German",
