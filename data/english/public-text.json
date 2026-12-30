@@ -9299,6 +9299,26 @@
       },
       "output_sha256": "af1d22efac54f25cdef637f55dd77ef7573126da6daadb67f6c9d24d24e1fec3",
       "policy": "brief-english-display-v1"
+    },
+    "71cbd6fa8f78e49eef881fd82173e8784e9f2293b2ea2cec64292e4cdea9dab5": {
+      "english": {
+        "0": "Poisson Limits of Bernoulli Bandits",
+        "1": "Poisson Limits of Bernoulli Bandits",
+        "2": "Poisson Limits of Bernoulli Bandits"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "93700d604df11035bbb96884dd5d9adf992ff2947ec292c802649b5d0d6bd66f",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
