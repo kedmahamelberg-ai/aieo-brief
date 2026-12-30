@@ -1092,9 +1092,149 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "69559a95255e356676c30e237f4249b302afa860609b24f1109fa555055f4bbd"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-e7d79359-1842-5b61-a4fa-c82a8d814ec2/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "id": "7f94d1bcbcab1d4825ae",
+      "country": "Kazakhstan",
+      "country_code": "KZ",
+      "url": "https://primeminister.kz/kz/news/elimizde-biryngay-medicinalyk-zhuye-engiziledi-darigerlerge-pacienttin-tolyk-medicinalyk-tarihymen-tanysuga-mumkindik-beredi-32273",
+      "date": "2026-12-29",
+      "headline": "Kazakhstan reports AI tools in medicine and plans wider use in clinical decisions",
+      "page_headline": "Kazakhstan reports AI tools in medicine and plans wider use in clinical decisions",
+      "summary": "Kazakhstan’s health minister reported that the AI-based AI Expert reduced medicine-registration examination time sevenfold and that domestic AI systems are used by more than 1,000 medical organizations. The ministry plans AI use in 80% of clinical decisions by 2028.",
+      "ai_announcement_evidence_quote": "The use of the AI-based ‘AI Expert’ solution reduced the examination period sevenfold.",
+      "body_paragraphs": [],
+      "input_fingerprint": "3993ccfbd46281b12d99d7f77e36882d205d4a074ef65afc4c68a9c2e1eab6a0",
+      "page_description": "Kazakhstan’s health minister reported that the AI-based AI Expert reduced medicine-registration examination time sevenfold and that domestic AI systems are used by more than 1,000 medical organizations. The ministry plans AI use in 80% of clinical decisions by 2028.",
+      "announcement_paragraphs": [
+        "Kazakhstan’s health minister reported that the AI-based AI Expert reduced medicine-registration examination time sevenfold and that domestic AI systems are used by more than 1,000 medical organizations. The ministry plans AI use in 80% of clinical decisions by 2028."
+      ],
+      "key": "event:1b8bb0a2-14a8-5ee5-886f-029386a331b1",
+      "kind": "news",
+      "section": "governments",
+      "slug": "kazakhstan-ai-tools-medicine-plans-wider-clinical-decisions",
+      "path": "story/kazakhstan-ai-tools-medicine-plans-wider-clinical-decisions/index.html",
+      "deck": "Kazakhstan’s health minister reported that the AI-based AI Expert reduced medicine-registration examination time sevenfold and that domestic AI systems are used by more than 1,000 medical organizations. The ministry plans AI use in 80% of clinical decisions by 2028.",
+      "publisher": "Government of Kazakhstan",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of Kazakhstan",
+          "headline": "Official government announcement",
+          "url": "https://primeminister.kz/kz/news/elimizde-biryngay-medicinalyk-zhuye-engiziledi-darigerlerge-pacienttin-tolyk-medicinalyk-tarihymen-tanysuga-mumkindik-beredi-32273",
+          "date": "2026-12-29",
+          "language": ""
+        }
+      ],
+      "display_date": "29 Dec 2026",
+      "markets": [],
+      "market_label": "Kazakhstan",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · source-checked AI announcement",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-12",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "path": "assets/spotlight/gov-steth.jpg",
+        "width": 415,
+        "height": 760,
+        "pattern": "healthcare|health|clinics?|clinical|medical|patients?|hospitals?|diagnosis|medicine",
+        "alt": "A stethoscope on a black case.",
+        "caption": "Illustration · A stethoscope on a black case.",
+        "credit": "Fatimah Bello",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AStethoscope_in_clinic.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "69559a95255e356676c30e237f4249b302afa860609b24f1109fa555055f4bbd"
+      },
+      "show_feed_photo": true,
+      "legacy_paths": [
+        "story/government-1b8bb0a2-14a8-5ee5-886f-029386a331b1/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
+      "id": "ef70f090bce8577a7760",
+      "country": "Canada",
+      "country_code": "CA",
+      "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-new-appointees-to-build-canada-homes-board-of-directors.html",
+      "date": "2026-12-29",
+      "headline": "Build Canada Homes board appointee co-founded AI platform for homebuilding",
+      "page_headline": "Build Canada Homes board appointee co-founded AI platform for homebuilding",
+      "summary": "Housing, Infrastructure and Communities Canada’s backgrounder says new Build Canada Homes board director Adil Kodian co-founded BuildBase, an AI-driven platform for the homebuilding industry.",
+      "ai_announcement_evidence_quote": "Adil is also co-founder of BuildBase, a Canadian-built, AI-driven technology platform for the homebuilding industry.",
+      "body_paragraphs": [],
+      "input_fingerprint": "34d789cf99081ed8ba88ea1a8c87b1b95f8f0272717bf6ad072b6beaf2d06a56",
+      "page_description": "Housing, Infrastructure and Communities Canada’s backgrounder says new Build Canada Homes board director Adil Kodian co-founded BuildBase, an AI-driven platform for the homebuilding industry.",
+      "announcement_paragraphs": [
+        "Housing, Infrastructure and Communities Canada’s backgrounder says new Build Canada Homes board director Adil Kodian co-founded BuildBase, an AI-driven platform for the homebuilding industry."
+      ],
+      "key": "event:2f1ac2c3-2cc3-5ce5-8f6f-0b12b54be3b1",
+      "kind": "news",
+      "section": "governments",
+      "slug": "build-canada-homes-board-appointee-co-founded-platform-homebuilding",
+      "path": "story/build-canada-homes-board-appointee-co-founded-platform-homebuilding/index.html",
+      "deck": "Housing, Infrastructure and Communities Canada’s backgrounder says new Build Canada Homes board director Adil Kodian co-founded BuildBase, an AI-driven platform for the homebuilding industry.",
+      "publisher": "Government of Canada",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of Canada",
+          "headline": "Official government announcement",
+          "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-new-appointees-to-build-canada-homes-board-of-directors.html",
+          "date": "2026-12-29",
+          "language": ""
+        }
+      ],
+      "display_date": "29 Dec 2026",
+      "markets": [],
+      "market_label": "Canada",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · source-checked AI announcement",
+      "reading_minutes": 1,
+      "edition": "Governments · 2026-12",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "path": "assets/spotlight/gov-circuit.jpg",
+        "width": 570,
+        "height": 760,
+        "pattern": "hardware|chips?|computing|processors?|infrastructure|data cent(?:re|er)s?|semiconductors?|robotics|digital transformation",
+        "alt": "Tracks and components on a printed circuit board.",
+        "caption": "Illustration · Tracks and components on a printed circuit board.",
+        "credit": "MartinThoma",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACircuit-board-1.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
+      },
+      "show_feed_photo": true,
+      "legacy_paths": [
+        "story/government-2f1ac2c3-2cc3-5ce5-8f6f-0b12b54be3b1/index.html"
       ],
       "url_slug_version": 1
     },
@@ -1729,7 +1869,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-79f60a28-e9af-577e-89da-3d2e3551719c/index.html"
       ],
@@ -10867,7 +11007,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-33c201eb-0de9-5180-a041-51390c762663/index.html"
       ],
@@ -17734,7 +17874,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-e23ade15-81cf-5a12-b65b-381ae2cc970f/index.html"
       ],
@@ -22619,7 +22759,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-e1c9622a-a16f-55d7-af4f-b10384361e4b/index.html"
       ],
@@ -27280,7 +27420,7 @@
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "sha256": "274bda4e511844bb099c2682a620787a5c9182d2fcf1cddf963a24f09ed46b7f"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-f3c318b9-d6b3-5e4c-96f6-360e98bab6ef/index.html"
       ],
@@ -27527,20 +27667,8 @@
       "edition": "Governments · 2026-12",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": {
-        "path": "assets/spotlight/gov-circuit.jpg",
-        "width": 570,
-        "height": 760,
-        "pattern": "hardware|chips?|computing|processors?|infrastructure|data cent(?:re|er)s?|semiconductors?|robotics|digital transformation",
-        "alt": "Tracks and components on a printed circuit board.",
-        "caption": "Illustration · Tracks and components on a printed circuit board.",
-        "credit": "MartinThoma",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3ACircuit-board-1.jpg",
-        "license": "CC0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
-      },
-      "show_feed_photo": true,
+      "government_photo": null,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-c0806bc6-7a4c-5a6a-857e-321d9b456ee2/index.html"
       ],
@@ -37442,7 +37570,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-44c80a9f-db33-5628-8259-4c8e46ae8ede/index.html"
       ],
@@ -37630,7 +37758,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-a6df3a8d-46d4-5ce4-bc2f-e67573c31a0c/index.html"
       ],
@@ -38160,19 +38288,15 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "subjects": [
-          "Xi Jinping"
-        ],
-        "path": "assets/spotlight/xi.jpg",
-        "width": 166,
-        "height": 227,
-        "alt": "Xi Jinping at the G20 summit in Bali.",
-        "caption": "Archive photograph · Xi Jinping in Bali, November 2022.",
-        "credit": "The White House",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_2022_G20_Bali_Summit_%28cropped%29.jpg",
-        "license": "Public domain",
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "sha256": "274bda4e511844bb099c2682a620787a5c9182d2fcf1cddf963a24f09ed46b7f"
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
       },
       "show_feed_photo": true,
       "legacy_paths": [
@@ -39449,7 +39573,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-b093fe56-14fc-5bc7-9874-2d2d32b36326/index.html"
       ],
@@ -39596,7 +39720,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-1d00661c-553c-585c-85df-254d32bc7e39/index.html"
       ],
@@ -49076,7 +49200,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-46183c08-bf48-5745-9c99-c2576bbab134/index.html"
       ],
@@ -49344,7 +49468,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-bd719c4c-c4f6-53ff-bffc-faffea5886ef/index.html"
       ],
@@ -50626,19 +50750,19 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "path": "assets/spotlight/gov-lens.jpg",
-        "width": 507,
-        "height": 760,
-        "pattern": "inspections?|forensics?|investigations?|detection|fraud|oversight|audits?|verification|monitoring|disinformation",
-        "alt": "A gold magnifying glass.",
-        "caption": "Illustration · A gold magnifying glass.",
-        "credit": "Louis Comfort Tiffany / The Metropolitan Museum of Art",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3AMagnifying_Glass_MET_ADA5941.jpg",
+        "path": "assets/spotlight/gov-book.jpg",
+        "width": 760,
+        "height": 506,
+        "pattern": "education|learning|students?|teachers?|libraries|library|schools?|literacy|translation|language|universit(?:y|ies)",
+        "alt": "An open book beside a cup.",
+        "caption": "Illustration · An open book beside a cup.",
+        "credit": "freestocks.org",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AOpen_book_%2826421751605%29.jpg",
         "license": "CC0",
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "sha256": "ef4d181e80eeca1432ed90fe4c7bd97fa99c4f5610e035d20ce75a4999896d15"
+        "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-c7acec3d-3428-540b-93a6-536ea1eadd05/index.html"
       ],
@@ -50708,7 +50832,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-ded59094-ac11-5296-a266-0e3125fad38f/index.html"
       ],
@@ -61026,7 +61150,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-4e64e6b4-c020-54f0-bb85-3e6eccbe2b04/index.html"
       ],
@@ -62052,7 +62176,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-0ec8543c-94eb-5eb5-9cfe-3c8395f1b265/index.html"
       ],
@@ -63267,7 +63391,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-c8cc9b85-f8ff-5b8c-9501-121bfaed81cb/index.html"
       ],
@@ -68568,7 +68692,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-2133de9b-6728-5f0d-b7ca-6f49e6a1965c/index.html"
       ],
@@ -75904,7 +76028,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-47a36c53-a612-5835-9c75-c31b20f15958/index.html"
       ],
