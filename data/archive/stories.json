@@ -124858,22 +124858,20 @@
       "country_code": "CN",
       "url": "https://english.www.gov.cn/news/202610/19/content_WS6ad53b16c6d00ca5f9a0dc4a.html",
       "date": "2026-10-19",
-      "headline": "China and Tajikistan discuss AI cooperation as Li proposes coordination through a global AI body.",
-      "page_headline": "China and Tajikistan discuss AI cooperation as Li proposes coordination through a global AI body.",
-      "summary": "In Dushanbe, Chinese Premier Li Qiang urged closer coordination with Tajikistan through the World Artificial Intelligence Cooperation Organization. Tajik Prime Minister Kokhir Rasulzoda called for expanded AI cooperation. The two witnessed the signing of documents on infrastructure, education, anti-corruption and standards.",
+      "headline": "Government announcement removed from this feed",
+      "page_headline": "Government announcement removed from this feed",
+      "summary": "",
       "ai_announcement_evidence_quote": "",
       "body_paragraphs": [],
       "input_fingerprint": "3696445e2d4a09ac279a8cfd0ca56cefeb78c4f51b9decbd0ccb6c2f8a9a944d",
-      "page_description": "In Dushanbe, Chinese Premier Li Qiang urged closer coordination with Tajikistan through the World Artificial Intelligence Cooperation Organization.",
-      "announcement_paragraphs": [
-        "In Dushanbe, Chinese Premier Li Qiang urged closer coordination with Tajikistan through the World Artificial Intelligence Cooperation Organization. Tajik Prime Minister Kokhir Rasulzoda called for expanded AI cooperation. The two witnessed the signing of documents on infrastructure, education, anti-corruption and standards."
-      ],
+      "page_description": "This announcement is not included in the current Governments say feed. The official source remains available.",
+      "announcement_paragraphs": [],
       "key": "event:1aac5d62-915d-5b1a-a8fd-3b0b999d3f79",
       "kind": "news",
       "section": "governments",
       "slug": "china-tajikistan-discuss-ai-cooperation-li-ai-body",
       "path": "story/china-tajikistan-discuss-ai-cooperation-li-ai-body/index.html",
-      "deck": "In Dushanbe, Chinese Premier Li Qiang urged closer coordination with Tajikistan through the World Artificial Intelligence Cooperation Organization. Tajik Prime Minister Kokhir Rasulzoda called for expanded AI cooperation. The two witnessed the signing of documents on infrastructure, education, anti-corruption and standards.",
+      "deck": "This announcement is not included in the current Governments say feed. The official source remains available.",
       "publisher": "Government of China",
       "source_count": 1,
       "sources": [
@@ -124889,38 +124887,31 @@
       "markets": [],
       "market_label": "China",
       "topic": "policy",
-      "topic_label": "Government & AI",
+      "topic_label": "Government announcement",
       "human_direction": "none",
       "ai_direction": "none",
       "human_label": "Context",
       "ai_label": "Context",
       "for_humans": "",
       "for_ai": "",
-      "has_editorial": true,
+      "has_editorial": false,
       "evidence_complete": false,
-      "summary_basis": "Monitor government narrative · AI topic label",
-      "reading_minutes": 1,
+      "summary_basis": "Archived government announcement",
+      "reading_minutes": 0,
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": {
-        "path": "assets/spotlight/gov-circuit.jpg",
-        "width": 570,
-        "height": 760,
-        "pattern": "hardware|chips?|computing|processors?|infrastructure|data cent(?:re|er)s?|semiconductors?|robotics|digital transformation",
-        "alt": "Tracks and components on a printed circuit board.",
-        "caption": "Illustration · Tracks and components on a printed circuit board.",
-        "credit": "MartinThoma",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3ACircuit-board-1.jpg",
-        "license": "CC0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
-      },
+      "government_photo": null,
       "show_feed_photo": true,
       "legacy_paths": [
         "story/government-1aac5d62-915d-5b1a-a8fd-3b0b999d3f79/index.html"
       ],
-      "url_slug_version": 1
+      "url_slug_version": 1,
+      "ticker_message": "",
+      "withdrawn": true,
+      "what_happened": "",
+      "why_it_matters": "",
+      "limitation": ""
     },
     {
       "id": "2bea3100b1c233bf656a",
@@ -126019,15 +126010,17 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "market": "CN",
-        "path": "assets/spotlight/beijing.jpg",
-        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
-        "credit": "Scott Meltzer",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
-        "license": "Public domain dedication by the photographer, worldwide",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
-        "caption": "China · Archive image for country context."
+        "path": "assets/spotlight/gov-circuit.jpg",
+        "width": 570,
+        "height": 760,
+        "pattern": "hardware|chips?|computing|processors?|infrastructure|data cent(?:re|er)s?|semiconductors?|robotics|digital transformation",
+        "alt": "Tracks and components on a printed circuit board.",
+        "caption": "Illustration · Tracks and components on a printed circuit board.",
+        "credit": "MartinThoma",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACircuit-board-1.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
       "show_feed_photo": true,
       "legacy_paths": [
@@ -127134,7 +127127,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "e16c5d7e3eb6f29a67950fa0d0190574c9741dd9c39cec13d0330aa477c2f036"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-bd4c5566-fd57-566d-900b-0c74365297bf/index.html"
       ],
@@ -127192,21 +127185,17 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "path": "assets/spotlight/gov-li.jpg",
-        "width": 433,
-        "height": 571,
-        "subjects": [
-          "Li Qiang"
-        ],
-        "alt": "Li Qiang in Beijing, 2023.",
-        "caption": "Archive photograph · Li Qiang in Beijing, 2023.",
-        "credit": "Office of the U.S. Treasury Secretary",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3ASecretary_Yellen_met_with_PRC_Premier_Li_Qiang_at_the_Great_Hall_of_the_People_in_2023_%282%29_%28cropped%29.jpg",
-        "license": "Public domain",
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "sha256": "443d7e8469679b4d2e6f4dd50fe545e8863383d6d65770234623cb8718445528"
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-ad2895d1-574e-5089-9148-1997be7b0381/index.html"
       ],
@@ -132941,19 +132930,19 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "path": "assets/spotlight/gov-steth.jpg",
-        "width": 415,
-        "height": 760,
-        "pattern": "healthcare|health|clinics?|clinical|medical|patients?|hospitals?|diagnosis|medicine",
-        "alt": "A stethoscope on a black case.",
-        "caption": "Illustration · A stethoscope on a black case.",
-        "credit": "Fatimah Bello",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3AStethoscope_in_clinic.jpg",
+        "path": "assets/spotlight/gov-justice.jpg",
+        "width": 760,
+        "height": 570,
+        "pattern": "legislation|laws?|courts?|judges?|lawsuits?|justice|judicial|regulation|legal|lawmakers|draft bill",
+        "alt": "The figure of Justice in Hong Kong.",
+        "caption": "Illustration · The figure of Justice in Hong Kong.",
+        "credit": "Scotted400",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Scales_of_Justice_above_the_streets_of_Hong_Kong.jpg",
         "license": "CC0",
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "sha256": "69559a95255e356676c30e237f4249b302afa860609b24f1109fa555055f4bbd"
+        "sha256": "e16c5d7e3eb6f29a67950fa0d0190574c9741dd9c39cec13d0330aa477c2f036"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-cf51a11e-9f53-544f-b8d4-461aa757d6bf/index.html"
       ],
@@ -136729,19 +136718,17 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "path": "assets/spotlight/gov-book.jpg",
-        "width": 760,
-        "height": 506,
-        "pattern": "education|learning|students?|teachers?|libraries|library|schools?|literacy|translation|language|universit(?:y|ies)",
-        "alt": "An open book beside a cup.",
-        "caption": "Illustration · An open book beside a cup.",
-        "credit": "freestocks.org",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3AOpen_book_%2826421751605%29.jpg",
+        "path": "assets/spotlight/us.jpg",
+        "alt": "United States Capitol 10",
+        "credit": "Kurt Kaiser",
+        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
         "license": "CC0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "market": "US",
+        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
+        "caption": "United States · Archive image for country context."
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-0b420bcc-e50d-56f3-b506-8b0d682b53a8/index.html"
       ],
@@ -137511,19 +137498,19 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "path": "assets/spotlight/gov-circuit.jpg",
-        "width": 570,
-        "height": 760,
-        "pattern": "hardware|chips?|computing|processors?|infrastructure|data cent(?:re|er)s?|semiconductors?|robotics|digital transformation",
-        "alt": "Tracks and components on a printed circuit board.",
-        "caption": "Illustration · Tracks and components on a printed circuit board.",
-        "credit": "MartinThoma",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3ACircuit-board-1.jpg",
+        "path": "assets/spotlight/gov-book.jpg",
+        "width": 760,
+        "height": 506,
+        "pattern": "education|learning|students?|teachers?|libraries|library|schools?|literacy|translation|language|universit(?:y|ies)",
+        "alt": "An open book beside a cup.",
+        "caption": "Illustration · An open book beside a cup.",
+        "credit": "freestocks.org",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3AOpen_book_%2826421751605%29.jpg",
         "license": "CC0",
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
+        "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-9c021691-47c5-51c6-9f7c-cc705eb96270/index.html"
       ],
@@ -138529,7 +138516,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-068e2805-6521-5cfd-955a-77928decee1c/index.html"
       ],
@@ -140469,7 +140456,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "e16c5d7e3eb6f29a67950fa0d0190574c9741dd9c39cec13d0330aa477c2f036"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-1d07e6ca-f67b-5fd3-ae1a-b22613e68ccf/index.html"
       ],
@@ -145502,7 +145489,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "e16c5d7e3eb6f29a67950fa0d0190574c9741dd9c39cec13d0330aa477c2f036"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-b311c5f0-d90d-5294-bf79-42d71f34a1d6/index.html"
       ],
@@ -147356,18 +147343,8 @@
       "edition": "Governments · 2026-10",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": {
-        "path": "assets/spotlight/us.jpg",
-        "alt": "United States Capitol 10",
-        "credit": "Kurt Kaiser",
-        "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_10.jpg",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "market": "US",
-        "sha256": "f0660fade49b7b2903c1f75792bc94884067c5b13966aa0cc0f665d8ed588612",
-        "caption": "United States · Archive image for country context."
-      },
-      "show_feed_photo": true,
+      "government_photo": null,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-f4df83a4-a955-5865-a7fe-7167d4846496/index.html"
       ],
@@ -148837,7 +148814,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": true,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-7941e88c-f2d8-5a4c-a1d2-f7dbc70a58b4/index.html"
       ],
@@ -150379,19 +150356,19 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "path": "assets/spotlight/gov-book.jpg",
-        "width": 760,
-        "height": 506,
-        "pattern": "education|learning|students?|teachers?|libraries|library|schools?|literacy|translation|language|universit(?:y|ies)",
-        "alt": "An open book beside a cup.",
-        "caption": "Illustration · An open book beside a cup.",
-        "credit": "freestocks.org",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3AOpen_book_%2826421751605%29.jpg",
+        "path": "assets/spotlight/gov-circuit.jpg",
+        "width": 570,
+        "height": 760,
+        "pattern": "hardware|chips?|computing|processors?|infrastructure|data cent(?:re|er)s?|semiconductors?|robotics|digital transformation",
+        "alt": "Tracks and components on a printed circuit board.",
+        "caption": "Illustration · Tracks and components on a printed circuit board.",
+        "credit": "MartinThoma",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ACircuit-board-1.jpg",
         "license": "CC0",
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "sha256": "2e8407ab39341b7cc4435510af7ffd0d551e8b0e0a07483b6eb6d67cfba7042b"
+        "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-f9935e70-9145-5f06-b4bc-8ef25742f4e5/index.html"
       ],
