@@ -2,6 +2,376 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "book_title": "Tao Te Ching",
+      "content_fingerprint": "b2f17229f5c361b678f48d233a4ef0008a0f434b3436115323f4fa114515eeba",
+      "creator": "Laozi (traditional attribution)",
+      "creator_origin": "Chinese",
+      "culture_type": "text",
+      "deck": "A passage from Tao Te Ching. Translated by James Legge.",
+      "excerpt": "(The master of it) anticipates things that are difficult while they are easy, and does things that would become great while they are small. All difficult things in the world are sure to arise from a previous state in which they were easy, and all great things from one in which they were small. Therefore the sage, while he never does what is great, is able on that account to accomplish the greatest things.",
+      "headline": "Tao Te Ching · a short reading",
+      "key": "culture:c98caa941df6404295f589c8",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:216:passage:b2f17229f5c361b678f48d233a4ef0008a0f434b3436115323f4fa114515eeba",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died ancient. Translator: James Legge, died 1897. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/216"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "823baa8873fdbf3597780e9e747c721e8fac6efdb6d0a5a786686f0de10c4726",
+      "source_locator": "PART 1.; paragraph 224 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/216",
+      "translator": "James Legge",
+      "work_date": "1891 translation",
+      "date": "2027-01-01",
+      "selected_on": "2027-01-01",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-c98caa941df6404295f589c8",
+      "path": "culture/culture-c98caa941df6404295f589c8/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Tao Te Ching · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/216",
+          "date": "1891 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "1 Jan 2027",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2027-01-01",
+      "summary_basis": "Selected 1 Jan 2027",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "(The master of it) anticipates things that are difficult while they are easy, and does things that would become great while they are small. All difficult things in the world are sure to arise from a previous state in which they were easy, and all great things from one in which they were small. Therefore the sage, while he never does what is great, is able on that account to accomplish the greatest things.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "48b95da1d5234d1e56a560028c61a9fdb1b50cbae16f8180520bfa07ad131754",
+      "creator": "Robert Burns",
+      "creator_origin": "Scottish",
+      "culture_type": "poetry",
+      "deck": "A poem by Robert Burns.",
+      "excerpt": "THE CATRINE woods were yellow seen,\n  The flowers decay’d on Catrine lee,\nNae lav’rock sang on hillock green,\n  But nature sicken’d on the e’e.\nThro’ faded groves Maria sang,\n  Hersel’ in beauty’s bloom the while;\nAnd aye the wild-wood ehoes rang,\n  Fareweel the braes o’ Ballochmyle!\n\n\nLow in your wintry beds, ye flowers,\n  Again ye’ll flourish fresh and fair;\nYe birdies dumb, in with’ring bowers,\n  Again ye’ll charm the vocal air.\nBut here, alas! for me nae mair\n  Shall birdie charm, or floweret smile;\nFareweel the bonie banks of Ayr,\n  Fareweel, fareweel! sweet Ballochmyle!",
+      "headline": "73. Song—Farewell to Ballochmyle",
+      "key": "culture:a6f047a2d7b2db26c63edfa8",
+      "language": "Scots",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "THE CATRINE woods were yellow seen,",
+        "  The flowers decay’d on Catrine lee,",
+        "Nae lav’rock sang on hillock green,",
+        "  But nature sicken’d on the e’e.",
+        "Thro’ faded groves Maria sang,",
+        "  Hersel’ in beauty’s bloom the while;",
+        "And aye the wild-wood ehoes rang,",
+        "  Fareweel the braes o’ Ballochmyle!",
+        "",
+        "",
+        "Low in your wintry beds, ye flowers,",
+        "  Again ye’ll flourish fresh and fair;",
+        "Ye birdies dumb, in with’ring bowers,",
+        "  Again ye’ll charm the vocal air.",
+        "But here, alas! for me nae mair",
+        "  Shall birdie charm, or floweret smile;",
+        "Fareweel the bonie banks of Ayr,",
+        "  Fareweel, fareweel! sweet Ballochmyle!"
+      ],
+      "provenance_id": "poetrydb:Robert Burns:73. Song—Farewell to Ballochmyle",
+      "publisher": "PoetryDB",
+      "rights": {
+        "basis": "Original poem; author died 1796.",
+        "changes": "Verse and line breaks retained.",
+        "label": "Historical public-domain poem",
+        "url": "https://poetrydb.org/index.html"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "ac8f0518ae64abbc2f49c092a353b71d75bb6d1fb572afdd93c14bdc8775dae9",
+      "source_locator": "73. Song—Farewell to Ballochmyle",
+      "source_url": "https://poetrydb.org/title/73.%20Song%E2%80%94Farewell%20to%20Ballochmyle:abs/lines.text",
+      "translator": "",
+      "work_date": "Before 1796",
+      "date": "2027-01-01",
+      "selected_on": "2027-01-01",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-a6f047a2d7b2db26c63edfa8",
+      "path": "culture/culture-a6f047a2d7b2db26c63edfa8/index.html",
+      "sources": [
+        {
+          "publisher": "PoetryDB",
+          "headline": "73. Song—Farewell to Ballochmyle",
+          "url": "https://poetrydb.org/title/73.%20Song%E2%80%94Farewell%20to%20Ballochmyle:abs/lines.text",
+          "date": "Before 1796",
+          "language": "Scots"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "1 Jan 2027",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2027-01-01",
+      "summary_basis": "Selected 1 Jan 2027",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "THE CATRINE woods were yellow seen,\n  The flowers decay’d on Catrine lee,\nNae lav’rock sang on hillock green,\n  But nature sicken’d on the e’e.\nThro’ faded groves Maria sang,\n  Hersel’ in beauty’s bloom the while;\nAnd aye the wild-wood ehoes rang,\n  Fareweel the braes o’ Ballochmyle!\n\n\nLow in your wintry beds, ye flowers,\n  Again ye’ll flourish fresh and fair;\nYe birdies dumb, in with’ring bowers,\n  Again ye’ll charm the vocal air.\nBut here, alas! for me nae mair\n  Shall birdie charm, or floweret smile;\nFareweel the bonie banks of Ayr,\n  Fareweel, fareweel! sweet Ballochmyle!",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Flüelen, from the Lake of Lucerne",
+      "art_type": "Drawing",
+      "balance_origin": "England",
+      "creator": "Joseph Mallord William Turner (British, 1775–1851)",
+      "creator_origin": "England, 19th century",
+      "culture_type": "illustration",
+      "deck": "Flüelen, from the Lake of Lucerne. watercolor with gouache and scratch-away.",
+      "headline": "Flüelen, from the Lake of Lucerne",
+      "image_path": "assets/culture/803e01a5a88180014dbcb61d.jpg",
+      "key": "culture:803e01a5a88180014dbcb61d",
+      "media_url": "https://openaccess-cdn.clevelandart.org/1954.129/1954.129_web.jpg",
+      "medium": "watercolor with gouache and scratch-away",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/1954.129",
+      "provenance_id": "cma:131338",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Mr. and Mrs. William H. Marlatt Fund",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/1954.129",
+      "work_date": "1845",
+      "date": "2027-01-01",
+      "selected_on": "2027-01-01",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-803e01a5a88180014dbcb61d",
+      "path": "culture/culture-803e01a5a88180014dbcb61d/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Flüelen, from the Lake of Lucerne",
+          "url": "https://clevelandart.org/art/1954.129",
+          "date": "1845",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "1 Jan 2027",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2027-01-01",
+      "summary_basis": "Selected 1 Jan 2027",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Beethoven_-_Coriolan_Overture%2C_Op._62_%28Musopen_Symphony%29.flac",
+      "creator": "Ludwig van Beethoven",
+      "creator_origin": "German",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Ludwig van Beethoven. 8 minutes to listen.",
+      "duration_seconds": 499,
+      "headline": "Beethoven - Coriolan Overture, Op. 62 (Musopen Symphony)",
+      "key": "culture:5974b145fecd547a3bd26b7d",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Beethoven_-_Coriolan_Overture%2C_Op._62_%28Musopen_Symphony%29.flac",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+      "original_recording_title": "Beethoven - Coriolan Overture, Op. 62 (Musopen Symphony)",
+      "provenance_id": "commons:155093113",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Ludwig van Beethoven",
+      "recording_description": "Beethoven - Coriolan Overture, Op. 62",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Ludwig van Beethoven",
+        "label": "Public domain (source-declared)",
+        "source_credit": "This work comes from the non profit U.S. organization Musopen where it is available at the following link: https://musopen.org/music/2604 The Musopen website requires all uploaders to \"represent and warrant that content uploaded to the site is in the public domain\" (see FAQ #4 ). Musopen's own works ( \"Musopen Materials\" and \"Musopen Service\", not user content or public domain content ), are fully copyrighted and may not be used freely as stated in their Terms and Conditions of Use . https://archive.org/details/MusopenCollectionAsFlac",
+        "url": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Coriolan_Overture,_Op._62_(Musopen_Symphony).flac"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Coriolan_Overture,_Op._62_(Musopen_Symphony).flac",
+      "work_date": "2012",
+      "date": "2027-01-01",
+      "selected_on": "2027-01-01",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-5974b145fecd547a3bd26b7d",
+      "path": "culture/culture-5974b145fecd547a3bd26b7d/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Beethoven - Coriolan Overture, Op. 62 (Musopen Symphony)",
+          "url": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Coriolan_Overture,_Op._62_(Musopen_Symphony).flac",
+          "date": "2012",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "1 Jan 2027",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2027-01-01",
+      "summary_basis": "Selected 1 Jan 2027",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Essays",
+      "content_fingerprint": "b5d6388e9ad07b607cdee50c5ad6675f57d64cf62b6f23bdfd94be2423a935b1",
+      "creator": "Michel de Montaigne",
+      "creator_origin": "French",
+      "culture_type": "quote",
+      "deck": "From Essays. Translation by Charles Cotton.",
+      "excerpt": "Your death is a part of the order of the universe, ‘tis a part of the life of the world.",
+      "headline": "Your death is a part of the order of the universe, ‘tis a part of the life of the world.",
+      "key": "culture:26eb4daa89b8b6252aa1fa41",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:3600:quote:b5d6388e9ad07b607cdee50c5ad6675f57d64cf62b6f23bdfd94be2423a935b1",
+      "publisher": "Project Gutenberg",
+      "quote_context": "But nature compels us to it. “Go out of this world,” says she, “as you entered into it; the same pass you made from death to life, without passion or fear, the same, after the same manner, repeat from life to death. Your death is a part of the order of the universe, ‘tis a part of the life of the world.",
+      "rights": {
+        "basis": "Author died 1592. Translator: Charles Cotton, died 1687. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/3600"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "3bf0e2438123e1e2750d35ef37d3a13211bfd4e434315b1c78afc8cbd3d75931",
+      "source_locator": "CHAPTER I; paragraph 338 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/3600",
+      "translator": "Charles Cotton",
+      "work_date": "1685–1686 translation",
+      "date": "2027-01-01",
+      "selected_on": "2027-01-01",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-26eb4daa89b8b6252aa1fa41",
+      "path": "culture/culture-26eb4daa89b8b6252aa1fa41/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Your death is a part of the order of the universe, ‘tis a part of the life of the world.",
+          "url": "https://www.gutenberg.org/ebooks/3600",
+          "date": "1685–1686 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "1 Jan 2027",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2027-01-01",
+      "summary_basis": "Selected 1 Jan 2027",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "Your death is a part of the order of the universe, ‘tis a part of the life of the world.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "But nature compels us to it. “Go out of this world,” says she, “as you entered into it; the same pass you made from death to life, without passion or fear, the same, after the same manner, repeat from life to death. Your death is a part of the order of the universe, ‘tis a part of the life of the world.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "book_title": "Thus Spake Zarathustra",
       "content_fingerprint": "783bbf1c0cdff620cddf339cc57a72ecfd1f6a81d5783ed6fe3eb233a6bf872a",
       "creator": "Friedrich Nietzsche",

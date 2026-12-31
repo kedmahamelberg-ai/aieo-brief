@@ -9338,6 +9338,26 @@
       },
       "output_sha256": "9ccbd14deb3f301ec0c44a8106e9ee41806cad53f2583a3f393305436ad7dc36",
       "policy": "brief-english-display-v1"
+    },
+    "030dc354da81921b82cdd8e2a7dfb525805006b604ed3d76738b13dbc9645d63": {
+      "english": {
+        "0": "73. Song—Farewell to Ballochmyle",
+        "1": "A poem by Robert Burns.",
+        "2": "The Catrine woods looked yellow,\n  The flowers had withered on Catrine lea,\nNo lark sang on the green hillock,\n  But nature sickened before the eye.\nThrough faded groves Maria sang,\n  Herself in the bloom of beauty meanwhile;\nAnd ever the wildwood echoes rang,\n  Farewell the hillsides of Ballochmyle!\n\n\nLow in your wintry beds, you flowers,\n  Again you’ll flourish fresh and fair;\nYou little birds, silent in withering bowers,\n  Again you’ll charm the vocal air.\nBut here, alas! for me no more\n  Shall a bird charm, or a flower smile;\nFarewell the beautiful banks of Ayr,\n  Farewell, farewell! sweet Ballochmyle!"
+      },
+      "review": {
+        "english_only": true,
+        "meaning_preserved": true,
+        "attribution_preserved": true
+      },
+      "model": {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "revision": "gpt-6-luna:low:aieo-openai-json-v1",
+        "reasoning_effort": "low"
+      },
+      "output_sha256": "0cdc07ada21586ba72d5b6e93f1542c0f0043c9148d94e2dd0f92a5d397cd2da",
+      "policy": "brief-english-display-v1"
     }
   },
   "failures": {
