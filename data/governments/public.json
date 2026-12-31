@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-31T19:44:13+00:00",
-  "last_checked_at": "2026-12-31T19:53:17.162601+00:00",
+  "monitor_as_of": "2026-12-31T22:53:20.808672+00:00",
+  "last_checked_at": "2026-12-31T22:53:41.533096+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7349,6 +7349,19 @@
       "ai_announcement_evidence_quote": "China hosted the World Artificial Intelligence Conference, initiated the establishment of the World Artificial Intelligence Cooperation Organization (WAICO), advanced both AI development and governance, and enabled science and technology to better empower industries and benefit the people.",
       "body_paragraphs": [],
       "input_fingerprint": "5f9a82fcf2833c31c36a6dedbc35f9627f52686bb67caa29cb840393b3be895c"
+    },
+    "cf8fa8a7501c4dcf18b5": {
+      "id": "cf8fa8a7501c4dcf18b5",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202611/11/content_WS6af46d39c6d00ca5f9a0e39e.html",
+      "date": "2026-11-11",
+      "headline": "Bosch debuts AI home climate control at Shanghai import expo",
+      "page_headline": "Bosch debuts AI home climate control at Shanghai import expo",
+      "summary": "Bosch unveiled an AI system designed to optimize temperature and energy use in homes. The product made its global debut at the China International Import Expo in Shanghai.",
+      "ai_announcement_evidence_quote": "German engineering giant Bosch made the global debut of an AI-powered home climate control system that optimizes temperature and energy use.",
+      "body_paragraphs": [],
+      "input_fingerprint": "32daee3419a188ca8dfe72c89dd76c617b7f2ff093f22012c464038a6115bfc7"
     }
   },
   "checked": {
@@ -7911,7 +7924,8 @@
     "75edd1abe9f3bf7c0477": "c980e5078dc6cac0596734d5b642561c35c7317f9637ae22ce7156f8ec4829ba",
     "ae0f338463058996a503": "dd93d89062902066c112d11155c7c4ac2f96e74c262f07ecf79ceb702b98b294",
     "5e1399c7dca535ec047e": "2e5c73142bccc5edd396caf781f8f55b4933c430797f7badcbb248cd3bd1f2dd",
-    "89771371dbda72f533d6": "5f9a82fcf2833c31c36a6dedbc35f9627f52686bb67caa29cb840393b3be895c"
+    "89771371dbda72f533d6": "5f9a82fcf2833c31c36a6dedbc35f9627f52686bb67caa29cb840393b3be895c",
+    "cf8fa8a7501c4dcf18b5": "32daee3419a188ca8dfe72c89dd76c617b7f2ff093f22012c464038a6115bfc7"
   },
   "retry": {},
   "pending": 0,
