@@ -1,56 +1,28 @@
 {
-  "generated": 5,
-  "failed": 4,
+  "generated": 8,
+  "failed": 2,
   "metadata_only": 0,
   "deferred": 4,
   "unchanged": 2,
   "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
   "failure_counts": {
-    "source_scope_review_failed": 4
+    "claim_grounding_failed": 2
   },
   "failed_items": [
-    {
-      "key": "paper:89262222776968ea30bf2eca",
-      "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "no_unstated_effects"
-      ]
-    },
-    {
-      "key": "paper:0f4a297e53e233c89ae5941f",
-      "error_type": "EditorialError",
-      "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "headline_supported",
-        "plain_english"
-      ]
-    },
     {
       "key": "paper:7837c31ec30d408d70aed0fb",
       "error_type": "EditorialError",
       "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "no_unstated_effects",
-        "plain_english"
-      ]
+      "code": "claim_grounding_failed",
+      "engine_version": "aieo-editorial-runtime-v14-source-specific-news"
     },
     {
-      "key": "paper:d61afa2eb92085433463aba8",
+      "key": "paper:3761a6708afd6fecc9ecdef9",
       "error_type": "EditorialError",
       "stage": "scope_review",
-      "code": "source_scope_review_failed",
-      "engine_version": "aieo-editorial-runtime-v14-source-specific-news",
-      "failed_checks": [
-        "plain_english"
-      ]
+      "code": "claim_grounding_failed",
+      "engine_version": "aieo-editorial-runtime-v14-source-specific-news"
     }
   ],
-  "updated_at": "2026-12-30T19:50:00.861319+00:00"
+  "updated_at": "2026-12-31T20:03:08.060686+00:00"
 }
