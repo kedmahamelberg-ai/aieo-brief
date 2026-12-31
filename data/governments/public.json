@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2026-12-31T08:50:42+00:00",
-  "last_checked_at": "2026-12-31T08:53:18.296918+00:00",
+  "monitor_as_of": "2026-12-31T14:00:00+00:00",
+  "last_checked_at": "2026-12-31T14:23:27.359610+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7310,6 +7310,45 @@
       "ai_announcement_evidence_quote": "U projektu će se koristiti i alati umjetne inteligencije radi unapređenja zaštite podataka državnih institucija.",
       "body_paragraphs": [],
       "input_fingerprint": "c980e5078dc6cac0596734d5b642561c35c7317f9637ae22ce7156f8ec4829ba"
+    },
+    "ae0f338463058996a503": {
+      "id": "ae0f338463058996a503",
+      "country": "Croatia",
+      "country_code": "HR",
+      "url": "https://vlada.gov.hr/velik-broj-gradjana-ulagao-je-u-vrijednosne-papire-ocekujemo-potraznju-za-hrvatskim-investicijskim-racunom/47828",
+      "date": "2026-12-31",
+      "headline": "Croatia’s finance minister says AI can improve productivity in public and private processes",
+      "page_headline": "Croatia’s finance minister says AI can improve productivity in public and private processes",
+      "summary": "Deputy Prime Minister and Finance Minister Tomislav Ćorić said introducing artificial intelligence into processes can increase efficiency and productivity. He also said digitalisation and AI may reduce public-sector staffing over the longer term, but not significantly in the short term.",
+      "ai_announcement_evidence_quote": "“Today’s general digitalisation of processes in itself brings greater efficiency, along with the introduction of artificial intelligence into processes.",
+      "body_paragraphs": [],
+      "input_fingerprint": "37f6eb156777396a264668aaad4ba65256619ef361c5abdef37ef0427393e3b3"
+    },
+    "5e1399c7dca535ec047e": {
+      "id": "5e1399c7dca535ec047e",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/policies/latestreleases/202612/31/content_WS6b364f3dc6d00ca5f9a0f2f5.html",
+      "date": "2026-12-31",
+      "headline": "China’s 2027 Pollution Census to Use AI to Improve Efficiency",
+      "page_headline": "China’s 2027 Pollution Census to Use AI to Improve Efficiency",
+      "summary": "China’s State Council circular calls for using artificial intelligence, big data and other technologies to improve efficiency and reduce grassroots organizational burdens in the third national pollution-source census.",
+      "ai_announcement_evidence_quote": "The circular also calls for the use of artificial intelligence, big data and other technologies to improve census efficiency and reduce the organizational burden at the grassroots level.",
+      "body_paragraphs": [],
+      "input_fingerprint": "2e5c73142bccc5edd396caf781f8f55b4933c430797f7badcbb248cd3bd1f2dd"
+    },
+    "89771371dbda72f533d6": {
+      "id": "89771371dbda72f533d6",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/31/content_WS6b364107c6d00ca5f9a0f2e6.html",
+      "date": "2026-12-31",
+      "headline": "Xi says China advanced AI development and governance and initiated a global cooperation organization",
+      "page_headline": "Xi says China advanced AI development and governance and initiated a global cooperation organization",
+      "summary": "Xi said China hosted the World Artificial Intelligence Conference, initiated the establishment of the World Artificial Intelligence Cooperation Organization, and advanced AI development and governance.",
+      "ai_announcement_evidence_quote": "China hosted the World Artificial Intelligence Conference, initiated the establishment of the World Artificial Intelligence Cooperation Organization (WAICO), advanced both AI development and governance, and enabled science and technology to better empower industries and benefit the people.",
+      "body_paragraphs": [],
+      "input_fingerprint": "5f9a82fcf2833c31c36a6dedbc35f9627f52686bb67caa29cb840393b3be895c"
     }
   },
   "checked": {
@@ -7869,7 +7908,10 @@
     "7f94d1bcbcab1d4825ae": "3993ccfbd46281b12d99d7f77e36882d205d4a074ef65afc4c68a9c2e1eab6a0",
     "fd7e5dd97f652c1f948d": "1dd72ef269a999f3c3725b5569d815afd24326cc907c576962ded96b177663db",
     "3de11fe268505231ff8f": "31c5b88d07960682ea66be403e843263aaf69438bcaaf3fcf597cb48434e19b8",
-    "75edd1abe9f3bf7c0477": "c980e5078dc6cac0596734d5b642561c35c7317f9637ae22ce7156f8ec4829ba"
+    "75edd1abe9f3bf7c0477": "c980e5078dc6cac0596734d5b642561c35c7317f9637ae22ce7156f8ec4829ba",
+    "ae0f338463058996a503": "37f6eb156777396a264668aaad4ba65256619ef361c5abdef37ef0427393e3b3",
+    "5e1399c7dca535ec047e": "2e5c73142bccc5edd396caf781f8f55b4933c430797f7badcbb248cd3bd1f2dd",
+    "89771371dbda72f533d6": "5f9a82fcf2833c31c36a6dedbc35f9627f52686bb67caa29cb840393b3be895c"
   },
   "retry": {},
   "pending": 0,
