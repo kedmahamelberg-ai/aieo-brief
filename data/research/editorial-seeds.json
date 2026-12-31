@@ -1133,40 +1133,45 @@
     "support_catalog_sha256": "7733c3474384c2468e9a000c45c11554086540625cca821bb12b132ee3cf33d0",
     "verified_arxiv_id": "2612.47169v1",
     "original_headline": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-    "supersedes_rejected_fingerprint": "0278eb0cfa971e8cb96585da3fe068dc306285daa80551b6ae6a7b5694be770c",
+    "supersedes_rejected_fingerprint": "4a1fa03bf3ae4b2858fd4271d6543feba687616236bf96ebc7bb14ba26ee5b39",
     "draft": {
-      "editorial_headline": "A model chosen for one task can lose its lead on another",
-      "editorial_deck": "Researchers tested how well models reuse what they learn from sequences of events.",
-      "what_happened": "The team compared seven training methods across 12 datasets in four fields. A version of a model chosen for one task did not consistently perform best on other tasks.",
-      "why_it_matters": "Combining the best scores from different versions can exaggerate how much a single model can do.",
-      "body_paragraphs": [
-        "The researchers saved versions of each model during training. They tested whether the training score could tell them which version would perform best on a later task.",
-        "Neither that score nor the other measures tested without task answers reliably identified the best version."
-      ],
-      "limitation": "The team measured variation in repeated tests of the same learned patterns. They did not repeat the initial training to measure how much it varied.",
-      "for_humans": "",
       "for_ai": "",
+      "for_humans": "",
       "claim_status": "study",
+      "editorial_headline": "The best model for one task can lose on another",
+      "editorial_deck": "Researchers compared seven ways to train models on sequences of events.",
+      "what_happened": "Across 12 datasets in four fields, a model chosen for its performance on one task did not consistently lead on other tasks.",
+      "why_it_matters": "Reporting the highest score for each task can give a misleading picture of what any one model can do.",
+      "body_paragraphs": [
+        "The team compared scores at different points during training. Could those scores predict when a model would do best on a later task?",
+        "Neither the training score nor the other measures the researchers tested reliably picked the best point."
+      ],
+      "limitation": "This is a preprint, an early research paper. The study measured variation in repeated tests but did not measure how results varied across initial training runs.",
       "support": [
         {
           "field": "editorial_headline",
           "source_number": 1,
-          "quote_id": 7
+          "quote": "An encoder selected for one downstream task does not consistently perform best on others."
         },
         {
           "field": "what_happened",
           "source_number": 1,
-          "quote_id": 3
+          "quote": "We in- troduce a benchmark spanning 12 datasets, four domains, and 42 dataset–task settings."
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "An encoder selected for one downstream task does not consistently perform best on others."
         },
         {
           "field": "why_it_matters",
           "source_number": 1,
-          "quote_id": 7
+          "quote": "An encoder selected for one downstream task does not consistently perform best on others."
         },
         {
           "field": "what_happened",
           "source_number": 1,
-          "quote_id": 6
+          "quote": "Label-Free Checkpoint Selection We compute RankMe, LiDAR, and aSMI from frozen representations at successive checkpoints."
         }
       ]
     }
@@ -1211,6 +1216,55 @@
           "field": "what_happened",
           "source_number": 1,
           "quote_id": 4
+        }
+      ]
+    }
+  },
+  "paper:3761a6708afd6fecc9ecdef9": {
+    "metadata_sha256": "366e6e5cc1f077f7964ae27a7305e1447d7fcf0f3dd18451940bb1b7e22b3893",
+    "paper_text_sha256": "51227c0c3926617553706d19375e2201ee0a35f405b1198a2c24f6305ab557f0",
+    "support_catalog_sha256": "2045fdae66b22c3a8a4c2b03851530f5d3694112e53bc7d6d3bf3d7f33d401e3",
+    "verified_arxiv_id": "2612.49157v1",
+    "original_headline": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+    "supersedes_rejected_fingerprint": "69d04601a4c0d04c41d04c30789ebeb1eb4bfcaa83ea4a8cd96c32b965827595",
+    "draft": {
+      "for_ai": "",
+      "for_humans": "",
+      "claim_status": "study",
+      "editorial_headline": "A humanoid robot moved more smoothly than under human remote control",
+      "editorial_deck": "The researchers compared the robot’s movements with those of the same machine operated remotely by people.",
+      "what_happened": "The robot completed an average of 82.5% of trials across four tasks. Its movements were smoother than when people controlled it remotely. The operator judged whether each trial succeeded.",
+      "why_it_matters": "A walking robot keeps moving while it plans its next steps. Switching between plans can make it jerk or pause.",
+      "body_paragraphs": [
+        "The researchers ran 20 trials per task on the physical robot. The tasks included opening a curtain and taking clothes from a wardrobe.",
+        "The system prepares the next movements while the robot carries out the current plan. In simulations, it switched plans without a sudden jump."
+      ],
+      "limitation": "This is a preprint, an early research paper. The physical tests covered one robot model and four tasks, with no time limit for each trial.",
+      "support": [
+        {
+          "field": "editorial_headline",
+          "source_number": 1,
+          "quote": "Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation."
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode."
+        },
+        {
+          "field": "what_happened",
+          "source_number": 1,
+          "quote": "Protocol.Each method runs 20 real trials per task."
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation."
+        },
+        {
+          "field": "why_it_matters",
+          "source_number": 1,
+          "quote": "As Table 2 shows, only A-RTC transitions without a jump."
         }
       ]
     }
