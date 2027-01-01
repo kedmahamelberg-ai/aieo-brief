@@ -99483,19 +99483,17 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "path": "assets/spotlight/gov-circuit.jpg",
-        "width": 570,
-        "height": 760,
-        "pattern": "hardware|chips?|computing|processors?|infrastructure|data cent(?:re|er)s?|semiconductors?|robotics|digital transformation",
-        "alt": "Tracks and components on a printed circuit board.",
-        "caption": "Illustration · Tracks and components on a printed circuit board.",
-        "credit": "MartinThoma",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3ACircuit-board-1.jpg",
-        "license": "CC0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-6ac19435-e131-592d-a98b-9f2b9f8fe92e/index.html"
       ],
@@ -99507,22 +99505,20 @@
       "country_code": "CN",
       "url": "https://english.www.gov.cn/news/202611/06/content_WS6aede7c3c6d00ca5f9a0e290.html",
       "date": "2026-11-06",
-      "headline": "Li Qiang Proposes China-Gabon Cooperation in Artificial Intelligence",
-      "page_headline": "Li Qiang Proposes China-Gabon Cooperation in Artificial Intelligence",
-      "summary": "During the Nov. 6, 2026 meeting, Chinese Premier Li Qiang said China was ready to pursue cooperation with Gabon in artificial intelligence as an emerging field. Gabonese President Brice Clotaire Oligui Nguema also said Gabon was willing to deepen cooperation with China in artificial intelligence.",
+      "headline": "Government announcement removed from this feed",
+      "page_headline": "Government announcement removed from this feed",
+      "summary": "",
       "ai_announcement_evidence_quote": "China stands ready to deepen cooperation with Gabon in traditional fields such as mining, infrastructure, agriculture, forestry and fishery, actively carry out cooperation in emerging fields, including the digital economy and artificial intelligence, and create further growth drivers to better promote common development, Li said.",
       "body_paragraphs": [],
       "input_fingerprint": "e8328dbb1361dca88565f3b70f0c3ffa2a12e3da572968bf4655141bb02fd22c",
-      "page_description": "During the Nov.",
-      "announcement_paragraphs": [
-        "During the Nov. 6, 2026 meeting, Chinese Premier Li Qiang said China was ready to pursue cooperation with Gabon in artificial intelligence as an emerging field. Gabonese President Brice Clotaire Oligui Nguema also said Gabon was willing to deepen cooperation with China in artificial intelligence."
-      ],
+      "page_description": "This announcement is not included in the current Governments say feed. The official source remains available.",
+      "announcement_paragraphs": [],
       "key": "event:6fd140b3-3bbd-5458-831f-6976af66d52f",
       "kind": "news",
       "section": "governments",
       "slug": "li-qiang-proposes-china-gabon-cooperation-artificial-intelligence",
       "path": "story/li-qiang-proposes-china-gabon-cooperation-artificial-intelligence/index.html",
-      "deck": "During the Nov. 6, 2026 meeting, Chinese Premier Li Qiang said China was ready to pursue cooperation with Gabon in artificial intelligence as an emerging field. Gabonese President Brice Clotaire Oligui Nguema also said Gabon was willing to deepen cooperation with China in artificial intelligence.",
+      "deck": "This announcement is not included in the current Governments say feed. The official source remains available.",
       "publisher": "Government of China",
       "source_count": 1,
       "sources": [
@@ -99538,40 +99534,31 @@
       "markets": [],
       "market_label": "China",
       "topic": "policy",
-      "topic_label": "Government & AI",
+      "topic_label": "Government announcement",
       "human_direction": "none",
       "ai_direction": "none",
       "human_label": "Context",
       "ai_label": "Context",
       "for_humans": "",
       "for_ai": "",
-      "has_editorial": true,
+      "has_editorial": false,
       "evidence_complete": false,
-      "summary_basis": "Monitor government narrative · source-checked AI announcement",
-      "reading_minutes": 1,
+      "summary_basis": "Archived government announcement",
+      "reading_minutes": 0,
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": {
-        "path": "assets/spotlight/gov-li.jpg",
-        "width": 433,
-        "height": 571,
-        "subjects": [
-          "Li Qiang"
-        ],
-        "alt": "Li Qiang in Beijing, 2023.",
-        "caption": "Archive photograph · Li Qiang in Beijing, 2023.",
-        "credit": "Office of the U.S. Treasury Secretary",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3ASecretary_Yellen_met_with_PRC_Premier_Li_Qiang_at_the_Great_Hall_of_the_People_in_2023_%282%29_%28cropped%29.jpg",
-        "license": "Public domain",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "sha256": "443d7e8469679b4d2e6f4dd50fe545e8863383d6d65770234623cb8718445528"
-      },
+      "government_photo": null,
       "show_feed_photo": true,
       "legacy_paths": [
         "story/government-6fd140b3-3bbd-5458-831f-6976af66d52f/index.html"
       ],
-      "url_slug_version": 1
+      "url_slug_version": 1,
+      "ticker_message": "",
+      "withdrawn": true,
+      "what_happened": "",
+      "why_it_matters": "",
+      "limitation": ""
     },
     {
       "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/6/63/Clair_de_Lune_-_Wright_Brass_-_United_States_Air_Force_Band_of_Flight.mp3",
@@ -100639,18 +100626,8 @@
       "edition": "Governments · 2026-11",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": {
-        "market": "CN",
-        "path": "assets/spotlight/beijing.jpg",
-        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
-        "credit": "Scott Meltzer",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
-        "license": "Public domain dedication by the photographer, worldwide",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
-        "caption": "China · Archive image for country context."
-      },
-      "show_feed_photo": true,
+      "government_photo": null,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-a55a584b-0ea6-5ec6-a7e7-45e206e7525a/index.html"
       ],
@@ -102273,17 +102250,19 @@
       "publication_language": "en",
       "english_status": "checked",
       "government_photo": {
-        "path": "assets/spotlight/gov-circuit.jpg",
-        "width": 570,
-        "height": 760,
-        "pattern": "hardware|chips?|computing|processors?|infrastructure|data cent(?:re|er)s?|semiconductors?|robotics|digital transformation",
-        "alt": "Tracks and components on a printed circuit board.",
-        "caption": "Illustration · Tracks and components on a printed circuit board.",
-        "credit": "MartinThoma",
-        "source_url": "https://commons.wikimedia.org/wiki/File%3ACircuit-board-1.jpg",
-        "license": "CC0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
+        "path": "assets/spotlight/gov-li.jpg",
+        "width": 433,
+        "height": 571,
+        "subjects": [
+          "Li Qiang"
+        ],
+        "alt": "Li Qiang in Beijing, 2023.",
+        "caption": "Archive photograph · Li Qiang in Beijing, 2023.",
+        "credit": "Office of the U.S. Treasury Secretary",
+        "source_url": "https://commons.wikimedia.org/wiki/File%3ASecretary_Yellen_met_with_PRC_Premier_Li_Qiang_at_the_Great_Hall_of_the_People_in_2023_%282%29_%28cropped%29.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "443d7e8469679b4d2e6f4dd50fe545e8863383d6d65770234623cb8718445528"
       },
       "show_feed_photo": true,
       "legacy_paths": [
@@ -103854,7 +103833,7 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "sha256": "b7ac21d7eb3c2eba09a99834bc2e9ec864eaa8d847a56102dac78051036078f5"
       },
-      "show_feed_photo": false,
+      "show_feed_photo": true,
       "legacy_paths": [
         "story/government-71757d4d-dcc9-5726-89cf-dcd49cf318e0/index.html"
       ],
