@@ -372,6 +372,74 @@
       ]
     },
     {
+      "id": "74a557ccffd0f78fe1ee",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202701/01/content_WS6b3776c6c6d00ca5f9a0f34a.html",
+      "date": "2027-01-01",
+      "headline": "China Initiates Establishment of Intergovernmental Organization for AI Cooperation",
+      "page_headline": "China Initiates Establishment of Intergovernmental Organization for AI Cooperation",
+      "summary": "The article reports that China initiated the establishment of the World Artificial Intelligence Cooperation Organization, described as the first intergovernmental organization dedicated to AI cooperation.",
+      "ai_announcement_evidence_quote": "China initiated the establishment of the World Artificial Intelligence Cooperation Organization, the world's first intergovernmental organization dedicated to AI cooperation.",
+      "body_paragraphs": [],
+      "input_fingerprint": "ae91e2fc8dc26e66749cfdb29bd9b9ddbc9aae5a9baa6f0131df41e13395d52f",
+      "page_description": "The article reports that China initiated the establishment of the World Artificial Intelligence Cooperation Organization, described as the first intergovernmental organization dedicated to AI cooperation.",
+      "announcement_paragraphs": [
+        "The article reports that China initiated the establishment of the World Artificial Intelligence Cooperation Organization, described as the first intergovernmental organization dedicated to AI cooperation."
+      ],
+      "key": "event:5b5ba13d-a9d1-5d06-bfca-38bf9ec38811",
+      "kind": "news",
+      "section": "governments",
+      "slug": "china-initiates-establishment-intergovernmental-organization-ai-cooperation",
+      "path": "story/china-initiates-establishment-intergovernmental-organization-ai-cooperation/index.html",
+      "deck": "The article reports that China initiated the establishment of the World Artificial Intelligence Cooperation Organization, described as the first intergovernmental organization dedicated to AI cooperation.",
+      "publisher": "Government of China",
+      "source_count": 1,
+      "sources": [
+        {
+          "publisher": "Government of China",
+          "headline": "Official government announcement",
+          "url": "https://english.www.gov.cn/news/202701/01/content_WS6b3776c6c6d00ca5f9a0f34a.html",
+          "date": "2027-01-01",
+          "language": ""
+        }
+      ],
+      "display_date": "1 Jan 2027",
+      "markets": [],
+      "market_label": "China",
+      "topic": "policy",
+      "topic_label": "Government & AI",
+      "human_direction": "none",
+      "ai_direction": "none",
+      "human_label": "Context",
+      "ai_label": "Context",
+      "for_humans": "",
+      "for_ai": "",
+      "has_editorial": true,
+      "evidence_complete": false,
+      "summary_basis": "Monitor government narrative · source-checked AI announcement",
+      "reading_minutes": 1,
+      "edition": "Governments · 2027-01",
+      "publication_language": "en",
+      "english_status": "checked",
+      "government_photo": {
+        "market": "CN",
+        "path": "assets/spotlight/beijing.jpg",
+        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
+        "credit": "Scott Meltzer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
+        "license": "Public domain dedication by the photographer, worldwide",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
+        "caption": "China · Archive image for country context."
+      },
+      "show_feed_photo": true,
+      "legacy_paths": [
+        "story/government-5b5ba13d-a9d1-5d06-bfca-38bf9ec38811/index.html"
+      ],
+      "url_slug_version": 1
+    },
+    {
       "book_title": "Thus Spake Zarathustra",
       "content_fingerprint": "783bbf1c0cdff620cddf339cc57a72ecfd1f6a81d5783ed6fe3eb233a6bf872a",
       "creator": "Friedrich Nietzsche",
@@ -915,18 +983,8 @@
       "edition": "Governments · 2026-12",
       "publication_language": "en",
       "english_status": "checked",
-      "government_photo": {
-        "market": "CN",
-        "path": "assets/spotlight/beijing.jpg",
-        "alt": "Beijing central business district at night. Archival geographic context, not the proposed Haidian corridor.",
-        "credit": "Scott Meltzer",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_skyline_at_night.JPG",
-        "license": "Public domain dedication by the photographer, worldwide",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "sha256": "8d54ae2c4700be09b5139f35f57d73c7e7aace3dde5dda7e67db4220dc0c96df",
-        "caption": "China · Archive image for country context."
-      },
-      "show_feed_photo": true,
+      "government_photo": null,
+      "show_feed_photo": false,
       "legacy_paths": [
         "story/government-41423a50-0bf4-521e-a44e-fa585792263e/index.html"
       ],
