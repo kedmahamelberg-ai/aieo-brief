@@ -2,6 +2,382 @@
   "schema_version": "aieo_brief_archive_v1",
   "stories": [
     {
+      "book_title": "Walden",
+      "content_fingerprint": "0bc2c02e99fbc14adc05ffbb033e0a85e284d28f092a1a66fb21bde8018123b0",
+      "creator": "Henry David Thoreau",
+      "creator_origin": "American",
+      "culture_type": "quote",
+      "deck": "From Walden.",
+      "excerpt": "I have learned that the swiftest traveller is he that goes afoot.",
+      "headline": "I have learned that the swiftest traveller is he that goes afoot.",
+      "key": "culture:c82967b0a40da936b29d8fc1",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:205:quote:0bc2c02e99fbc14adc05ffbb033e0a85e284d28f092a1a66fb21bde8018123b0",
+      "publisher": "Project Gutenberg",
+      "quote_context": "One says to me, “I wonder that you do not lay up money; you love to travel; you might take the cars and go to Fitchburg to-day and see the country.” But I am wiser than that. I have learned that the swiftest traveller is he that goes afoot. I say to my friend, Suppose we try who will get there first. The distance is thirty miles; the fare ninety cents. That is almost a day’s wages. I remember when wages were sixty cents a day for laborers on this very road. Well, I start now on foot, and get there before night; I have travelled at that rate by the week together. You will in the mean while have earned your fare, and arrive there some time to-morrow, or possibly this evening, if you are lucky enough to get a job in season. Instead of going to Fitchburg, you will be working here the greater part of the day. And so, if the railroad reached round the world, I think that I should keep ahead of you; and as for seeing the country and getting experience of that kind, I should have to cut your acquaintance altogether.",
+      "rights": {
+        "basis": "Author died 1862. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/205"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "ae102eeb00d51790a6b024d8b6c73d3b5cc6d63b47fea3cd532c9678a6935469",
+      "source_locator": "Economy; paragraph 87 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/205",
+      "translator": "",
+      "work_date": "1854",
+      "date": "2027-01-02",
+      "selected_on": "2027-01-02",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-c82967b0a40da936b29d8fc1",
+      "path": "culture/culture-c82967b0a40da936b29d8fc1/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "I have learned that the swiftest traveller is he that goes afoot.",
+          "url": "https://www.gutenberg.org/ebooks/205",
+          "date": "1854",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "2 Jan 2027",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "quote",
+      "topic_label": "A quotation",
+      "research_label": "A quotation",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2027-01-02",
+      "summary_basis": "Selected 2 Jan 2027",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "I have learned that the swiftest traveller is he that goes afoot.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "One says to me, “I wonder that you do not lay up money; you love to travel; you might take the cars and go to Fitchburg to-day and see the country.” But I am wiser than that. I have learned that the swiftest traveller is he that goes afoot. I say to my friend, Suppose we try who will get there first. The distance is thirty miles; the fare ninety cents. That is almost a day’s wages. I remember when wages were sixty cents a day for laborers on this very road. Well, I start now on foot, and get there before night; I have travelled at that rate by the week together. You will in the mean while have earned your fare, and arrive there some time to-morrow, or possibly this evening, if you are lucky enough to get a job in season. Instead of going to Fitchburg, you will be working here the greater part of the day. And so, if the railroad reached round the world, I think that I should keep ahead of you; and as for seeing the country and getting experience of that kind, I should have to cut your acquaintance altogether.",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "book_title": "Timaeus",
+      "content_fingerprint": "302b9ce1ac9d28f3b204e7f8ad5f5c400d01e9dba702ef394552b00e367e9c50",
+      "creator": "Plato",
+      "creator_origin": "Greek",
+      "culture_type": "text",
+      "deck": "A passage from Timaeus. Translated by Benjamin Jowett.",
+      "excerpt": "These are the elements, thus of necessity then subsisting, which the creator of the fairest and best of created things associated with himself, when he made the self-sufficing and most perfect God, using the necessary causes as his ministers in the accomplishment of his work, but himself contriving the good in all his creations. Wherefore we may distinguish two sorts of causes, the one divine and the other necessary, and may seek for the divine in all things, as far as our nature admits, with a view to the blessed life; but the necessary kind only for the sake of the divine, considering that without them and when isolated from them, these higher things for which we look cannot be apprehended or received or in any way shared by us.",
+      "headline": "Timaeus · a short reading",
+      "key": "culture:6dd8efbe0544e1c820fbedd5",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "provenance_id": "pg:1572:passage:302b9ce1ac9d28f3b204e7f8ad5f5c400d01e9dba702ef394552b00e367e9c50",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died -348. Translator: Benjamin Jowett, died 1893. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/1572"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "af8576f807a2d709ec13daf55fba8d0285af1ba15dcdb466bc50ae1d5080f7ad",
+      "source_locator": "PERSONS OF THE DIALOGUE: Socrates, Critias, Timaeus, Hermocrates.; paragraph 97 in the selected body section",
+      "source_url": "https://www.gutenberg.org/ebooks/1572",
+      "translator": "Benjamin Jowett",
+      "work_date": "1892 translation",
+      "date": "2027-01-02",
+      "selected_on": "2027-01-02",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-6dd8efbe0544e1c820fbedd5",
+      "path": "culture/culture-6dd8efbe0544e1c820fbedd5/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "Timaeus · a short reading",
+          "url": "https://www.gutenberg.org/ebooks/1572",
+          "date": "1892 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "2 Jan 2027",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "text",
+      "topic_label": "A short reading",
+      "research_label": "A short reading",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2027-01-02",
+      "summary_basis": "Selected 2 Jan 2027",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "These are the elements, thus of necessity then subsisting, which the creator of the fairest and best of created things associated with himself, when he made the self-sufficing and most perfect God, using the necessary causes as his ministers in the accomplishment of his work, but himself contriving the good in all his creations. Wherefore we may distinguish two sorts of causes, the one divine and the other necessary, and may seek for the divine in all things, as far as our nature admits, with a view to the blessed life; but the necessary kind only for the sake of the divine, considering that without them and when isolated from them, these higher things for which we look cannot be apprehended or received or in any way shared by us.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "alt": "Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array)",
+      "art_type": "Painting",
+      "balance_origin": "Nepal",
+      "creator": "Artist unknown",
+      "creator_origin": "Nepal",
+      "culture_type": "illustration",
+      "deck": "Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array). Gum tempera and ink on palm leaves.",
+      "headline": "Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array)",
+      "image_path": "assets/culture/57844a8255158b3093af2d74.jpg",
+      "key": "culture:57844a8255158b3093af2d74",
+      "media_url": "https://openaccess-cdn.clevelandart.org/1955.49/1955.49_web.jpg",
+      "medium": "Gum tempera and ink on palm leaves",
+      "origin_label": "Cultural origin recorded by the museum",
+      "origin_source_url": "https://clevelandart.org/art/1955.49",
+      "provenance_id": "cma:133068",
+      "publisher": "Cleveland Museum of Art",
+      "rights": {
+        "basis": "Cleveland Museum of Art record: share_license_status=CC0",
+        "changes": "Original museum web image, displayed without cropping.",
+        "credit": "Purchase from the J. H. Wade Fund",
+        "label": "CC0 image",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://clevelandart.org/art/1955.49",
+      "work_date": "1000s-1100s",
+      "date": "2027-01-02",
+      "selected_on": "2027-01-02",
+      "library_version": "2026-09-06-v1",
+      "kind": "culture",
+      "slug": "culture-57844a8255158b3093af2d74",
+      "path": "culture/culture-57844a8255158b3093af2d74/index.html",
+      "sources": [
+        {
+          "publisher": "Cleveland Museum of Art",
+          "headline": "Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array)",
+          "url": "https://clevelandart.org/art/1955.49",
+          "date": "1000s-1100s",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "2 Jan 2027",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "illustration",
+      "topic_label": "Art & illustration",
+      "research_label": "Art & illustration",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2027-01-02",
+      "summary_basis": "Selected 2 Jan 2027",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "https://upload.wikimedia.org/wikipedia/commons/7/71/Dvo%C5%99%C3%A1k_-_Romantic_Pieces_-_III.ogg",
+      "creator": "Antonín Dvořák",
+      "creator_origin": "Czech",
+      "creator_role": "Composer",
+      "credits": [],
+      "culture_type": "music",
+      "date_label": "Date as catalogued by source",
+      "deck": "A recording of music by Antonín Dvořák. 2 minutes to listen.",
+      "duration_seconds": 170,
+      "headline": "Dvořák - Romantic Pieces - III",
+      "key": "culture:27593f338300d57065127f1f",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Dvo%C5%99%C3%A1k_-_Romantic_Pieces_-_III.ogg",
+      "origin_label": "Nationality / cultural background",
+      "origin_source_url": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k",
+      "original_recording_title": "Dvořák - Romantic Pieces - III",
+      "provenance_id": "commons:98751241",
+      "publisher": "Wikimedia Commons",
+      "recording_credit": "Unknown author Unknown author",
+      "recording_description": "Antonín Dvořák's Four Romantic Pieces for Violin and Piano, performed at Regent Hall, London, UK.",
+      "rights": {
+        "basis": "Recording licence from the linked Wikimedia Commons file record.",
+        "changes": "Recording presented without edits.",
+        "credit": "Unknown author Unknown author",
+        "label": "CC0 (source-declared)",
+        "source_credit": "https://archive.org/details/Dvorak_RegentHall_1-3-2013",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dvo%C5%99%C3%A1k_-_Romantic_Pieces_-_III.ogg",
+      "work_date": "Unknown date",
+      "date": "2027-01-02",
+      "selected_on": "2027-01-02",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-27593f338300d57065127f1f",
+      "path": "culture/culture-27593f338300d57065127f1f/index.html",
+      "sources": [
+        {
+          "publisher": "Wikimedia Commons",
+          "headline": "Dvořák - Romantic Pieces - III",
+          "url": "https://commons.wikimedia.org/wiki/File:Dvo%C5%99%C3%A1k_-_Romantic_Pieces_-_III.ogg",
+          "date": "Unknown date",
+          "language": ""
+        }
+      ],
+      "source_count": 1,
+      "display_date": "2 Jan 2027",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "music",
+      "topic_label": "Music",
+      "research_label": "Music",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2027-01-02",
+      "summary_basis": "Selected 2 Jan 2027",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "content_fingerprint": "c4a12fb393c2c9b103cb10564be645bf3f6c917125159bb2def991188c54b345",
+      "creator": "Tu Fu",
+      "creator_origin": "Chinese",
+      "culture_type": "poetry",
+      "deck": "A Night of Song, by Tu Fu. Translated by L. Cranmer-Byng.",
+      "excerpt": "The wind scarce flutters through the leaves,\nThe young moon hath already gone,\nAnd kind and cool the dews descend:\nThe lute-strings wake for night alone.\n\nIn shadow lapse the twinkling streams,\nThe lilied marge their waves caress;\nAnd the sheer constellations sway\nO'er soundless gulfs of nothingness.\n\nWhat cadence charms the poet's ear!\nWhat fire-fly fancies round him swarm!\nHe dreads the lantern lights may fail\nLong ere his thoughts have taken form.\n\nNow gallants tap their two-edged swords,\nAnd pride and passion swell amain;\nLike red stars flashing through the night\nThe circling wine-cups brim again.\n\nThere steals the old sad air of Ou --\nEach calls his latest song to mind;\nThen white sails taper down the stream,\nWhile lingering thoughts still look behind.",
+      "headline": "A Night of Song",
+      "key": "culture:0991e5b33f1c2ecdf9362421",
+      "language": "English",
+      "origin_label": "Nationality / cultural background",
+      "poem_lines": [
+        "The wind scarce flutters through the leaves,",
+        "The young moon hath already gone,",
+        "And kind and cool the dews descend:",
+        "The lute-strings wake for night alone.",
+        "",
+        "In shadow lapse the twinkling streams,",
+        "The lilied marge their waves caress;",
+        "And the sheer constellations sway",
+        "O'er soundless gulfs of nothingness.",
+        "",
+        "What cadence charms the poet's ear!",
+        "What fire-fly fancies round him swarm!",
+        "He dreads the lantern lights may fail",
+        "Long ere his thoughts have taken form.",
+        "",
+        "Now gallants tap their two-edged swords,",
+        "And pride and passion swell amain;",
+        "Like red stars flashing through the night",
+        "The circling wine-cups brim again.",
+        "",
+        "There steals the old sad air of Ou --",
+        "Each calls his latest song to mind;",
+        "Then white sails taper down the stream,",
+        "While lingering thoughts still look behind."
+      ],
+      "provenance_id": "pg:390:poem:0bcd394506dfe292d5eeea7ad3f3591402f973c273ad53cd85ffcd070e2423aa",
+      "publisher": "Project Gutenberg",
+      "rights": {
+        "basis": "Author died before 1900. Translator: L. Cranmer-Byng, died 1945. Edition credited in the linked source.",
+        "changes": "Selected passage; line-end whitespace normalised. No generated quotation.",
+        "label": "Historical public-domain text",
+        "url": "https://www.gutenberg.org/ebooks/390"
+      },
+      "source_checked_on": "2026-09-06",
+      "source_document_sha256": "8f971cdb92ee67241c3430fda1aeca40891db03676c3dfc914424b64d335a9fc",
+      "source_locator": "A Night of Song",
+      "source_url": "https://www.gutenberg.org/ebooks/390",
+      "translator": "L. Cranmer-Byng",
+      "work_date": "1909 translation",
+      "date": "2027-01-02",
+      "selected_on": "2027-01-02",
+      "library_version": "2026-09-06-v1",
+      "image_path": "",
+      "kind": "culture",
+      "slug": "culture-0991e5b33f1c2ecdf9362421",
+      "path": "culture/culture-0991e5b33f1c2ecdf9362421/index.html",
+      "sources": [
+        {
+          "publisher": "Project Gutenberg",
+          "headline": "A Night of Song",
+          "url": "https://www.gutenberg.org/ebooks/390",
+          "date": "1909 translation",
+          "language": "English"
+        }
+      ],
+      "source_count": 1,
+      "display_date": "2 Jan 2027",
+      "markets": [],
+      "market_label": "Daily culture",
+      "topic": "poetry",
+      "topic_label": "Poetry",
+      "research_label": "Poetry",
+      "human_direction": "unresolved",
+      "ai_direction": "unresolved",
+      "evidence_complete": false,
+      "edition": "2027-01-02",
+      "summary_basis": "Selected 2 Jan 2027",
+      "has_editorial": false,
+      "reading_minutes": 1,
+      "excerpt_parts": [
+        {
+          "text": "The wind scarce flutters through the leaves,\nThe young moon hath already gone,\nAnd kind and cool the dews descend:\nThe lute-strings wake for night alone.\n\nIn shadow lapse the twinkling streams,\nThe lilied marge their waves caress;\nAnd the sheer constellations sway\nO'er soundless gulfs of nothingness.\n\nWhat cadence charms the poet's ear!\nWhat fire-fly fancies round him swarm!\nHe dreads the lantern lights may fail\nLong ere his thoughts have taken form.\n\nNow gallants tap their two-edged swords,\nAnd pride and passion swell amain;\nLike red stars flashing through the night\nThe circling wine-cups brim again.\n\nThere steals the old sad air of Ou --\nEach calls his latest song to mind;\nThen white sails taper down the stream,\nWhile lingering thoughts still look behind.",
+          "emphasis": false
+        }
+      ],
+      "quote_context_parts": [
+        {
+          "text": "",
+          "emphasis": false
+        }
+      ]
+    },
+    {
       "book_title": "Tao Te Ching",
       "content_fingerprint": "b2f17229f5c361b678f48d233a4ef0008a0f434b3436115323f4fa114515eeba",
       "creator": "Laozi (traditional attribution)",
