@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2027-01-01T12:43:53+00:00",
-  "last_checked_at": "2027-01-01T12:53:04.755328+00:00",
+  "monitor_as_of": "2027-01-01T14:00:00+00:00",
+  "last_checked_at": "2027-01-01T14:23:22.536005+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7271,6 +7271,19 @@
       "ai_announcement_evidence_quote": "The country has advanced AI development and governance, and enabled science and technology to better empower industries and benefit the people, he added.",
       "body_paragraphs": [],
       "input_fingerprint": "cc50b41b5a1fad091ae1b730856f67161fa0b82a6555330bd61f5bbb25ac6a5e"
+    },
+    "74a557ccffd0f78fe1ee": {
+      "id": "74a557ccffd0f78fe1ee",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202701/01/content_WS6b3776c6c6d00ca5f9a0f34a.html",
+      "date": "2027-01-01",
+      "headline": "China Initiates Establishment of Intergovernmental Organization for AI Cooperation",
+      "page_headline": "China Initiates Establishment of Intergovernmental Organization for AI Cooperation",
+      "summary": "The article reports that China initiated the establishment of the World Artificial Intelligence Cooperation Organization, described as the first intergovernmental organization dedicated to AI cooperation.",
+      "ai_announcement_evidence_quote": "China initiated the establishment of the World Artificial Intelligence Cooperation Organization, the world's first intergovernmental organization dedicated to AI cooperation.",
+      "body_paragraphs": [],
+      "input_fingerprint": "ae91e2fc8dc26e66749cfdb29bd9b9ddbc9aae5a9baa6f0131df41e13395d52f"
     }
   },
   "checked": {
@@ -7827,7 +7840,8 @@
     "cf8fa8a7501c4dcf18b5": "32daee3419a188ca8dfe72c89dd76c617b7f2ff093f22012c464038a6115bfc7",
     "1d0a643cec536f7dcce0": "c6a40e16ec70f8ff545399c2c6da98468c80c5bedcc09ed7f52e3ab085178338",
     "dfa0021c926a8564429e": "5664c062e752bc5b1e5e77221a9cd0be405c41651367a11473db7ba2c9a59279",
-    "dcfc0d99c08d33283c3a": "cc50b41b5a1fad091ae1b730856f67161fa0b82a6555330bd61f5bbb25ac6a5e"
+    "dcfc0d99c08d33283c3a": "cc50b41b5a1fad091ae1b730856f67161fa0b82a6555330bd61f5bbb25ac6a5e",
+    "74a557ccffd0f78fe1ee": "ae91e2fc8dc26e66749cfdb29bd9b9ddbc9aae5a9baa6f0131df41e13395d52f"
   },
   "retry": {},
   "pending": 0,
