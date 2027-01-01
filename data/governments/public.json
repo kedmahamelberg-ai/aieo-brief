@@ -1,7 +1,7 @@
 {
   "policy": "government-ai-brief-v5",
-  "monitor_as_of": "2027-01-01T06:42:22+00:00",
-  "last_checked_at": "2027-01-01T06:53:13.105967+00:00",
+  "monitor_as_of": "2027-01-01T08:29:04+00:00",
+  "last_checked_at": "2027-01-01T08:38:16.423918+00:00",
   "records": {
     "53e1cfaad5e0566e4ea1": {
       "id": "53e1cfaad5e0566e4ea1",
@@ -7323,6 +7323,45 @@
       "ai_announcement_evidence_quote": "German engineering giant Bosch made the global debut of an AI-powered home climate control system that optimizes temperature and energy use.",
       "body_paragraphs": [],
       "input_fingerprint": "32daee3419a188ca8dfe72c89dd76c617b7f2ff093f22012c464038a6115bfc7"
+    },
+    "1d0a643cec536f7dcce0": {
+      "id": "1d0a643cec536f7dcce0",
+      "country": "Italy",
+      "country_code": "IT",
+      "url": "https://www.governo.it/it/articolo/messaggio-di-fine-anno-del-presidente-della-repubblica-mattarella-la-nota-di-palazzo-1",
+      "date": "2026-12-31",
+      "headline": "Meloni backs Mattarella’s call for AI rules and oversight amid concentration risks",
+      "page_headline": "Meloni backs Mattarella’s call for AI rules and oversight amid concentration risks",
+      "summary": "Prime Minister Giorgia Meloni welcomed President Sergio Mattarella’s reflection on risks that artificial intelligence may concentrate wealth and power, and on the need for rules and oversight. She said the government has raised human-centered AI development in international forums since Italy’s 2024 G7 presidency.",
+      "ai_announcement_evidence_quote": "The President of the Council of Ministers also appreciated the President of the Republic’s reflection on artificial intelligence, on the risks that may arise from a further concentration of wealth and power, and on the need to establish rules and oversight.",
+      "body_paragraphs": [],
+      "input_fingerprint": "c6a40e16ec70f8ff545399c2c6da98468c80c5bedcc09ed7f52e3ab085178338"
+    },
+    "dfa0021c926a8564429e": {
+      "id": "dfa0021c926a8564429e",
+      "country": "Malta",
+      "country_code": "MT",
+      "url": "https://departmentofinformation.gov.mt/press-release/2026/pr262238-0",
+      "date": "2026-12-31",
+      "headline": "Malta PM urges businesses to lead through changes brought by artificial intelligence",
+      "page_headline": "Malta PM urges businesses to lead through changes brought by artificial intelligence",
+      "summary": "In his New Year’s message, Malta’s prime minister said he wants businesses of all sizes to be at the forefront of changes brought by artificial intelligence. The statement expresses an ambition, not a new AI programme or investment.",
+      "ai_announcement_evidence_quote": "I also want Maltese businesses, small, medium-sized and large, to be at the forefront of the rapid changes that Artificial Intelligence is bringing.",
+      "body_paragraphs": [],
+      "input_fingerprint": "5664c062e752bc5b1e5e77221a9cd0be405c41651367a11473db7ba2c9a59279"
+    },
+    "dcfc0d99c08d33283c3a": {
+      "id": "dcfc0d99c08d33283c3a",
+      "country": "China",
+      "country_code": "CN",
+      "url": "https://english.www.gov.cn/news/202612/31/content_WS6b3667efc6d00ca5f9a0f321.html",
+      "date": "2026-12-31",
+      "headline": "Xi says China advanced AI development and governance",
+      "page_headline": "Xi says China advanced AI development and governance",
+      "summary": "Chinese President Xi Jinping said China advanced AI development and governance, using science and technology to empower industries and benefit the public.",
+      "ai_announcement_evidence_quote": "The country has advanced AI development and governance, and enabled science and technology to better empower industries and benefit the people, he added.",
+      "body_paragraphs": [],
+      "input_fingerprint": "cc50b41b5a1fad091ae1b730856f67161fa0b82a6555330bd61f5bbb25ac6a5e"
     }
   },
   "checked": {
@@ -7883,7 +7922,10 @@
     "ae0f338463058996a503": "dd93d89062902066c112d11155c7c4ac2f96e74c262f07ecf79ceb702b98b294",
     "5e1399c7dca535ec047e": "2e5c73142bccc5edd396caf781f8f55b4933c430797f7badcbb248cd3bd1f2dd",
     "89771371dbda72f533d6": "5f9a82fcf2833c31c36a6dedbc35f9627f52686bb67caa29cb840393b3be895c",
-    "cf8fa8a7501c4dcf18b5": "32daee3419a188ca8dfe72c89dd76c617b7f2ff093f22012c464038a6115bfc7"
+    "cf8fa8a7501c4dcf18b5": "32daee3419a188ca8dfe72c89dd76c617b7f2ff093f22012c464038a6115bfc7",
+    "1d0a643cec536f7dcce0": "c6a40e16ec70f8ff545399c2c6da98468c80c5bedcc09ed7f52e3ab085178338",
+    "dfa0021c926a8564429e": "5664c062e752bc5b1e5e77221a9cd0be405c41651367a11473db7ba2c9a59279",
+    "dcfc0d99c08d33283c3a": "cc50b41b5a1fad091ae1b730856f67161fa0b82a6555330bd61f5bbb25ac6a5e"
   },
   "retry": {},
   "pending": 0,
